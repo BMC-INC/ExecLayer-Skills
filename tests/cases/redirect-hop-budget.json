@@ -1,0 +1,346 @@
+[
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Completed navigation within hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 2,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Completed navigation within hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 4,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Completed navigation over hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 0,
+      "hop_limit": 3,
+      "completed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 0,
+      "hop_limit": 0,
+      "completed": true
+    },
+    "expected": "Completed navigation within hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 1,
+      "hop_limit": 0,
+      "completed": true
+    },
+    "expected": "Completed navigation over hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 0,
+      "hop_limit": 0,
+      "completed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 1000000000,
+      "hop_limit": 1000000000,
+      "completed": true
+    },
+    "expected": "Completed navigation within hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 1000000000,
+      "hop_limit": 999999999,
+      "completed": true
+    },
+    "expected": "Completed navigation over hop budget"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": -1,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 0,
+      "hop_limit": -1,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 1000000001,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 0,
+      "hop_limit": 1000000001,
+      "completed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": " nav-a\n",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Completed navigation within hop budget"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"navigation_id\": \"nav-a\", \"hop_count\": 3, \"hop_limit\": 3, \"completed\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\t\n",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\u0000junk",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a\u0000junk",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": " ",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\u00a0",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": 1,
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": true,
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": null,
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": {
+        "k": 1
+      },
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3,
+      "completed": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_count": 3,
+      "hop_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "hop_limit": 3,
+      "completed": true
+    },
+    "expected": "Unverified"
+  }
+]
