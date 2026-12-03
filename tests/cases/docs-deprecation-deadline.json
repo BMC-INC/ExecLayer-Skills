@@ -1,0 +1,291 @@
+[
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20001,
+      "removal_day": 20000
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 19999,
+      "removal_day": 20000
+    },
+    "expected": "Removal day not due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 0,
+      "removal_day": 0
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 0,
+      "removal_day": 1
+    },
+    "expected": "Removal day not due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 1000000,
+      "removal_day": 1000000
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 999999,
+      "removal_day": 1000000
+    },
+    "expected": "Removal day not due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/leg acy",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "\t\n",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "\u0000junk",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy\u0000junk",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "{\"symbol_id\":\"x\"}",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": 1,
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": true,
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/ legacy",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "evaluation_day": 20000,
+      "removal_day": 20000
+    },
+    "expected": "Removal day due"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": -1,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 1000001,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": "20000",
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": "{\"evaluation_day\":1}",
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": true,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000.0,
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": [
+        20000
+      ],
+      "removal_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": "20000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": "{\"removal_day\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": 20000.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "symbol_id": "api/legacy",
+      "evaluation_day": 20000,
+      "removal_day": [
+        20000
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
