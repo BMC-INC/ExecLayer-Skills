@@ -25,7 +25,8 @@ def release_database():
             return sqlite3.SQLITE_OK
         return sqlite3.SQLITE_DENY
 
-    with closing(sqlite3.connect(':memory:')) as db:
+    # Give each record a fresh SQLite VM so the instruction budget applies per execution.
+    with closing(sqlite3.connect(':memory:', cached_statements=0)) as db:
         db.execute('pragma query_only=on')
         db.set_authorizer(authorize)
         db.set_progress_handler(lambda: 1, 100_000)
