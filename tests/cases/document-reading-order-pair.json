@@ -1,0 +1,616 @@
+[
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Reading order preserved"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-b",
+      "other_id": "block-b"
+    },
+    "expected": "Reading order reversed"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-c",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "Block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "b1\u0000junk",
+      "converted_first_id": "b1\u0000junk",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "converted_first_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "other_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Reading order preserved"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "converted_first_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "other_id": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "\t\n",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": " \t",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": " ",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a\u0000junk",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "\u0000junk",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": " block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a ",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": 1,
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": true,
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "{\"k\":1}",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": {
+        "k": 1
+      },
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": [
+        "block-a"
+      ],
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": null,
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "\t\n",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": " \t",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": " ",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a\u0000junk",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "\u0000junk",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": " block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a ",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": 1,
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": true,
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "{\"k\":1}",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": {
+        "k": 1
+      },
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": [
+        "block-a"
+      ],
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": null,
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": " block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": [
+        "block-b"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "\t\n",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": " \t",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": " ",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "id\u0000junk",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "\u0000junk",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": 1,
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": true,
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": null,
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": {
+        "id": "sample-1"
+      },
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "converted_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "other_id": "block-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_pair_id": "sample-1",
+      "source_first_id": "block-a",
+      "converted_first_id": "block-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
