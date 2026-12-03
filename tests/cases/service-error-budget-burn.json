@@ -1,0 +1,413 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Errors within allowance"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 2,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Errors exceed allowance"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 0,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1001,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10001,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": -1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 0,
+      "complete": true
+    },
+    "expected": "Errors exceed allowance"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": "{\"failed\":1}",
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1000000001,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": "1",
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1.5,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": true,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": "{\"n\":1}",
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": -1,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000000001,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": "1",
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1.5,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": true,
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": "{\"n\":1}",
+      "allowed_bp": 10,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": -1,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": "1",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 1.5,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": true,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": "{\"n\":1}",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed": 1,
+      "total": 1000,
+      "allowed_bp": 10,
+      "complete": 0
+    },
+    "expected": "Unverified"
+  }
+]

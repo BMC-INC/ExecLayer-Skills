@@ -1,0 +1,239 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Retry budget remains"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 3,
+      "max_attempts": 3
+    },
+    "expected": "Retry budget exhausted"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 4,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": -1,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 1,
+      "max_attempts": 1
+    },
+    "expected": "Retry budget exhausted"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": "{\"failed_attempts\":2}",
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "failed_attempts": 2,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 1000000001,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": "1",
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 1.5,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": true,
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": "{\"n\":1}",
+      "max_attempts": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "failed_attempts": 2,
+      "max_attempts": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

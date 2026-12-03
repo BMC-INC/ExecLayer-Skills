@@ -1,0 +1,329 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Job started in window"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 111,
+      "grace_s": 10
+    },
+    "expected": "Job started late"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 99,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 101,
+      "grace_s": 0
+    },
+    "expected": "Job started late"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 50,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": "{\"started\":110}",
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 4102444801,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": -1,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": "1",
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 1.5,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": true,
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": "{\"n\":1}",
+      "started": 110,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": -1,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 4102444801,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": "1",
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 1.5,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": true,
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": "{\"n\":1}",
+      "grace_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "scheduled": 100,
+      "started": 110,
+      "grace_s": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

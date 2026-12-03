@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Task Retry Exhaustion](skills/task-retry-exhaustion/SKILL.md) | Compare a completed failed-attempt count with a positive total-attempt limit. |
+| [Message Age Budget](skills/message-age-budget/SKILL.md) | Compare the age of one undelivered queue message with the caller's age budget. |
+| [Scheduler Missed Window](skills/scheduler-missed-window/SKILL.md) | Check a recorded job start against its scheduled time plus grace. |
+| [Backup Restore Rehearsal](skills/backup-restore-rehearsal/SKILL.md) | Compare restored and expected object counts with one recorded integrity result. |
+| [Service Error Budget Burn](skills/service-error-budget-burn/SKILL.md) | Compare failed requests with a basis-point allowance in one complete request window. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
