@@ -1,0 +1,349 @@
+[
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Recorded size unchanged"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": 41
+    },
+    "expected": "Recorded size changed"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": 39
+    },
+    "expected": "Recorded size changed"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 0,
+      "second_size": 0
+    },
+    "expected": "Recorded size unchanged"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 0,
+      "second_size": 1
+    },
+    "expected": "Recorded size changed"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 1,
+      "second_size": 0
+    },
+    "expected": "Recorded size changed"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 1000000000,
+      "second_size": 1000000000
+    },
+    "expected": "Recorded size unchanged"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 1000000000,
+      "second_size": 999999999
+    },
+    "expected": "Recorded size changed"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": -1,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 1000000001,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": true,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40.0,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": "40",
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": "{\"n\":1}",
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": {
+        "n": 1
+      },
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": [
+        40
+      ],
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": null,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": 40.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": "40"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": [
+        40
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40,
+      "second_size": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "\t\n",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": " \t",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": " ",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "id\u0000junk",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "\u0000junk",
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": 1,
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": true,
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": null,
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": {
+        "id": "sample-1"
+      },
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_size": 40,
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "second_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "artifact_id": "sample-1",
+      "first_size": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

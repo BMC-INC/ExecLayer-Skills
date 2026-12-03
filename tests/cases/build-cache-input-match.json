@@ -1,0 +1,715 @@
+[
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Cache exact hit"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "ab",
+      "restored_cache_key": "a",
+      "restore_kind": "prefix"
+    },
+    "expected": "Cache prefix restore"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "abc",
+      "restored_cache_key": "ab",
+      "restore_kind": "prefix"
+    },
+    "expected": "Cache prefix restore"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restored_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restore_kind": "prefix"
+    },
+    "expected": "Cache prefix restore"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "prefix"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "ab",
+      "restored_cache_key": "b",
+      "restore_kind": "prefix"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "ab",
+      "restored_cache_key": "abc",
+      "restore_kind": "prefix"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": null,
+      "restore_kind": "miss"
+    },
+    "expected": "Cache miss"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "none",
+      "restore_kind": "miss"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": null,
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": null,
+      "restore_kind": "prefix"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "ab",
+      "restored_cache_key": "ac",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "miss"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restored_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restore_kind": "exact"
+    },
+    "expected": "Cache exact hit"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restored_cache_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab\u0000junk",
+      "restored_cache_key": "cache-ab\u0000junk",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "EXACT"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "\t\n",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": " \t",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": " ",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab\u0000junk",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "\u0000junk",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": " cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab ",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": 1,
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": true,
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "{\"k\":1}",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": {
+        "k": 1
+      },
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": [
+        "cache-ab"
+      ],
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": null,
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "\t\n",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": " \t",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": " ",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab\u0000junk",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "\u0000junk",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": " cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab ",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": 1,
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": true,
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "{\"k\":1}",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": {
+        "k": 1
+      },
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": [
+        "cache-ab"
+      ],
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": null,
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "EXACT"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": " exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": [
+        "exact"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\t\n",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": " \t",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": " ",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "id\u0000junk",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\u0000junk",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": 1,
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": true,
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": null,
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": {
+        "id": "sample-1"
+      },
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "restored_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restore_kind": "exact"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "expected_cache_key": "cache-ab",
+      "restored_cache_key": "cache-ab"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
