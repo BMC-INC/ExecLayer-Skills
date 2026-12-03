@@ -822,6 +822,38 @@
         "cues": []
       },
       "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          "{\"end_ms\":1}"
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          "hello"
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 1000
+          }
+        ]
+      },
+      "expected": "Unverified"
     }
   ],
   "aspect-ratio-check": [
@@ -1022,6 +1054,26 @@
         "aspect_ratio": "16:9"
       },
       "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9\u0000junk"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
     }
   ],
   "final-cut-hash-check": [
@@ -1148,6 +1200,33 @@
         "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde0"
       },
       "expected": "Final cut hash differs"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha512",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
     }
   ]
 }
