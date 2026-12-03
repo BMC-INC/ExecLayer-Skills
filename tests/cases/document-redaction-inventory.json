@@ -1,0 +1,551 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "All requested marks reviewed"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 3,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Redaction review incomplete"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 5,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 0,
+      "applied": 0,
+      "reviewed": 0,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 5,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 3,
+      "reviewed": 3,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Redaction review incomplete"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1\u0000junk",
+      "reviewed_export": "e1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": "{\"reviewed\":4}",
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": -1,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 1000000001,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "1",
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 1.5,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": true,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "{\"n\":1}",
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": -1,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 1000000001,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": "1",
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 1.5,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": true,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": "{\"n\":1}",
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": -1,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 1000000001,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": "1",
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 1.5,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": true,
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": "{\"n\":1}",
+      "request_export": "e1",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": 1,
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": true,
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "\u0000junk",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "\t\n",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1\u0000junk",
+      "reviewed_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 4,
+      "applied": 4,
+      "reviewed": 4,
+      "request_export": "e1",
+      "reviewed_export": "e1\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

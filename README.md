@@ -115,6 +115,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Promo Inventory Budget](skills/promo-inventory-budget/SKILL.md) | Compare remaining campaign units with the units promised in one offer draft. |
 | [Social Preview Card Check](skills/social-preview-card-check/SKILL.md) | Check the title, image, and description flags from one completed card crawl. |
 | [Campaign Click Rate Floor](skills/campaign-click-rate-floor/SKILL.md) | Compare unique clickers divided by delivered recipients with a caller basis-point floor. |
+| [PDF Page Inventory](skills/pdf-page-inventory/SKILL.md) | Compare expected and observed page counts from one PDF page inventory. |
+| [Slide Speaker Notes Coverage](skills/slide-speaker-notes-coverage/SKILL.md) | Compare required slides with the count of slides that have nonblank presenter notes. |
+| [Spreadsheet Formula Error Count](skills/spreadsheet-formula-error-count/SKILL.md) | Classify the formula-error count from one completed sheet calculation. |
+| [CSV Header Contract](skills/csv-header-contract/SKILL.md) | Classify missing, duplicate, and unexpected columns from one completed header audit. |
+| [Document Redaction Inventory](skills/document-redaction-inventory/SKILL.md) | Compare requested, applied, and reviewed redaction marks on one export. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
