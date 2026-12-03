@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import escape
 import re
 import sqlite3
 import unittest
@@ -24,6 +25,9 @@ class ReleaseEvidenceTests(unittest.TestCase):
     def row(self, stage, outcome, record, **changes):
         target = TARGET | changes
         return (*target.values(), stage, outcome, record)
+
+    def test_connector_markup_transport_preserves_sql(self):
+        self.assertEqual(escape(self.query, quote=False), self.query)
 
     def test_failed_deploy_preserves_green_ci(self):
         rows = self.run_report([self.row("source", "pass", "src"), self.row("checks", "pass", "ci"),

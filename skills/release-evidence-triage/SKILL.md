@@ -35,7 +35,7 @@ WITH stages(position, stage) AS (
   SELECT DISTINCT stage, outcome, record_id
   FROM release_observations
   WHERE repository = :repository AND revision = :revision AND environment = :environment
-    AND outcome IN ('pass', 'fail') AND length(trim(record_id)) > 0
+    AND outcome IN ('pass', 'fail') AND nullif(trim(record_id), '') IS NOT NULL
 ), outcomes AS (
   SELECT stage, max(outcome = 'pass') AS passed, max(outcome = 'fail') AS failed
   FROM matching GROUP BY stage
