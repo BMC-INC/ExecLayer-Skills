@@ -32,7 +32,7 @@ WITH input(doc) AS (
   SELECT CASE WHEN json_valid(:record) THEN :record ELSE '{}' END
 ), fields AS (
   SELECT
-    CASE WHEN json_type(doc, '$.id') = 'integer' THEN json_extract(doc, '$.id') END AS run_id,
+    CASE WHEN json_type(doc, '$.id') = 'integer' AND json_extract(doc, '$.id') BETWEEN 1 AND 9223372036854775807 THEN json_extract(doc, '$.id') END AS run_id,
     CASE WHEN json_type(doc, '$.status') = 'text' THEN nullif(trim(json_extract(doc, '$.status')), '') END AS state,
     CASE WHEN json_type(doc, '$.conclusion') = 'text' THEN nullif(trim(json_extract(doc, '$.conclusion')), '') END AS result
   FROM input

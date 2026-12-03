@@ -33,7 +33,7 @@ WITH input(doc) AS (
 ), fields AS (
   SELECT
     CASE WHEN json_type(doc, '$.environment') = 'text' THEN nullif(trim(json_extract(doc, '$.environment')), '') END AS env,
-    CASE WHEN json_type(doc, '$.id') = 'integer' THEN json_extract(doc, '$.id') END AS record_id,
+    CASE WHEN json_type(doc, '$.id') = 'integer' AND json_extract(doc, '$.id') BETWEEN 1 AND 9223372036854775807 THEN json_extract(doc, '$.id') END AS record_id,
     CASE WHEN json_type(doc, '$.state') = 'text' THEN nullif(trim(json_extract(doc, '$.state')), '') END AS v
   FROM input
 )
