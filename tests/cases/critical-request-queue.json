@@ -1,0 +1,299 @@
+[
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Queuing dominates transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 10,
+      "transfer_ms": 10
+    },
+    "expected": "Queuing ties transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 0,
+      "transfer_ms": 0
+    },
+    "expected": "Queuing ties transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 0,
+      "transfer_ms": 1
+    },
+    "expected": "Transfer dominates queuing"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 1,
+      "transfer_ms": 0
+    },
+    "expected": "Queuing dominates transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 1000000000,
+      "transfer_ms": 1000000000
+    },
+    "expected": "Queuing ties transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 1000000000,
+      "transfer_ms": 999999999
+    },
+    "expected": "Queuing dominates transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 999999999,
+      "transfer_ms": 1000000000
+    },
+    "expected": "Transfer dominates queuing"
+  },
+  {
+    "record": {
+      "request_id": "page/cs s",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css\u0000junk",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"request_id\":\"x\"}",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 1,
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": true,
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/ css",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Queuing dominates transfer"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "queued_ms": 20,
+      "transfer_ms": 10
+    },
+    "expected": "Queuing dominates transfer"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": -1,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 1000000001,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": "20",
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": "{\"queued_ms\":1}",
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": true,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20.0,
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": [
+        20
+      ],
+      "transfer_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": "{\"transfer_ms\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": 10.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/css",
+      "queued_ms": 20,
+      "transfer_ms": [
+        10
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

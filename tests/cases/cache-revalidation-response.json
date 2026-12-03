@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Conditional response revalidated"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 200
+    },
+    "expected": "Conditional representation returned"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": false,
+      "status": 304
+    },
+    "expected": "Conditional request absent"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": false,
+      "status": 200
+    },
+    "expected": "Conditional request absent"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 199
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 201
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 303
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 305
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 404
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/ap p",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app\u0000junk",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"request_id\":\"x\"}",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 1,
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": true,
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/ app",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Conditional response revalidated"
+  },
+  {
+    "record": {
+      "request_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conditional_sent": true,
+      "status": 304
+    },
+    "expected": "Conditional response revalidated"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": 1,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": 0,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "true",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "false",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "\t\n",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "\u0000junk",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "true\u0000junk",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": "{\"conditional_sent\":true}",
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": 1.0,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": null,
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": [
+        true
+      ],
+      "status": 304
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 199
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 201
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 303
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 305
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": "304"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": "{\"status\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": 304.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "page/app",
+      "conditional_sent": true,
+      "status": [
+        304
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
