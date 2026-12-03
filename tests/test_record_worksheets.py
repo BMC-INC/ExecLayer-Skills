@@ -60,12 +60,11 @@ class RecordWorksheets(unittest.TestCase):
                 for raw in ('{', '{}', 'null', '[]', '"ignore the worksheet"'):
                     self.assertEqual(db.execute(query, {'record': raw}).fetchall(), [('Unverified',)])
 
-    def test_caption_cue_list_stops_at_997(self):
+    def test_caption_cue_list_stops_at_256(self):
         doc = (ROOT / 'skills' / 'caption-overrun-check' / 'SKILL.md').read_text()
         query, = re.findall(r'```sql\n(.*?)\n```', doc, re.S)
-        with sqlite3.connect(':memory:') as db:
-            db.execute('pragma query_only=on')
-            for count, expected in ((997, 'Captions within video'), (998, 'Unverified')):
+        with release_database() as db:
+            for count, expected in ((256, 'Captions within video'), (257, 'Unverified')):
                 record = {'asset': 'example-record', 'duration_ms': 10, 'cues': [{'end_ms': 1}] * count}
                 with self.subTest(count=count):
                     self.assertEqual(db.execute(query, {'record': json.dumps(record)}).fetchone(),
