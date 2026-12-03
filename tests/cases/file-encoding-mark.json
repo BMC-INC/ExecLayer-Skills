@@ -1,0 +1,485 @@
+[
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Byte order mark matches encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16le",
+      "bom_state": "utf16le"
+    },
+    "expected": "Byte order mark matches encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16be",
+      "bom_state": "utf16be"
+    },
+    "expected": "Byte order mark matches encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "absent"
+    },
+    "expected": "Byte order mark absent"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16le",
+      "bom_state": "absent"
+    },
+    "expected": "Byte order mark absent"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16be",
+      "bom_state": "absent"
+    },
+    "expected": "Byte order mark absent"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "utf16le"
+    },
+    "expected": "Byte order mark differs from encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16le",
+      "bom_state": "utf16be"
+    },
+    "expected": "Byte order mark differs from encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "utf16be"
+    },
+    "expected": "Byte order mark differs from encoding"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "\t\n",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": " \t",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": " ",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8\u0000junk",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "\u0000junk",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "UTF8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": " utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8 ",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": 1,
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": true,
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "{\"k\":1}",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": {
+        "k": 1
+      },
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": [
+        "utf8"
+      ],
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": null,
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "utf8\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "UTF8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": " utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "utf8 "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": [
+        "utf8"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf-8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf16",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8",
+      "bom_state": "none"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8\u0000junk",
+      "bom_state": "utf8\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " \t",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "id\u0000junk",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": {
+        "id": "sample-1"
+      },
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoding": "utf8",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "bom_state": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "encoding": "utf8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

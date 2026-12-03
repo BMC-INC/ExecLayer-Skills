@@ -1,0 +1,349 @@
+[
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Expanded size within limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 51,
+      "allowed_bytes": 50
+    },
+    "expected": "Expanded size beyond limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 49,
+      "allowed_bytes": 50
+    },
+    "expected": "Expanded size within limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 0,
+      "allowed_bytes": 0
+    },
+    "expected": "Expanded size within limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 1,
+      "allowed_bytes": 0
+    },
+    "expected": "Expanded size beyond limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 1000000000,
+      "allowed_bytes": 1000000000
+    },
+    "expected": "Expanded size within limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 1000000000,
+      "allowed_bytes": 999999999
+    },
+    "expected": "Expanded size beyond limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 999999999,
+      "allowed_bytes": 1000000000
+    },
+    "expected": "Expanded size within limit"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": -1,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 1000000001,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": true,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50.0,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": "50",
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": "{\"n\":1}",
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": {
+        "n": 1
+      },
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": [
+        50
+      ],
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": null,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": "50"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": [
+        50
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50,
+      "allowed_bytes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "\t\n",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": " \t",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": " ",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "id\u0000junk",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "\u0000junk",
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": 1,
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": true,
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": null,
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": {
+        "id": "sample-1"
+      },
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expanded_bytes": 50,
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "allowed_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "archive_id": "sample-1",
+      "expanded_bytes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

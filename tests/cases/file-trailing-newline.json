@@ -1,0 +1,368 @@
+[
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Final byte is LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 0,
+      "last_byte": null
+    },
+    "expected": "Empty file"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 13
+    },
+    "expected": "Final byte is not LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 0
+    },
+    "expected": "Final byte is not LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 9
+    },
+    "expected": "Final byte is not LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 11
+    },
+    "expected": "Final byte is not LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 255
+    },
+    "expected": "Final byte is not LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1000000000,
+      "last_byte": 10
+    },
+    "expected": "Final byte is LF"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 0,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": -1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1000000001,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": 10.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1,
+      "last_byte": "{\"last_byte\":10}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": "1",
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": -1,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1000000001,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": true,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 0.0,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": "0",
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": "{\"n\":1}",
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": {
+        "n": 1
+      },
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": [
+        0
+      ],
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": null,
+      "last_byte": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " \t",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "id\u0000junk",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": {
+        "id": "sample-1"
+      },
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "byte_count": 1,
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "last_byte": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "byte_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
