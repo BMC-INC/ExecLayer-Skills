@@ -1,0 +1,500 @@
+[
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Failure reproduced"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "pass"
+    },
+    "expected": "Replay passed"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-8",
+      "replay_outcome": "fail"
+    },
+    "expected": "Different seed inconclusive"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-8",
+      "replay_outcome": "pass"
+    },
+    "expected": "Different seed inconclusive"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "Seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Different seed inconclusive"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "flaky"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7\u0000junk",
+      "replay_seed": "seed-7\u0000junk",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7\u0000junk",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\t\n",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\u0000junk",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1\u0000junk",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": " ",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": 1,
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": true,
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": null,
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": {
+        "id": "x"
+      },
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": [
+        "x"
+      ],
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "\t\n",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "\u0000junk",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7\u0000junk",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": " ",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": 1,
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": true,
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": null,
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": {
+        "id": "x"
+      },
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": [
+        "x"
+      ],
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "\t\n",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "\u0000junk",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": " ",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": 1,
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": true,
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": null,
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": {
+        "id": "x"
+      },
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": [
+        "x"
+      ],
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_outcome": "fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "fail\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": " fail"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "FAIL"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "nope"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7",
+      "replay_outcome": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "case-1",
+      "original_seed": "seed-7",
+      "replay_seed": "seed-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"case_id\": \"case-1\", \"original_seed\": \"seed-7\", \"replay_seed\": \"seed-7\", \"replay_outcome\": \"fail\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
