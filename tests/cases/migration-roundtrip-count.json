@@ -1,0 +1,224 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Row counts preserved"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": 99,
+      "complete": true
+    },
+    "expected": "Row counts changed"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": "100",
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 1.5,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": true,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": null,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": 100,
+      "complete": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": "{\"k\":1}",
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": -1,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 0,
+      "migrated": 0,
+      "restored": 1,
+      "complete": true
+    },
+    "expected": "Row counts changed"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": -5,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 100,
+      "restored": -1,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 1000000001,
+      "migrated": 100,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "before": 100,
+      "migrated": 99,
+      "restored": 100,
+      "complete": true
+    },
+    "expected": "Row counts changed"
+  }
+]

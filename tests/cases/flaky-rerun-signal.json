@@ -1,0 +1,280 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Fail then pass observed"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "fail",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Repeat failure observed"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 1,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": "1",
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1.5,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": true,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": null,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "{\"k\":1}",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail\u0000junk",
+      "second": "pass\u0000junk",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1\u0000junk",
+      "rev_after": "r1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "pass",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 0,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": -1,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 5,
+      "second_attempt": 4,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "pass",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "skip",
+      "first_attempt": 1,
+      "second_attempt": 2,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first": "fail",
+      "second": "fail",
+      "first_attempt": 1,
+      "second_attempt": 3,
+      "rev_before": "r1",
+      "rev_after": "r1"
+    },
+    "expected": "Repeat failure observed"
+  }
+]
