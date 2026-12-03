@@ -1,0 +1,353 @@
+[
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Decoded dimensions match"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 4,
+      "natural_height": 2,
+      "expected_width": 2,
+      "expected_height": 4
+    },
+    "expected": "Decoded dimensions differ"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 181
+    },
+    "expected": "Decoded dimensions differ"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 319,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Decoded dimensions differ"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 321,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Decoded dimensions differ"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 1,
+      "natural_height": 1,
+      "expected_width": 1,
+      "expected_height": 1
+    },
+    "expected": "Decoded dimensions match"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 1000000000,
+      "natural_height": 1000000000,
+      "expected_width": 1000000000,
+      "expected_height": 1000000000
+    },
+    "expected": "Decoded dimensions match"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 1000000000,
+      "natural_height": 1,
+      "expected_width": 1000000000,
+      "expected_height": 2
+    },
+    "expected": "Decoded dimensions differ"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 0,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": -1,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 1000000001,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " asset-a\n",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Decoded dimensions match"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"asset-a\", \"natural_width\": 320, \"natural_height\": 180, \"expected_width\": 320, \"expected_height\": 180}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a\u0000junk",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " ",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u00a0",
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "k": 1
+      },
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "natural_width": 320,
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": "180",
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": 1.5,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": true,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": null,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": "{\"k\":1}",
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": {
+        "k": 1
+      },
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": [
+        180
+      ],
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": "\t\n",
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "natural_height": "\u0000junk",
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_width": 320,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "natural_height": 180,
+      "expected_width": 320,
+      "expected_height": 180
+    },
+    "expected": "Unverified"
+  }
+]

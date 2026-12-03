@@ -1,0 +1,301 @@
+[
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Encoded size is smaller"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 999,
+      "raw_bytes": 1000
+    },
+    "expected": "Encoded size is smaller"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1000,
+      "raw_bytes": 1000
+    },
+    "expected": "Encoded size equals raw size"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1001,
+      "raw_bytes": 1000
+    },
+    "expected": "Encoded size is larger"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 0,
+      "raw_bytes": 0
+    },
+    "expected": "Encoded size equals raw size"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 0,
+      "raw_bytes": 1
+    },
+    "expected": "Encoded size is smaller"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1,
+      "raw_bytes": 0
+    },
+    "expected": "Encoded size is larger"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1000000000,
+      "raw_bytes": 1000000000
+    },
+    "expected": "Encoded size equals raw size"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 999999999,
+      "raw_bytes": 1000000000
+    },
+    "expected": "Encoded size is smaller"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1000000000,
+      "raw_bytes": 999999999
+    },
+    "expected": "Encoded size is larger"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": -1,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 400,
+      "raw_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1000000001,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " asset-a\n",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Encoded size is smaller"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"asset-a\", \"encoded_bytes\": 400, \"raw_bytes\": 1000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a\u0000junk",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " ",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u00a0",
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "k": 1
+      },
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoded_bytes": 400,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": "400",
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 1.5,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": true,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": null,
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": "{\"k\":1}",
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": {
+        "k": 1
+      },
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": [
+        400
+      ],
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": "\t\n",
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": "\u0000junk",
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "raw_bytes": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "asset-a",
+      "encoded_bytes": 400
+    },
+    "expected": "Unverified"
+  }
+]

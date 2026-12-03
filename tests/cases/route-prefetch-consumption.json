@@ -1,0 +1,251 @@
+[
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Prefetched asset was used"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-b"
+    },
+    "expected": "Used asset differs from the prefetch"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "Asset-A",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Used asset differs from the prefetch"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a-extra"
+    },
+    "expected": "Used asset differs from the prefetch"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "{\"k\":1}"
+    },
+    "expected": "Used asset differs from the prefetch"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "\u0000junk",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": " nav-a\n",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Prefetched asset was used"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"navigation_id\": \"nav-a\", \"prefetched_asset_id\": \"asset-a\", \"used_asset_id\": \"asset-a\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\t\n",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\u0000junk",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a\u0000junk",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": " ",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "\u00a0",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": 1,
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": true,
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": null,
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": {
+        "k": 1
+      },
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "asset-a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": "\u00a0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a",
+      "used_asset_id": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "prefetched_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "navigation_id": "nav-a",
+      "used_asset_id": "asset-a"
+    },
+    "expected": "Unverified"
+  }
+]

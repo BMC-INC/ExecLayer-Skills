@@ -1,0 +1,269 @@
+[
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Hydration completed with no warnings"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": 1
+    },
+    "expected": "Hydration completed with warnings"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": 2
+    },
+    "expected": "Hydration completed with warnings"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": false,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": false,
+      "warning_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": 1000000000
+    },
+    "expected": "Hydration completed with warnings"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": false,
+      "warning_count": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true,
+      "warning_count": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": " route-home\n",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Hydration completed with no warnings"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"route_id\": \"route-home\", \"hydrated\": true, \"warning_count\": 0}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "\t\n",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "\u0000junk",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home\u0000junk",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": " ",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "\u00a0",
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": 1,
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": true,
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": null,
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": {
+        "k": 1
+      },
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hydrated": true,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": 1,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": 0,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": "true",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": "false",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": "\t\n",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": "\u0000junk",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": null,
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": "{\"k\":1}",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": {
+        "k": 1
+      },
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": [
+        true
+      ],
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "warning_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "route_id": "route-home",
+      "hydrated": true
+    },
+    "expected": "Unverified"
+  }
+]
