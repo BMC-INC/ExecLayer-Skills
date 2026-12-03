@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Test Suite Completeness](skills/test-suite-completeness/SKILL.md) | Check that a completed suite ran every planned test and none failed. |
+| [Flaky Rerun Signal](skills/flaky-rerun-signal/SKILL.md) | Classify a fail followed by a later result on the same revision. |
+| [Review Revision Drift](skills/review-revision-drift/SKILL.md) | Compare a review's full Git SHA-1 with the pull request head. |
+| [Migration Roundtrip Count](skills/migration-roundtrip-count/SKILL.md) | Compare before, migrated, and restored row counts from one rehearsal. |
+| [API Contract Removal Check](skills/api-contract-removal-check/SKILL.md) | Classify removed operations and newly required fields in one API diff. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
