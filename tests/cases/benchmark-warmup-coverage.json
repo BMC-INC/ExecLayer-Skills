@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Warmup floor met"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 2
+    },
+    "expected": "Benchmark under-warmed"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 4
+    },
+    "expected": "Warmup floor met"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 0,
+      "completed_warmups": 0
+    },
+    "expected": "Warmup floor met"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1,
+      "completed_warmups": 0
+    },
+    "expected": "Benchmark under-warmed"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1000000000,
+      "completed_warmups": 1000000000
+    },
+    "expected": "Warmup floor met"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1000000000,
+      "completed_warmups": 999999999
+    },
+    "expected": "Benchmark under-warmed"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 999999999,
+      "completed_warmups": 1000000000
+    },
+    "expected": "Warmup floor met"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "\t\n",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "\u0000junk",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1\u0000junk",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": " ",
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": 1,
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": true,
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": null,
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": {
+        "id": "x"
+      },
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": [
+        "x"
+      ],
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required_warmups": 3,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": -1,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1000000001,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": "1",
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1.5,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 1.0,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": true,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": null,
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": "{\"n\":1}",
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": [
+        "1"
+      ],
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "completed_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3,
+      "completed_warmups": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "benchmark_id": "bench-1",
+      "required_warmups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"benchmark_id\": \"bench-1\", \"required_warmups\": 3, \"completed_warmups\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

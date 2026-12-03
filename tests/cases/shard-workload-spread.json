@@ -1,0 +1,496 @@
+[
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 1
+    },
+    "expected": "Shard spread beyond budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 11,
+      "allowed_spread": 2
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 10,
+      "allowed_spread": 0
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 11,
+      "allowed_spread": 0
+    },
+    "expected": "Shard spread beyond budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 5,
+      "heaviest_tests": 4,
+      "allowed_spread": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 0,
+      "heaviest_tests": 0,
+      "allowed_spread": 0
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 1000000000,
+      "heaviest_tests": 1000000000,
+      "allowed_spread": 0
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 0,
+      "heaviest_tests": 1000000000,
+      "allowed_spread": 1000000000
+    },
+    "expected": "Shard spread within budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 0,
+      "heaviest_tests": 1000000000,
+      "allowed_spread": 999999999
+    },
+    "expected": "Shard spread beyond budget"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": "12",
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1\u0000junk",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": " ",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 1,
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": true,
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": null,
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": {
+        "id": "x"
+      },
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": [
+        "x"
+      ],
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": -1,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 1000000001,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": "1",
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 1.5,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 1.0,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": true,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": null,
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": "{\"n\":1}",
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": [
+        "1"
+      ],
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "heaviest_tests": 12,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": -1,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 1000000001,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": "1",
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 1.5,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 1.0,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": true,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": null,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": "{\"n\":1}",
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": [
+        "1"
+      ],
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "allowed_spread": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12,
+      "allowed_spread": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-1",
+      "lightest_tests": 10,
+      "heaviest_tests": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"run_id\": \"run-1\", \"lightest_tests\": 10, \"heaviest_tests\": 12, \"allowed_spread\": 2}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
