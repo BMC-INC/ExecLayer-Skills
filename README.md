@@ -160,6 +160,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Review Revision Drift](skills/review-revision-drift/SKILL.md) | Compare a review's full Git SHA-1 with the pull request head. |
 | [Migration Roundtrip Count](skills/migration-roundtrip-count/SKILL.md) | Compare before, migrated, and restored row counts from one rehearsal. |
 | [API Contract Removal Check](skills/api-contract-removal-check/SKILL.md) | Classify removed operations and newly required fields in one API diff. |
+| [Docs Version Match](skills/docs-version-match/SKILL.md) | Compare documented and installed plain numeric version triplets. |
+| [Coverage Floor Check](skills/coverage-floor-check/SKILL.md) | Compare line coverage with a basis-point floor by cross multiplication. |
+| [Artifact Retention Deadline](skills/artifact-retention-deadline/SKILL.md) | Compare an artifact's exclusive expiry with a required-through instant. |
+| [Dependency Lock Resolution](skills/dependency-lock-resolution/SKILL.md) | Compare an exact version request with the locked triplet. |
+| [Changelog Release Heading](skills/changelog-release-heading/SKILL.md) | Compare a v-prefixed changelog heading with the requested release tag. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 

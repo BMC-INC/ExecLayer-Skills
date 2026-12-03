@@ -1,0 +1,163 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Lock matches request"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.1",
+      "locked": "3.2.0"
+    },
+    "expected": "Lock differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "latest",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "request": "3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "{\"k\":1}",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.1\u0000junk",
+      "locked": "3.2.1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "^3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "v3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.1",
+      "locked": "3.2.1.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "0.0.0",
+      "locked": "0.0.1"
+    },
+    "expected": "Lock differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.01",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "1.2.3.4",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "3.2.1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "request": "~3.2.1",
+      "locked": "3.2.1"
+    },
+    "expected": "Unverified"
+  }
+]
