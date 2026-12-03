@@ -1,6 +1,8 @@
 # Upstream review for items 71–100
 
-December 3, 2026. All 30 upstream packages were checked at the commits in the original submission record. Thirteen are in private intake and 17 are held before submission. Zero qualified for signing. The public connector rejected the exact entry URI for every upstream pin.
+[Release outcomes for the original 12 candidates](upstream-intake-release-2026-12-03.md)
+
+Initial screening, December 3, 2026. All 30 upstream packages were checked at the commits in the original submission record. Thirteen are in private intake and 17 are held before submission. Zero qualified for signing. The public connector rejected the exact entry URI for every upstream pin.
 
 The original 12 submissions retained their queue IDs after replay through the repaired production endpoint. Submitting verification-before-completion twice created one additional candidate. Production database checks found 13 candidate rows, zero receipts and zero active exports for these source URLs. Anonymous and ordinary signed-in catalog readers could not read the candidate used in the access test. The operator role could read it.
 
