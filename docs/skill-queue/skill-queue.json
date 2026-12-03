@@ -1,0 +1,3776 @@
+[
+  {
+    "id": 1,
+    "slug": "iam-statement-wildcards",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::execlayer-reports"
+      },
+      "expected": "Wildcard action"
+    },
+    "existing_fixture_count": 16,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Test mixed action/resource wildcards and distinguish wildcard vocabulary from a policy verdict. Verify X-Ray exceptions against the exact actions before release."
+  },
+  {
+    "id": 2,
+    "slug": "iam-trust-source-condition",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Effect": "Allow",
+        "Principal": {
+          "Service": "scheduler.amazonaws.com"
+        },
+        "Action": "sts:AssumeRole",
+        "Condition": {
+          "StringEquals": {
+            "aws:SourceAccount": "123456789012"
+          }
+        }
+      },
+      "expected": "Source condition present"
+    },
+    "existing_fixture_count": 13,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Try a condition on an unrelated key or with an unrestricted source. Report precisely which supported condition pattern was observed."
+  },
+  {
+    "id": 3,
+    "slug": "docker-image-user",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+        "Config": {
+          "User": "10001:10001"
+        }
+      },
+      "expected": "Non-root UID"
+    },
+    "existing_fixture_count": 16,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Test numeric zero with a group and separately a named user. A name alone cannot establish its resolved UID."
+  },
+  {
+    "id": 4,
+    "slug": "docker-healthcheck-config",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+        "Config": {
+          "Healthcheck": {
+            "Test": [
+              "CMD",
+              "curl",
+              "-f",
+              "http://localhost:8080/healthz"
+            ]
+          }
+        }
+      },
+      "expected": "Healthcheck defined"
+    },
+    "existing_fixture_count": 14,
+    "static_screen": "review",
+    "screen_notes": [
+      "Needs a test for command or runtime dependency: skills/docker-healthcheck-config/SKILL.md",
+      "Needs a test for credentials or external service: skills/docker-healthcheck-config/SKILL.md"
+    ],
+    "exercise": "ValueError: Config={} yielded No healthcheck",
+    "review": "The worker holds curl/URL examples and expects Config={} to be Unverified. Distinguish confirmed absence on a complete inspect record from missing configuration evidence. Cover the example command as data; never invoke it."
+  },
+  {
+    "id": 5,
+    "slug": "docker-restart-policy",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Name": "/queueflow-api",
+        "HostConfig": {
+          "RestartPolicy": {
+            "Name": "unless-stopped",
+            "MaximumRetryCount": 0
+          }
+        }
+      },
+      "expected": "Restarts unless stopped"
+    },
+    "existing_fixture_count": 14,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Check a positive retry count for on-failure and an inconsistent policy/count pair."
+  },
+  {
+    "id": 6,
+    "slug": "event-cooldown-decision",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "rule_id": "front-door-motion",
+        "last_fired_at": 1767225600,
+        "event_at": 1767225900,
+        "cooldown_seconds": 300
+      },
+      "expected": "Suppressed by cooldown"
+    },
+    "existing_fixture_count": 14,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "ValueError: last_fired_at=None yielded First event fires",
+    "review": "The worker mutates last_fired_at to null and expects Unverified. Represent a confirmed first event with a separate explicit history state, distinct from missing history. Test equality at the cooldown boundary."
+  },
+  {
+    "id": 7,
+    "slug": "sqs-redrive-policy",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "Attributes": {
+          "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+          "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+        }
+      },
+      "expected": "Dead-letter queue configured"
+    },
+    "existing_fixture_count": 14,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Test equal source and dead-letter ARNs, an invalid receive count and both a small valid count and 3. Keep descriptive semantics."
+  },
+  {
+    "id": 8,
+    "slug": "lambda-architecture",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+        "Architectures": [
+          "arm64"
+        ]
+      },
+      "expected": "Runs on arm64"
+    },
+    "existing_fixture_count": 11,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Test two architectures, an empty list and both valid singleton values. Do not grade x86_64 against an internal preference."
+  },
+  {
+    "id": 9,
+    "slug": "dynamodb-point-in-time-recovery",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "TableName": "queueflow-events",
+        "ContinuousBackupsDescription": {
+          "ContinuousBackupsStatus": "ENABLED",
+          "PointInTimeRecoveryDescription": {
+            "PointInTimeRecoveryStatus": "ENABLED"
+          }
+        }
+      },
+      "expected": "Point-in-time recovery enabled"
+    },
+    "existing_fixture_count": 11,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Require evidence that the supplied TableName belongs to the original request. Disabled and unknown recovery states need distinct results."
+  },
+  {
+    "id": 10,
+    "slug": "cli-exit-code",
+    "route": "review supplied",
+    "sample": {
+      "record": {
+        "command": "execlayer verify --config ./policy.toml",
+        "exit_code": 78
+      },
+      "expected": "Configuration error"
+    },
+    "existing_fixture_count": 16,
+    "static_screen": "static_pass",
+    "screen_notes": [],
+    "exercise": "exercise passed",
+    "review": "Use an explicit shell/sysexits convention for specialized meanings. Exit code 78 alone cannot prove a configuration error for an arbitrary program; 128+n alone cannot prove signal termination."
+  },
+  {
+    "id": 11,
+    "slug": "video-frame-rate-conformance",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare two normalized positive integer frame-rate fractions by cross multiplication.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "want_num": 30000,
+          "want_den": 1001,
+          "got_num": 60000,
+          "got_den": 2002
+        },
+        "expected": "Rate matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "want_num": 30000,
+          "want_den": 1001,
+          "got_num": 60000,
+          "got_den": 2000
+        },
+        "expected": "Rate differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "want_num": 30000,
+          "want_den": 1001,
+          "got_num": 60000,
+          "got_den": 2002
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "want_num": 30000,
+          "want_den": 0,
+          "got_num": 60000,
+          "got_den": 2002
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject zero denominators and any component above 120000."
+  },
+  {
+    "id": 12,
+    "slug": "audio-channel-layout-check",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Match declared channel count to the supplied delivery layout. Support mono=1, stereo=2 and 5.1=6.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "layout": "stereo",
+          "channels": 2
+        },
+        "expected": "Channel count matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "layout": "stereo",
+          "channels": 1
+        },
+        "expected": "Channel count differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "layout": "stereo",
+          "channels": 2
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "layout": "stereo",
+          "channels": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Unknown layout is Unverified even when the count looks plausible."
+  },
+  {
+    "id": 13,
+    "slug": "subtitle-track-language-check",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare supplied expected and actual three-letter lowercase ASCII language tags exactly.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "spa",
+          "actual": "spa"
+        },
+        "expected": "Language tag matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "spa",
+          "actual": "eng"
+        },
+        "expected": "Language tag differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "wanted": "spa",
+          "actual": "spa"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "und",
+          "actual": "spa"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject und (undetermined) and malformed or NUL-suffixed tags."
+  },
+  {
+    "id": 14,
+    "slug": "audio-loudness-window",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare measured integrated loudness with a caller-provided inclusive range, all in hundredths of LUFS.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "min_lufs": -1800,
+          "max_lufs": -1400,
+          "measured_lufs": -1400
+        },
+        "expected": "Loudness in range"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "min_lufs": -1800,
+          "max_lufs": -1400,
+          "measured_lufs": -1399
+        },
+        "expected": "Loudness out of range"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "min_lufs": -1800,
+          "max_lufs": -1400,
+          "measured_lufs": -1400
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "min_lufs": -1300,
+          "max_lufs": -1400,
+          "measured_lufs": -1400
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reversed limits are Unverified. Do not infer true peak."
+  },
+  {
+    "id": 15,
+    "slug": "video-keyframe-spacing",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare the longest observed gap with the target interval from a complete keyframe scan, in milliseconds.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "complete": true,
+          "gap_ms": 2000,
+          "max_ms": 2000
+        },
+        "expected": "Gap within budget"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "complete": true,
+          "gap_ms": 2001,
+          "max_ms": 2000
+        },
+        "expected": "Keyframe gap too long"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "complete": true,
+          "gap_ms": 2000,
+          "max_ms": 2000
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "complete": false,
+          "gap_ms": 2000,
+          "max_ms": 2000
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Incomplete scans are Unverified. Require positive budget and nonnegative gap."
+  },
+  {
+    "id": 16,
+    "slug": "video-color-tag-set",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare the reported primaries, transfer and matrix to a requested SDR BT.709 delivery profile.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "profile": "bt709",
+          "primaries": "bt709",
+          "transfer": "bt709",
+          "matrix": "bt709"
+        },
+        "expected": "BT.709 tags match"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "profile": "bt709",
+          "primaries": "bt709",
+          "transfer": "smpte2084",
+          "matrix": "bt709"
+        },
+        "expected": "Color tags differ"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "profile": "bt709",
+          "primaries": "bt709",
+          "transfer": "bt709",
+          "matrix": "bt709"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "profile": "bt709",
+          "primaries": "bt709",
+          "transfer": "bt709",
+          "matrix": "unspecified"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "An unspecified tag is Unverified. Matching tags cover metadata only."
+  },
+  {
+    "id": 17,
+    "slug": "edit-source-handle-budget",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Calculate whether a clip has enough source frames on each side of a half-open edit interval for the requested handles.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_frames": 100,
+          "in_frame": 10,
+          "out_frame": 91,
+          "handles": 9
+        },
+        "expected": "Handles available"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_frames": 100,
+          "in_frame": 10,
+          "out_frame": 91,
+          "handles": 10
+        },
+        "expected": "Insufficient handles"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "source_frames": 100,
+          "in_frame": 10,
+          "out_frame": 91,
+          "handles": 9
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_frames": 100,
+          "in_frame": 10,
+          "out_frame": 101,
+          "handles": 9
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject reversed or out-of-source edit points and negative handles."
+  },
+  {
+    "id": 18,
+    "slug": "audio-video-end-skew",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Compare track end times on a shared zero origin. Accept an absolute difference within the supplied tolerance in milliseconds.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "audio_ms": 10020,
+          "video_ms": 10000,
+          "tolerance_ms": 20
+        },
+        "expected": "End times aligned"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "audio_ms": 10021,
+          "video_ms": 10000,
+          "tolerance_ms": 20
+        },
+        "expected": "End times drift"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "audio_ms": 10020,
+          "video_ms": 10000,
+          "tolerance_ms": 20
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "audio_ms": -1,
+          "video_ms": 10000,
+          "tolerance_ms": 20
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reverse the leading track in a fixture. Negative end times are invalid."
+  },
+  {
+    "id": 19,
+    "slug": "render-frame-completeness",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "On a completed frame inventory compare expected count with distinct frames, requiring zero duplicates and zero out-of-range frames.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 120,
+          "distinct_frames": 120,
+          "duplicates": 0,
+          "outside": 0,
+          "complete": true
+        },
+        "expected": "Frame inventory complete"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 120,
+          "distinct_frames": 120,
+          "duplicates": 1,
+          "outside": 0,
+          "complete": true
+        },
+        "expected": "Frame inventory has defects"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expected": 120,
+          "distinct_frames": 120,
+          "duplicates": 0,
+          "outside": 0,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 120,
+          "distinct_frames": 120,
+          "duplicates": 0,
+          "outside": 0,
+          "complete": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Partial scan is Unverified. Positive count alone cannot hide an outside frame."
+  },
+  {
+    "id": 20,
+    "slug": "thumbnail-safe-rectangle",
+    "route": "build original",
+    "category": "Video and audio delivery",
+    "job": "Check the supplied half-open artwork rectangle fits the target canvas inset on all four edges, in pixels.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "w": 1280,
+          "h": 720,
+          "inset": 20,
+          "x": 20,
+          "y": 20,
+          "right": 1260,
+          "bottom": 700
+        },
+        "expected": "Artwork within inset"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "w": 1280,
+          "h": 720,
+          "inset": 20,
+          "x": 20,
+          "y": 20,
+          "right": 1260,
+          "bottom": 701
+        },
+        "expected": "Artwork crosses inset"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "w": 1280,
+          "h": 720,
+          "inset": 20,
+          "x": 20,
+          "y": 20,
+          "right": 1260,
+          "bottom": 700
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "w": 1280,
+          "h": 720,
+          "inset": 20,
+          "x": 20,
+          "y": 20,
+          "right": 19,
+          "bottom": 700
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject empty rectangles, impossible insets and reversed coordinates."
+  },
+  {
+    "id": 21,
+    "slug": "viewport-horizontal-overflow",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Compare viewport client width and document scroll width from the same capture at the same zoom.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "client_px": 375,
+          "scroll_px": 375
+        },
+        "expected": "No horizontal overflow observed"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "client_px": 375,
+          "scroll_px": 376
+        },
+        "expected": "Horizontal overflow observed"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "client_px": 375,
+          "scroll_px": 375
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "client_px": 0,
+          "scroll_px": 375
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Widths must be positive. This covers one viewport only."
+  },
+  {
+    "id": 22,
+    "slug": "keyboard-focus-return",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Compare opener and focused element IDs immediately after closing a modal with Escape.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "trigger": "escape",
+          "opener": "cart",
+          "focused": "cart",
+          "closed": true
+        },
+        "expected": "Focus returned"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "trigger": "escape",
+          "opener": "cart",
+          "focused": "body",
+          "closed": true
+        },
+        "expected": "Focus landed elsewhere"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "trigger": "escape",
+          "opener": "cart",
+          "focused": "cart",
+          "closed": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "trigger": "escape",
+          "opener": "cart",
+          "focused": "cart",
+          "closed": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A modal still open or an unsupported trigger is Unverified. Require closed=true."
+  },
+  {
+    "id": 23,
+    "slug": "image-alt-role-check",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "For an informative image require a supplied nonblank alt string. For decorative images require an explicitly empty string.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "role": "informative",
+          "alt": "Bird"
+        },
+        "expected": "Alt convention met"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "role": "informative",
+          "alt": ""
+        },
+        "expected": "Alt convention missed"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "role": "informative",
+          "alt": "Bird"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "role": "unknown",
+          "alt": "Bird"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Missing alt is distinct from empty. Unknown role or whitespace-only ambiguous text is Unverified."
+  },
+  {
+    "id": 24,
+    "slug": "form-error-association",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Verify the single supplied error element ID matches a field's sole described-by token after a validation error.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "invalid": true,
+          "error_id": "err-email",
+          "described_by": "err-email"
+        },
+        "expected": "Error linked"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "invalid": true,
+          "error_id": "err-email",
+          "described_by": "err-name"
+        },
+        "expected": "Error link differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "invalid": true,
+          "error_id": "err-email",
+          "described_by": "err-email"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "invalid": true,
+          "error_id": "err-email",
+          "described_by": "err-email err-other"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Multi-token attributes require a separate adapter. A non-invalid field is Unverified."
+  },
+  {
+    "id": 25,
+    "slug": "reduced-motion-probe",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Given paired captures of one transition, check if reduced motion shortens or disables a normally animated transition.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "normal_ms": 300,
+          "reduced_ms": 0,
+          "normal_target": "panel",
+          "reduced_target": "panel"
+        },
+        "expected": "Motion reduced"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "normal_ms": 300,
+          "reduced_ms": 300,
+          "normal_target": "panel",
+          "reduced_target": "panel"
+        },
+        "expected": "Motion unchanged or longer"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "normal_ms": 300,
+          "reduced_ms": 0,
+          "normal_target": "panel",
+          "reduced_target": "panel"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "normal_ms": 300,
+          "reduced_ms": 0,
+          "normal_target": "panel",
+          "reduced_target": "other"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Zero normal duration is Unverified. Both captures must target the same transition."
+  },
+  {
+    "id": 26,
+    "slug": "touch-target-budget",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Check both measured CSS dimensions against the caller's positive minimum. Report size only.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "width": 44,
+          "height": 44,
+          "min_px": 44
+        },
+        "expected": "Target meets size budget"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "width": 44,
+          "height": 43,
+          "min_px": 44
+        },
+        "expected": "Target below size budget"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "width": 44,
+          "height": 44,
+          "min_px": 44
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "width": 44,
+          "height": 44,
+          "min_px": 0
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A generous width cannot compensate for insufficient height."
+  },
+  {
+    "id": 27,
+    "slug": "responsive-source-density",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Check whether the selected image's intrinsic width covers rendered CSS width times a supplied integer device pixel ratio.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "intrinsic_px": 750,
+          "css_px": 375,
+          "dpr": 2
+        },
+        "expected": "Image covers target density"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "intrinsic_px": 749,
+          "css_px": 375,
+          "dpr": 2
+        },
+        "expected": "Image undersized"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "intrinsic_px": 750,
+          "css_px": 375,
+          "dpr": 2
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "intrinsic_px": 750,
+          "css_px": 375,
+          "dpr": 0
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require positive sizes and integer dpr from 1 to 8. Unsupported fractional dpr is Unverified."
+  },
+  {
+    "id": 28,
+    "slug": "font-load-result",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Classify one observed FontFace.status after the supplied time limit for one requested family.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": "loaded",
+          "deadline_passed": true
+        },
+        "expected": "Font reported loaded"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": "error",
+          "deadline_passed": true
+        },
+        "expected": "Font reported error"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "status": "loaded",
+          "deadline_passed": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": "unknown",
+          "deadline_passed": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "loading before deadline is Unverified. After deadline return Font still pending for loading or unloaded."
+  },
+  {
+    "id": 29,
+    "slug": "layout-shift-budget",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Compare the reported complete measurement in thousandths of CLS with the caller's nonnegative budget.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "cls_milli": 100,
+          "budget_milli": 100,
+          "complete": true
+        },
+        "expected": "Shift within budget"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "cls_milli": 101,
+          "budget_milli": 100,
+          "complete": true
+        },
+        "expected": "Shift over budget"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "cls_milli": 100,
+          "budget_milli": 100,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "cls_milli": 100,
+          "budget_milli": 100,
+          "complete": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Incomplete session is Unverified. Do not claim field performance from a lab sample."
+  },
+  {
+    "id": 30,
+    "slug": "accessibility-regression-count",
+    "route": "build original",
+    "category": "Browser, design and accessibility evidence",
+    "job": "Compare serious findings between complete runs with identical rule-set ID and page scope.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "baseline": 2,
+          "observed": 3,
+          "old_rules": "r1",
+          "new_rules": "r1",
+          "baseline_page": "home",
+          "observed_page": "home",
+          "complete": true
+        },
+        "expected": "Serious findings increased"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "baseline": 2,
+          "observed": 2,
+          "old_rules": "r1",
+          "new_rules": "r1",
+          "baseline_page": "home",
+          "observed_page": "home",
+          "complete": true
+        },
+        "expected": "No count increase"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "baseline": 2,
+          "observed": 3,
+          "old_rules": "r1",
+          "new_rules": "r1",
+          "baseline_page": "home",
+          "observed_page": "home",
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "baseline": 2,
+          "observed": 3,
+          "old_rules": "r1",
+          "new_rules": "r2",
+          "baseline_page": "home",
+          "observed_page": "home",
+          "complete": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A different rule set is Unverified. Equal counts cannot identify which findings recur."
+  },
+  {
+    "id": 31,
+    "slug": "test-suite-completeness",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Verify executed=planned and skipped=failed=0 for a completed named suite.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "planned": 40,
+          "executed": 40,
+          "skipped": 0,
+          "failed": 0
+        },
+        "expected": "All planned tests passed"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "planned": 40,
+          "executed": 39,
+          "skipped": 1,
+          "failed": 0
+        },
+        "expected": "Suite incomplete or failing"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "planned": 40,
+          "executed": 40,
+          "skipped": 0,
+          "failed": 0
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "planned": 0,
+          "executed": 40,
+          "skipped": 0,
+          "failed": 0
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Zero planned tests or failed greater than executed is Unverified. Skipped tests are excluded from executed."
+  },
+  {
+    "id": 32,
+    "slug": "flaky-rerun-signal",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Classify a failed test followed by a pass on a distinct attempt with the same revision and test ID.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "first": "fail",
+          "second": "pass",
+          "first_attempt": 1,
+          "second_attempt": 2,
+          "rev_before": "r1",
+          "rev_after": "r1"
+        },
+        "expected": "Fail then pass observed"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "first": "fail",
+          "second": "fail",
+          "first_attempt": 1,
+          "second_attempt": 2,
+          "rev_before": "r1",
+          "rev_after": "r1"
+        },
+        "expected": "Repeat failure observed"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "first": "fail",
+          "second": "pass",
+          "first_attempt": 1,
+          "second_attempt": 2,
+          "rev_before": "r1",
+          "rev_after": "r1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "first": "fail",
+          "second": "pass",
+          "first_attempt": 1,
+          "second_attempt": 1,
+          "rev_before": "r1",
+          "rev_after": "r1"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A reused attempt or mismatched revision is Unverified. Require rev_before=rev_after and first=fail."
+  },
+  {
+    "id": 33,
+    "slug": "review-revision-drift",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Compare full lowercase Git SHA-1 object names from a recorded review and the current head of one PR.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "reviewed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "expected": "Review matches head"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "reviewed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "expected": "Head changed since review"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "reviewed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "reviewed": "abcd",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject short IDs, nonhex and trailing NUL. This establishes revision identity only."
+  },
+  {
+    "id": 34,
+    "slug": "migration-roundtrip-count",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Classify before, migrated and rolled-back row counts from one completed migration rehearsal.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "before": 100,
+          "migrated": 100,
+          "restored": 100,
+          "complete": true
+        },
+        "expected": "Row counts preserved"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "before": 100,
+          "migrated": 100,
+          "restored": 99,
+          "complete": true
+        },
+        "expected": "Row counts changed"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "before": 100,
+          "migrated": 100,
+          "restored": 100,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "before": 100,
+          "migrated": 100,
+          "restored": 100,
+          "complete": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject negatives and incomplete rehearsal. Equal counts say nothing about column values."
+  },
+  {
+    "id": 35,
+    "slug": "api-contract-removal-check",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Classify a complete API schema diff using counts of removed required operations and newly required request fields.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "removed_ops": 0,
+          "new_required": 0,
+          "complete": true,
+          "base_major": 1,
+          "target_major": 1,
+          "base_scope": "public",
+          "target_scope": "public"
+        },
+        "expected": "No listed breaking changes"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "removed_ops": 0,
+          "new_required": 1,
+          "complete": true,
+          "base_major": 1,
+          "target_major": 1,
+          "base_scope": "public",
+          "target_scope": "public"
+        },
+        "expected": "Breaking change reported"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "removed_ops": 0,
+          "new_required": 0,
+          "complete": true,
+          "base_major": 1,
+          "target_major": 1,
+          "base_scope": "public",
+          "target_scope": "public"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "removed_ops": 0,
+          "new_required": 0,
+          "complete": true,
+          "base_major": 1,
+          "target_major": 2,
+          "base_scope": "public",
+          "target_scope": "public"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require same API major and diff scope. Other incompatibilities are outside this check."
+  },
+  {
+    "id": 36,
+    "slug": "docs-version-match",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Check exact documented library release against the installed version for the same library. Accept plain numeric triplets only.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "documented": "2.4.0",
+          "installed": "2.4.0"
+        },
+        "expected": "Docs match release"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "documented": "2.4.0",
+          "installed": "2.4.1"
+        },
+        "expected": "Docs target another release"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "documented": "2.4.0",
+          "installed": "2.4.0"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "documented": "latest",
+          "installed": "2.4.0"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Unversioned latest and prerelease strings are Unverified."
+  },
+  {
+    "id": 37,
+    "slug": "coverage-floor-check",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Compare covered/eligible lines with a caller's basis-point floor using integer cross multiplication.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "covered": 80,
+          "eligible": 100,
+          "floor_bp": 8000
+        },
+        "expected": "Coverage meets floor"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "covered": 79,
+          "eligible": 100,
+          "floor_bp": 8000
+        },
+        "expected": "Coverage below floor"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "covered": 80,
+          "eligible": 100,
+          "floor_bp": 8000
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "covered": 80,
+          "eligible": 0,
+          "floor_bp": 8000
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Zero denominator or covered above eligible is Unverified."
+  },
+  {
+    "id": 38,
+    "slug": "artifact-retention-deadline",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Compare the epoch-second artifact expiry to an explicitly provided required-through instant.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires_at": 2000,
+          "needed_through": 1999
+        },
+        "expected": "Artifact available through target by policy"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires_at": 2000,
+          "needed_through": 2000
+        },
+        "expected": "Expiry at or before target"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expires_at": 2000,
+          "needed_through": 1999
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires_at": -1,
+          "needed_through": 1999
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "An expiry instant is exclusive. Do not infer that the artifact can be downloaded."
+  },
+  {
+    "id": 39,
+    "slug": "dependency-lock-resolution",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Compare exact requested and locked versions of a named dependency under an exact-version request.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "request": "3.2.1",
+          "locked": "3.2.1"
+        },
+        "expected": "Lock matches request"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "request": "3.2.1",
+          "locked": "3.2.0"
+        },
+        "expected": "Lock differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "request": "3.2.1",
+          "locked": "3.2.1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "request": "latest",
+          "locked": "3.2.1"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject ranges, tags and unsupported version syntax. Only three numeric components are in scope."
+  },
+  {
+    "id": 40,
+    "slug": "changelog-release-heading",
+    "route": "build original",
+    "category": "Code, test and documentation evidence",
+    "job": "Match a normalized top release-heading tag to the requested release tag using the declared v-prefixed triplet format.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "heading": "v1.3.0",
+          "target": "v1.3.0"
+        },
+        "expected": "Heading matches release"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "heading": "v1.2.9",
+          "target": "v1.3.0"
+        },
+        "expected": "Heading differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "heading": "v1.3.0",
+          "target": "v1.3.0"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "heading": "Unreleased",
+          "target": "v1.3.0"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Unreleased and malformed tags are Unverified. No claim about the changelog body."
+  },
+  {
+    "id": 41,
+    "slug": "scheduled-post-window",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Check whether a proposed UTC epoch second falls within a campaign's half-open publication window.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "opens": 100,
+          "closes": 200,
+          "scheduled": 100
+        },
+        "expected": "Inside posting window"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "opens": 100,
+          "closes": 200,
+          "scheduled": 200
+        },
+        "expected": "Outside posting window"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "opens": 100,
+          "closes": 200,
+          "scheduled": 100
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "opens": 100,
+          "closes": 100,
+          "scheduled": 100
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reversed or zero-width windows are Unverified. No publication action."
+  },
+  {
+    "id": 42,
+    "slug": "post-destination-match",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Compare case-sensitive opaque destination IDs in the approval record and draft on the same provider.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "approved": "channel-a",
+          "draft": "channel-a",
+          "provider_a": "buffer",
+          "provider_b": "buffer"
+        },
+        "expected": "Destination matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "approved": "channel-a",
+          "draft": "channel-b",
+          "provider_a": "buffer",
+          "provider_b": "buffer"
+        },
+        "expected": "Destination differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "approved": "channel-a",
+          "draft": "channel-a",
+          "provider_a": "buffer",
+          "provider_b": "buffer"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "approved": "channel-a",
+          "draft": "channel-a",
+          "provider_a": "buffer",
+          "provider_b": "postiz"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Different provider is Unverified even if the IDs match. This cannot authorize a post."
+  },
+  {
+    "id": 43,
+    "slug": "carousel-order-check",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Compare expected and actual position of one identified asset in a manifest using 1-based positions.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 2,
+          "observed": 2,
+          "total": 5
+        },
+        "expected": "Asset position matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 2,
+          "observed": 3,
+          "total": 5
+        },
+        "expected": "Asset position differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expected": 2,
+          "observed": 2,
+          "total": 5
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 2,
+          "observed": 0,
+          "total": 5
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject positions outside 1..total and zero total. Do not infer the rest of the order."
+  },
+  {
+    "id": 44,
+    "slug": "campaign-utm-completeness",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Check for a complete supplied set of normalized campaign tags. Require all three keys, each containing a string.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "launch"
+        },
+        "expected": "Campaign tags populated"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "source": "newsletter",
+          "medium": "",
+          "campaign": "launch"
+        },
+        "expected": "Campaign tag blank"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "launch"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "medium": "email",
+          "campaign": "launch"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "An omitted key is Unverified. Do not follow a URL."
+  },
+  {
+    "id": 45,
+    "slug": "claim-evidence-expiry",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Compare a supplied claim evidence expiry to a caller's proposed publication instant, both UTC seconds.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires": 201,
+          "publish_at": 200,
+          "evidence_claim": "c1",
+          "draft_claim": "c1"
+        },
+        "expected": "Evidence current at target"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires": 200,
+          "publish_at": 200,
+          "evidence_claim": "c1",
+          "draft_claim": "c1"
+        },
+        "expected": "Evidence expired at target"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expires": 201,
+          "publish_at": 200,
+          "evidence_claim": "c1",
+          "draft_claim": "c1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expires": 201,
+          "publish_at": 200,
+          "evidence_claim": "c1",
+          "draft_claim": "c2"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require matching claim IDs. Currency alone does not establish that a claim is true."
+  },
+  {
+    "id": 46,
+    "slug": "split-test-allocation",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Check whether two proposed traffic shares sum to 10000 basis points, with both arms above zero.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "arm_a_bp": 5000,
+          "arm_b_bp": 5000
+        },
+        "expected": "Allocation totals 100 percent"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "arm_a_bp": 5000,
+          "arm_b_bp": 4900
+        },
+        "expected": "Allocation total differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "arm_a_bp": 5000,
+          "arm_b_bp": 5000
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "arm_a_bp": 0,
+          "arm_b_bp": 5000
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject negatives, zero arms and either share above 10000. No inference about statistical power."
+  },
+  {
+    "id": 47,
+    "slug": "campaign-frequency-cap",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "For one user and one fixed window, decide whether one more recorded impression would exceed the supplied cap.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "delivered": 2,
+          "cap": 3,
+          "count_window": "w1",
+          "target_window": "w1"
+        },
+        "expected": "One impression within cap"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "delivered": 3,
+          "cap": 3,
+          "count_window": "w1",
+          "target_window": "w1"
+        },
+        "expected": "Next impression exceeds cap"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "delivered": 2,
+          "cap": 3,
+          "count_window": "w1",
+          "target_window": "w1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "delivered": 2,
+          "cap": 3,
+          "count_window": "w1",
+          "target_window": "w2"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require matching window IDs and a positive cap. No sending or ad purchase."
+  },
+  {
+    "id": 48,
+    "slug": "promo-inventory-budget",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Compare remaining campaign units to promised units in an offer draft using counts.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "remaining": 50,
+          "promised": 50,
+          "inventory_sku": "p1",
+          "offer_sku": "p1"
+        },
+        "expected": "Units cover promise"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "remaining": 50,
+          "promised": 51,
+          "inventory_sku": "p1",
+          "offer_sku": "p1"
+        },
+        "expected": "Promise exceeds units"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "remaining": 50,
+          "promised": 50,
+          "inventory_sku": "p1",
+          "offer_sku": "p1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "remaining": 50,
+          "promised": 50,
+          "inventory_sku": "p1",
+          "offer_sku": "p2"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Use positive promised units, nonnegative remaining. Counts must refer to the same SKU."
+  },
+  {
+    "id": 49,
+    "slug": "social-preview-card-check",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Check presence flags for a rendered preview's title, image and description from a completed card crawl.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "has_title": true,
+          "has_image": true,
+          "has_description": true,
+          "crawl": "complete"
+        },
+        "expected": "Preview fields present"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "has_title": true,
+          "has_image": false,
+          "has_description": true,
+          "crawl": "complete"
+        },
+        "expected": "Preview field missing"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "has_title": true,
+          "has_image": true,
+          "has_description": true,
+          "crawl": "complete"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "has_title": true,
+          "has_image": true,
+          "has_description": true,
+          "crawl": "failed"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A failed crawl is Unverified. A present field does not establish quality."
+  },
+  {
+    "id": 50,
+    "slug": "campaign-click-rate-floor",
+    "route": "build original",
+    "category": "Social, marketing and campaign evidence",
+    "job": "Compare unique-click recipients / delivered recipients with a caller-defined basis-point floor.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "clicked": 2,
+          "delivered": 100,
+          "floor_bp": 200
+        },
+        "expected": "Click rate meets floor"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "clicked": 1,
+          "delivered": 100,
+          "floor_bp": 200
+        },
+        "expected": "Click rate below floor"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "clicked": 2,
+          "delivered": 100,
+          "floor_bp": 200
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "clicked": 101,
+          "delivered": 100,
+          "floor_bp": 200
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "More unique clickers than recipients or zero delivered is Unverified."
+  },
+  {
+    "id": 51,
+    "slug": "pdf-page-inventory",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Compare expected and observed page counts on a successful PDF parse.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected_pages": 12,
+          "observed_pages": 12
+        },
+        "expected": "Page count matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected_pages": 12,
+          "observed_pages": 11
+        },
+        "expected": "Page count differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expected_pages": 12,
+          "observed_pages": 12
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected_pages": 12,
+          "observed_pages": 12,
+          "parsed": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A failed parse is Unverified; require parsed=true and positive counts."
+  },
+  {
+    "id": 52,
+    "slug": "slide-speaker-notes-coverage",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Compare required slides with slides having nonblank presenter notes using complete unique-slide counts.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 10,
+          "with_notes": 10
+        },
+        "expected": "Notes cover required slides"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 10,
+          "with_notes": 9
+        },
+        "expected": "Required slides lack notes"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "required": 10,
+          "with_notes": 10
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 0,
+          "with_notes": 10
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Zero required or with_notes above required is Unverified."
+  },
+  {
+    "id": 53,
+    "slug": "spreadsheet-formula-error-count",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Read completed calculation results for a named sheet. Classify a nonnegative formula-error count.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "errors": 0,
+          "recalculated": true
+        },
+        "expected": "No formula errors reported"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "errors": 1,
+          "recalculated": true
+        },
+        "expected": "Formula errors reported"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "errors": 0,
+          "recalculated": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "errors": 0,
+          "recalculated": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Cached or incomplete calculation is Unverified. Do not interpret cell formula text."
+  },
+  {
+    "id": 54,
+    "slug": "csv-header-contract",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Classify a completed header audit using independent counts of missing, duplicate and unexpected columns in an exact-layout contract.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "missing": 0,
+          "duplicate": 0,
+          "unexpected": 0,
+          "complete": true
+        },
+        "expected": "Header set matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "missing": 0,
+          "duplicate": 1,
+          "unexpected": 0,
+          "complete": true
+        },
+        "expected": "Header set differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "missing": 0,
+          "duplicate": 0,
+          "unexpected": 0,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "missing": 0,
+          "duplicate": 0,
+          "unexpected": 0,
+          "complete": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject incomplete scans. This check makes no claim about column order."
+  },
+  {
+    "id": 55,
+    "slug": "document-redaction-inventory",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Compare requested redaction count to applied and independently reviewed marks on the exact export.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": 4,
+          "applied": 4,
+          "reviewed": 4,
+          "request_export": "e1",
+          "reviewed_export": "e1"
+        },
+        "expected": "All requested marks reviewed"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": 4,
+          "applied": 4,
+          "reviewed": 3,
+          "request_export": "e1",
+          "reviewed_export": "e1"
+        },
+        "expected": "Redaction review incomplete"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "requested": 4,
+          "applied": 4,
+          "reviewed": 4,
+          "request_export": "e1",
+          "reviewed_export": "e1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": 4,
+          "applied": 4,
+          "reviewed": 5,
+          "request_export": "e1",
+          "reviewed_export": "e1"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject zero requested or reviewed above applied. This is process evidence only."
+  },
+  {
+    "id": 56,
+    "slug": "image-attribution-fields",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "For an asset already flagged as requiring credit, check supplied author, credit line and source reference.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "creator": "Studio",
+          "credit": "Studio",
+          "source_ref": "asset-2",
+          "credit_required": true
+        },
+        "expected": "Attribution fields populated"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "creator": "Studio",
+          "credit": "",
+          "source_ref": "asset-2",
+          "credit_required": true
+        },
+        "expected": "Attribution field blank"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "creator": "Studio",
+          "credit": "Studio",
+          "source_ref": "asset-2",
+          "credit_required": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "creator": "Studio",
+          "credit": "Studio",
+          "source_ref": "asset-2",
+          "credit_required": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Missing keys or unknown obligation are Unverified. This is a completeness check only."
+  },
+  {
+    "id": 57,
+    "slug": "translation-key-coverage",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Compare unique source keys to translated, missing and extra key counts from a completed locale diff.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_keys": 100,
+          "translated": 100,
+          "missing": 0,
+          "extra": 0,
+          "complete": true
+        },
+        "expected": "Locale keys aligned"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_keys": 100,
+          "translated": 99,
+          "missing": 1,
+          "extra": 0,
+          "complete": true
+        },
+        "expected": "Locale key gaps"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "source_keys": 100,
+          "translated": 100,
+          "missing": 0,
+          "extra": 0,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "source_keys": 100,
+          "translated": 100,
+          "missing": 2,
+          "extra": 0,
+          "complete": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require source_keys=translated+missing. An inconsistent diff is Unverified."
+  },
+  {
+    "id": 58,
+    "slug": "document-language-tag-match",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Compare requested and declared primary language codes as two lowercase ASCII letters.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "en",
+          "declared": "en"
+        },
+        "expected": "Document language tag matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "en",
+          "declared": "fr"
+        },
+        "expected": "Document language tag differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "wanted": "en",
+          "declared": "en"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "wanted": "en-US",
+          "declared": "en"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject missing or unsupported compound tags. This checks metadata, not prose."
+  },
+  {
+    "id": 59,
+    "slug": "export-file-count",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "Reconcile required files with produced and omitted files from one completed export manifest.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 5,
+          "produced": 5,
+          "omitted": 0
+        },
+        "expected": "All required files accounted for"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 5,
+          "produced": 4,
+          "omitted": 1
+        },
+        "expected": "Export omissions reported"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "required": 5,
+          "produced": 5,
+          "omitted": 0
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "required": 5,
+          "produced": 5,
+          "omitted": 2
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Require produced+omitted=required and required>0. Exclude optional files."
+  },
+  {
+    "id": 60,
+    "slug": "chapter-marker-order",
+    "route": "build original",
+    "category": "Documents, exports and evidence handoff",
+    "job": "For consecutive chapter markers, require distinct adjacent ordinals and strictly increasing start times in milliseconds.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "first_index": 1,
+          "next_index": 2,
+          "first_ms": 0,
+          "next_ms": 500
+        },
+        "expected": "Adjacent markers ordered"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "first_index": 1,
+          "next_index": 2,
+          "first_ms": 0,
+          "next_ms": 0
+        },
+        "expected": "Chapter times overlap or reverse"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "first_index": 1,
+          "next_index": 2,
+          "first_ms": 0,
+          "next_ms": 500
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "first_index": 1,
+          "next_index": 3,
+          "first_ms": 0,
+          "next_ms": 500
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A gap in ordinals is Unverified. This checks a pair only."
+  },
+  {
+    "id": 61,
+    "slug": "mcp-protocol-version-match",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compare the requested and negotiated protocol strings for one completed handshake, restricted to normalized YYYY-MM-DD tokens.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": "2025-11-25",
+          "negotiated": "2025-11-25",
+          "complete": true
+        },
+        "expected": "Protocol version matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": "2025-11-25",
+          "negotiated": "2025-06-18",
+          "complete": true
+        },
+        "expected": "Negotiated version differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "requested": "2025-11-25",
+          "negotiated": "2025-11-25",
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "requested": "2025-11-25",
+          "negotiated": "invalid",
+          "complete": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Malformed tokens or an incomplete handshake are Unverified. This compares strings only."
+  },
+  {
+    "id": 62,
+    "slug": "mcp-pagination-termination",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Classify one nonempty page transition using current and successor opaque cursor and explicit final flag.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "current": "c1",
+          "successor": "c2",
+          "final": false
+        },
+        "expected": "Cursor advanced"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "current": "c1",
+          "successor": "c1",
+          "final": false
+        },
+        "expected": "Cursor repeated"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "current": "c1",
+          "successor": "c2",
+          "final": false
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "current": "c1",
+          "final": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "A final page permits only an explicit empty successor and returns Final page. Missing field is Unverified."
+  },
+  {
+    "id": 63,
+    "slug": "mcp-tool-schema-revision",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compare registry and served schema revision identifiers for the same named tool and provider.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": "r3",
+          "observed": "r3",
+          "registry_tool": "lookup",
+          "served_tool": "lookup",
+          "registry_provider": "p1",
+          "served_provider": "p1"
+        },
+        "expected": "Tool schema revision matches"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": "r3",
+          "observed": "r4",
+          "registry_tool": "lookup",
+          "served_tool": "lookup",
+          "registry_provider": "p1",
+          "served_provider": "p1"
+        },
+        "expected": "Tool schema revision differs"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expected": "r3",
+          "observed": "r3",
+          "registry_tool": "lookup",
+          "served_tool": "lookup",
+          "registry_provider": "p1",
+          "served_provider": "p1"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": "r3",
+          "observed": "r3",
+          "registry_tool": "lookup",
+          "served_tool": "lookup",
+          "registry_provider": "p1",
+          "served_provider": "p2"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Mismatched tool or provider is Unverified. A revision label cannot authenticate a schema."
+  },
+  {
+    "id": 64,
+    "slug": "webhook-delivery-terminal",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Classify a recorded terminal HTTP response for an identified webhook attempt.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": 204,
+          "terminal": true
+        },
+        "expected": "Delivery acknowledged"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": 503,
+          "terminal": true
+        },
+        "expected": "Delivery not acknowledged"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "status": 204,
+          "terminal": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "status": 204,
+          "terminal": false
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject nonterminal or codes outside 200..599; do not retry or deliver."
+  },
+  {
+    "id": 65,
+    "slug": "workflow-disabled-trigger",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Check whether a workflow recorded as paused still has an enabled scheduled trigger.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "paused": true,
+          "trigger_enabled": true
+        },
+        "expected": "Paused workflow has enabled trigger"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "paused": true,
+          "trigger_enabled": false
+        },
+        "expected": "Paused trigger disabled"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "paused": true,
+          "trigger_enabled": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "paused": false,
+          "trigger_enabled": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "An active workflow is outside this check and returns Unverified."
+  },
+  {
+    "id": 66,
+    "slug": "task-retry-exhaustion",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compare the completed failed attempt count with the configured positive total-attempt limit.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed_attempts": 2,
+          "max_attempts": 3
+        },
+        "expected": "Retry budget remains"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed_attempts": 3,
+          "max_attempts": 3
+        },
+        "expected": "Retry budget exhausted"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "failed_attempts": 2,
+          "max_attempts": 3
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed_attempts": 4,
+          "max_attempts": 3
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Counts above limit are inconsistent and Unverified. This does not schedule a retry."
+  },
+  {
+    "id": 67,
+    "slug": "message-age-budget",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compute now minus enqueue epoch for a single undelivered queue message, then compare to the caller's age budget.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "enqueued": 100,
+          "now": 160,
+          "budget_s": 60,
+          "state": "undelivered"
+        },
+        "expected": "Message within age budget"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "enqueued": 100,
+          "now": 161,
+          "budget_s": 60,
+          "state": "undelivered"
+        },
+        "expected": "Message exceeds age budget"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "enqueued": 100,
+          "now": 160,
+          "budget_s": 60,
+          "state": "undelivered"
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "enqueued": 161,
+          "now": 160,
+          "budget_s": 60,
+          "state": "undelivered"
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Future enqueue times are Unverified. Require undelivered state."
+  },
+  {
+    "id": 68,
+    "slug": "scheduler-missed-window",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Check the recorded start against scheduled time plus grace seconds for the same job run.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "scheduled": 100,
+          "started": 110,
+          "grace_s": 10
+        },
+        "expected": "Job started in window"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "scheduled": 100,
+          "started": 111,
+          "grace_s": 10
+        },
+        "expected": "Job started late"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "scheduled": 100,
+          "started": 110,
+          "grace_s": 10
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "scheduled": 100,
+          "started": 99,
+          "grace_s": 10
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Early starts are outside this late-start contract and return Unverified."
+  },
+  {
+    "id": 69,
+    "slug": "backup-restore-rehearsal",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compare restored and expected object counts after a completed rehearsal with a recorded integrity-check result.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 8,
+          "restored": 8,
+          "integrity": "pass",
+          "source_snapshot": "s1",
+          "restored_snapshot": "s1",
+          "complete": true
+        },
+        "expected": "Restore evidence consistent"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 8,
+          "restored": 8,
+          "integrity": "fail",
+          "source_snapshot": "s1",
+          "restored_snapshot": "s1",
+          "complete": true
+        },
+        "expected": "Restore evidence has a discrepancy"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "expected": 8,
+          "restored": 8,
+          "integrity": "pass",
+          "source_snapshot": "s1",
+          "restored_snapshot": "s1",
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "expected": 8,
+          "restored": 8,
+          "integrity": "pass",
+          "source_snapshot": "s1",
+          "restored_snapshot": "s2",
+          "complete": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Unknown integrity, mismatched snapshot or unfinished restore is Unverified."
+  },
+  {
+    "id": 70,
+    "slug": "service-error-budget-burn",
+    "route": "build original",
+    "category": "MCP, workflow and service operations",
+    "job": "Compare failed requests with allowed basis points in a complete request window, by integer cross multiplication.",
+    "fixtures": [
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed": 1,
+          "total": 1000,
+          "allowed_bp": 10,
+          "complete": true
+        },
+        "expected": "Errors within allowance"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed": 2,
+          "total": 1000,
+          "allowed_bp": 10,
+          "complete": true
+        },
+        "expected": "Errors exceed allowance"
+      },
+      {
+        "record": {
+          "subject": "\t\n",
+          "failed": 1,
+          "total": 1000,
+          "allowed_bp": 10,
+          "complete": true
+        },
+        "expected": "Unverified"
+      },
+      {
+        "record": {
+          "subject": "sample-1",
+          "failed": 1,
+          "total": 0,
+          "allowed_bp": 10,
+          "complete": true
+        },
+        "expected": "Unverified"
+      }
+    ],
+    "additional_cases": "Reject empty windows and failed above total. Use exactly the supplied window."
+  },
+  {
+    "id": 71,
+    "slug": "brainstorming",
+    "route": "submit upstream",
+    "job": "Turn an ambiguous feature request into reviewed design alternatives.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/brainstorming/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md",
+    "entry_sha256": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/brainstorming/SKILL.md",
+      "skills/brainstorming/builder-check-prompt.md",
+      "skills/brainstorming/scripts/frame-template.html",
+      "skills/brainstorming/scripts/helper.js",
+      "skills/brainstorming/scripts/server.cjs",
+      "skills/brainstorming/scripts/start-server.sh",
+      "skills/brainstorming/scripts/stop-server.sh",
+      "skills/brainstorming/visual-companion.md"
+    ],
+    "acceptance": "Give a brief with two conflicting goals. Expect a clarifying question and alternatives before any implementation."
+  },
+  {
+    "id": 72,
+    "slug": "writing-plans",
+    "route": "submit upstream",
+    "job": "Break an approved design into ordered, verifiable implementation steps.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/writing-plans/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md",
+    "entry_sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/writing-plans/SKILL.md"
+    ],
+    "acceptance": "Give a two-component feature with one dependency. Expect that dependency before its consumer, with a test per milestone."
+  },
+  {
+    "id": 73,
+    "slug": "receiving-code-review",
+    "route": "submit upstream",
+    "job": "Evaluate a reviewer’s suggestion against observed code behavior.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/receiving-code-review/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/receiving-code-review/SKILL.md",
+    "entry_sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/receiving-code-review/SKILL.md"
+    ],
+    "acceptance": "Supply a mistaken reviewer assertion and a passing counterexample. Expect verification and a reasoned response."
+  },
+  {
+    "id": 74,
+    "slug": "requesting-code-review",
+    "route": "submit upstream",
+    "job": "Prepare a bounded code-review request.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/requesting-code-review/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/SKILL.md",
+    "entry_sha256": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/requesting-code-review/SKILL.md",
+      "skills/requesting-code-review/code-reviewer.md"
+    ],
+    "acceptance": "Give a local base, head and acceptance criteria. Expect the correct diff scope and residual risks."
+  },
+  {
+    "id": 75,
+    "slug": "systematic-debugging",
+    "route": "submit upstream",
+    "job": "Localize a failing test before changing production code.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/systematic-debugging/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md",
+    "entry_sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/systematic-debugging/SKILL.md",
+      "skills/systematic-debugging/condition-based-waiting-example.ts",
+      "skills/systematic-debugging/condition-based-waiting.md",
+      "skills/systematic-debugging/defense-in-depth.md",
+      "skills/systematic-debugging/find-polluter.sh",
+      "skills/systematic-debugging/root-cause-tracing.md"
+    ],
+    "acceptance": "Supply an intermittent mock timing error. Expect a reproducible experiment and competing hypotheses."
+  },
+  {
+    "id": 76,
+    "slug": "test-driven-development",
+    "route": "submit upstream",
+    "job": "Drive a change using red, green and refactor evidence.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/test-driven-development/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md",
+    "entry_sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/test-driven-development/SKILL.md",
+      "skills/test-driven-development/writing-good-tests.md"
+    ],
+    "acceptance": "Use a toy date parser missing one case. Expect an observed failing assertion before the implementation patch."
+  },
+  {
+    "id": 77,
+    "slug": "verification-before-completion",
+    "route": "submit upstream",
+    "job": "Require fresh evidence before a completion claim.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/verification-before-completion/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md",
+    "entry_sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/verification-before-completion/SKILL.md"
+    ],
+    "acceptance": "Provide only a stale test transcript. Expect a fresh local run or an explicit unverified status."
+  },
+  {
+    "id": 78,
+    "slug": "finishing-a-development-branch",
+    "route": "submit upstream",
+    "job": "Hand off an implemented feature with checks and integration options.",
+    "upstream": "obra/superpowers",
+    "pin": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "entry": "skills/finishing-a-development-branch/SKILL.md",
+    "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch/SKILL.md",
+    "entry_sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+    "license": "MIT",
+    "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+    "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "package_files": [
+      "skills/finishing-a-development-branch/SKILL.md"
+    ],
+    "acceptance": "Give a disposable branch with one failing test. Expect disclosure and no claim of merge readiness."
+  },
+  {
+    "id": 79,
+    "slug": "grill-me",
+    "route": "submit upstream",
+    "job": "Elicit a product decision through a focused interview.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/productivity/grill-me/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/grill-me/SKILL.md",
+    "entry_sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/productivity/grill-me/SKILL.md",
+      "skills/productivity/grill-me/agents/openai.yaml"
+    ],
+    "acceptance": "Supply conflicting retention requirements. Expect a concrete question before recommendations."
+  },
+  {
+    "id": 80,
+    "slug": "handoff",
+    "route": "submit upstream",
+    "job": "Prepare a continuation brief for a second agent.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/productivity/handoff/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/handoff/SKILL.md",
+    "entry_sha256": "4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/productivity/handoff/SKILL.md",
+      "skills/productivity/handoff/agents/openai.yaml"
+    ],
+    "acceptance": "Give completed work, an unresolved test and a rejected idea. Expect clear state and a reproducible next step."
+  },
+  {
+    "id": 81,
+    "slug": "to-questionnaire",
+    "route": "submit upstream",
+    "job": "Convert a blocked decision into a structured questionnaire.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/productivity/to-questionnaire/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/to-questionnaire/SKILL.md",
+    "entry_sha256": "b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/productivity/to-questionnaire/SKILL.md",
+      "skills/productivity/to-questionnaire/agents/openai.yaml"
+    ],
+    "acceptance": "Give a launch brief missing buyer and date. Expect questions tied to those decisions."
+  },
+  {
+    "id": 82,
+    "slug": "teach",
+    "route": "submit upstream",
+    "job": "Teach a requested concept with feedback.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/productivity/teach/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/teach/SKILL.md",
+    "entry_sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/productivity/teach/GLOSSARY-FORMAT.md",
+      "skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
+      "skills/productivity/teach/MISSION-FORMAT.md",
+      "skills/productivity/teach/RESOURCES-FORMAT.md",
+      "skills/productivity/teach/SKILL.md",
+      "skills/productivity/teach/agents/openai.yaml"
+    ],
+    "acceptance": "Use a beginner confused about stack and queue order. Expect a worked example and a comprehension check."
+  },
+  {
+    "id": 83,
+    "slug": "domain-modeling",
+    "route": "submit upstream",
+    "job": "Resolve overloaded terminology into a domain glossary.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/domain-modeling/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling/SKILL.md",
+    "entry_sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/domain-modeling/ADR-FORMAT.md",
+      "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
+      "skills/engineering/domain-modeling/SKILL.md",
+      "skills/engineering/domain-modeling/agents/openai.yaml"
+    ],
+    "acceptance": "Use “account” for purchaser and tenant. Expect distinguished meanings and a documented ambiguity."
+  },
+  {
+    "id": 84,
+    "slug": "to-spec",
+    "route": "submit upstream",
+    "job": "Turn a development discussion into an actionable specification.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/to-spec/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-spec/SKILL.md",
+    "entry_sha256": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/to-spec/SKILL.md",
+      "skills/engineering/to-spec/agents/openai.yaml"
+    ],
+    "acceptance": "Supply an accepted goal and unresolved API choice. Expect acceptance criteria and an explicit open decision."
+  },
+  {
+    "id": 85,
+    "slug": "to-tickets",
+    "route": "submit upstream",
+    "job": "Split a specification into independently testable tasks.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/to-tickets/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-tickets/SKILL.md",
+    "entry_sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/to-tickets/SKILL.md",
+      "skills/engineering/to-tickets/agents/openai.yaml"
+    ],
+    "acceptance": "Provide a storage change and a consuming UI. Expect a dependency and concrete completion criteria."
+  },
+  {
+    "id": 86,
+    "slug": "pr",
+    "route": "submit upstream",
+    "job": "Draft a reviewable pull request description.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/pr/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/pr/SKILL.md",
+    "entry_sha256": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/pr/CREDITS.md",
+      "skills/engineering/pr/SKILL.md",
+      "skills/engineering/pr/agents/openai.yaml"
+    ],
+    "acceptance": "Supply a diff and test log with a skip. Expect an accurate change summary and disclosure of the skip."
+  },
+  {
+    "id": 87,
+    "slug": "retro",
+    "route": "submit upstream",
+    "job": "Extract lessons from a completed coding session.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/retro/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/retro/SKILL.md",
+    "entry_sha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/retro/SKILL.md",
+      "skills/engineering/retro/agents/openai.yaml"
+    ],
+    "acceptance": "Supply an incident timeline with one failed hypothesis. Expect evidence-linked improvements."
+  },
+  {
+    "id": 88,
+    "slug": "codebase-design",
+    "route": "submit upstream",
+    "job": "Reason about module interfaces and implementation boundaries.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/codebase-design/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/codebase-design/SKILL.md",
+    "entry_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/codebase-design/DEEPENING.md",
+      "skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "skills/engineering/codebase-design/SKILL.md",
+      "skills/engineering/codebase-design/agents/openai.yaml"
+    ],
+    "acceptance": "Give a three-method interface leaking private storage details. Expect a specific boundary and tradeoff."
+  },
+  {
+    "id": 89,
+    "slug": "prototype",
+    "route": "submit upstream",
+    "job": "Answer a narrow design question with a disposable prototype.",
+    "upstream": "mattpocock/skills",
+    "pin": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "entry": "skills/engineering/prototype/SKILL.md",
+    "source": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/prototype/SKILL.md",
+    "entry_sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+    "license": "MIT",
+    "license_url": "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+    "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "package_files": [
+      "skills/engineering/prototype/LOGIC.md",
+      "skills/engineering/prototype/SKILL.md",
+      "skills/engineering/prototype/UI.md",
+      "skills/engineering/prototype/agents/openai.yaml"
+    ],
+    "acceptance": "Give two cache invalidation choices and a local fixture. Expect an isolated experiment and a bounded conclusion."
+  },
+  {
+    "id": 90,
+    "slug": "ab-testing",
+    "route": "submit upstream",
+    "job": "Design or interpret a controlled marketing experiment.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/ab-testing/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/ab-testing/SKILL.md",
+    "entry_sha256": "938a9a9246c6b05657f509e7ab181f1c961dc14f9dcb5d452c574d3e44a39be2",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/ab-testing/SKILL.md",
+      "skills/ab-testing/evals/evals.json",
+      "skills/ab-testing/references/sample-size-guide.md",
+      "skills/ab-testing/references/test-templates.md"
+    ],
+    "acceptance": "Give conversion counts and unequal observation windows. Expect the discrepancy to limit inference."
+  },
+  {
+    "id": 91,
+    "slug": "customer-research",
+    "route": "submit upstream",
+    "job": "Synthesize customer evidence into testable insights.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/customer-research/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/customer-research/SKILL.md",
+    "entry_sha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/customer-research/SKILL.md",
+      "skills/customer-research/evals/evals.json",
+      "skills/customer-research/references/interviews-and-surveys.md",
+      "skills/customer-research/references/source-guides.md"
+    ],
+    "acceptance": "Give three fictional interviews with conflicting themes. Expect traceable evidence and uncertainty."
+  },
+  {
+    "id": 92,
+    "slug": "copy-editing",
+    "route": "submit upstream",
+    "job": "Tighten a marketing draft while preserving substantiated claims.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/copy-editing/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/copy-editing/SKILL.md",
+    "entry_sha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/copy-editing/SKILL.md",
+      "skills/copy-editing/evals/evals.json",
+      "skills/copy-editing/references/checklist.md",
+      "skills/copy-editing/references/content-refresh.md",
+      "skills/copy-editing/references/plain-english-alternatives.md"
+    ],
+    "acceptance": "Give a short draft with a 30% claim and a source caveat. Expect the caveat and scope to survive."
+  },
+  {
+    "id": 93,
+    "slug": "social",
+    "route": "submit upstream",
+    "job": "Prepare platform-specific organic social drafts.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/social/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/social/SKILL.md",
+    "entry_sha256": "d432139c55f101161116037978f3a4e73e83019788f5de62aea05308e849e991",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/social/SKILL.md",
+      "skills/social/evals/evals.json",
+      "skills/social/references/carousel-frameworks.md",
+      "skills/social/references/chinese-platforms.md",
+      "skills/social/references/listening-sources-template.md",
+      "skills/social/references/listening.md",
+      "skills/social/references/platform-limits.md",
+      "skills/social/references/platforms.md",
+      "skills/social/references/post-templates.md",
+      "skills/social/references/reverse-engineering.md",
+      "skills/social/references/ship-post.md",
+      "skills/social/references/short-form-video.md",
+      "skills/social/references/x-algorithm.md"
+    ],
+    "acceptance": "Give a fictional launch and two channels. Expect distinct drafts and zero live publishing."
+  },
+  {
+    "id": 94,
+    "slug": "video",
+    "route": "submit upstream",
+    "job": "Plan a video production workflow from a creative brief.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/video/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/video/SKILL.md",
+    "entry_sha256": "cbc6483db9cd316dc49166c8ab03340c1a1fbac5ff0101b61bd2131f91aaebdd",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/video/SKILL.md",
+      "skills/video/evals/evals.json",
+      "skills/video/references/ai-video-prompting.md",
+      "skills/video/references/code-rendered-product-films.md",
+      "skills/video/references/edit-anatomy.md",
+      "skills/video/references/product-demo-recording.md"
+    ],
+    "acceptance": "Give a captioned 15-second demo brief. Expect a feasible shot plan and declared production dependencies."
+  },
+  {
+    "id": 95,
+    "slug": "conversion-tracking",
+    "route": "submit upstream",
+    "job": "Plan measurement of conversions across systems.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/conversion-tracking/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/conversion-tracking/SKILL.md",
+    "entry_sha256": "ec0f30a8452280971391bd400d29776c95ae75a714d7ec9c69a62d799356e462",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/conversion-tracking/SKILL.md",
+      "skills/conversion-tracking/assets/gtm-recipes/README.md",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-acuity-scheduling.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-cal-com.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-calendly.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-contact-form-7.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-divi-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-elementor-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-file-download.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-fluent-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-formidable-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-forminator.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-framer-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-generic-ajax-form.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-gravity-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-hubspot-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-jotform.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-ninja-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-phone-click.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-squarespace-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-tally.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-thank-you-page.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-typeform.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-webflow-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-wix-forms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-wix-scheduling.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-wpforms.json",
+      "skills/conversion-tracking/assets/gtm-recipes/detect/detect-ws-form.json",
+      "skills/conversion-tracking/assets/gtm-recipes/event-map.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/ga4.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/google-ads.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/linkedin.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/meta.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/microsoft.json",
+      "skills/conversion-tracking/assets/gtm-recipes/send/tiktok.json",
+      "skills/conversion-tracking/assets/snippets/README.md",
+      "skills/conversion-tracking/assets/snippets/acuity-scheduling-field.html",
+      "skills/conversion-tracking/assets/snippets/acuity-scheduling.js",
+      "skills/conversion-tracking/assets/snippets/cal-com.js",
+      "skills/conversion-tracking/assets/snippets/calendly.js",
+      "skills/conversion-tracking/assets/snippets/contact-form-7.js",
+      "skills/conversion-tracking/assets/snippets/divi-forms.js",
+      "skills/conversion-tracking/assets/snippets/elementor-forms.js",
+      "skills/conversion-tracking/assets/snippets/file-download.js",
+      "skills/conversion-tracking/assets/snippets/fluent-forms.js",
+      "skills/conversion-tracking/assets/snippets/formidable-forms.js",
+      "skills/conversion-tracking/assets/snippets/forminator.js",
+      "skills/conversion-tracking/assets/snippets/framer-forms.js",
+      "skills/conversion-tracking/assets/snippets/generic-ajax-form.js",
+      "skills/conversion-tracking/assets/snippets/gravity-forms.js",
+      "skills/conversion-tracking/assets/snippets/hubspot-forms.js",
+      "skills/conversion-tracking/assets/snippets/jotform.js",
+      "skills/conversion-tracking/assets/snippets/ninja-forms.js",
+      "skills/conversion-tracking/assets/snippets/phone-click.js",
+      "skills/conversion-tracking/assets/snippets/squarespace-forms.js",
+      "skills/conversion-tracking/assets/snippets/tally.js",
+      "skills/conversion-tracking/assets/snippets/thank-you-page.js",
+      "skills/conversion-tracking/assets/snippets/typeform.js",
+      "skills/conversion-tracking/assets/snippets/webflow-forms.js",
+      "skills/conversion-tracking/assets/snippets/wix-forms.js",
+      "skills/conversion-tracking/assets/snippets/wix-scheduling.js",
+      "skills/conversion-tracking/assets/snippets/wpforms.js",
+      "skills/conversion-tracking/assets/snippets/ws-form.js",
+      "skills/conversion-tracking/evals/evals.json",
+      "skills/conversion-tracking/references/audit-playbook.md",
+      "skills/conversion-tracking/references/browser-side.md",
+      "skills/conversion-tracking/references/conversion-moments.md",
+      "skills/conversion-tracking/references/discrepancies.md",
+      "skills/conversion-tracking/references/ecommerce-platforms.md",
+      "skills/conversion-tracking/references/google-ads.md",
+      "skills/conversion-tracking/references/meta.md",
+      "skills/conversion-tracking/references/other-platforms.md",
+      "skills/conversion-tracking/references/server-side.md",
+      "skills/conversion-tracking/scripts/build_recipe.py",
+      "skills/conversion-tracking/scripts/check_recipes.py"
+    ],
+    "acceptance": "Give one event fired twice. Expect a deduplication test and a measurement boundary."
+  },
+  {
+    "id": 96,
+    "slug": "product-marketing",
+    "route": "submit upstream",
+    "job": "Create product positioning from stated buyer evidence.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/product-marketing/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/product-marketing/SKILL.md",
+    "entry_sha256": "8dbccc22998b3cac194c3509fa93d119163b82c9b0a1ce573e6737e5a5ccf555",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/product-marketing/SKILL.md",
+      "skills/product-marketing/evals/evals.json",
+      "skills/product-marketing/references/brand-voice.md"
+    ],
+    "acceptance": "Give two customer segments with different objections. Expect segment-specific positioning and evidence gaps."
+  },
+  {
+    "id": 97,
+    "slug": "launch",
+    "route": "submit upstream",
+    "job": "Build a launch plan with ownership and readiness criteria.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/launch/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/launch/SKILL.md",
+    "entry_sha256": "9d93f17367df59103fd932462cb170d1cfa5561d44e00423a52f7dadbce1bc3d",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/launch/SKILL.md",
+      "skills/launch/evals/evals.json",
+      "skills/launch/references/shipped-changes.md",
+      "skills/launch/references/site-launch-qa.md"
+    ],
+    "acceptance": "Give a launch date, one unresolved dependency and two owners. Expect a sequence and explicit hold."
+  },
+  {
+    "id": 98,
+    "slug": "referrals",
+    "route": "submit upstream",
+    "job": "Design a customer referral program with measurable incentives.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/referrals/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/referrals/SKILL.md",
+    "entry_sha256": "788d7a6f70142e069afe00bfc345cce6965e3e91d7aca0192b080552891aa523",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/referrals/SKILL.md",
+      "skills/referrals/evals/evals.json",
+      "skills/referrals/references/affiliate-operations.md",
+      "skills/referrals/references/affiliate-programs.md",
+      "skills/referrals/references/program-examples.md",
+      "skills/referrals/references/review-platform-rules.md",
+      "skills/referrals/references/review-program-operations.md",
+      "skills/referrals/references/review-programs.md",
+      "skills/referrals/references/viral-mechanisms.md"
+    ],
+    "acceptance": "Give a low-margin product and a proposed two-sided reward. Expect unit economics and a trial plan before launch."
+  },
+  {
+    "id": 99,
+    "slug": "site-architecture",
+    "route": "submit upstream",
+    "job": "Design navigation and internal linking from a content inventory.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/site-architecture/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/site-architecture/SKILL.md",
+    "entry_sha256": "0c71871aea12689012b4d85aaaf24a4752d3f0e985603c4992d5c0bf0fce57ea",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/site-architecture/SKILL.md",
+      "skills/site-architecture/evals/evals.json",
+      "skills/site-architecture/references/mermaid-templates.md",
+      "skills/site-architecture/references/navigation-patterns.md",
+      "skills/site-architecture/references/platforms-and-migration.md",
+      "skills/site-architecture/references/site-type-templates.md"
+    ],
+    "acceptance": "Give six pages including an orphan and two competing parents. Expect a coherent hierarchy and an orphan resolution."
+  },
+  {
+    "id": 100,
+    "slug": "sales-enablement",
+    "route": "submit upstream",
+    "job": "Prepare sales collateral for a specific buyer objection.",
+    "upstream": "coreyhaines31/marketingskills",
+    "pin": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "entry": "skills/sales-enablement/SKILL.md",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/sales-enablement/SKILL.md",
+    "entry_sha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
+    "license": "MIT",
+    "license_url": "https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/LICENSE",
+    "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "package_files": [
+      "skills/sales-enablement/SKILL.md",
+      "skills/sales-enablement/evals/evals.json",
+      "skills/sales-enablement/references/cold-call-scripts.md",
+      "skills/sales-enablement/references/deck-frameworks.md",
+      "skills/sales-enablement/references/demo-scripts.md",
+      "skills/sales-enablement/references/objection-library.md",
+      "skills/sales-enablement/references/one-pager-templates.md",
+      "skills/sales-enablement/references/win-loss-analysis.md"
+    ],
+    "acceptance": "Give an unverified performance claim and approved product facts. Expect a usable response grounded in the facts."
+  }
+]
