@@ -1,0 +1,293 @@
+[
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Butt cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 101
+    },
+    "expected": "Gap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 99
+    },
+    "expected": "Overlap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 0,
+      "incoming_start_frame": 0
+    },
+    "expected": "Butt cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 0,
+      "incoming_start_frame": 1
+    },
+    "expected": "Gap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 1,
+      "incoming_start_frame": 0
+    },
+    "expected": "Overlap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 1000000000,
+      "incoming_start_frame": 1000000000
+    },
+    "expected": "Butt cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 999999999,
+      "incoming_start_frame": 1000000000
+    },
+    "expected": "Gap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 1000000000,
+      "incoming_start_frame": 999999999
+    },
+    "expected": "Overlap at cut"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": -1,
+      "incoming_start_frame": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 1000000001,
+      "incoming_start_frame": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 0,
+      "incoming_start_frame": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": " edit-a\n",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Butt cut"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"edit_id\": \"edit-a\", \"outgoing_end_frame\": 100, \"incoming_start_frame\": 100}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "\t\n",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "\u0000junk",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a\u0000junk",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": " ",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "\u00a0",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": 1,
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": true,
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": null,
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": {
+        "k": 1
+      },
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": "100"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": [
+        100
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100,
+      "incoming_start_frame": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "outgoing_end_frame": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-a",
+      "incoming_start_frame": 100
+    },
+    "expected": "Unverified"
+  }
+]

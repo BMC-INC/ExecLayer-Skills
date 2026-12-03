@@ -1,0 +1,337 @@
+[
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Marker inside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 19,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Marker inside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 20,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Marker outside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 9,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Marker outside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 0,
+      "selection_in": 0,
+      "selection_out": 1
+    },
+    "expected": "Marker inside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 1,
+      "selection_in": 0,
+      "selection_out": 1
+    },
+    "expected": "Marker outside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 999999999,
+      "selection_in": 0,
+      "selection_out": 1000000000
+    },
+    "expected": "Marker inside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 1000000000,
+      "selection_in": 0,
+      "selection_out": 1000000000
+    },
+    "expected": "Marker outside selection"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": -1,
+      "selection_in": 0,
+      "selection_out": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 0,
+      "selection_in": -1,
+      "selection_out": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 0,
+      "selection_in": 0,
+      "selection_out": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 1000000001,
+      "selection_in": 0,
+      "selection_out": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": " mark-a\n",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Marker inside selection"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"marker_id\": \"mark-a\", \"frame\": 10, \"selection_in\": 10, \"selection_out\": 20}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "\t\n",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "\u0000junk",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a\u0000junk",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": " ",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "\u00a0",
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": 1,
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": true,
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": null,
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": {
+        "k": 1
+      },
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame": 10,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": "10",
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 1.5,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": true,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": null,
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": "{\"k\":1}",
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": {
+        "k": 1
+      },
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": [
+        10
+      ],
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": "\t\n",
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": "\u0000junk",
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "selection_in": 10,
+      "selection_out": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "marker_id": "mark-a",
+      "frame": 10,
+      "selection_in": 10
+    },
+    "expected": "Unverified"
+  }
+]
