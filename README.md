@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [PDF Page Inventory](skills/pdf-page-inventory/SKILL.md) | Compare expected and observed page counts from one PDF page inventory. |
+| [Slide Speaker Notes Coverage](skills/slide-speaker-notes-coverage/SKILL.md) | Compare required slides with the count of slides that have nonblank presenter notes. |
+| [Spreadsheet Formula Error Count](skills/spreadsheet-formula-error-count/SKILL.md) | Classify the formula-error count from one completed sheet calculation. |
+| [CSV Header Contract](skills/csv-header-contract/SKILL.md) | Classify missing, duplicate, and unexpected columns from one completed header audit. |
+| [Document Redaction Inventory](skills/document-redaction-inventory/SKILL.md) | Compare requested, applied, and reviewed redaction marks on one export. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
