@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Docs Version Match](skills/docs-version-match/SKILL.md) | Compare documented and installed plain numeric version triplets. |
+| [Coverage Floor Check](skills/coverage-floor-check/SKILL.md) | Compare line coverage with a basis-point floor by cross multiplication. |
+| [Artifact Retention Deadline](skills/artifact-retention-deadline/SKILL.md) | Compare an artifact's exclusive expiry with a required-through instant. |
+| [Dependency Lock Resolution](skills/dependency-lock-resolution/SKILL.md) | Compare an exact version request with the locked triplet. |
+| [Changelog Release Heading](skills/changelog-release-heading/SKILL.md) | Compare a v-prefixed changelog heading with the requested release tag. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 

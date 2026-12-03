@@ -1,0 +1,163 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Heading matches release"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.2.9",
+      "target": "v1.3.0"
+    },
+    "expected": "Heading differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "Unreleased",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "heading": "v1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "{\"k\":1}",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3.0\u0000junk",
+      "target": "v1.3.0\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "V1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "1.3.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v0.0.0",
+      "target": "v0.0.1"
+    },
+    "expected": "Heading differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.03.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1000000001.0.0",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3.0-rc1",
+      "target": "v1.3.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "heading": "v1.3.0",
+      "target": "v1.3.1"
+    },
+    "expected": "Heading differs"
+  }
+]

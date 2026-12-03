@@ -1,0 +1,164 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Artifact available through target by policy"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 2000,
+      "needed_through": 2000
+    },
+    "expected": "Expiry at or before target"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": -1,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "expires_at": 2000,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": "2000",
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 1.5,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": true,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": null,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": "{\"k\":1}",
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 2000,
+      "needed_through": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 0,
+      "needed_through": 0
+    },
+    "expected": "Expiry at or before target"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 4102444800,
+      "needed_through": 4102444799
+    },
+    "expected": "Artifact available through target by policy"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 4102444800,
+      "needed_through": 4102444800
+    },
+    "expected": "Expiry at or before target"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 2000,
+      "needed_through": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires_at": 4102444801,
+      "needed_through": 1999
+    },
+    "expected": "Unverified"
+  }
+]

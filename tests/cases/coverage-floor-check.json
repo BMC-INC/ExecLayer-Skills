@@ -1,0 +1,202 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Coverage meets floor"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 79,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Coverage below floor"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": 0,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": "80",
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 1.5,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": true,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": null,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": "{\"k\":1}",
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 101,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 0,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Coverage below floor"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": -1,
+      "eligible": 100,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": 100,
+      "floor_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": -1,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 80,
+      "eligible": 1000000001,
+      "floor_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "covered": 100,
+      "eligible": 100,
+      "floor_bp": 10000
+    },
+    "expected": "Coverage meets floor"
+  }
+]
