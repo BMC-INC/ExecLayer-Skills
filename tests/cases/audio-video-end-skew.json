@@ -1,0 +1,193 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "End times aligned"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10021,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "End times drift"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": -1,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": "10020",
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 1.5,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": true,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": null,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": "{\"k\":1}",
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10000,
+      "video_ms": 10020,
+      "tolerance_ms": 20
+    },
+    "expected": "End times aligned"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10000,
+      "video_ms": 10021,
+      "tolerance_ms": 20
+    },
+    "expected": "End times drift"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10000,
+      "video_ms": 10001,
+      "tolerance_ms": 0
+    },
+    "expected": "End times drift"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10020,
+      "video_ms": -1,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10020,
+      "video_ms": 10000,
+      "tolerance_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 1000000001,
+      "video_ms": 10000,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "audio_ms": 10020,
+      "video_ms": 1000000001,
+      "tolerance_ms": 20
+    },
+    "expected": "Unverified"
+  }
+]

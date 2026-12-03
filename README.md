@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Video Color Tag Set](skills/video-color-tag-set/SKILL.md) | Compare color primaries, transfer, and matrix with a BT.709 profile. |
+| [Edit Source Handle Budget](skills/edit-source-handle-budget/SKILL.md) | Check source-frame handles around a half-open edit interval. |
+| [Audio Video End Skew](skills/audio-video-end-skew/SKILL.md) | Compare audio and video end times within a millisecond tolerance. |
+| [Render Frame Completeness](skills/render-frame-completeness/SKILL.md) | Check a completed frame inventory for count, duplicates, and range. |
+| [Thumbnail Safe Rectangle](skills/thumbnail-safe-rectangle/SKILL.md) | Check that a half-open artwork rectangle stays inside the canvas inset. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
