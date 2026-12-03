@@ -1,0 +1,433 @@
+[
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": 8
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 0,
+      "response_id": 0
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": -1000000000,
+      "response_id": -1000000000
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 1000000000,
+      "response_id": 1000000000
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 1000000000,
+      "response_id": 999999999
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": -1000000000,
+      "response_id": -999999999
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "req-7",
+      "response_id": "req-7"
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "req-7",
+      "response_id": "req-8"
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": "7"
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "7",
+      "response_id": 7
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "01",
+      "response_id": "1"
+    },
+    "expected": "Response id differs from request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "response_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "response_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Response id matches request"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "response_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": null,
+      "response_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": null,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 1000000001,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": -1000000001,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": true,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7.0,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": "{\"id\":7}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "req-7\u0000junk",
+      "response_id": "req-7\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "req-7",
+      "response_id": "req-7\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "\t\n",
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "",
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": " ",
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": " req-7",
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": {
+        "id": 7
+      },
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": [
+        "req-7"
+      ],
+      "response_id": "req-7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "{\"id\":7}",
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": 7.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7,
+      "response_id": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": "req-7",
+      "response_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "\t\n",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": " \t",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": " ",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "id\u0000junk",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "\u0000junk",
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": 1,
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": true,
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": null,
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": {
+        "id": "sample-1"
+      },
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 7,
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "response_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exchange_id": "sample-1",
+      "request_id": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

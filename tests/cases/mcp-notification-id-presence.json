@@ -1,0 +1,353 @@
+[
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Notification omits id"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": true
+    },
+    "expected": "Notification includes unexpected id"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "has_id": false
+    },
+    "expected": "Notification omits id"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "has_id": false
+    },
+    "expected": "Notification omits id"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled\u0000junk",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "has space",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": "{\"has_id\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled",
+      "has_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "\t\n",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "\t\n",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": " \t",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": " ",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled\u0000junk",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "\u0000junk",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": " notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled ",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": 1,
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": true,
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "{\"k\":1}",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": {
+        "k": 1
+      },
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": [
+        "notifications/cancelled"
+      ],
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": null,
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "\t\n",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": " \t",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": " ",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "id\u0000junk",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "\u0000junk",
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": 1,
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": true,
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": null,
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": {
+        "id": "sample-1"
+      },
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "method": "notifications/cancelled",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "has_id": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "sample-1",
+      "method": "notifications/cancelled"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
