@@ -1,0 +1,673 @@
+{
+  "github-check-run-outcome": [
+    {
+      "record": {
+        "id": 83,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "expected": "Check passed"
+    },
+    {
+      "record": {
+        "id": 83,
+        "status": "completed",
+        "conclusion": "timed_out"
+      },
+      "expected": "Check needs attention"
+    },
+    {
+      "record": {
+        "id": 83,
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      "expected": "No passing result"
+    },
+    {
+      "record": {
+        "id": 83,
+        "status": "in_progress",
+        "conclusion": "success"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "github-deployment-status": [
+    {
+      "record": {
+        "environment": "example-record",
+        "id": 127,
+        "state": "success"
+      },
+      "expected": "Deployment reported success"
+    },
+    {
+      "record": {
+        "environment": "example-record",
+        "id": 127,
+        "state": "failure"
+      },
+      "expected": "Deployment reported failure"
+    },
+    {
+      "record": {
+        "environment": "example-record",
+        "id": 127,
+        "state": "queued"
+      },
+      "expected": "Deployment outstanding"
+    },
+    {
+      "record": {
+        "environment": "example-record",
+        "id": 127,
+        "state": "inactive"
+      },
+      "expected": "Deployment inactive"
+    }
+  ],
+  "github-workflow-rerun": [
+    {
+      "record": {
+        "id": 93,
+        "run_attempt": 2
+      },
+      "expected": "Rerun"
+    },
+    {
+      "record": {
+        "id": 93,
+        "run_attempt": 1
+      },
+      "expected": "Initial attempt"
+    },
+    {
+      "record": {
+        "id": 93,
+        "run_attempt": 0
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "github-pr-closure": [
+    {
+      "record": {
+        "number": 31,
+        "state": "closed",
+        "merged": false
+      },
+      "expected": "Closed without merge"
+    },
+    {
+      "record": {
+        "number": 31,
+        "state": "closed",
+        "merged": true
+      },
+      "expected": "Merged"
+    },
+    {
+      "record": {
+        "number": 31,
+        "state": "open",
+        "merged": false
+      },
+      "expected": "Still open"
+    },
+    {
+      "record": {
+        "number": 31,
+        "state": "open",
+        "merged": true
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "github-release-channel": [
+    {
+      "record": {
+        "tag_name": "v1.4.0",
+        "draft": false,
+        "prerelease": true
+      },
+      "expected": "Published prerelease"
+    },
+    {
+      "record": {
+        "tag_name": "v1.4.0",
+        "draft": true,
+        "prerelease": true
+      },
+      "expected": "Draft"
+    },
+    {
+      "record": {
+        "tag_name": "v1.4.0",
+        "draft": false,
+        "prerelease": false
+      },
+      "expected": "Published regular release"
+    }
+  ],
+  "github-review-disposition": [
+    {
+      "record": {
+        "id": 127,
+        "commit_id": "example-record",
+        "state": "APPROVED"
+      },
+      "expected": "Approval recorded"
+    },
+    {
+      "record": {
+        "id": 127,
+        "commit_id": "example-record",
+        "state": "CHANGES_REQUESTED"
+      },
+      "expected": "Changes requested"
+    },
+    {
+      "record": {
+        "id": 127,
+        "commit_id": "example-record",
+        "state": "DISMISSED"
+      },
+      "expected": "No active approval in record"
+    }
+  ],
+  "actions-artifact-retention": [
+    {
+      "record": {
+        "id": 127,
+        "name": "example-record",
+        "expired": true
+      },
+      "expected": "Marked expired"
+    },
+    {
+      "record": {
+        "id": 127,
+        "name": "example-record",
+        "expired": false
+      },
+      "expected": "Not marked expired"
+    },
+    {
+      "record": {
+        "id": 127,
+        "name": "example-record",
+        "expired": "false"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "github-milestone-backlog": [
+    {
+      "record": {
+        "state": "closed",
+        "open_issues": 2
+      },
+      "expected": "Closed with open issues"
+    },
+    {
+      "record": {
+        "state": "closed",
+        "open_issues": 0
+      },
+      "expected": "No open issues counted"
+    },
+    {
+      "record": {
+        "state": "open",
+        "open_issues": 2
+      },
+      "expected": "Open backlog"
+    },
+    {
+      "record": {
+        "state": "closed",
+        "open_issues": -1
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "kubernetes-pod-readiness": [
+    {
+      "record": {
+        "type": "Ready",
+        "status": "True"
+      },
+      "expected": "Ready condition true"
+    },
+    {
+      "record": {
+        "type": "Ready",
+        "status": "False"
+      },
+      "expected": "Ready condition false"
+    },
+    {
+      "record": {
+        "type": "PodScheduled",
+        "status": "True"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "type": "Ready",
+        "status": "Unknown"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "kubernetes-rollout-generation": [
+    {
+      "record": {
+        "kind": "Deployment",
+        "metadata": {
+          "generation": 5
+        },
+        "status": {
+          "observedGeneration": 4
+        }
+      },
+      "expected": "Controller behind"
+    },
+    {
+      "record": {
+        "kind": "Deployment",
+        "metadata": {
+          "generation": 5
+        },
+        "status": {
+          "observedGeneration": 5
+        }
+      },
+      "expected": "Current generation observed"
+    },
+    {
+      "record": {
+        "kind": "Deployment",
+        "metadata": {
+          "generation": 5
+        },
+        "status": {
+          "observedGeneration": 6
+        }
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "kind": "Pod",
+        "metadata": {
+          "generation": 5
+        },
+        "status": {
+          "observedGeneration": 4
+        }
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "kubernetes-volume-claim": [
+    {
+      "record": {
+        "kind": "PersistentVolumeClaim",
+        "status": {
+          "phase": "Lost"
+        }
+      },
+      "expected": "Binding lost"
+    },
+    {
+      "record": {
+        "kind": "PersistentVolumeClaim",
+        "status": {
+          "phase": "Pending"
+        }
+      },
+      "expected": "Binding pending"
+    },
+    {
+      "record": {
+        "kind": "PersistentVolumeClaim",
+        "status": {
+          "phase": "Bound"
+        }
+      },
+      "expected": "Claim bound"
+    },
+    {
+      "record": {
+        "kind": "Pod",
+        "status": {
+          "phase": "Lost"
+        }
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "kubernetes-job-condition": [
+    {
+      "record": {
+        "type": "Failed",
+        "status": "True"
+      },
+      "expected": "Failure recorded"
+    },
+    {
+      "record": {
+        "type": "Complete",
+        "status": "True"
+      },
+      "expected": "Completion recorded"
+    },
+    {
+      "record": {
+        "type": "FailureTarget",
+        "status": "True"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "type": "Failed",
+        "status": "False"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "docker-container-exit": [
+    {
+      "record": {
+        "Status": "exited",
+        "OOMKilled": true,
+        "ExitCode": 137
+      },
+      "expected": "OOM termination recorded"
+    },
+    {
+      "record": {
+        "Status": "exited",
+        "OOMKilled": false,
+        "ExitCode": 137
+      },
+      "expected": "Exited nonzero"
+    },
+    {
+      "record": {
+        "Status": "exited",
+        "OOMKilled": false,
+        "ExitCode": 0
+      },
+      "expected": "Exited zero"
+    },
+    {
+      "record": {
+        "Status": "running",
+        "OOMKilled": true,
+        "ExitCode": 137
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "docker-health-snapshot": [
+    {
+      "record": {
+        "Status": "unhealthy"
+      },
+      "expected": "Probe unhealthy"
+    },
+    {
+      "record": {
+        "Status": "healthy"
+      },
+      "expected": "Probe healthy"
+    },
+    {
+      "record": {
+        "Status": "starting"
+      },
+      "expected": "Probe starting"
+    },
+    {
+      "record": {
+        "Status": "running"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "systemd-service-result": [
+    {
+      "record": {
+        "Result": "timeout"
+      },
+      "expected": "Timing failure"
+    },
+    {
+      "record": {
+        "Result": "exit-code"
+      },
+      "expected": "Exit-code failure"
+    },
+    {
+      "record": {
+        "Result": "oom-kill"
+      },
+      "expected": "Termination recorded"
+    },
+    {
+      "record": {
+        "Result": "success"
+      },
+      "expected": "Success recorded"
+    }
+  ],
+  "terraform-plan-action": [
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "delete",
+            "create"
+          ]
+        }
+      },
+      "expected": "Destroy then create"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "create",
+            "delete"
+          ]
+        }
+      },
+      "expected": "Create then destroy"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "delete"
+          ]
+        }
+      },
+      "expected": "Delete planned"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "update"
+          ]
+        }
+      },
+      "expected": "Update planned"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "create"
+          ]
+        }
+      },
+      "expected": "Create planned"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "no-op"
+          ]
+        }
+      },
+      "expected": "No change planned"
+    },
+    {
+      "record": {
+        "address": "example.item",
+        "change": {
+          "actions": [
+            "read"
+          ]
+        }
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "cloudformation-stack-outcome": [
+    {
+      "record": {
+        "StackId": "example-record",
+        "StackStatus": "UPDATE_ROLLBACK_COMPLETE"
+      },
+      "expected": "Rollback completed"
+    },
+    {
+      "record": {
+        "StackId": "example-record",
+        "StackStatus": "UPDATE_COMPLETE"
+      },
+      "expected": "Change completed"
+    },
+    {
+      "record": {
+        "StackId": "example-record",
+        "StackStatus": "UPDATE_ROLLBACK_FAILED"
+      },
+      "expected": "Failure recorded"
+    },
+    {
+      "record": {
+        "StackId": "example-record",
+        "StackStatus": "DELETE_COMPLETE"
+      },
+      "expected": "Deletion completed"
+    },
+    {
+      "record": {
+        "StackId": "example-record",
+        "StackStatus": "UPDATE_IN_PROGRESS"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "aws-backup-job-outcome": [
+    {
+      "record": {
+        "BackupJobId": "example-record",
+        "State": "PARTIAL"
+      },
+      "expected": "Partial backup"
+    },
+    {
+      "record": {
+        "BackupJobId": "example-record",
+        "State": "COMPLETED"
+      },
+      "expected": "Backup job completed"
+    },
+    {
+      "record": {
+        "BackupJobId": "example-record",
+        "State": "FAILED"
+      },
+      "expected": "Backup job unsuccessful"
+    },
+    {
+      "record": {
+        "BackupJobId": "example-record",
+        "State": "RUNNING"
+      },
+      "expected": "Backup job outstanding"
+    }
+  ],
+  "lambda-update-readiness": [
+    {
+      "record": {
+        "State": "Active",
+        "LastUpdateStatus": "Failed"
+      },
+      "expected": "Latest update failed"
+    },
+    {
+      "record": {
+        "State": "Active",
+        "LastUpdateStatus": "InProgress"
+      },
+      "expected": "Latest update pending"
+    },
+    {
+      "record": {
+        "State": "Active",
+        "LastUpdateStatus": "Successful"
+      },
+      "expected": "Active after successful update"
+    },
+    {
+      "record": {
+        "State": "Inactive",
+        "LastUpdateStatus": "Successful"
+      },
+      "expected": "Function not active"
+    }
+  ],
+  "sqs-dead-letter-depth": [
+    {
+      "record": {
+        "ApproximateNumberOfMessages": "12"
+      },
+      "expected": "Visible backlog reported"
+    },
+    {
+      "record": {
+        "ApproximateNumberOfMessages": "0"
+      },
+      "expected": "No visible messages reported"
+    },
+    {
+      "record": {
+        "ApproximateNumberOfMessages": "-1"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "ApproximateNumberOfMessages": "0oops"
+      },
+      "expected": "Unverified"
+    }
+  ]
+}
