@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Rank improved"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 2,
+      "current_position": 2
+    },
+    "expected": "Rank stable"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 2,
+      "current_position": 1
+    },
+    "expected": "Rank improved"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 2,
+      "current_position": 3
+    },
+    "expected": "Rank fell"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1,
+      "current_position": 1
+    },
+    "expected": "Rank stable"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1,
+      "current_position": 2
+    },
+    "expected": "Rank fell"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1000000000,
+      "current_position": 1000000000
+    },
+    "expected": "Rank stable"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 999999999,
+      "current_position": 1000000000
+    },
+    "expected": "Rank fell"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1000000000,
+      "current_position": 999999999
+    },
+    "expected": "Rank improved"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\t\n",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\u0000junk",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1\u0000junk",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": " ",
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": 1,
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": true,
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": null,
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": {
+        "id": "x"
+      },
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": [
+        "x"
+      ],
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_position": 5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 0,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1000000001,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": "1",
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1.5,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 1.0,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": true,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": null,
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": "{\"n\":1}",
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": [
+        "1"
+      ],
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "current_position": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5,
+      "current_position": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "previous_position": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"query_id\": \"query-1\", \"previous_position\": 5, \"current_position\": 2}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

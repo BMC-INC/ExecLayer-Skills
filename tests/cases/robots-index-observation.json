@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Noindex page still indexed"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "absent"
+    },
+    "expected": "Noindex page absent"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "index",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Index permitted and indexed"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "index",
+      "observed_index_state": "absent"
+    },
+    "expected": "Index permitted and absent"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "none",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "present"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\t\n",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\u0000junk",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1\u0000junk",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": " ",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": 1,
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": true,
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": null,
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": {
+        "id": "x"
+      },
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": [
+        "x"
+      ],
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "robots_index_directive": "noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "\t\n",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "\u0000junk",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex\u0000junk",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": " noindex",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "NOINDEX",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "nope",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": 1,
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": true,
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": null,
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "{\"n\":1}",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": [
+        "x"
+      ],
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "observed_index_state": "indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": " indexed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "INDEXED"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "nope"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex",
+      "observed_index_state": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "robots_index_directive": "noindex"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"page_id\": \"page-1\", \"robots_index_directive\": \"noindex\", \"observed_index_state\": \"indexed\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

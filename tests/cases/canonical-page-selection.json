@@ -1,0 +1,335 @@
+[
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Canonical selection matches"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-2"
+    },
+    "expected": "Canonical selection diverges"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-10"
+    },
+    "expected": "Canonical selection diverges"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "Canon-1"
+    },
+    "expected": "Canonical selection diverges"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1\u0000junk",
+      "indexed_canonical_id": "canon-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\t\n",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\u0000junk",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1\u0000junk",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": " ",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": 1,
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": true,
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": null,
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": {
+        "id": "x"
+      },
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": [
+        "x"
+      ],
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "\t\n",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "\u0000junk",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1\u0000junk",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": " ",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": 1,
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": true,
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": null,
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": {
+        "id": "x"
+      },
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": [
+        "x"
+      ],
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "indexed_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": {
+        "id": "x"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1",
+      "indexed_canonical_id": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "declared_canonical_id": "canon-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"page_id\": \"page-1\", \"declared_canonical_id\": \"canon-1\", \"indexed_canonical_id\": \"canon-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
