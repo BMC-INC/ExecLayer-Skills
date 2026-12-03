@@ -1,0 +1,485 @@
+[
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Recorded version matches"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.03"
+    },
+    "expected": "Recorded version differs"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.4"
+    },
+    "expected": "Recorded version differs"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2",
+      "observed_version": "1.2.0"
+    },
+    "expected": "Recorded version differs"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "v1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Recorded version differs"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3-a",
+      "observed_version": "1.2.3-a"
+    },
+    "expected": "Recorded version matches"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3+b",
+      "observed_version": "1.2.3+b"
+    },
+    "expected": "Recorded version matches"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Recorded version matches"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Recorded version matches"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed_version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "^1.2.3",
+      "observed_version": "^1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": ">=1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3 || 2.0.0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3\u0000junk",
+      "observed_version": "1.2.3\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "\t\n",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": " \t",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": " ",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3\u0000junk",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "\u0000junk",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": " 1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3 ",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": 1,
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": true,
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "{\"k\":1}",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": {
+        "k": 1
+      },
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": [
+        "1.2.3"
+      ],
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": null,
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": " 1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3 "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": [
+        "1.2.3"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3",
+      "observed_version": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\t\n",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": " \t",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": " ",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "id\u0000junk",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\u0000junk",
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": 1,
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": true,
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": null,
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": {
+        "id": "sample-1"
+      },
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required_version": "1.2.3",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "observed_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "sample-1",
+      "required_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
