@@ -32,7 +32,7 @@ WITH input(doc) AS (
   SELECT CASE WHEN json_valid(:record) THEN :record ELSE '{}' END
 ), fields AS (
   SELECT
-    CASE WHEN json_type(doc, '$.number') = 'integer' THEN json_extract(doc, '$.number') END AS pr,
+    CASE WHEN json_type(doc, '$.number') = 'integer' AND json_extract(doc, '$.number') BETWEEN 1 AND 9223372036854775807 THEN json_extract(doc, '$.number') END AS pr,
     CASE WHEN json_type(doc, '$.state') = 'text' THEN nullif(trim(json_extract(doc, '$.state')), '') END AS state,
     CASE WHEN json_type(doc, '$.merged') IN ('true', 'false') THEN json_extract(doc, '$.merged') END AS merged
   FROM input

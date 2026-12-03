@@ -31,7 +31,7 @@ WITH input(doc) AS (
   SELECT CASE WHEN json_valid(:record) THEN :record ELSE '{}' END
 ), fields AS (
   SELECT
-    CASE WHEN json_type(doc, '$.id') = 'integer' THEN json_extract(doc, '$.id') END AS run_id,
+    CASE WHEN json_type(doc, '$.id') = 'integer' AND json_extract(doc, '$.id') BETWEEN 1 AND 9223372036854775807 THEN json_extract(doc, '$.id') END AS run_id,
     CASE WHEN json_type(doc, '$.run_attempt') = 'integer' THEN json_extract(doc, '$.run_attempt') END AS attempt
   FROM input
 )

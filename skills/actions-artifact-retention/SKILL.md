@@ -32,7 +32,7 @@ WITH input(doc) AS (
   SELECT CASE WHEN json_valid(:record) THEN :record ELSE '{}' END
 ), fields AS (
   SELECT
-    CASE WHEN json_type(doc, '$.id') = 'integer' THEN json_extract(doc, '$.id') END AS artifact,
+    CASE WHEN json_type(doc, '$.id') = 'integer' AND json_extract(doc, '$.id') BETWEEN 1 AND 9223372036854775807 THEN json_extract(doc, '$.id') END AS artifact,
     CASE WHEN json_type(doc, '$.name') = 'text' THEN nullif(trim(json_extract(doc, '$.name')), '') END AS name,
     CASE WHEN json_type(doc, '$.expired') IN ('true', 'false') THEN json_extract(doc, '$.expired') END AS v
   FROM input
