@@ -1,0 +1,307 @@
+[
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Review covers every changed file"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": 1
+    },
+    "expected": "Review covers part of the changes"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1,
+      "reviewed_changed_files": 0
+    },
+    "expected": "Review covers part of the changes"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 0,
+      "reviewed_changed_files": 0
+    },
+    "expected": "No changed files"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1,
+      "reviewed_changed_files": 1
+    },
+    "expected": "Review covers every changed file"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 0,
+      "reviewed_changed_files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1000000000,
+      "reviewed_changed_files": 1000000000
+    },
+    "expected": "Review covers every changed file"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1000000000,
+      "reviewed_changed_files": 999999999
+    },
+    "expected": "Review covers part of the changes"
+  },
+  {
+    "record": {
+      "revision_id": "repo/he ad",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "\t\n",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "\u0000junk",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head\u0000junk",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "{\"revision_id\":\"x\"}",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": 1,
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": true,
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/ head",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Review covers every changed file"
+  },
+  {
+    "record": {
+      "revision_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "changed_files": 2,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Review covers every changed file"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": -1,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 1000000001,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": "2",
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": "{\"changed_files\":1}",
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": true,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2.0,
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": [
+        2
+      ],
+      "reviewed_changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": "{\"reviewed_changed_files\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": 2.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "revision_id": "repo/head",
+      "changed_files": 2,
+      "reviewed_changed_files": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

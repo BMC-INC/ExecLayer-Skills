@@ -1,0 +1,343 @@
+[
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "develop"
+    },
+    "expected": "Pull request base retargeted"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "Main"
+    },
+    "expected": "Pull request base retargeted"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "feature/login",
+      "current_base": "feature/login"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "feature/login",
+      "current_base": "feature/logout"
+    },
+    "expected": "Pull request base retargeted"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "current_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "current_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "current_base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "feature/log in"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "feature//login"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "/main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "main/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "."
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": ".."
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pu ll",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "\t\n",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "\u0000junk",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull\u0000junk",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "{\"pr_id\":\"x\"}",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": 1,
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": true,
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/ pull",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "prior_base": "main",
+      "current_base": "main"
+    },
+    "expected": "Pull request base retained"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "\t\n",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "\u0000junk",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main\u0000junk",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "{\"prior_base\":\"x\"}",
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": 1,
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": true,
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": 1,
+      "current_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "main\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": "{\"current_base\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pr_id": "repo/pull",
+      "prior_base": "main",
+      "current_base": 1
+    },
+    "expected": "Unverified"
+  }
+]
