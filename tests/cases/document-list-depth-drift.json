@@ -1,0 +1,365 @@
+[
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "List depth preserved"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 1
+    },
+    "expected": "List depth flattened"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 3
+    },
+    "expected": "List depth deepened"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1,
+      "converted_depth": 1
+    },
+    "expected": "List depth preserved"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1,
+      "converted_depth": 2
+    },
+    "expected": "List depth deepened"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1000000000,
+      "converted_depth": 1000000000
+    },
+    "expected": "List depth preserved"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1000000000,
+      "converted_depth": 999999999
+    },
+    "expected": "List depth flattened"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 999999999,
+      "converted_depth": 1000000000
+    },
+    "expected": "List depth deepened"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 0,
+      "converted_depth": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1,
+      "converted_depth": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 0,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 1000000001,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": true,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2.0,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": "2",
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": "{\"n\":1}",
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": {
+        "n": 1
+      },
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": [
+        2
+      ],
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": null,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": 2.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2,
+      "converted_depth": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "\t\n",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": " \t",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": " ",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "id\u0000junk",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "\u0000junk",
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": 1,
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": true,
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": null,
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": {
+        "id": "sample-1"
+      },
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_depth": 2,
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "converted_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_id": "sample-1",
+      "source_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
