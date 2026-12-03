@@ -1,0 +1,202 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Gap within budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 2001,
+      "max_ms": 2000
+    },
+    "expected": "Keyframe gap too long"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": false,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": "2000",
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 1.5,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": true,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": null,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": 1,
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": "true",
+      "gap_ms": 2000,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": "{\"k\":1}",
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 0,
+      "max_ms": 2000
+    },
+    "expected": "Gap within budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": -1,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 1000000001,
+      "max_ms": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 2000,
+      "max_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "complete": true,
+      "gap_ms": 1000000000,
+      "max_ms": 999999999
+    },
+    "expected": "Keyframe gap too long"
+  }
+]

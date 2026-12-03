@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Video Frame Rate Conformance](skills/video-frame-rate-conformance/SKILL.md) | Compare two positive frame-rate fractions by cross multiplication. |
+| [Audio Channel Layout Check](skills/audio-channel-layout-check/SKILL.md) | Match a declared channel count to mono, stereo, or 5.1. |
+| [Subtitle Track Language Check](skills/subtitle-track-language-check/SKILL.md) | Compare two three-letter subtitle language tags. |
+| [Audio Loudness Window](skills/audio-loudness-window/SKILL.md) | Compare integrated loudness with an inclusive hundredths-of-LUFS window. |
+| [Video Keyframe Spacing](skills/video-keyframe-spacing/SKILL.md) | Compare a completed keyframe gap with its millisecond budget. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
