@@ -1,0 +1,356 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Protocol version matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-06-18",
+      "complete": true
+    },
+    "expected": "Negotiated version differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "invalid",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25\u0000junk",
+      "negotiated": "2025-11-25\u0000junk",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-02-29",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "1900-02-29",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-04-31",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2024-02-29",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Negotiated version differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2000-02-29",
+      "complete": true
+    },
+    "expected": "Negotiated version differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-01-31",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Negotiated version differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "{\"requested\":\"2025-11-25\"}",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": 1,
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": true,
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "\u0000junk",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "\t\n",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25\u0000junk",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "{\"requested\":1}",
+      "negotiated": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": 1,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": true,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "\u0000junk",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "\t\n",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25\u0000junk",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "{\"negotiated\":1}",
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "requested": "2025-11-25",
+      "negotiated": "2025-11-25",
+      "complete": 0
+    },
+    "expected": "Unverified"
+  }
+]

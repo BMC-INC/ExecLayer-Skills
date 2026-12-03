@@ -1,0 +1,191 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Paused workflow has enabled trigger"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": false
+    },
+    "expected": "Paused trigger disabled"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": false,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": "true",
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": "{\"paused\":true}",
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "paused": true,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": 1,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": 0,
+      "trigger_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "paused": true,
+      "trigger_enabled": null
+    },
+    "expected": "Unverified"
+  }
+]

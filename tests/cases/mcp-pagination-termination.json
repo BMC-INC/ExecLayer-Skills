@@ -1,0 +1,320 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Cursor advanced"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c1",
+      "final": false
+    },
+    "expected": "Cursor repeated"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "",
+      "final": true
+    },
+    "expected": "Final page"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1\u0000junk",
+      "successor": "c1\u0000junk",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "  ",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "{\"successor\":\"c2\"}",
+      "final": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "current": "c1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": 1,
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": true,
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "\u0000junk",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "\t\n",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1\u0000junk",
+      "successor": "c2",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": 1,
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": true,
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "\u0000junk",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "\t\n",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2\u0000junk",
+      "final": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "current": "c1",
+      "successor": "c2",
+      "final": null
+    },
+    "expected": "Unverified"
+  }
+]
