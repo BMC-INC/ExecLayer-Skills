@@ -1,0 +1,193 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Focus returned"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "body",
+      "closed": true
+    },
+    "expected": "Focus landed elsewhere"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "{\"k\":1}",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape\u0000junk",
+      "opener": "cart\u0000junk",
+      "focused": "cart\u0000junk",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "click",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "enter",
+      "opener": "cart",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "",
+      "focused": "cart",
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "cart"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "trigger": "escape",
+      "opener": "cart",
+      "focused": "main",
+      "closed": true
+    },
+    "expected": "Focus landed elsewhere"
+  }
+]

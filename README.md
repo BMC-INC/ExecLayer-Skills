@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Viewport Horizontal Overflow](skills/viewport-horizontal-overflow/SKILL.md) | Compare viewport client width with document scroll width. |
+| [Keyboard Focus Return](skills/keyboard-focus-return/SKILL.md) | Check whether Escape restored focus to the modal opener. |
+| [Image Alt Role Check](skills/image-alt-role-check/SKILL.md) | Check informative and decorative image alt text. |
+| [Form Error Association](skills/form-error-association/SKILL.md) | Check that a single error id is the field's described-by token. |
+| [Reduced Motion Probe](skills/reduced-motion-probe/SKILL.md) | Check whether reduced motion shortens one shared transition. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
