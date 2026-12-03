@@ -1,0 +1,363 @@
+[
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Preheader populated"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 1
+    },
+    "expected": "Preheader populated"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 2
+    },
+    "expected": "Preheader populated"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "absent",
+      "visible_chars": 0
+    },
+    "expected": "Preheader absent"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "absent",
+      "visible_chars": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 1000000000
+    },
+    "expected": "Preheader populated"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "absent\u0000junk",
+      "visible_chars": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "\t\n",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "\u0000junk",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1\u0000junk",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": " ",
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": 1,
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": true,
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": null,
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": {
+        "id": "x"
+      },
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": [
+        "x"
+      ],
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "preheader_state": "populated",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "\t\n",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "\u0000junk",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "absent\u0000junk",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": " absent",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "ABSENT",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "nope",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": 1,
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": true,
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": null,
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "{\"n\":1}",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": [
+        "x"
+      ],
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "visible_chars": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated",
+      "visible_chars": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "message_id": "msg-1",
+      "preheader_state": "populated"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"message_id\": \"msg-1\", \"preheader_state\": \"populated\", \"visible_chars\": 12}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
