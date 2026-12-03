@@ -1,0 +1,461 @@
+[
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Entry name matches"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "skill.md"
+    },
+    "expected": "Entry name differs"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.MD"
+    },
+    "expected": "Entry name differs"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "archived_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Entry name matches"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "archived_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Entry name matches"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "archived_entry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "dir/SKILL.md",
+      "archived_entry": "dir/SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": ".",
+      "archived_entry": "."
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "..",
+      "archived_entry": ".."
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": ".hidden"
+    },
+    "expected": "Entry name differs"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md\u0000junk",
+      "archived_entry": "SKILL.md\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "\t\n",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": " \t",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": " ",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md\u0000junk",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "\u0000junk",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": " SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md ",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": 1,
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": true,
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "{\"k\":1}",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": {
+        "k": 1
+      },
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": [
+        "SKILL.md"
+      ],
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": null,
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": " SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": [
+        "SKILL.md"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md",
+      "archived_entry": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " \t",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "id\u0000junk",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 1,
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": true,
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": null,
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": {
+        "id": "sample-1"
+      },
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "declared_entry": "SKILL.md",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "archived_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "declared_entry": "SKILL.md"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,349 @@
+[
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Largest file within cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 101,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Largest file above cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 99,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Largest file within cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 0,
+      "maximum_file_bytes": 0
+    },
+    "expected": "Largest file within cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 1,
+      "maximum_file_bytes": 0
+    },
+    "expected": "Largest file above cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 1000000000,
+      "maximum_file_bytes": 1000000000
+    },
+    "expected": "Largest file within cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 1000000000,
+      "maximum_file_bytes": 999999999
+    },
+    "expected": "Largest file above cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 999999999,
+      "maximum_file_bytes": 1000000000
+    },
+    "expected": "Largest file within cap"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": -1,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 1000000001,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": true,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100.0,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": "100",
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": "{\"n\":1}",
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": {
+        "n": 1
+      },
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": [
+        100
+      ],
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": null,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": "100"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": [
+        100
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " \t",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "id\u0000junk",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 1,
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": true,
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": null,
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": {
+        "id": "sample-1"
+      },
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "largest_file_bytes": 100,
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "maximum_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "sample-1",
+      "largest_file_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
