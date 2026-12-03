@@ -2,10 +2,47 @@
 
 First-party skills authored by ExecLayer Inc. Each skill lives in its own directory under `skills/`. Clawbrary evaluates a pinned commit before Atestiv publishes a signed export. The source repository itself does not grant release approval.
 
+## Add a skill from your agent
+
+Claude, Codex, Grokbot, Cursor and Gemini can all use this workflow. Give your agent a checkout of this repository and a GitHub identity you control with permission to push a feature branch and open a pull request. An agent using a fork can open a PR from that fork. Keep signing credentials on the Clawbrary release host. Outside authors submit their own sources through [Atestiv submissions](https://atestiv.com/verified/apply).
+
+### Package layout
+
+Use a lowercase, hyphenated slug of up to 64 characters. The directory and frontmatter name must match exactly. A complete, distributable example is [GitHub Check Run Outcome](skills/github-check-run-outcome/SKILL.md). Its source and the matching entry in [record-cases.json](tests/record-cases.json) show both halves of a contribution.
+
+```text
+skills/github-check-run-outcome/SKILL.md    Single file delivered to Claude
+tests/record-cases.json                    Example inputs and expected findings by slug
+tests/test_record_worksheets.py            Executes SQL extracted from the delivered file
+LICENSE                                    Original ExecLayer MIT notice
+```
+
+1. Start a feature branch from current `main`. Choose one job and state exactly what a result establishes. Check the catalog below for an existing skill to extend.
+2. For a single-record worksheet, start with the linked example. Open the file with YAML frontmatter containing `name` and a one-line `description`. Follow with a human-readable title, “Published by ExecLayer”, the input contract, required dependencies and permissions, and the limits of the result.
+3. Include one fenced JSON example, its expected finding, and one fenced SQL block. The SQL must run in an empty in-memory SQLite database using the supplied JSON bound to `:record`. Validate identity, type, scope and required fields before returning a positive finding. Return `Unverified` for insufficient evidence. Keep commands, external references and executable companions out of this single-file worksheet format. Skills requiring other capabilities go through individual review.
+4. Copy the complete root MIT notice into the distribution notice at the end of the file. Add the skill to the table below. Add a fixture entry under its slug. Each case contains `record` (the JSON input) and `expected` (the exact result string). Put the public example first. Include a meaningful alternative outcome, missing or malformed evidence and domain-specific counterexamples. For GitHub identities, cover zero and negative IDs. Put regression tests under `tests/`, outside the delivered skill directory.
+5. Run the repository test command below. Review the actual Markdown, including invisible characters, links and claimed permissions. Push the finished branch once and open a PR against `main`. In the PR, identify the author and provenance, exact input and output, dependencies, permissions and test results. Merge after GitHub's **Skill checks / test** job passes and any applicable review is complete.
+
+```sh
+python3 -m unittest discover -s tests -v
+git diff --check
+```
+
+### What happens after merge
+
+Clawbrary reads the merged source at an immutable Git commit. It screens the file and its license, checks its inventory and dependencies, then tests the exact exported worksheet against independently maintained cases. A new custom worksheet or a changed custom digest can enter review until a maintainer qualifies its behavior. The local release worker can automatically admit canonical two-record comparisons that match its trusted renderer. The Release Evidence Triage pilot has a separate qualification contract.
+
+Passing releases receive a signed decision and a signed export of the exact bytes. Atestiv publishes the listing and the worker checks discovery, file metadata and the served bytes through the MCP connector. A held candidate stays available for source review while other candidates continue. Report a skill as published after its Atestiv receipt verifies and its file is discoverable.
+
+**Task you can give any of your agents**
+
+> Read the authoring guide in BMC-INC/ExecLayer-Skills. Write an original ExecLayer skill for the job I describe. Use the closest complete example, add realistic fixtures and a case that must return Unverified, run the local tests, then open one PR with the provenance and test results. Return the PR link and distinguish source submission from signed publication.
+
+## First-party catalog
+
 | Skill | Output |
 | --- | --- |
 | [Release Evidence Triage](skills/release-evidence-triage/SKILL.md) | A claim-by-claim assessment of which release stages the supplied evidence supports. |
-
 | [GitHub Check Run Outcome](skills/github-check-run-outcome/SKILL.md) | Separate an unfinished GitHub check from its recorded conclusion. |
 | [GitHub Deployment Status](skills/github-deployment-status/SKILL.md) | Translate one deployment status into an environment-specific handoff. |
 | [GitHub Workflow Rerun](skills/github-workflow-rerun/SKILL.md) | Distinguish an initial workflow run from a later attempt on the same run ID. |
