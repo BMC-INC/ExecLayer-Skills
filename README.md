@@ -130,6 +130,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [MCP Tool Schema Revision](skills/mcp-tool-schema-revision/SKILL.md) | Compare registry and served schema revision labels for the same tool and provider. |
 | [Webhook Delivery Terminal](skills/webhook-delivery-terminal/SKILL.md) | Classify one recorded terminal HTTP status for an identified webhook attempt. |
 | [Workflow Disabled Trigger](skills/workflow-disabled-trigger/SKILL.md) | Check the scheduled trigger on a workflow that is recorded as paused. |
+| [Task Retry Exhaustion](skills/task-retry-exhaustion/SKILL.md) | Compare a completed failed-attempt count with a positive total-attempt limit. |
+| [Message Age Budget](skills/message-age-budget/SKILL.md) | Compare the age of one undelivered queue message with the caller's age budget. |
+| [Scheduler Missed Window](skills/scheduler-missed-window/SKILL.md) | Check a recorded job start against its scheduled time plus grace. |
+| [Backup Restore Rehearsal](skills/backup-restore-rehearsal/SKILL.md) | Compare restored and expected object counts with one recorded integrity result. |
+| [Service Error Budget Burn](skills/service-error-budget-burn/SKILL.md) | Compare failed requests with a basis-point allowance in one complete request window. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
