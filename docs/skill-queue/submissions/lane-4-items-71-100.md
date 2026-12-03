@@ -1,5 +1,7 @@
 # Lane 4 submission record, items 71–100
 
+For the latest disposition of every package, read the [December 3 release review](upstream-review-71-100.md).
+
 Outside submissions for Atestiv. These records stay under docs/skill-queue/submissions/. The form was left unsubmitted, and the upstream bytes stay in the upstream repositories.
 
 Base commit `7ddf67ce47b31889a0db30b5ef7171894b48803e`. Machine-readable record: [lane-4-items-71-100.json](lane-4-items-71-100.json).
