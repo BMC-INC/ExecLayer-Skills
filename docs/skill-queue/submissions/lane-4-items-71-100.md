@@ -4,9 +4,9 @@ Outside submissions for Atestiv. These records stay under docs/skill-queue/submi
 
 Base commit `7ddf67ce47b31889a0db30b5ef7171894b48803e`. Machine-readable record: [lane-4-items-71-100.json](lane-4-items-71-100.json).
 
-Ready to submit: 12. Blocked: 18. Already listed: 0.
+On December 3, Clawbrary screened all 30 pinned packages. Twelve entered the private skill intake queue as candidates. The other 18 remain on hold. All 30 need further qualification for their actual package contents and permissions. The JSON records each screening reason and each submitted candidate ID. The table below preserves the original triage decisions.
 
-A person still has to complete Vendor / Company Name and Contact Email on https://atestiv.com/verified/apply. The pinned source URL, the queue job as the use case, and vertical Other are the fields this record can fill. The form does not ask for the license; put the SPDX id, copyright holder, and digest in the optional message, and keep the upstream bytes unmodified.
+The vendor verification form is a badge application. Operators use the skill intake queue for outside packages and retain the upstream authors and licenses.
 
 Each exact catalog URL `https://atestiv.com/skills/<slug>` returned 404. The sitemap listed 365 skill URLs and no exact slug from this lane. Related names in the catalog are different records and are not treated as existing listings of these pins.
 
