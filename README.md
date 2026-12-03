@@ -95,6 +95,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [SQS Redrive Policy](skills/sqs-redrive-policy/SKILL.md) | Confirm a queue's redrive policy names a separate dead-letter queue. |
+| [Lambda Architecture](skills/lambda-architecture/SKILL.md) | Report which instruction set a Lambda function runs on. |
+| [DynamoDB Point-in-Time Recovery](skills/dynamodb-point-in-time-recovery/SKILL.md) | Tell whether point-in-time recovery is on for one DynamoDB table. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 

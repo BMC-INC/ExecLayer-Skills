@@ -1,0 +1,216 @@
+[
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events"
+      }
+    },
+    "expected": "No dead-letter queue"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":\"5\"}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":0}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":1001}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":\"99999999999999999999\"}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sns:us-west-2:123456789012:alerts\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": {
+          "deadLetterTargetArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq",
+          "maxReceiveCount": 3
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "not json"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": ""
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events\u0000junk",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\\u0000junk\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":1}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":1000}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":\"1\"}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":\"1000\"}"
+      }
+    },
+    "expected": "Dead-letter queue configured"
+  },
+  {
+    "record": {
+      "Attributes": "{\"QueueArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events\",\"RedrivePolicy\":\"{}\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "\t\n",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events\u0000junk",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events\\u0000junk\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\": \"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\", \"maxReceiveCount\": {\"n\": 3}}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": "{\"deadLetterTargetArn\": \"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\", \"maxReceiveCount\": true}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:queueflow-events",
+        "RedrivePolicy": null
+      }
+    },
+    "expected": "Unverified"
+  }
+]
