@@ -105,6 +105,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Lambda Architecture](skills/lambda-architecture/SKILL.md) | Report which instruction set a Lambda function runs on. |
 | [DynamoDB Point-in-Time Recovery](skills/dynamodb-point-in-time-recovery/SKILL.md) | Tell whether point-in-time recovery is on for one DynamoDB table. |
 | [CLI Exit Code](skills/cli-exit-code/SKILL.md) | Translate a command's exit code using common shell and sysexits conventions. |
+| [Scheduled Post Window](skills/scheduled-post-window/SKILL.md) | Check whether a proposed UTC epoch second falls within a campaign's half-open publication window. |
+| [Post Destination Match](skills/post-destination-match/SKILL.md) | Compare case-sensitive opaque destination IDs in the approval record and draft on the same provider. |
+| [Carousel Order Check](skills/carousel-order-check/SKILL.md) | Compare the expected and observed 1-based position of one identified asset. |
+| [Campaign UTM Completeness](skills/campaign-utm-completeness/SKILL.md) | Check that the supplied source, medium, and campaign tags are each present as text. |
+| [Claim Evidence Expiry](skills/claim-evidence-expiry/SKILL.md) | Compare a claim's evidence expiry with a proposed publication instant. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
