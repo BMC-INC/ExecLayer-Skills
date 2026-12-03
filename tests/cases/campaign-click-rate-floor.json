@@ -1,0 +1,320 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Click rate meets floor"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 1,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Click rate below floor"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 101,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 0,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Click rate below floor"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": -1,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": "{\"delivered\":100}",
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 1000000001,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": "1",
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 1.5,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": true,
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": "{\"n\":1}",
+      "delivered": 100,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": -1,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 1000000001,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": "1",
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 1.5,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": true,
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": "{\"n\":1}",
+      "floor_bp": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "clicked": 2,
+      "delivered": 100,
+      "floor_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]
