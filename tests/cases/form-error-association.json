@@ -1,0 +1,166 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Error linked"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-name"
+    },
+    "expected": "Error link differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email err-other"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": 1,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": "true",
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "{\"k\":1}",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email\u0000junk",
+      "described_by": "err-email\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": false,
+      "error_id": "err-email",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "",
+      "described_by": "err-email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email\terr-name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "invalid": true,
+      "error_id": "err-email",
+      "described_by": "err-email-2"
+    },
+    "expected": "Error link differs"
+  }
+]

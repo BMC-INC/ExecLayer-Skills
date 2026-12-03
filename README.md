@@ -145,6 +145,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Audio Video End Skew](skills/audio-video-end-skew/SKILL.md) | Compare audio and video end times within a millisecond tolerance. |
 | [Render Frame Completeness](skills/render-frame-completeness/SKILL.md) | Check a completed frame inventory for count, duplicates, and range. |
 | [Thumbnail Safe Rectangle](skills/thumbnail-safe-rectangle/SKILL.md) | Check that a half-open artwork rectangle stays inside the canvas inset. |
+| [Viewport Horizontal Overflow](skills/viewport-horizontal-overflow/SKILL.md) | Compare viewport client width with document scroll width. |
+| [Keyboard Focus Return](skills/keyboard-focus-return/SKILL.md) | Check whether Escape restored focus to the modal opener. |
+| [Image Alt Role Check](skills/image-alt-role-check/SKILL.md) | Check informative and decorative image alt text. |
+| [Form Error Association](skills/form-error-association/SKILL.md) | Check that a single error id is the field's described-by token. |
+| [Reduced Motion Probe](skills/reduced-motion-probe/SKILL.md) | Check whether reduced motion shortens one shared transition. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
