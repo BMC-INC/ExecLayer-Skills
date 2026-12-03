@@ -1,0 +1,256 @@
+[
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            "curl",
+            "-f",
+            "http://localhost:8080/healthz"
+          ]
+        }
+      }
+    },
+    "expected": "Healthcheck defined"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD-SHELL",
+            "curl -f http://localhost:8080/healthz || exit 1"
+          ]
+        }
+      }
+    },
+    "expected": "Healthcheck defined"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "NONE"
+          ]
+        }
+      }
+    },
+    "expected": "Healthcheck disabled"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "10001"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": null
+      }
+    },
+    "expected": "No healthcheck"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {}
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": []
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            "\t\n"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD-SHELL",
+            "curl\u0000junk"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": "curl -f http://localhost:8080/healthz"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "NONE",
+            "curl"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "NONE"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {}
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            "curl",
+            1
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            "curl",
+            {
+              "a": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": "{\"Test\":[\"CMD\",\"curl\"]}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            ""
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "Config": {
+        "Healthcheck": null
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      "Config": {
+        "Healthcheck": null
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1\u0000junk",
+      "Config": {
+        "Healthcheck": null
+      }
+    },
+    "expected": "Unverified"
+  }
+]

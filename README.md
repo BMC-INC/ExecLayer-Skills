@@ -97,6 +97,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
 | [IAM Statement Wildcards](skills/iam-statement-wildcards/SKILL.md) | Flag wildcard actions and resources in one IAM policy statement. |
 | [IAM Trust Source Condition](skills/iam-trust-source-condition/SKILL.md) | Check whether a service trust statement limits which account or resource can assume the role. |
+| [Docker Image User](skills/docker-image-user/SKILL.md) | Tell whether an image's configured user runs the container as root. |
+| [Docker Healthcheck Config](skills/docker-healthcheck-config/SKILL.md) | Tell whether an image defines, disables or omits a container health check. |
+| [Docker Restart Policy](skills/docker-restart-policy/SKILL.md) | Translate a container restart policy into its restart behavior. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
