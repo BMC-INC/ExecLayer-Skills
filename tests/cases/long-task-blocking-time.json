@@ -1,0 +1,185 @@
+[
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 50
+    },
+    "expected": "Blocking time 0 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 0
+    },
+    "expected": "Blocking time 0 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 49
+    },
+    "expected": "Blocking time 0 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 51
+    },
+    "expected": "Blocking time 1 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 1000000000
+    },
+    "expected": "Blocking time 999999950 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/lo ad",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load\u0000junk",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"trace_id\":\"x\"}",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/ load",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "task_duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "task_duration_ms": 50
+    },
+    "expected": "Blocking time 0 ms"
+  },
+  {
+    "record": {
+      "trace_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "task_duration_ms": 50
+    },
+    "expected": "Blocking time 0 ms"
+  },
+  {
+    "record": {
+      "trace_id": "page/load"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": "50"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": "{\"task_duration_ms\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": 50.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "page/load",
+      "task_duration_ms": [
+        50
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

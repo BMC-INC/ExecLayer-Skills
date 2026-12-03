@@ -1,0 +1,294 @@
+[
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 49,
+      "budget_ms": 50
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 51,
+      "budget_ms": 50
+    },
+    "expected": "Interaction over budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 0,
+      "budget_ms": 0
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 1,
+      "budget_ms": 0
+    },
+    "expected": "Interaction over budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 1000000000,
+      "budget_ms": 1000000000
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": [
+        30,
+        20
+      ],
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": "50",
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "\t\n",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "\u0000junk",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap\u0000junk",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "{\"interaction_id\":\"x\"}",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": 1,
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": true,
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/ tap",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "duration_ms": 50,
+      "budget_ms": 50
+    },
+    "expected": "Interaction within budget"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": -1,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 1000000001,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": "50",
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": "{\"duration_ms\":1}",
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": true,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50.0,
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": [
+        50
+      ],
+      "budget_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": "50"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": "{\"budget_ms\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": 50.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interaction_id": "page/tap",
+      "duration_ms": 50,
+      "budget_ms": [
+        50
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
