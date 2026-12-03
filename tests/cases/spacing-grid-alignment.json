@@ -1,0 +1,341 @@
+[
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -7,
+      "grid_px": 4
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -4,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -3,
+      "grid_px": 4
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -1,
+      "grid_px": 4
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 0,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 4,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 3,
+      "grid_px": 4
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 5,
+      "grid_px": 4
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -1,
+      "grid_px": 1
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 1000000000,
+      "grid_px": 1000000000
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 1,
+      "grid_px": 1000000000
+    },
+    "expected": "Offset is off the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -1000000000,
+      "grid_px": 1000000000
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -1000000000,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -1000000001,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 1000000001,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 0,
+      "grid_px": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 0,
+      "grid_px": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": 8,
+      "grid_px": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": " node-a\n",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Offset is on the grid"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"node_id\": \"node-a\", \"offset_px\": -8, \"grid_px\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\t\n",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\u0000junk",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a\u0000junk",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": " ",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\u00a0",
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": 1,
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": true,
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": null,
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": {
+        "k": 1
+      },
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offset_px": -8,
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": [
+        4
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8,
+      "grid_px": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "offset_px": -8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "grid_px": 4
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Contrast meets the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4499,
+      "required_milli": 4500
+    },
+    "expected": "Contrast below the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4501,
+      "required_milli": 4500
+    },
+    "expected": "Contrast meets the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 0,
+      "required_milli": 0
+    },
+    "expected": "Contrast meets the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 0,
+      "required_milli": 1
+    },
+    "expected": "Contrast below the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 1000000000,
+      "required_milli": 1000000000
+    },
+    "expected": "Contrast meets the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 999999999,
+      "required_milli": 1000000000
+    },
+    "expected": "Contrast below the supplied threshold"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": -1,
+      "required_milli": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 0,
+      "required_milli": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 1000000001,
+      "required_milli": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 0,
+      "required_milli": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": " button-a\n",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Contrast meets the supplied threshold"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"component_id\": \"button-a\", \"contrast_milli\": 4500, \"required_milli\": 4500}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "\t\n",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "\u0000junk",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a\u0000junk",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": " ",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "\u00a0",
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": 1,
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": true,
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": null,
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": {
+        "k": 1
+      },
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contrast_milli": 4500,
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": "4500"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": [
+        4500
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500,
+      "required_milli": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "contrast_milli": 4500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "component_id": "button-a",
+      "required_milli": 4500
+    },
+    "expected": "Unverified"
+  }
+]

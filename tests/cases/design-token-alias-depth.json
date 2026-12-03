@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 4,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 5,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Resolved chain over hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 3,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": false
+    },
+    "expected": "Alias chain unresolved"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 5,
+      "max_hops": 2,
+      "resolved": false
+    },
+    "expected": "Alias chain unresolved"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 0,
+      "max_hops": 0,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 1,
+      "max_hops": 0,
+      "resolved": true
+    },
+    "expected": "Resolved chain over hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 0,
+      "max_hops": 0,
+      "resolved": false
+    },
+    "expected": "Alias chain unresolved"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 1000000000,
+      "max_hops": 1000000000,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 1000000000,
+      "max_hops": 999999999,
+      "resolved": true
+    },
+    "expected": "Resolved chain over hop budget"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": -1,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": -1,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 1000000001,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 0,
+      "max_hops": 1000000001,
+      "resolved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": " token-a\n",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Resolved chain within hop budget"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"token_id\": \"token-a\", \"observed_hops\": 2, \"max_hops\": 4, \"resolved\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "\t\n",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "\u0000junk",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a\u0000junk",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": " ",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "\u00a0",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": 1,
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": true,
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": null,
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": {
+        "k": 1
+      },
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4,
+      "resolved": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "max_hops": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "token_id": "token-a",
+      "observed_hops": 2,
+      "resolved": true
+    },
+    "expected": "Unverified"
+  }
+]
