@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Sitemap timestamp equal"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 999
+    },
+    "expected": "Sitemap timestamp earlier"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1001
+    },
+    "expected": "Sitemap timestamp later"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 0,
+      "sitemap_lastmod_epoch_s": 0
+    },
+    "expected": "Sitemap timestamp equal"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1,
+      "sitemap_lastmod_epoch_s": 0
+    },
+    "expected": "Sitemap timestamp earlier"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 0,
+      "sitemap_lastmod_epoch_s": 1
+    },
+    "expected": "Sitemap timestamp later"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 4102444800,
+      "sitemap_lastmod_epoch_s": 4102444800
+    },
+    "expected": "Sitemap timestamp equal"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 4102444800,
+      "sitemap_lastmod_epoch_s": 4102444799
+    },
+    "expected": "Sitemap timestamp earlier"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 4102444799,
+      "sitemap_lastmod_epoch_s": 4102444800
+    },
+    "expected": "Sitemap timestamp later"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": "1000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\t\n",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "\u0000junk",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1\u0000junk",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": " ",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": 1,
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": true,
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": null,
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": {
+        "id": "x"
+      },
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": [
+        "x"
+      ],
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": -1,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 4102444801,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": "1",
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1.5,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1.0,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": true,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": null,
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": "{\"n\":1}",
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": [
+        "1"
+      ],
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "sitemap_lastmod_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000,
+      "sitemap_lastmod_epoch_s": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "page_id": "page-1",
+      "content_changed_epoch_s": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"page_id\": \"page-1\", \"content_changed_epoch_s\": 1000, \"sitemap_lastmod_epoch_s\": 1000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

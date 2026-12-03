@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 29
+    },
+    "expected": "Retry delay still open"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 31
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 0,
+      "elapsed_s": 0
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1,
+      "elapsed_s": 0
+    },
+    "expected": "Retry delay still open"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1000000000,
+      "elapsed_s": 1000000000
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1000000000,
+      "elapsed_s": 999999999
+    },
+    "expected": "Retry delay still open"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 999999999,
+      "elapsed_s": 1000000000
+    },
+    "expected": "Retry delay elapsed"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": "30"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "\t\n",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "\u0000junk",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1\u0000junk",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": " ",
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": 1,
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": true,
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": null,
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": {
+        "id": "x"
+      },
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": [
+        "x"
+      ],
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "retry_after_s": 30,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": -1,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1000000001,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": "1",
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1.5,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 1.0,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": true,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": null,
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": "{\"n\":1}",
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": [
+        "1"
+      ],
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "elapsed_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30,
+      "elapsed_s": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fetch_id": "fetch-1",
+      "retry_after_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"fetch_id\": \"fetch-1\", \"retry_after_s\": 30, \"elapsed_s\": 30}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
