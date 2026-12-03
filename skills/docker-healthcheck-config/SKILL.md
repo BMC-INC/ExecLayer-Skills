@@ -22,9 +22,7 @@ Bind the supplied JSON text to `:record` in a fresh in-memory SQLite session wit
     "Healthcheck": {
       "Test": [
         "CMD",
-        "curl",
-        "-f",
-        "http://localhost:8080/healthz"
+        "health-status"
       ]
     }
   }

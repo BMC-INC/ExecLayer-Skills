@@ -46,11 +46,29 @@ WITH input(doc) AS (
               AND json_extract(policy, '$.maxReceiveCount') = substr(json_extract(policy, '$.maxReceiveCount'), 1, 4)
          THEN CAST(json_extract(policy, '$.maxReceiveCount') AS INTEGER) END AS receives
   FROM raw
+), arns(kind, value) AS (
+  SELECT 'queue', queue FROM parsed UNION ALL SELECT 'target', target FROM parsed
+), digits(n) AS (VALUES (0),(1),(2),(3),(4),(5),(6),(7),(8),(9)),
+positions(pos) AS (
+  SELECT 1 + units.n + 10 * tens.n + 100 * hundreds.n
+  FROM digits units, digits tens, (SELECT 0 AS n UNION ALL SELECT 1 UNION ALL SELECT 2) hundreds
+), split AS (
+  SELECT kind, value, substr(value, 1, pos) AS prefix,
+    substr(value, pos + 1, 12) AS account_id, substr(value, pos + 14) AS resource
+  FROM arns, positions
+  WHERE pos BETWEEN 1 AND 256 AND substr(value, pos, 1) = ':' AND substr(value, pos + 13, 1) = ':'
+    AND value = substr(value, 1) AND value NOT GLOB '*[^!-~]*'
+), valid AS (
+  SELECT kind, value FROM split WHERE prefix GLOB 'arn:aws*:sqs:?*:' AND prefix NOT GLOB '*:*:*:*:*:*'
+    AND (prefix GLOB 'arn:aws:sqs:*' OR prefix GLOB 'arn:aws-cn:sqs:*' OR prefix GLOB 'arn:aws-us-gov:sqs:*'
+      OR prefix GLOB 'arn:aws-iso:sqs:*' OR prefix GLOB 'arn:aws-iso-[bef]:sqs:*' OR prefix GLOB 'arn:aws-eusc:sqs:*')
+    AND prefix NOT GLOB '*[^a-z0-9:-]*' AND account_id GLOB '[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'
+    AND resource != '' AND resource = substr(resource, 1, 80)
+    AND (resource NOT GLOB '*[^A-Za-z0-9_-]*' OR (resource GLOB '?*.fifo' AND resource NOT GLOB '*.*.*'
+      AND resource NOT GLOB '*[^A-Za-z0-9_.-]*'))
 ), fields AS (
-  SELECT policy_type, receives,
-    CASE WHEN glob('?*', queue) AND NOT glob('*[^!-~]*', queue) AND queue = substr(queue, 1) AND glob('arn:aws*:sqs:?*:[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]:?*', queue) THEN queue END AS queue,
-    CASE WHEN glob('?*', target) AND NOT glob('*[^!-~]*', target) AND target = substr(target, 1) AND glob('arn:aws*:sqs:?*:[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]:?*', target) THEN target END AS target
-  FROM parsed
+  SELECT policy_type, receives, (SELECT value FROM valid WHERE kind = 'queue') AS queue,
+    (SELECT value FROM valid WHERE kind = 'target') AS target FROM parsed
 )
 SELECT CASE
   WHEN queue IS NULL THEN 'Unverified'

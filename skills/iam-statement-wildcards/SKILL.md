@@ -45,6 +45,7 @@ WITH input(doc) AS (
 )
 SELECT CASE
   WHEN effect IS NULL OR action IS NULL OR resource IS NULL OR NOT direct THEN 'Unverified'
+  WHEN action != '*' AND (action GLOB '*:*:*' OR action GLOB '*[A-Z]*:*' OR action GLOB '*[*?]*:*') THEN 'Unverified'
   WHEN effect = 'Deny' THEN 'Deny statement'
   WHEN effect != 'Allow' THEN 'Unverified'
   WHEN action = '*' OR (glob('[a-z0-9]*:[A-Za-z0-9*?]*', action) AND NOT glob('*[^a-z0-9:A-Z*?-]*', action) AND glob('*[*?]*', action)) THEN 'Wildcard action'

@@ -212,5 +212,32 @@
       }
     },
     "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:*:123456789012:foo",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:aws:sqs:us-west-2:123456789012:*",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Attributes": {
+        "QueueArn": "arn:awsfake:sqs:us-west-2:123456789012:q",
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:us-west-2:123456789012:queueflow-events-dlq\",\"maxReceiveCount\":3}"
+      }
+    },
+    "expected": "Unverified"
   }
 ]

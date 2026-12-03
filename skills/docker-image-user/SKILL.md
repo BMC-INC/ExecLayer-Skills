@@ -44,10 +44,12 @@ WITH input(doc) AS (
 )
 SELECT CASE
   WHEN image IS NULL OR usr IS NULL THEN 'Unverified'
-  WHEN usr IN ('', '0', 'root') OR glob('0:*', usr) OR glob('root:*', usr) THEN 'Runs as root'
-  WHEN glob('[1-9]*', usr) AND NOT glob('*[^0-9]*', usr) THEN 'Non-root UID'
-  WHEN glob('[1-9]*:?*', usr) AND NOT glob('*[^0-9]*:*', usr) AND NOT glob('*[^!-~]*', usr) THEN 'Non-root UID'
-  WHEN glob('[a-z_]*', usr) AND NOT glob('*[^a-z0-9_.:-]*', usr) THEN 'Named user'
+  WHEN usr = '' THEN 'Runs as root'
+  WHEN usr GLOB '*:*:*' OR usr GLOB '*:' OR usr GLOB '*[^A-Za-z0-9_.:-]*' THEN 'Unverified'
+  WHEN usr IN ('0', 'root') OR usr GLOB '0:*' OR usr GLOB 'root:*' THEN 'Runs as root'
+  WHEN usr GLOB '[1-9]*' AND usr NOT GLOB '*[^0-9]*' THEN 'Non-root UID'
+  WHEN usr GLOB '[1-9]*:?*' AND usr NOT GLOB '*[^0-9]*:*' THEN 'Non-root UID'
+  WHEN usr GLOB '[a-z_]*' THEN 'Named user'
   ELSE 'Unverified'
 END AS finding
 FROM fields;

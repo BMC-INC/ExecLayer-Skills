@@ -344,5 +344,50 @@
       "Action": "sts:AssumeRole"
     },
     "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:*:*:123456789012:schedule/*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:eu-west-1::123456789012:group"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:*:123456789012:"
+        }
+      }
+    },
+    "expected": "Unverified"
   }
 ]

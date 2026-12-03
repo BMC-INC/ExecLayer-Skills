@@ -243,5 +243,29 @@
       "Resource": "*"
     },
     "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:Get:Other",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3?:List",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "sA:Get",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
   }
 ]
