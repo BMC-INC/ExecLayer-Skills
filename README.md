@@ -36,7 +36,7 @@ LICENSE                                    Original ExecLayer MIT notice
 1. Start a feature branch from current `main`. Choose one job and state exactly what a result establishes. Check the catalog below for an existing skill to extend.
 2. For a single-record worksheet, start with the linked example. Open the file with YAML frontmatter containing `name` and a one-line `description`. Follow with a human-readable title, “Published by ExecLayer”, the input contract, required dependencies and permissions, and the limits of the result.
 3. Include one fenced JSON example, its expected finding, and one fenced SQL block. The SQL must run in an empty in-memory SQLite database using the supplied JSON bound to `:record`. Validate identity, type, scope and required fields before returning a positive finding. Return `Unverified` for insufficient evidence. Keep commands, external references and executable companions out of this single-file worksheet format. Skills requiring other capabilities go through individual review.
-4. Copy the complete root MIT notice into the distribution notice at the end of the file. Add the skill to the table below. Add a fixture entry under its slug. Each case contains `record` (the JSON input) and `expected` (the exact result string). Put the public example first. Include a meaningful alternative outcome, missing or malformed evidence and domain-specific counterexamples. For GitHub identities, cover zero and negative IDs. Put regression tests under `tests/`, outside the delivered skill directory.
+4. Copy the complete root MIT notice into the distribution notice at the end of the file. For items 101–200 the [source catalog](skills/) updates automatically on merge. For other contributions, add the skill to the table below. Add a fixture entry under its slug. Each case contains `record` (the JSON input) and `expected` (the exact result string). Put the public example first. Include a meaningful alternative outcome, missing or malformed evidence and domain-specific counterexamples. For GitHub identities, cover zero and negative IDs. Put regression tests under `tests/`, outside the delivered skill directory.
 5. Run the repository test command below. Review the actual Markdown, including invisible characters, links and claimed permissions. Push the finished branch once and open a PR against `main`. In the PR, identify the author and provenance, exact input and output, dependencies, permissions and test results. Merge after GitHub's **Skill checks / test** job passes and any applicable review is complete.
 
 ```sh
@@ -67,6 +67,8 @@ Passing releases receive a signed decision and a signed export of the exact byte
 > Read the authoring guide in BMC-INC/ExecLayer-Skills. Write an original ExecLayer skill for the job I describe. Use the closest complete example, add realistic fixtures and a case that must return Unverified, run the local tests, then open one PR with the provenance and test results. Return the PR link and distinguish source submission from signed publication.
 
 ## First-party catalog
+
+Browse [all skill directories](skills/) for the complete current source catalog, including new batches. The table below describes the earlier releases.
 
 | Skill | Output |
 | --- | --- |
