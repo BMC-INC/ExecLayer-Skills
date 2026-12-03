@@ -1,0 +1,331 @@
+[
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Thread resolved and current"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": true
+    },
+    "expected": "Thread resolved and outdated"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": false,
+      "outdated": true
+    },
+    "expected": "Thread unresolved and outdated"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": false,
+      "outdated": false
+    },
+    "expected": "Thread unresolved and current"
+  },
+  {
+    "record": {
+      "thread_id": "pr/no te",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "\t\n",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "\u0000junk",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note\u0000junk",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "{\"thread_id\":\"x\"}",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": 1,
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": true,
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/ note",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Thread resolved and current"
+  },
+  {
+    "record": {
+      "thread_id": "a/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "resolved": true,
+      "outdated": false
+    },
+    "expected": "Thread resolved and current"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": 1,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": 0,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "true",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "false",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "\t\n",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "\u0000junk",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "true\u0000junk",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": "{\"resolved\":true}",
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": 1.0,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": null,
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": [
+        true
+      ],
+      "outdated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": "{\"outdated\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "thread_id": "pr/note",
+      "resolved": true,
+      "outdated": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
