@@ -1,0 +1,371 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Batch divides into exact chunks"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 0,
+      "chunk_size": 1
+    },
+    "expected": "Batch input empty"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 0,
+      "chunk_size": 4
+    },
+    "expected": "Batch input empty"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 0,
+      "chunk_size": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 2,
+      "chunk_size": 2
+    },
+    "expected": "Batch divides into exact chunks"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1,
+      "chunk_size": 2
+    },
+    "expected": "Batch ends with a partial chunk"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 3,
+      "chunk_size": 2
+    },
+    "expected": "Batch ends with a partial chunk"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1,
+      "chunk_size": 1
+    },
+    "expected": "Batch divides into exact chunks"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1000000000,
+      "chunk_size": 1000000000
+    },
+    "expected": "Batch divides into exact chunks"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 999999999,
+      "chunk_size": 1000000000
+    },
+    "expected": "Batch ends with a partial chunk"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1000000000,
+      "chunk_size": 999999999
+    },
+    "expected": "Batch ends with a partial chunk"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1\u0000junk",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": " ",
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "id": "x"
+      },
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "items": 4,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": -1,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1000000001,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": "1",
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1.5,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 1.0,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": true,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": null,
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": "{\"n\":1}",
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": [
+        "1"
+      ],
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "chunk_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4,
+      "chunk_size": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-1",
+      "items": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"batch_id\": \"batch-1\", \"items\": 4, \"chunk_size\": 2}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

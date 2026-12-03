@@ -1,0 +1,505 @@
+[
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Finished within cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 3,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Finished within cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 5,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Iteration cap exceeded"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 5,
+      "cap": 4,
+      "finished": false
+    },
+    "expected": "Iteration cap exceeded"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": false
+    },
+    "expected": "Still running at cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 3,
+      "cap": 4,
+      "finished": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 0,
+      "cap": 0,
+      "finished": true
+    },
+    "expected": "Finished within cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 0,
+      "cap": 0,
+      "finished": false
+    },
+    "expected": "Still running at cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1,
+      "cap": 0,
+      "finished": false
+    },
+    "expected": "Iteration cap exceeded"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1000000000,
+      "cap": 1000000000,
+      "finished": true
+    },
+    "expected": "Finished within cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1000000000,
+      "cap": 1000000000,
+      "finished": false
+    },
+    "expected": "Still running at cap"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1000000000,
+      "cap": 999999999,
+      "finished": true
+    },
+    "expected": "Iteration cap exceeded"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": "4",
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "\t\n",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "\u0000junk",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1\u0000junk",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": " ",
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": 1,
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": true,
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": null,
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": {
+        "id": "x"
+      },
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": [
+        "x"
+      ],
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "iterations": 4,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": -1,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1000000001,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": "1",
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1.5,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 1.0,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": true,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": null,
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": "{\"n\":1}",
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": [
+        "1"
+      ],
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "cap": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": -1,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 1000000001,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": "1",
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 1.5,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 1.0,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": true,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": null,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": "{\"n\":1}",
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": [
+        "1"
+      ],
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "finished": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": [
+        "true"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4,
+      "finished": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "execution_id": "exec-1",
+      "iterations": 4,
+      "cap": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"execution_id\": \"exec-1\", \"iterations\": 4, \"cap\": 4, \"finished\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

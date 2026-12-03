@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Time reserve sufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 499,
+      "required_ms": 500
+    },
+    "expected": "Time reserve insufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 501,
+      "required_ms": 500
+    },
+    "expected": "Time reserve sufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 0,
+      "required_ms": 0
+    },
+    "expected": "Time reserve sufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 0,
+      "required_ms": 1
+    },
+    "expected": "Time reserve insufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 1000000000,
+      "required_ms": 1000000000
+    },
+    "expected": "Time reserve sufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 999999999,
+      "required_ms": 1000000000
+    },
+    "expected": "Time reserve insufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 1000000000,
+      "required_ms": 999999999
+    },
+    "expected": "Time reserve sufficient"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": "500"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "\t\n",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "\u0000junk",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1\u0000junk",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": " ",
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": 1,
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": true,
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": null,
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": {
+        "id": "x"
+      },
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": [
+        "x"
+      ],
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "remaining_ms": 500,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": -1,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 1000000001,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": "1",
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 1.5,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 1.0,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": true,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": null,
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": "{\"n\":1}",
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": [
+        "1"
+      ],
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "required_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500,
+      "required_ms": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "step_id": "step-1",
+      "remaining_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"step_id\": \"step-1\", \"remaining_ms\": 500, \"required_ms\": 500}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
