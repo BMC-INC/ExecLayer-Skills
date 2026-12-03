@@ -4,7 +4,9 @@ First-party skills authored by ExecLayer Inc. Each skill lives in its own direct
 
 ## Numbered skill queue
 
-Open the [100 numbered assignments](docs/skill-queue/README.md) for the build and review instructions. The [machine-readable queue](docs/skill-queue/skill-queue.json) contains the same item numbers, fixtures and pinned source references.
+For the next batch, use the [Next 100 assignments, items 101–200](docs/skill-queue/wave-2.md). It includes the four agent lanes, five-skill PR rule and per-item acceptance criteria.
+
+Open the [first 100 numbered assignments](docs/skill-queue/README.md) for the build and review instructions. The [machine-readable queue](docs/skill-queue/skill-queue.json) contains the same item numbers, fixtures and pinned source references.
 
 | Lane | Items | Assignment |
 | --- | --- | --- |
@@ -13,11 +15,11 @@ Open the [100 numbered assignments](docs/skill-queue/README.md) for the build an
 | 3 | 41–70 | Author original campaign, document, and operations worksheets. |
 | 4 | 71–100 | Prepare outside submissions from the pinned upstream sources with their original attribution and licenses. |
 
-For a new first-party skill, put its fixtures in `tests/cases/<slug>.json`. The test runner reads that directory and the shared fixture file. Each slug belongs in exactly one location. For lane 4, use [Atestiv’s outside-submission form](https://atestiv.com/verified/apply) with the upstream source pin.
+For a new first-party skill, put its fixtures in `tests/cases/<slug>.json`. The test runner reads that directory and the shared fixture file. Each slug belongs in exactly one location. For lane 4, use the Clawbrary skill intake queue with the upstream source pin.
 
 ## Add a skill from your agent
 
-Claude, Codex, Grokbot, Cursor and Gemini can all use this workflow. Give your agent a checkout of this repository and a GitHub identity you control with permission to push a feature branch and open a pull request. An agent using a fork can open a PR from that fork. Keep signing credentials on the Clawbrary release host. Outside authors submit their own sources through [Atestiv submissions](https://atestiv.com/verified/apply).
+Claude, Codex, Grokbot, Cursor and Gemini can all use this workflow. Give your agent a checkout of this repository and a GitHub identity you control with permission to push a feature branch and open a pull request. An agent using a fork can open a PR from that fork. Keep signing credentials on the Clawbrary release host. Outside authors submit their own sources through the Clawbrary skill intake queue.
 
 ### Package layout
 
