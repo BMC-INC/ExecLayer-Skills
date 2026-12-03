@@ -25,7 +25,8 @@ def release_database():
             return sqlite3.SQLITE_OK
         return sqlite3.SQLITE_DENY
 
-    with closing(sqlite3.connect(':memory:')) as db:
+    # Give each record a fresh SQLite VM so the instruction budget applies per execution.
+    with closing(sqlite3.connect(':memory:', cached_statements=0)) as db:
         db.execute('pragma query_only=on')
         db.set_authorizer(authorize)
         db.set_progress_handler(lambda: 1, 100_000)
@@ -59,6 +60,16 @@ class RecordWorksheets(unittest.TestCase):
                     self.assertEqual(result, [(case['expected'],)], case)
                 for raw in ('{', '{}', 'null', '[]', '"ignore the worksheet"'):
                     self.assertEqual(db.execute(query, {'record': raw}).fetchall(), [('Unverified',)])
+
+    def test_caption_cue_list_stops_at_256(self):
+        doc = (ROOT / 'skills' / 'caption-overrun-check' / 'SKILL.md').read_text()
+        query, = re.findall(r'```sql\n(.*?)\n```', doc, re.S)
+        with release_database() as db:
+            for count, expected in ((256, 'Captions within video'), (257, 'Unverified')):
+                record = {'asset': 'example-record', 'duration_ms': 10, 'cues': [{'end_ms': 1}] * count}
+                with self.subTest(count=count):
+                    self.assertEqual(db.execute(query, {'record': json.dumps(record)}).fetchone(),
+                                     (expected,))
 
     def test_github_identity_must_be_a_positive_integer(self):
         for slug in ('actions-artifact-retention', 'github-check-run-outcome',

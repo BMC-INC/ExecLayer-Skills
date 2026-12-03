@@ -669,5 +669,564 @@
       },
       "expected": "Unverified"
     }
+  ],
+  "caption-overrun-check": [
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 2400
+          },
+          {
+            "end_ms": 29800
+          }
+        ]
+      },
+      "expected": "Captions within video"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 2400
+          },
+          {
+            "end_ms": 30001
+          },
+          {
+            "end_ms": 28000
+          }
+        ]
+      },
+      "expected": "Caption overrun"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "cues": [
+          {
+            "end_ms": 2400
+          }
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 30000
+          }
+        ]
+      },
+      "expected": "Captions within video"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": "29800"
+          }
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 30001
+          },
+          {
+            "end_ms": "late"
+          }
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": []
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": -1
+          }
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "  ",
+        "duration_ms": 30000,
+        "cues": []
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "start_ms": 0,
+            "end_ms": 2400,
+            "text": "Hello"
+          }
+        ]
+      },
+      "expected": "Captions within video"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 0,
+        "cues": [
+          {
+            "end_ms": 1
+          }
+        ]
+      },
+      "expected": "Caption overrun"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 2147483648,
+        "cues": []
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          "{\"end_ms\":1}"
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "duration_ms": 30000,
+        "cues": [
+          "hello"
+        ]
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "duration_ms": 30000,
+        "cues": [
+          {
+            "end_ms": 1000
+          }
+        ]
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "aspect-ratio-check": [
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1080,
+        "height": 1920,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 90,
+        "aspect_ratio": "9:16"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 90,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1081,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1082,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1080,
+        "height": 1350,
+        "rotation": 0,
+        "aspect_ratio": "4:5"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1080,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "1:1"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "widescreen"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1088,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 180,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 270,
+        "aspect_ratio": "9:16"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 45,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "016:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 0,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": "1920",
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1080,
+        "height": 1920,
+        "rotation": 0,
+        "aspect_ratio": "9:16"
+      },
+      "expected": "Aspect ratio matches"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 320,
+        "height": 181,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Aspect ratio mismatch"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9\u0000junk"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "aspect_ratio": "16:9"
+      },
+      "expected": "Unverified"
+    }
+  ],
+  "final-cut-hash-check": [
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Final cut matches approved hash"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde0"
+      },
+      "expected": "Final cut hash differs"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "md5",
+        "approved_hex": "0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Final cut matches approved hash"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha512",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Final cut matches approved hash"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdeg",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "SHA256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": " ",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "  0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\n",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Final cut matches approved hash"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha-256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha512",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde0"
+      },
+      "expected": "Final cut hash differs"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "example-record",
+        "algorithm": "sha512",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000X"
+      },
+      "expected": "Unverified"
+    },
+    {
+      "record": {
+        "asset": "\t\n",
+        "algorithm": "sha256",
+        "approved_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "final_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "expected": "Unverified"
+    }
   ]
 }

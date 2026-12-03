@@ -75,6 +75,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [AWS Backup Job Outcome](skills/aws-backup-job-outcome/SKILL.md) | Identify partial and failed backup jobs before preparing recovery evidence. |
 | [Lambda Update Readiness](skills/lambda-update-readiness/SKILL.md) | Separate Lambda function state from its latest configuration update. |
 | [SQS Dead Letter Depth](skills/sqs-dead-letter-depth/SKILL.md) | Interpret visible message depth from an identified dead-letter queue snapshot. |
+| [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
+| [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
+| [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. The regression cases are in [tests/record-cases.json](tests/record-cases.json).
 
