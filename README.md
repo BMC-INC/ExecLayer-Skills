@@ -104,6 +104,7 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [SQS Redrive Policy](skills/sqs-redrive-policy/SKILL.md) | Confirm a queue's redrive policy names a separate dead-letter queue. |
 | [Lambda Architecture](skills/lambda-architecture/SKILL.md) | Report which instruction set a Lambda function runs on. |
 | [DynamoDB Point-in-Time Recovery](skills/dynamodb-point-in-time-recovery/SKILL.md) | Tell whether point-in-time recovery is on for one DynamoDB table. |
+| [CLI Exit Code](skills/cli-exit-code/SKILL.md) | Translate a command's exit code using common shell and sysexits conventions. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
