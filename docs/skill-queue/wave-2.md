@@ -4,7 +4,7 @@ Build original ExecLayer worksheets for these 100 jobs. The tool names identify 
 
 ## Assign and review
 
-Give each of four agents 25 consecutive IDs. Within a lane, open one PR per five-item topic, for 20 PRs in total. Use a smaller PR when a skill needs a different permission, release contract or unresolved product decision. Set that item aside with its ID and reason and move on. Each PR owns its skill files, its five individual fixture files and its catalog rows. Insert catalog rows in slug order within the new group using a unique existing neighbor as an anchor for each lane. The integrator reconciles the catalog against the actual skill directories after merging. Start from current main and check open PRs by item and slug before starting.
+Give each of four agents 25 consecutive IDs. Within a lane, open one PR per five-item topic, for 20 PRs in total. Use a smaller PR when a skill needs a different permission, release contract or unresolved product decision. Set that item aside with its ID and reason and move on. Each PR owns its skill directories and one fixture file per slug. The [source catalog](../../skills/) lists these directories automatically on merge. For items 101–200, leave the shared README table and this queue untouched. Start from current main and check open PRs by item and slug before starting.
 
 For each row implement the named inputs and decision. Validate record identity, field types, units and ranges first. Use explicit states for meaningful absence and document them. Include at least one fixture per stated outcome plus a malformed case and a plausible counterexample. Test at, immediately below and immediately above numeric boundaries where meaningful. Test whitespace and embedded NUL for identifiers and enumerations. If a field is compound, corrupt one component while leaving the rest valid. Keep checks offline and narrowly describe what the observation proves. Document any bounded input or accepted format. Use fictitious examples and the smallest input that actually tests the finding.
 
@@ -15,7 +15,7 @@ Run the repo test command and git diff --check locally before the finished push.
 
 | ID | Slug | Input fields | Decision and edge cases |
 | --- | --- | --- | --- |
-| 101 | `locator-match-cardinality` | `expected_role, selector_id, match_count` | 0 missing, 1 unique, 2 ambiguous |
+| 101 | `locator-match-cardinality` | `role, selector_id, match_count` | 0 missing, 1 unique, 2 ambiguous |
 | 102 | `dialog-dismiss-result` | `dialog_id, expected_action, observed_action` | accept versus dismiss, absent observation unknown |
 | 103 | `tab-opener-lineage` | `popup_id, expected_opener, actual_opener` | match identifies expected opener, reject a popup naming itself |
 | 104 | `download-suggested-filename` | `download_id, expected_basename, suggested_basename` | exact case-sensitive name, reject separators |
@@ -48,7 +48,7 @@ Run the repo test command and git diff --check locally before the finished push.
 | 116 | `review-thread-resolution` | `thread_id, resolved, outdated` | report both flags independently, outdated alone does not resolve |
 | 117 | `pr-base-retarget` | `pr_id, prior_base, current_base` | identical branch retained, different branch retargeted |
 | 118 | `merge-queue-position` | `entry_id, position, queue_size` | one-based head or waiting, position beyond queue invalid |
-| 119 | `issue-linked-milestone` | `issue_id, expected_milestone_id, assigned_milestone_id` | positive IDs match or differ, explicit unassigned state separately |
+| 119 | `issue-linked-milestone` | `issue_id, expected_milestone_id, assignment_state, assigned_milestone_id` | positive IDs match or differ, explicit unassigned state separately |
 | 120 | `review-file-coverage` | `revision_id, changed_files, reviewed_changed_files` | complete or partial, excessive count invalid, empty change separate |
 
 ## 121–125 · HyperFrames and Resolve — picture
@@ -115,7 +115,7 @@ Run the repo test command and git diff --check locally before the finished push.
 
 | ID | Slug | Input fields | Decision and edge cases |
 | --- | --- | --- | --- |
-| 151 | `post-text-length-budget` | `draft_id, counted_units, platform_limit, unit` | inclusive cap, require explicit codepoints or UTF16 units for both counts |
+| 151 | `post-text-length-budget` | `draft_id, counted_units, platform_limit, count_unit, limit_unit` | inclusive cap, require explicit codepoints or UTF16 units for the count and limit; mixed units are unverified |
 | 152 | `post-attachment-limit` | `draft_id, attachment_count, platform_max` | within or over platform count, zero allowed |
 | 153 | `post-link-preview-origin` | `draft_id, expected_host, preview_host` | exact canonical lowercase host, reject URLs and suffix lookalikes |
 | 154 | `post-thread-reply-link` | `post_id, expected_parent_id, observed_parent_id` | exact textual parent, self-parent invalid |
