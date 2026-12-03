@@ -1,0 +1,299 @@
+[
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Synthetic bold observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "none"
+    },
+    "expected": "No synthetic style observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "italic"
+    },
+    "expected": "Synthetic italic observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "both"
+    },
+    "expected": "Synthetic bold and italic observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "italic",
+      "synthetic_style": "bold"
+    },
+    "expected": "Synthetic bold observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "none",
+      "synthetic_style": "none"
+    },
+    "expected": "No synthetic style observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "both",
+      "synthetic_style": "both"
+    },
+    "expected": "Synthetic bold and italic observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "italic",
+      "synthetic_style": "italic"
+    },
+    "expected": "Synthetic italic observed"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "\t\n",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "\u0000junk",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold",
+      "synthetic_style": "bold\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "Bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": " run-a\n",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Synthetic bold observed"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"run_id\": \"run-a\", \"requested_style\": \"bold\", \"synthetic_style\": \"bold\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a\u0000junk",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": " ",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u00a0",
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 1,
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": true,
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": null,
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": {
+        "k": 1
+      },
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested_style": "bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "\t\n",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "\u0000junk",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold\u0000junk",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "Bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": " bold",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": 1,
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": true,
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": null,
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "{\"k\":1}",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": {
+        "k": 1
+      },
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "synthetic_style": "bold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-a",
+      "requested_style": "bold"
+    },
+    "expected": "Unverified"
+  }
+]
