@@ -1,0 +1,355 @@
+[
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 5,
+      "incoming_allocated": 4
+    },
+    "expected": "Allocation short of duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 5
+    },
+    "expected": "Allocation exceeds duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 10
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 10,
+      "incoming_allocated": 0
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 0
+    },
+    "expected": "Allocation short of duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 1
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 0
+    },
+    "expected": "Allocation short of duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1,
+      "outgoing_allocated": 1,
+      "incoming_allocated": 1
+    },
+    "expected": "Allocation exceeds duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1000000000,
+      "outgoing_allocated": 1000000000,
+      "incoming_allocated": 0
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1000000000,
+      "outgoing_allocated": 1000000000,
+      "incoming_allocated": 1
+    },
+    "expected": "Allocation exceeds duration"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 0,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": -1,
+      "incoming_allocated": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 0,
+      "incoming_allocated": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 1000000001,
+      "outgoing_allocated": 0,
+      "incoming_allocated": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 1000000001,
+      "incoming_allocated": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": " trans-a\n",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Allocation matches duration"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"transition_id\": \"trans-a\", \"duration_frames\": 10, \"outgoing_allocated\": 6, \"incoming_allocated\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "\t\n",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "\u0000junk",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a\u0000junk",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": " ",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "\u00a0",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": 1,
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": true,
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": null,
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": {
+        "k": 1
+      },
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": [
+        4
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6,
+      "incoming_allocated": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "outgoing_allocated": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transition_id": "trans-a",
+      "duration_frames": 10,
+      "incoming_allocated": 4
+    },
+    "expected": "Unverified"
+  }
+]

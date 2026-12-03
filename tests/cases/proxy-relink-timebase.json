@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Timebases match"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 23999
+    },
+    "expected": "Timebases differ"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24001
+    },
+    "expected": "Timebases differ"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 1,
+      "proxy_ticks_per_sec": 1
+    },
+    "expected": "Timebases match"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 1,
+      "proxy_ticks_per_sec": 2
+    },
+    "expected": "Timebases differ"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 1000000000,
+      "proxy_ticks_per_sec": 1000000000
+    },
+    "expected": "Timebases match"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 0,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 0,
+      "proxy_ticks_per_sec": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": -1,
+      "proxy_ticks_per_sec": 24
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 1000000001,
+      "proxy_ticks_per_sec": 24
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24,
+      "proxy_ticks_per_sec": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": " clip-a\n",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Timebases match"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"clip_id\": \"clip-a\", \"original_ticks_per_sec\": 24000, \"proxy_ticks_per_sec\": 24000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\t\n",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\u0000junk",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a\u0000junk",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": " ",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\u00a0",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": 1,
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": true,
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": null,
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": {
+        "k": 1
+      },
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": "24000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": [
+        24000
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000,
+      "proxy_ticks_per_sec": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "original_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "proxy_ticks_per_sec": 24000
+    },
+    "expected": "Unverified"
+  }
+]
