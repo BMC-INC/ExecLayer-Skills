@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Scheduled Post Window](skills/scheduled-post-window/SKILL.md) | Check whether a proposed UTC epoch second falls within a campaign's half-open publication window. |
+| [Post Destination Match](skills/post-destination-match/SKILL.md) | Compare case-sensitive opaque destination IDs in the approval record and draft on the same provider. |
+| [Carousel Order Check](skills/carousel-order-check/SKILL.md) | Compare the expected and observed 1-based position of one identified asset. |
+| [Campaign UTM Completeness](skills/campaign-utm-completeness/SKILL.md) | Check that the supplied source, medium, and campaign tags are each present as text. |
+| [Claim Evidence Expiry](skills/claim-evidence-expiry/SKILL.md) | Compare a claim's evidence expiry with a proposed publication instant. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
