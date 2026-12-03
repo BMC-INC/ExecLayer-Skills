@@ -101,6 +101,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Docker Healthcheck Config](skills/docker-healthcheck-config/SKILL.md) | Tell whether an image defines, disables or omits a container health check. |
 | [Docker Restart Policy](skills/docker-restart-policy/SKILL.md) | Translate a container restart policy into its restart behavior. |
 | [Event Cooldown Decision](skills/event-cooldown-decision/SKILL.md) | Decide whether an event fires or falls inside the cooldown after the last firing. |
+| [SQS Redrive Policy](skills/sqs-redrive-policy/SKILL.md) | Confirm a queue's redrive policy names a separate dead-letter queue. |
+| [Lambda Architecture](skills/lambda-architecture/SKILL.md) | Report which instruction set a Lambda function runs on. |
+| [DynamoDB Point-in-Time Recovery](skills/dynamodb-point-in-time-recovery/SKILL.md) | Tell whether point-in-time recovery is on for one DynamoDB table. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 

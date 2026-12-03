@@ -1,0 +1,146 @@
+[
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Runs on arm64"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "x86_64"
+      ]
+    },
+    "expected": "Runs on x86_64"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "arm64",
+        "x86_64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": "arm64"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "ARM64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "arm64\u0000junk"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:layer:shared:3",
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "\t\n",
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": "[\"arm64\"]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        "{\"arch\":\"arm64\"}"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:12345678901:function:queueflow-ingest",
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest\u0000junk",
+      "Architectures": [
+        "arm64"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "arn:aws:lambda:us-west-2:123456789012:function:queueflow-ingest",
+      "Architectures": [
+        ""
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "FunctionArn": "\t\n",
+      "Architectures": [
+        "x86_64"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
