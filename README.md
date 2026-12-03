@@ -120,6 +120,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Spreadsheet Formula Error Count](skills/spreadsheet-formula-error-count/SKILL.md) | Classify the formula-error count from one completed sheet calculation. |
 | [CSV Header Contract](skills/csv-header-contract/SKILL.md) | Classify missing, duplicate, and unexpected columns from one completed header audit. |
 | [Document Redaction Inventory](skills/document-redaction-inventory/SKILL.md) | Compare requested, applied, and reviewed redaction marks on one export. |
+| [Image Attribution Fields](skills/image-attribution-fields/SKILL.md) | Check creator, credit, and source on an asset already flagged as requiring credit. |
+| [Translation Key Coverage](skills/translation-key-coverage/SKILL.md) | Compare source, translated, missing, and extra key counts from one completed locale diff. |
+| [Document Language Tag Match](skills/document-language-tag-match/SKILL.md) | Compare requested and declared primary language codes as two lowercase ASCII letters. |
+| [Export File Count](skills/export-file-count/SKILL.md) | Reconcile required, produced, and omitted files from one completed export manifest. |
+| [Chapter Marker Order](skills/chapter-marker-order/SKILL.md) | Check that one pair of adjacent chapter markers has strictly increasing start times. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
