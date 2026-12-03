@@ -12,7 +12,8 @@ Use a lowercase, hyphenated slug of up to 64 characters. The directory and front
 
 ```text
 skills/github-check-run-outcome/SKILL.md    Single file delivered to Claude
-tests/record-cases.json                    Example inputs and expected findings by slug
+tests/record-cases.json                    Shared example records and expected findings
+tests/cases/<slug>.json                    Alternative per-skill array of records and findings
 tests/test_record_worksheets.py            Executes SQL extracted from the delivered file
 LICENSE                                    Original ExecLayer MIT notice
 ```
@@ -30,7 +31,7 @@ git diff --check
 
 ### Test malformed evidence before opening a PR
 
-Start with a passing example and change one required field at a time. Add each applicable case to `tests/record-cases.json` with the expected finding `Unverified`. Run the exact SQL from the skill. An exception or a positive finding fails the case.
+Start with a passing example and change one required field at a time. Add each applicable case to the skill’s existing fixture array, in `tests/record-cases.json` or `tests/cases/<slug>.json`, with the expected finding `Unverified`. Run the exact SQL from the skill. An exception or a positive finding fails the case.
 
 | When the skill expects | Try this input |
 | --- | --- |
@@ -54,6 +55,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 
 | Skill | Output |
 | --- | --- |
+| [Attested Skill Finder](skills/attested-skill-finder/SKILL.md) | Match an Atestiv signed search result to its independently verified receipt and artifact. |
+| [Skill Submission Readiness](skills/skill-submission-readiness/SKILL.md) | Check a proposed skill manifest against the ExecLayer submission rules. |
+| [Governed Post Approval](skills/governed-post-approval/SKILL.md) | Check whether recorded human approval covers this exact post, media, destination and scheduled time. |
 | [Release Evidence Triage](skills/release-evidence-triage/SKILL.md) | A claim-by-claim assessment of which release stages the supplied evidence supports. |
 | [GitHub Check Run Outcome](skills/github-check-run-outcome/SKILL.md) | Separate an unfinished GitHub check from its recorded conclusion. |
 | [GitHub Deployment Status](skills/github-deployment-status/SKILL.md) | Translate one deployment status into an environment-specific handoff. |
@@ -79,7 +83,7 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
 
-Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. The regression cases are in [tests/record-cases.json](tests/record-cases.json).
+Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
 ## Publication policy
 
