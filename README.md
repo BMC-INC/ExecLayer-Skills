@@ -150,6 +150,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Image Alt Role Check](skills/image-alt-role-check/SKILL.md) | Check informative and decorative image alt text. |
 | [Form Error Association](skills/form-error-association/SKILL.md) | Check that a single error id is the field's described-by token. |
 | [Reduced Motion Probe](skills/reduced-motion-probe/SKILL.md) | Check whether reduced motion shortens one shared transition. |
+| [Touch Target Budget](skills/touch-target-budget/SKILL.md) | Compare both touch-target dimensions with a minimum pixel size. |
+| [Responsive Source Density](skills/responsive-source-density/SKILL.md) | Check that intrinsic width covers CSS width times device pixel ratio. |
+| [Font Load Result](skills/font-load-result/SKILL.md) | Classify one FontFace status against a supplied time limit. |
+| [Layout Shift Budget](skills/layout-shift-budget/SKILL.md) | Compare a completed layout-shift sample with a thousandths budget. |
+| [Accessibility Regression Count](skills/accessibility-regression-count/SKILL.md) | Compare serious accessibility finding counts for one rule set and page. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
