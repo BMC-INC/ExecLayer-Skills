@@ -1,0 +1,271 @@
+[
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:*",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Wildcard action"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/2026/q4.csv"
+    },
+    "expected": "Exact action and resource"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/*"
+    },
+    "expected": "Resource pattern"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:Get*",
+      "Resource": "arn:aws:s3:::execlayer-reports/*"
+    },
+    "expected": "Wildcard action"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    "expected": "Wildcard action"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "dynamodb:Query",
+      "Resource": "*"
+    },
+    "expected": "Wildcard resource"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:PutTraceSegments",
+      "Resource": "*"
+    },
+    "expected": "Service-required wildcard"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:GetSamplingStatisticSummaries",
+      "Resource": "*"
+    },
+    "expected": "Service-required wildcard"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:PutTelemetryRecords",
+      "Resource": "*"
+    },
+    "expected": "Service-required wildcard"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:CreateGroup",
+      "Resource": "*"
+    },
+    "expected": "Wildcard resource"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:PutTraceSegment",
+      "Resource": "*"
+    },
+    "expected": "Wildcard resource"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:PutTraceSegments",
+      "Resource": "arn:aws:xray:us-west-2:123456789012:group/ops/1"
+    },
+    "expected": "Exact action and resource"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "xray:PutTraceSegments",
+      "Resource": "arn:aws:xray:us-west-2:123456789012:group/ops/*"
+    },
+    "expected": "Resource pattern"
+  },
+  {
+    "record": {
+      "Effect": "Deny",
+      "Action": "cloudtrail:StopLogging",
+      "Resource": "*"
+    },
+    "expected": "Deny statement"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "NotAction": "iam:*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "NotAction": "{\"NotAction\":\"iam:*\"}",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "GetObject",
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "execlayer-reports"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "\t\n",
+      "Resource": "*"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject\u0000junk",
+      "Resource": "*"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "*\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject\u0000junk",
+      "Resource": "*\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "{\"Action\":\"s3:GetObject\"}",
+      "Resource": "arn:aws:s3:::execlayer-reports/a.csv"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "{\"Resource\":\"*\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::execlayer-reports/a.csv"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": 1,
+      "Action": "s3:GetObject",
+      "Resource": "*"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Action": "s3:GetObject",
+      "Resource": "*"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3:Get:Other",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "s3?:List",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Action": "sA:Get",
+      "Resource": "arn:aws:s3:::execlayer-reports"
+    },
+    "expected": "Unverified"
+  }
+]

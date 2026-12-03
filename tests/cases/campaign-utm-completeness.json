@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Campaign tags populated"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "",
+      "campaign": "launch"
+    },
+    "expected": "Campaign tag blank"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "\t\n",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": {
+        "medium": "email"
+      },
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "{\"medium\":\"email\"}",
+      "campaign": ""
+    },
+    "expected": "Campaign tag blank"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter\u0000junk",
+      "medium": "email\u0000junk",
+      "campaign": "launch\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": 1,
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": true,
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "\u0000junk",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "\t\n",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter\u0000junk",
+      "medium": "email",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": 1,
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": true,
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "\u0000junk",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email\u0000junk",
+      "campaign": "launch"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source": "newsletter",
+      "medium": "email",
+      "campaign": "launch\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

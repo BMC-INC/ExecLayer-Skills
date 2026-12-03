@@ -1,0 +1,423 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "One impression within cap"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 3,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Next impression exceeds cap"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 4,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Next impression exceeds cap"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 0,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": -1,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1\u0000junk",
+      "target_window": "w1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": "{\"delivered\":2}",
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 1000000001,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": "1",
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 1.5,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": true,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": "{\"n\":1}",
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": -1,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 1000000001,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": "1",
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 1.5,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": true,
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": "{\"n\":1}",
+      "count_window": "w1",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": 1,
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": true,
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "\u0000junk",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "\t\n",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1\u0000junk",
+      "target_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "delivered": 2,
+      "cap": 3,
+      "count_window": "w1",
+      "target_window": "w1\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

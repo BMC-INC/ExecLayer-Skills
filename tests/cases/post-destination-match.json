@@ -1,0 +1,403 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Destination matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-b",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Destination differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "postiz"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "Channel-A",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Destination differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "{\"approved\":\"channel-a\"}",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Destination differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a\u0000junk",
+      "draft": "channel-a\u0000junk",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "Buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": 1,
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": true,
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "\u0000junk",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "\t\n",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a\u0000junk",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": 1,
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": true,
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "\u0000junk",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "\t\n",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a\u0000junk",
+      "provider_a": "buffer",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": 1,
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": true,
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "\u0000junk",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "\t\n",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer\u0000junk",
+      "provider_b": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "approved": "channel-a",
+      "draft": "channel-a",
+      "provider_a": "buffer",
+      "provider_b": "buffer\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

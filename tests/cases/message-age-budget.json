@@ -1,0 +1,433 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Message within age budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 161,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Message exceeds age budget"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 161,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "delivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": -1,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 101,
+      "budget_s": 0,
+      "state": "undelivered"
+    },
+    "expected": "Message exceeds age budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": "{\"now\":160}",
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 4102444801,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": -1,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": "1",
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 1.5,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": true,
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": "{\"n\":1}",
+      "now": 160,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": -1,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 4102444801,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": "1",
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 1.5,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": true,
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": "{\"n\":1}",
+      "budget_s": 60,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 1000000001,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": "1",
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 1.5,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": true,
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": "{\"n\":1}",
+      "state": "undelivered"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "enqueued": 100,
+      "now": 160,
+      "budget_s": 60,
+      "state": "{\"state\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

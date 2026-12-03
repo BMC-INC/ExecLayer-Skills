@@ -1,0 +1,234 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Motion reduced"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 300,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Motion unchanged or longer"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "other"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": "300",
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 1.5,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": true,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": null,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "{\"k\":1}",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "panel\u0000junk",
+      "reduced_target": "panel\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 0,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": -1,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": -1,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "other",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 299,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Motion reduced"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 1000000001,
+      "reduced_ms": 0,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 1000000001,
+      "normal_target": "panel",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "normal_ms": 300,
+      "reduced_ms": 0,
+      "normal_target": "",
+      "reduced_target": "panel"
+    },
+    "expected": "Unverified"
+  }
+]

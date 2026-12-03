@@ -1,0 +1,269 @@
+[
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Point-in-time recovery enabled"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "DISABLED"
+        }
+      }
+    },
+    "expected": "Point-in-time recovery disabled"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "DISABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "DISABLED"
+        }
+      }
+    },
+    "expected": "Point-in-time recovery disabled"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "DISABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "enabled"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED\u0000junk"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "ab",
+      "RequestTableName": "ab",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow events",
+      "RequestTableName": "queueflow events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events\u0000junk",
+      "RequestTableName": "queueflow-events\u0000junk",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "other-table",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events\u0000junk",
+      "RequestTableName": "queueflow-events\u0000junk",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "\t\n",
+      "RequestTableName": "\t\n",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "{\"TableName\":\"queueflow-events\"}",
+      "RequestTableName": "{\"TableName\":\"queueflow-events\"}",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": 1,
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "abc",
+      "RequestTableName": "abc",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Point-in-time recovery enabled"
+  },
+  {
+    "record": {
+      "TableName": "ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "RequestTableName": "ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Point-in-time recovery enabled"
+  },
+  {
+    "record": {
+      "TableName": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "RequestTableName": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "ENABLED"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "TableName": "queueflow-events",
+      "RequestTableName": "queueflow-events",
+      "ContinuousBackupsDescription": {
+        "ContinuousBackupsStatus": "ENABLED",
+        "PointInTimeRecoveryDescription": {
+          "PointInTimeRecoveryStatus": "UNKNOWN"
+        }
+      }
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Attribution fields populated"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Attribution field blank"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "\t",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": {
+        "credit": "Studio"
+      },
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "",
+      "credit": "{\"credit\":\"Studio\"}",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Attribution field blank"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio\u0000junk",
+      "credit": "Studio\u0000junk",
+      "source_ref": "asset-2\u0000junk",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": 1,
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": true,
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "\u0000junk",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "\t\n",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio\u0000junk",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": 1,
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": true,
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "\u0000junk",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "\t\n",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio\u0000junk",
+      "source_ref": "asset-2",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": 1,
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": true,
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "\u0000junk",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "\t\n",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2\u0000junk",
+      "credit_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "creator": "Studio",
+      "credit": "Studio",
+      "source_ref": "asset-2",
+      "credit_required": 0
+    },
+    "expected": "Unverified"
+  }
+]

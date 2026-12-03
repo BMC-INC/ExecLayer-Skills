@@ -1,0 +1,180 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Channel count matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 1
+    },
+    "expected": "Channel count differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "layout": "stereo",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "{\"k\":1}",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo\u0000junk",
+      "channels": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "mono",
+      "channels": 1
+    },
+    "expected": "Channel count matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "5.1",
+      "channels": 6
+    },
+    "expected": "Channel count matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 8
+    },
+    "expected": "Channel count differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "quad",
+      "channels": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "7.1",
+      "channels": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "layout": "stereo",
+      "channels": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]

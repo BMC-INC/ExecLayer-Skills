@@ -1,0 +1,300 @@
+[
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits configuration error"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 0
+    },
+    "expected": "Success"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 2
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 2,
+      "convention": "argparse"
+    },
+    "expected": "argparse usage error"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 75,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits temporary failure"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 64,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits usage error"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 65,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits data error"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 66,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits input missing"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 69,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits unavailable"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 70,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits software error"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 77,
+      "convention": "sysexits"
+    },
+    "expected": "sysexits permission denied"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 127,
+      "convention": "shell"
+    },
+    "expected": "shell command not found"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 126,
+      "convention": "shell"
+    },
+    "expected": "shell not executable"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 137,
+      "convention": "shell"
+    },
+    "expected": "shell signal status"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 129,
+      "convention": "shell"
+    },
+    "expected": "shell signal status"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 159,
+      "convention": "shell"
+    },
+    "expected": "shell signal status"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 160,
+      "convention": "shell"
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 128,
+      "convention": "shell"
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 137
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 127
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": "shell"
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 137,
+      "convention": "sysexits"
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 0,
+      "convention": "sysexits"
+    },
+    "expected": "Success"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 1
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 128
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 255
+    },
+    "expected": "Command failed"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": "78"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "\t\n",
+      "exit_code": 78,
+      "convention": "sysexits"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml\u0000junk",
+      "exit_code": 78,
+      "convention": "sysexits"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exit_code": 78,
+      "convention": "sysexits"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": "sysexits\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "command": "execlayer verify --config ./policy.toml",
+      "exit_code": 78,
+      "convention": "{\"convention\":\"sysexits\"}"
+    },
+    "expected": "Unverified"
+  }
+]

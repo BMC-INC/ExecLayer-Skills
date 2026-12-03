@@ -1,0 +1,393 @@
+[
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "123456789012"
+        }
+      }
+    },
+    "expected": "Source account condition"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "No source condition"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:us-west-2:123456789012:schedule-group/default"
+        }
+      }
+    },
+    "expected": "Source ARN pattern"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "events.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnEquals": {
+          "aws:SourceArn": "arn:aws:events:us-west-2:123456789012:rule/nightly"
+        }
+      }
+    },
+    "expected": "Source ARN equality"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "123456789012"
+        },
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:us-west-2:123456789012:schedule/*"
+        }
+      }
+    },
+    "expected": "Source account and ARN pattern"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:*:123456789012:schedule/*"
+        }
+      }
+    },
+    "expected": "Source ARN pattern"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "Bool": {
+          "aws:SecureTransport": "true"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "12345678901"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:*:*:*:*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnEquals": {
+          "aws:SourceArn": "arn:aws:events:*:123456789012:rule/*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "123456789012\u0000junk"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "123456789012\u0000junk"
+        },
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:us-west-2:123456789012:schedule/a\u0000junk"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": [
+            "123456789012"
+          ]
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": "{\"StringEquals\":{\"aws:SourceAccount\":\"123456789012\"}}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {}
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "\t\n"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::123456789012:root"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": [
+          "scheduler.amazonaws.com"
+        ]
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "\t\n"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "*.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com\u0000junk"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRoleWithWebIdentity"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Deny",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:*:*:123456789012:schedule/*"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:eu-west-1::123456789012:group"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:scheduler:*:123456789012:"
+        }
+      }
+    },
+    "expected": "Unverified"
+  }
+]

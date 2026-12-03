@@ -1,0 +1,184 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Loudness in range"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1399
+    },
+    "expected": "Loudness out of range"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1300,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": "-1800",
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": 1.5,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": true,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": null,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": "{\"k\":1}",
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1800
+    },
+    "expected": "Loudness in range"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": -1801
+    },
+    "expected": "Loudness out of range"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": 0
+    },
+    "expected": "Loudness out of range"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1000000001,
+      "max_lufs": -1400,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": -1400,
+      "measured_lufs": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "min_lufs": -1800,
+      "max_lufs": 1000000001,
+      "measured_lufs": -1400
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Handles available"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 10
+    },
+    "expected": "Insufficient handles"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 101,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": "100",
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 1.5,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": true,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": null,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": "{\"k\":1}",
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 91,
+      "out_frame": 10,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": -1,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 0,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 0,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Insufficient handles"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 100,
+      "handles": 9
+    },
+    "expected": "Insufficient handles"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 1000000001,
+      "in_frame": 10,
+      "out_frame": 91,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "source_frames": 100,
+      "in_frame": 10,
+      "out_frame": 10,
+      "handles": 9
+    },
+    "expected": "Unverified"
+  }
+]

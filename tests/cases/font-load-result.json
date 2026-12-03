@@ -1,0 +1,163 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Font reported loaded"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "error",
+      "deadline_passed": true
+    },
+    "expected": "Font reported error"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "unknown",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "status": "loaded",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded",
+      "deadline_passed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded",
+      "deadline_passed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "{\"k\":1}",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded\u0000junk",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loading",
+      "deadline_passed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loading",
+      "deadline_passed": true
+    },
+    "expected": "Font still pending"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "unloaded",
+      "deadline_passed": true
+    },
+    "expected": "Font still pending"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded",
+      "deadline_passed": false
+    },
+    "expected": "Font reported loaded"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "LOADING",
+      "deadline_passed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "loaded"
+    },
+    "expected": "Unverified"
+  }
+]

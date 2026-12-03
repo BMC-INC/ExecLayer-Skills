@@ -1,0 +1,201 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Shift within budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 101,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Shift over budget"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": "100",
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 1.5,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": true,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": null,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 100,
+      "complete": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": "{\"k\":1}",
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 1,
+      "budget_milli": 0,
+      "complete": true
+    },
+    "expected": "Shift over budget"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": -1,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": -1,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 1000000001,
+      "budget_milli": 100,
+      "complete": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "cls_milli": 100,
+      "budget_milli": 1000000001,
+      "complete": true
+    },
+    "expected": "Unverified"
+  }
+]

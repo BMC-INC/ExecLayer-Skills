@@ -1,0 +1,423 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Units cover promise"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 51,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Promise exceeds units"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 0,
+      "promised": 1,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Promise exceeds units"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 0,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": -1,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1\u0000junk",
+      "offer_sku": "p1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": "{\"promised\":50}",
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 1000000001,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": "1",
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 1.5,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": true,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": "{\"n\":1}",
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": -1,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 1000000001,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": "1",
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 1.5,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": true,
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": "{\"n\":1}",
+      "inventory_sku": "p1",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": 1,
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": true,
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "\u0000junk",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "\t\n",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1\u0000junk",
+      "offer_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "remaining": 50,
+      "promised": 50,
+      "inventory_sku": "p1",
+      "offer_sku": "p1\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

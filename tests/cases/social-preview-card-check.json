@@ -1,0 +1,363 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Preview fields present"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": false,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Preview field missing"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "failed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": false,
+      "has_image": false,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Preview field missing"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": "true",
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": "{\"has_description\":true}",
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": "true",
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": 1,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": 0,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": null,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": 1,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": 0,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": null,
+      "has_description": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": "true",
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": 1,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": 0,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": null,
+      "crawl": "complete"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "has_title": true,
+      "has_image": true,
+      "has_description": true,
+      "crawl": "{\"crawl\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

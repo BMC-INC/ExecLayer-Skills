@@ -1,0 +1,433 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Adjacent markers ordered"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 0
+    },
+    "expected": "Chapter times overlap or reverse"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 3,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 1,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 500,
+      "next_ms": 500
+    },
+    "expected": "Chapter times overlap or reverse"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": -1,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": "{\"next_ms\":500}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": -1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1000000001,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": "1",
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1.5,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": true,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": "{\"n\":1}",
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": -1,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 1000000001,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": "1",
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 1.5,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": true,
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": "{\"n\":1}",
+      "first_ms": 0,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 1000000001,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": "1",
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 1.5,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": true,
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": "{\"n\":1}",
+      "next_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "first_index": 1,
+      "next_index": 2,
+      "first_ms": 0,
+      "next_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

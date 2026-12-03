@@ -95,6 +95,76 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [IAM Statement Wildcards](skills/iam-statement-wildcards/SKILL.md) | Flag wildcard actions and resources in one IAM policy statement. |
+| [IAM Trust Source Condition](skills/iam-trust-source-condition/SKILL.md) | Check whether a service trust statement limits which account or resource can assume the role. |
+| [Docker Image User](skills/docker-image-user/SKILL.md) | Tell whether an image's configured user runs the container as root. |
+| [Docker Healthcheck Config](skills/docker-healthcheck-config/SKILL.md) | Tell whether an image defines, disables or omits a container health check. |
+| [Docker Restart Policy](skills/docker-restart-policy/SKILL.md) | Translate a container restart policy into its restart behavior. |
+| [Event Cooldown Decision](skills/event-cooldown-decision/SKILL.md) | Decide whether an event fires or falls inside the cooldown after the last firing. |
+| [SQS Redrive Policy](skills/sqs-redrive-policy/SKILL.md) | Confirm a queue's redrive policy names a separate dead-letter queue. |
+| [Lambda Architecture](skills/lambda-architecture/SKILL.md) | Report which instruction set a Lambda function runs on. |
+| [DynamoDB Point-in-Time Recovery](skills/dynamodb-point-in-time-recovery/SKILL.md) | Tell whether point-in-time recovery is on for one DynamoDB table. |
+| [CLI Exit Code](skills/cli-exit-code/SKILL.md) | Translate a command's exit code using common shell and sysexits conventions. |
+| [Scheduled Post Window](skills/scheduled-post-window/SKILL.md) | Check whether a proposed UTC epoch second falls within a campaign's half-open publication window. |
+| [Post Destination Match](skills/post-destination-match/SKILL.md) | Compare case-sensitive opaque destination IDs in the approval record and draft on the same provider. |
+| [Carousel Order Check](skills/carousel-order-check/SKILL.md) | Compare the expected and observed 1-based position of one identified asset. |
+| [Campaign UTM Completeness](skills/campaign-utm-completeness/SKILL.md) | Check that the supplied source, medium, and campaign tags are each present as text. |
+| [Claim Evidence Expiry](skills/claim-evidence-expiry/SKILL.md) | Compare a claim's evidence expiry with a proposed publication instant. |
+| [Split Test Allocation](skills/split-test-allocation/SKILL.md) | Check whether two positive traffic shares sum to 10000 basis points. |
+| [Campaign Frequency Cap](skills/campaign-frequency-cap/SKILL.md) | Decide whether one more impression would exceed a cap for one user and one window. |
+| [Promo Inventory Budget](skills/promo-inventory-budget/SKILL.md) | Compare remaining campaign units with the units promised in one offer draft. |
+| [Social Preview Card Check](skills/social-preview-card-check/SKILL.md) | Check the title, image, and description flags from one completed card crawl. |
+| [Campaign Click Rate Floor](skills/campaign-click-rate-floor/SKILL.md) | Compare unique clickers divided by delivered recipients with a caller basis-point floor. |
+| [PDF Page Inventory](skills/pdf-page-inventory/SKILL.md) | Compare expected and observed page counts from one PDF page inventory. |
+| [Slide Speaker Notes Coverage](skills/slide-speaker-notes-coverage/SKILL.md) | Compare required slides with the count of slides that have nonblank presenter notes. |
+| [Spreadsheet Formula Error Count](skills/spreadsheet-formula-error-count/SKILL.md) | Classify the formula-error count from one completed sheet calculation. |
+| [CSV Header Contract](skills/csv-header-contract/SKILL.md) | Classify missing, duplicate, and unexpected columns from one completed header audit. |
+| [Document Redaction Inventory](skills/document-redaction-inventory/SKILL.md) | Compare requested, applied, and reviewed redaction marks on one export. |
+| [Image Attribution Fields](skills/image-attribution-fields/SKILL.md) | Check creator, credit, and source on an asset already flagged as requiring credit. |
+| [Translation Key Coverage](skills/translation-key-coverage/SKILL.md) | Compare source, translated, missing, and extra key counts from one completed locale diff. |
+| [Document Language Tag Match](skills/document-language-tag-match/SKILL.md) | Compare requested and declared primary language codes as two lowercase ASCII letters. |
+| [Export File Count](skills/export-file-count/SKILL.md) | Reconcile required, produced, and omitted files from one completed export manifest. |
+| [Chapter Marker Order](skills/chapter-marker-order/SKILL.md) | Check that one pair of adjacent chapter markers has strictly increasing start times. |
+| [MCP Protocol Version Match](skills/mcp-protocol-version-match/SKILL.md) | Compare requested and negotiated MCP protocol tokens from one completed handshake. |
+| [MCP Pagination Termination](skills/mcp-pagination-termination/SKILL.md) | Classify one page transition from the current cursor, the successor cursor, and the final flag. |
+| [MCP Tool Schema Revision](skills/mcp-tool-schema-revision/SKILL.md) | Compare registry and served schema revision labels for the same tool and provider. |
+| [Webhook Delivery Terminal](skills/webhook-delivery-terminal/SKILL.md) | Classify one recorded terminal HTTP status for an identified webhook attempt. |
+| [Workflow Disabled Trigger](skills/workflow-disabled-trigger/SKILL.md) | Check the scheduled trigger on a workflow that is recorded as paused. |
+| [Task Retry Exhaustion](skills/task-retry-exhaustion/SKILL.md) | Compare a completed failed-attempt count with a positive total-attempt limit. |
+| [Message Age Budget](skills/message-age-budget/SKILL.md) | Compare the age of one undelivered queue message with the caller's age budget. |
+| [Scheduler Missed Window](skills/scheduler-missed-window/SKILL.md) | Check a recorded job start against its scheduled time plus grace. |
+| [Backup Restore Rehearsal](skills/backup-restore-rehearsal/SKILL.md) | Compare restored and expected object counts with one recorded integrity result. |
+| [Service Error Budget Burn](skills/service-error-budget-burn/SKILL.md) | Compare failed requests with a basis-point allowance in one complete request window. |
+| [Video Frame Rate Conformance](skills/video-frame-rate-conformance/SKILL.md) | Compare two positive frame-rate fractions by cross multiplication. |
+| [Audio Channel Layout Check](skills/audio-channel-layout-check/SKILL.md) | Match a declared channel count to mono, stereo, or 5.1. |
+| [Subtitle Track Language Check](skills/subtitle-track-language-check/SKILL.md) | Compare two three-letter subtitle language tags. |
+| [Audio Loudness Window](skills/audio-loudness-window/SKILL.md) | Compare integrated loudness with an inclusive hundredths-of-LUFS window. |
+| [Video Keyframe Spacing](skills/video-keyframe-spacing/SKILL.md) | Compare a completed keyframe gap with its millisecond budget. |
+| [Video Color Tag Set](skills/video-color-tag-set/SKILL.md) | Compare color primaries, transfer, and matrix with a BT.709 profile. |
+| [Edit Source Handle Budget](skills/edit-source-handle-budget/SKILL.md) | Check source-frame handles around a half-open edit interval. |
+| [Audio Video End Skew](skills/audio-video-end-skew/SKILL.md) | Compare audio and video end times within a millisecond tolerance. |
+| [Render Frame Completeness](skills/render-frame-completeness/SKILL.md) | Check a completed frame inventory for count, duplicates, and range. |
+| [Thumbnail Safe Rectangle](skills/thumbnail-safe-rectangle/SKILL.md) | Check that a half-open artwork rectangle stays inside the canvas inset. |
+| [Viewport Horizontal Overflow](skills/viewport-horizontal-overflow/SKILL.md) | Compare viewport client width with document scroll width. |
+| [Keyboard Focus Return](skills/keyboard-focus-return/SKILL.md) | Check whether Escape restored focus to the modal opener. |
+| [Image Alt Role Check](skills/image-alt-role-check/SKILL.md) | Check informative and decorative image alt text. |
+| [Form Error Association](skills/form-error-association/SKILL.md) | Check that a single error id is the field's described-by token. |
+| [Reduced Motion Probe](skills/reduced-motion-probe/SKILL.md) | Check whether reduced motion shortens one shared transition. |
+| [Touch Target Budget](skills/touch-target-budget/SKILL.md) | Compare both touch-target dimensions with a minimum pixel size. |
+| [Responsive Source Density](skills/responsive-source-density/SKILL.md) | Check that intrinsic width covers CSS width times device pixel ratio. |
+| [Font Load Result](skills/font-load-result/SKILL.md) | Classify one FontFace status against a supplied time limit. |
+| [Layout Shift Budget](skills/layout-shift-budget/SKILL.md) | Compare a completed layout-shift sample with a thousandths budget. |
+| [Accessibility Regression Count](skills/accessibility-regression-count/SKILL.md) | Compare serious accessibility finding counts for one rule set and page. |
+| [Test Suite Completeness](skills/test-suite-completeness/SKILL.md) | Check that a completed suite ran every planned test and none failed. |
+| [Flaky Rerun Signal](skills/flaky-rerun-signal/SKILL.md) | Classify a fail followed by a later result on the same revision. |
+| [Review Revision Drift](skills/review-revision-drift/SKILL.md) | Compare a review's full Git SHA-1 with the pull request head. |
+| [Migration Roundtrip Count](skills/migration-roundtrip-count/SKILL.md) | Compare before, migrated, and restored row counts from one rehearsal. |
+| [API Contract Removal Check](skills/api-contract-removal-check/SKILL.md) | Classify removed operations and newly required fields in one API diff. |
+| [Docs Version Match](skills/docs-version-match/SKILL.md) | Compare documented and installed plain numeric version triplets. |
+| [Coverage Floor Check](skills/coverage-floor-check/SKILL.md) | Compare line coverage with a basis-point floor by cross multiplication. |
+| [Artifact Retention Deadline](skills/artifact-retention-deadline/SKILL.md) | Compare an artifact's exclusive expiry with a required-through instant. |
+| [Dependency Lock Resolution](skills/dependency-lock-resolution/SKILL.md) | Compare an exact version request with the locked triplet. |
+| [Changelog Release Heading](skills/changelog-release-heading/SKILL.md) | Compare a v-prefixed changelog heading with the requested release tag. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 

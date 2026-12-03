@@ -1,0 +1,423 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Evidence current at target"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 200,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Evidence expired at target"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 199,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Evidence expired at target"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 0,
+      "publish_at": 0,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Evidence expired at target"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1\u0000junk",
+      "draft_claim": "c1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "{\"evidence_claim\":\"c1\"}",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": -1,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 4102444801,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": "1",
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 1.5,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": true,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": "{\"n\":1}",
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": -1,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 4102444801,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": "1",
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 1.5,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": true,
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": "{\"n\":1}",
+      "evidence_claim": "c1",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": 1,
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": true,
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "\u0000junk",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "\t\n",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1\u0000junk",
+      "draft_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "expires": 201,
+      "publish_at": 200,
+      "evidence_claim": "c1",
+      "draft_claim": "c1\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "10001:10001"
+      }
+    },
+    "expected": "Non-root UID"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": ""
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "0"
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "root:root"
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "0:1000"
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "1000"
+      }
+    },
+    "expected": "Non-root UID"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "node"
+      }
+    },
+    "expected": "Named user"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "app:app"
+      }
+    },
+    "expected": "Named user"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "00"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "App"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "1000:a b"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "1000\u0000junk"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": null
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {}
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:abc",
+      "Config": {
+        "User": "10001:10001"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1\u0000junk",
+      "Config": {
+        "User": "10001:10001"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "0:0"
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "root"
+      }
+    },
+    "expected": "Runs as root"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "\t\n"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "0\u0000junk"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "root:\u0000junk"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": 0
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": "{\"User\":\"root\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "Config": {
+        "User": "1000"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      "Config": {
+        "User": "1000"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "Config": {
+        "User": "1000"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "0:"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "1001:x:y"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "1001:$"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "root:bad:group"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Id": "sha256:a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1a3f1",
+      "Config": {
+        "User": "app:"
+      }
+    },
+    "expected": "Unverified"
+  }
+]

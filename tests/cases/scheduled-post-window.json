@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Inside posting window"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 200
+    },
+    "expected": "Outside posting window"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 100,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 99
+    },
+    "expected": "Outside posting window"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 0
+    },
+    "expected": "Outside posting window"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 200,
+      "closes": 100,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 0,
+      "closes": 0,
+      "scheduled": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 0,
+      "closes": 4102444800,
+      "scheduled": 4102444800
+    },
+    "expected": "Outside posting window"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": -1,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 4102444801,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": "1",
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 1.5,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": true,
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": "{\"n\":1}",
+      "closes": 200,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": -1,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 4102444801,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": "1",
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 1.5,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": true,
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": "{\"n\":1}",
+      "scheduled": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "opens": 100,
+      "closes": 200,
+      "scheduled": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

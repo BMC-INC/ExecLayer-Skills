@@ -1,0 +1,147 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Alt convention met"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative",
+      "alt": ""
+    },
+    "expected": "Alt convention missed"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "unknown",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "role": "informative",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "{\"k\":1}",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative\u0000junk",
+      "alt": "Bird\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative",
+      "alt": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "informative",
+      "alt": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "decorative",
+      "alt": ""
+    },
+    "expected": "Alt convention met"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "decorative",
+      "alt": "Bird"
+    },
+    "expected": "Alt convention missed"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "role": "presentation",
+      "alt": "Bird"
+    },
+    "expected": "Unverified"
+  }
+]
