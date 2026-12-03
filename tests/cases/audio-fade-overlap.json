@@ -1,0 +1,337 @@
+[
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": 59,
+      "clip_samples": 100
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": 61,
+      "clip_samples": 100
+    },
+    "expected": "Fades overlap"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 0,
+      "fade_out_samples": 0,
+      "clip_samples": 0
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 1,
+      "fade_out_samples": 0,
+      "clip_samples": 0
+    },
+    "expected": "Fades overlap"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 0,
+      "fade_out_samples": 0,
+      "clip_samples": 100
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 1000000000,
+      "fade_out_samples": 0,
+      "clip_samples": 1000000000
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 1000000000,
+      "fade_out_samples": 1,
+      "clip_samples": 1000000000
+    },
+    "expected": "Fades overlap"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": -1,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": -1,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 1000000001,
+      "fade_out_samples": 0,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 0,
+      "fade_out_samples": 1000000001,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 0,
+      "fade_out_samples": 0,
+      "clip_samples": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": " clip-a\n",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Fades meet within the clip"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"clip_id\": \"clip-a\", \"fade_in_samples\": 40, \"fade_out_samples\": 60, \"clip_samples\": 100}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\t\n",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\u0000junk",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a\u0000junk",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": " ",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "\u00a0",
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": 1,
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": true,
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": null,
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": {
+        "k": 1
+      },
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fade_in_samples": 40,
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": "60",
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": 1.5,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": true,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": null,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": "{\"k\":1}",
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": {
+        "k": 1
+      },
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": [
+        60
+      ],
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": "\t\n",
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "fade_out_samples": "\u0000junk",
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_in_samples": 40,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "clip_id": "clip-a",
+      "fade_out_samples": 60,
+      "clip_samples": 100
+    },
+    "expected": "Unverified"
+  }
+]

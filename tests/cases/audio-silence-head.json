@@ -1,0 +1,364 @@
+[
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 7,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 9,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Silence exceeds allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 0,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 100,
+      "max_silent_samples": 100,
+      "total_samples": 100
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 100,
+      "max_silent_samples": 99,
+      "total_samples": 100
+    },
+    "expected": "Silence exceeds allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 5,
+      "max_silent_samples": 10,
+      "total_samples": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 0,
+      "max_silent_samples": 0,
+      "total_samples": 0
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 1,
+      "max_silent_samples": 10,
+      "total_samples": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 3,
+      "max_silent_samples": 100,
+      "total_samples": 3
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 1000000000,
+      "max_silent_samples": 1000000000,
+      "total_samples": 1000000000
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": -1,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": -1,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 1000000001,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 1000000001,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": " track-a\n",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Silence within allowance"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"track_id\": \"track-a\", \"initial_silent_samples\": 8, \"max_silent_samples\": 8, \"total_samples\": 100}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "\t\n",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "\u0000junk",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a\u0000junk",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": " ",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "\u00a0",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": 1,
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": true,
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": null,
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": {
+        "k": 1
+      },
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": "8",
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 1.5,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": true,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": null,
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": "{\"k\":1}",
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": {
+        "k": 1
+      },
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": [
+        8
+      ],
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": "\t\n",
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": "\u0000junk",
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "max_silent_samples": 8,
+      "total_samples": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "track_id": "track-a",
+      "initial_silent_samples": 8,
+      "max_silent_samples": 8
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "One default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": 0
+    },
+    "expected": "No default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": 2
+    },
+    "expected": "Multiple default audio tracks"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 2,
+      "default_audio_tracks": 2
+    },
+    "expected": "Multiple default audio tracks"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1,
+      "default_audio_tracks": 1
+    },
+    "expected": "One default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1,
+      "default_audio_tracks": 0
+    },
+    "expected": "No default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 0,
+      "default_audio_tracks": 0
+    },
+    "expected": "No default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 0,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 3,
+      "default_audio_tracks": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1000000000,
+      "default_audio_tracks": 1000000000
+    },
+    "expected": "Multiple default audio tracks"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1000000000,
+      "default_audio_tracks": 1
+    },
+    "expected": "One default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1000000000,
+      "default_audio_tracks": 0
+    },
+    "expected": "No default audio track"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": -1,
+      "default_audio_tracks": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 1000000001,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": " box-a\n",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "One default audio track"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"container_id\": \"box-a\", \"audio_tracks\": 4, \"default_audio_tracks\": 1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "\t\n",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "\u0000junk",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a\u0000junk",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": " ",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "\u00a0",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": 1,
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": true,
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": null,
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": {
+        "k": 1
+      },
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audio_tracks": 4,
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4,
+      "default_audio_tracks": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "audio_tracks": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "container_id": "box-a",
+      "default_audio_tracks": 1
+    },
+    "expected": "Unverified"
+  }
+]
