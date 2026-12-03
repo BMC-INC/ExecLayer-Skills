@@ -1,0 +1,493 @@
+[
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Extension matches media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "jpg",
+      "detected_media_type": "image/jpeg"
+    },
+    "expected": "Extension matches media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "jpeg",
+      "detected_media_type": "image/jpeg"
+    },
+    "expected": "Extension matches media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "pdf",
+      "detected_media_type": "application/pdf"
+    },
+    "expected": "Extension matches media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/jpeg"
+    },
+    "expected": "Extension differs from media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "pdf",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Extension differs from media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "jpg",
+      "detected_media_type": "application/pdf"
+    },
+    "expected": "Extension differs from media type"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": ".png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "PNG",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/jpg"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/pngx"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/png;charset=utf-8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "gif",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png\u0000junk",
+      "detected_media_type": "png\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "\t\n",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": " \t",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": " ",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png\u0000junk",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "\u0000junk",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "PNG",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": " png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png ",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": 1,
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": true,
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "{\"k\":1}",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": {
+        "k": 1
+      },
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": [
+        "png"
+      ],
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": null,
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": " \t"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/png\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "IMAGE/PNG"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": " image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "image/png "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": [
+        "image/png"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png",
+      "detected_media_type": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " \t",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "id\u0000junk",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": {
+        "id": "sample-1"
+      },
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "extension": "png",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "detected_media_type": "image/png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "sample-1",
+      "extension": "png"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
