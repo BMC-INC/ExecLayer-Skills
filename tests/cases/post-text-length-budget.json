@@ -1,0 +1,689 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 19,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 21,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text over length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 0,
+      "platform_limit": 0,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1,
+      "platform_limit": 0,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text over length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "utf16",
+      "limit_unit": "utf16"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 10,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "utf16"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1000000000,
+      "platform_limit": 1000000000,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1000000000,
+      "platform_limit": 999999999,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text over length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 999999999,
+      "platform_limit": 1000000000,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Text within length budget"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "utf-16"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints\u0000junk",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " ",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": {
+        "id": "x"
+      },
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": [
+        "x"
+      ],
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": -1,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1000000001,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": "1",
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1.5,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 1.0,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": true,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": null,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": "{\"n\":1}",
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": [
+        "1"
+      ],
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": -1,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 1000000001,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": "1",
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 1.5,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 1.0,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": true,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": null,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": "{\"n\":1}",
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": [
+        "1"
+      ],
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "\t\n",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "\u0000junk",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": " codepoints",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "CODEPOINTS",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "nope",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": 1,
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": true,
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": null,
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "{\"n\":1}",
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": [
+        "x"
+      ],
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "limit_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "codepoints\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": " codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "CODEPOINTS"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "nope"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints",
+      "limit_unit": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "counted_units": 20,
+      "platform_limit": 20,
+      "count_unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"draft_id\": \"draft-1\", \"counted_units\": 20, \"platform_limit\": 20, \"count_unit\": \"codepoints\", \"limit_unit\": \"codepoints\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

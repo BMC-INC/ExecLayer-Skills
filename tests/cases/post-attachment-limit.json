@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Attachment count within limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 4,
+      "platform_max": 4
+    },
+    "expected": "Attachment count within limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 3,
+      "platform_max": 4
+    },
+    "expected": "Attachment count within limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 5,
+      "platform_max": 4
+    },
+    "expected": "Attachment count over limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": 0
+    },
+    "expected": "Attachment count within limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1,
+      "platform_max": 0
+    },
+    "expected": "Attachment count over limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1000000000,
+      "platform_max": 1000000000
+    },
+    "expected": "Attachment count within limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1000000000,
+      "platform_max": 999999999
+    },
+    "expected": "Attachment count over limit"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " ",
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": {
+        "id": "x"
+      },
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": [
+        "x"
+      ],
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "attachment_count": 0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": -1,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1000000001,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": "1",
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1.5,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 1.0,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": true,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": null,
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": "{\"n\":1}",
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": [
+        "1"
+      ],
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "platform_max": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0,
+      "platform_max": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "attachment_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"draft_id\": \"draft-1\", \"attachment_count\": 0, \"platform_max\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

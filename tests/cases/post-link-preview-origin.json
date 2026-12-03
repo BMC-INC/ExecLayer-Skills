@@ -1,0 +1,467 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Preview host matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test.evil"
+    },
+    "expected": "Preview host differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "notexample.test"
+    },
+    "expected": "Preview host differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "www.example.test"
+    },
+    "expected": "Preview host differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "https://example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test/path"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.TEST"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test\u0000junk",
+      "preview_host": "example.test\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a",
+      "preview_host": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a"
+    },
+    "expected": "Preview host matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.ab",
+      "preview_host": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.ab"
+    },
+    "expected": "Preview host matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.ab"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example-.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " ",
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": {
+        "id": "x"
+      },
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": [
+        "x"
+      ],
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expected_host": "example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "\t\n",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "\u0000junk",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test\u0000junk",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": " example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test ",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "https://example.test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test/path",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "EXAMPLE.TEST",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example..test",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test.",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "localhost",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": 1,
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": true,
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": null,
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "{\"n\":1}",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": [
+        "x"
+      ],
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "preview_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": " example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "EXAMPLE.TEST"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example..test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "example.test."
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "localhost"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test",
+      "preview_host": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "expected_host": "example.test"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"draft_id\": \"draft-1\", \"expected_host\": \"example.test\", \"preview_host\": \"example.test\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
