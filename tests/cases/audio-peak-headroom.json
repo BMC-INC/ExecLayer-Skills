@@ -1,0 +1,317 @@
+[
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -999,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Peak exceeds the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1001,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -3000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": 0,
+      "ceiling_mdbfs": 0
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": 1,
+      "ceiling_mdbfs": 0
+    },
+    "expected": "Peak exceeds the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1,
+      "ceiling_mdbfs": 0
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000000000,
+      "ceiling_mdbfs": -1000000000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -999999999,
+      "ceiling_mdbfs": -1000000000
+    },
+    "expected": "Peak exceeds the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": 1000000000,
+      "ceiling_mdbfs": 1000000000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": 1000000000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000000000
+    },
+    "expected": "Peak exceeds the ceiling"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000000001,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": 1000000001,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": " mix-a\n",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Peak meets the ceiling"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"mix_id\": \"mix-a\", \"peak_mdbfs\": -1000, \"ceiling_mdbfs\": -1000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\t\n",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u0000junk",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a\u0000junk",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": " ",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u00a0",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": 1,
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": true,
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": null,
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": {
+        "k": 1
+      },
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": "-1000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": [
+        -1000
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000,
+      "ceiling_mdbfs": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "peak_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-a",
+      "ceiling_mdbfs": -1000
+    },
+    "expected": "Unverified"
+  }
+]
