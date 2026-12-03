@@ -1,0 +1,255 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Allocation totals 100 percent"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 4900
+    },
+    "expected": "Allocation total differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 0,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 6000,
+      "arm_b_bp": 6000
+    },
+    "expected": "Allocation total differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 10000,
+      "arm_b_bp": 10000
+    },
+    "expected": "Allocation total differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": -5,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": "{\"arm_a_bp\":5000}",
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": -1,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 10001,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": "1",
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 1.5,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": true,
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": "{\"n\":1}",
+      "arm_b_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "arm_a_bp": 5000,
+      "arm_b_bp": 0
+    },
+    "expected": "Unverified"
+  }
+]

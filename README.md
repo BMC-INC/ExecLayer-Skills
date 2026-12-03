@@ -110,6 +110,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Carousel Order Check](skills/carousel-order-check/SKILL.md) | Compare the expected and observed 1-based position of one identified asset. |
 | [Campaign UTM Completeness](skills/campaign-utm-completeness/SKILL.md) | Check that the supplied source, medium, and campaign tags are each present as text. |
 | [Claim Evidence Expiry](skills/claim-evidence-expiry/SKILL.md) | Compare a claim's evidence expiry with a proposed publication instant. |
+| [Split Test Allocation](skills/split-test-allocation/SKILL.md) | Check whether two positive traffic shares sum to 10000 basis points. |
+| [Campaign Frequency Cap](skills/campaign-frequency-cap/SKILL.md) | Decide whether one more impression would exceed a cap for one user and one window. |
+| [Promo Inventory Budget](skills/promo-inventory-budget/SKILL.md) | Compare remaining campaign units with the units promised in one offer draft. |
+| [Social Preview Card Check](skills/social-preview-card-check/SKILL.md) | Check the title, image, and description flags from one completed card crawl. |
+| [Campaign Click Rate Floor](skills/campaign-click-rate-floor/SKILL.md) | Compare unique clickers divided by delivered recipients with a caller basis-point floor. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
