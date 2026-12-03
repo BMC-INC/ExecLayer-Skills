@@ -54,6 +54,9 @@ Passing releases receive a signed decision and a signed export of the exact byte
 
 | Skill | Output |
 | --- | --- |
+| [Attested Skill Finder](skills/attested-skill-finder/SKILL.md) | Recommend a requested skill only when its Clawbrary attestation and receipt hash agree. |
+| [Skill Submission Readiness](skills/skill-submission-readiness/SKILL.md) | Check a proposed skill manifest against the ExecLayer submission rules. |
+| [Governed Post Approval](skills/governed-post-approval/SKILL.md) | Allow a drafted post only when a recorded human approval matches that draft. |
 | [Release Evidence Triage](skills/release-evidence-triage/SKILL.md) | A claim-by-claim assessment of which release stages the supplied evidence supports. |
 | [GitHub Check Run Outcome](skills/github-check-run-outcome/SKILL.md) | Separate an unfinished GitHub check from its recorded conclusion. |
 | [GitHub Deployment Status](skills/github-deployment-status/SKILL.md) | Translate one deployment status into an environment-specific handoff. |

@@ -1,0 +1,300 @@
+[
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        }
+      ]
+    },
+    "expected": "Attested skill recommended"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        }
+      ]
+    },
+    "expected": "Candidate refused"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "unsigned",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "Candidate refused"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "unattested",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "Candidate refused"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "hours-export",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "No attested match"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": []
+    },
+    "expected": "No attested match"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        },
+        {
+          "name": "notes-archive",
+          "attestation": "unattested",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "Attested skill recommended"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "\t\n",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+          "receipt_sha256": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "hours-export"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "{\"name\":\"hours-export\",\"attestation\":\"clawbrary\"}"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        },
+        {
+          "name": "notes-archive",
+          "attestation": "unattested",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "ledger-reconcile",
+          "attestation": "unsigned",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested": "ledger-reconcile\u0000junk",
+      "candidates": [
+        {
+          "name": "ledger-reconcile",
+          "attestation": "clawbrary",
+          "content_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "receipt_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        {
+          "name": "hours-export",
+          "attestation": "unsigned",
+          "content_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+          "receipt_sha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+        }
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

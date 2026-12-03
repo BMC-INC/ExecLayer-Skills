@@ -8,7 +8,22 @@ import sqlite3
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-CASES = json.loads((ROOT / 'tests/record-cases.json').read_text())
+
+
+def load_cases():
+    """Load shared fixtures, then one JSON array per slug under tests/cases/."""
+    cases = json.loads((ROOT / 'tests/record-cases.json').read_text())
+    extra = ROOT / 'tests' / 'cases'
+    if extra.is_dir():
+        for path in sorted(extra.glob('*.json')):
+            slug = path.stem
+            if slug in cases:
+                raise RuntimeError(f'fixture slug {slug} is already in record-cases.json')
+            cases[slug] = json.loads(path.read_text())
+    return cases
+
+
+CASES = load_cases()
 
 
 # Mirrors scripts/record_release/qualify.py::exercise in BMC-INC/Agent-Clawbrary
