@@ -95,6 +95,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Caption Overrun Check](skills/caption-overrun-check/SKILL.md) | Determine whether any caption cue ends after the supplied video duration. |
 | [Aspect Ratio Check](skills/aspect-ratio-check/SKILL.md) | Determine whether display pixels match the requested aspect ratio. |
 | [Final Cut Hash Check](skills/final-cut-hash-check/SKILL.md) | Determine whether the final-cut digest matches the approved cut. |
+| [Touch Target Budget](skills/touch-target-budget/SKILL.md) | Compare both touch-target dimensions with a minimum pixel size. |
+| [Responsive Source Density](skills/responsive-source-density/SKILL.md) | Check that intrinsic width covers CSS width times device pixel ratio. |
+| [Font Load Result](skills/font-load-result/SKILL.md) | Classify one FontFace status against a supplied time limit. |
+| [Layout Shift Budget](skills/layout-shift-budget/SKILL.md) | Compare a completed layout-shift sample with a thousandths budget. |
+| [Accessibility Regression Count](skills/accessibility-regression-count/SKILL.md) | Compare serious accessibility finding counts for one rule set and page. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
