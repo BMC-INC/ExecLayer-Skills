@@ -1,0 +1,317 @@
+[
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Adjacent steps increase"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 14001
+    },
+    "expected": "Adjacent steps increase"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 14000
+    },
+    "expected": "Adjacent steps are equal"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 13999
+    },
+    "expected": "Adjacent steps are inverted"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 16000,
+      "larger_milli_px": 14000
+    },
+    "expected": "Adjacent steps are inverted"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1,
+      "larger_milli_px": 1
+    },
+    "expected": "Adjacent steps are equal"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1,
+      "larger_milli_px": 2
+    },
+    "expected": "Adjacent steps increase"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 2,
+      "larger_milli_px": 1
+    },
+    "expected": "Adjacent steps are inverted"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1000000000,
+      "larger_milli_px": 1000000000
+    },
+    "expected": "Adjacent steps are equal"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 999999999,
+      "larger_milli_px": 1000000000
+    },
+    "expected": "Adjacent steps increase"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1000000000,
+      "larger_milli_px": 999999999
+    },
+    "expected": "Adjacent steps are inverted"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 0,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": -1,
+      "larger_milli_px": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1000000001,
+      "larger_milli_px": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 1,
+      "larger_milli_px": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": " scale-a\n",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Adjacent steps increase"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"scale_id\": \"scale-a\", \"smaller_milli_px\": 14000, \"larger_milli_px\": 16000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "\t\n",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "\u0000junk",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a\u0000junk",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": " ",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "\u00a0",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": 1,
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": true,
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": null,
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": {
+        "k": 1
+      },
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": "16000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": [
+        16000
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000,
+      "larger_milli_px": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "smaller_milli_px": 14000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scale_id": "scale-a",
+      "larger_milli_px": 16000
+    },
+    "expected": "Unverified"
+  }
+]

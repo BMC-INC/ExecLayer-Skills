@@ -1,0 +1,364 @@
+[
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 45,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 44,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure below bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 75,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 76,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure above bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 0,
+      "min_chars": 0,
+      "max_chars": 0
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 1,
+      "min_chars": 0,
+      "max_chars": 0
+    },
+    "expected": "Line measure above bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 0,
+      "min_chars": 1,
+      "max_chars": 1
+    },
+    "expected": "Line measure below bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 1,
+      "min_chars": 1,
+      "max_chars": 1
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 2,
+      "min_chars": 1,
+      "max_chars": 1
+    },
+    "expected": "Line measure above bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 60,
+      "min_chars": 80,
+      "max_chars": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 1000000000,
+      "min_chars": 0,
+      "max_chars": 1000000000
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 1000000000,
+      "min_chars": 0,
+      "max_chars": 999999999
+    },
+    "expected": "Line measure above bounds"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": -1,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": -1,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 1000000001,
+      "min_chars": 0,
+      "max_chars": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": " block-a\n",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Line measure within bounds"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"block_id\": \"block-a\", \"characters_on_line\": 66, \"min_chars\": 45, \"max_chars\": 75}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "\t\n",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "\u0000junk",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a\u0000junk",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": " ",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "\u00a0",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": 1,
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": true,
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": null,
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": {
+        "k": 1
+      },
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": "75"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": [
+        75
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45,
+      "max_chars": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "characters_on_line": 66,
+      "min_chars": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "block_id": "block-a",
+      "min_chars": 45,
+      "max_chars": 75
+    },
+    "expected": "Unverified"
+  }
+]

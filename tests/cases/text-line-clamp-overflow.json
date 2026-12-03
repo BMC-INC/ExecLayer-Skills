@@ -1,0 +1,285 @@
+[
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 2,
+      "visible_line_cap": 3
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 4,
+      "visible_line_cap": 3
+    },
+    "expected": "Lines exceed the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 0,
+      "visible_line_cap": 0
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 1,
+      "visible_line_cap": 0
+    },
+    "expected": "Lines exceed the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 0,
+      "visible_line_cap": 1
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 1000000000,
+      "visible_line_cap": 1000000000
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 1000000000,
+      "visible_line_cap": 999999999
+    },
+    "expected": "Lines exceed the clamp"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": -1,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 1000000001,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 0,
+      "visible_line_cap": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": " node-a\n",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Lines fit the clamp"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"node_id\": \"node-a\", \"natural_lines\": 3, \"visible_line_cap\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\t\n",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\u0000junk",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a\u0000junk",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": " ",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "\u00a0",
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": 1,
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": true,
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": null,
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": {
+        "k": 1
+      },
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "natural_lines": 3,
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": [
+        3
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3,
+      "visible_line_cap": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "natural_lines": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node_id": "node-a",
+      "visible_line_cap": 3
+    },
+    "expected": "Unverified"
+  }
+]
