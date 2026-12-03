@@ -38,7 +38,7 @@ Start with a passing example and change one required field at a time. Add each a
 | An exact-format string, such as a ratio or digest | Append `\u0000junk` inside a valid JSON string. For digest comparisons, corrupt both copies identically to test whether equality hides an invalid digest. |
 | An array of objects | Replace one object with a plain string, then with a string containing valid-looking object text. Keep a valid sibling to check that one good element cannot hide a bad one. |
 
-The test command above runs single-record worksheets under Clawbrary’s restricted SQLite policy in both local development and PR checks. Only `SELECT` and the functions in [the compatibility test](tests/test_record_worksheets.py) are authorized, with a 100,000-instruction progress limit. If SQLite reports “not authorized”, check the function or operation against that policy. Propose any necessary change in Clawbrary for separate review before relying on it in a skill. Release Evidence Triage uses its own multi-row test contract.
+The test command above runs single-record worksheets under Clawbrary’s restricted SQLite policy in both local development and PR checks. The SQLite authorizer permits select operations and these eight functions: `json`, `json_valid`, `json_type`, `json_extract`, `nullif`, `trim`, `glob` (including the `GLOB` operator), and `substr`. The [compatibility test](tests/test_record_worksheets.py) also applies the worker’s 100,000-instruction progress limit. If SQLite reports “not authorized”, check the function or operation against that policy. Propose any necessary change in Clawbrary for separate review before relying on it in a skill. Release Evidence Triage uses its own multi-row test contract.
 
 ### What happens after merge
 
