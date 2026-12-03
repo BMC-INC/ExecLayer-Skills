@@ -1,0 +1,526 @@
+[
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 10
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 19
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 21
+    },
+    "expected": "Response after deadline"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 0,
+      "deadline_ms": 0,
+      "response_ms": 0
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 0,
+      "deadline_ms": 0,
+      "response_ms": 1
+    },
+    "expected": "Response after deadline"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 0,
+      "deadline_ms": 1000000000,
+      "response_ms": 1000000000
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 0,
+      "deadline_ms": 999999999,
+      "response_ms": 1000000000
+    },
+    "expected": "Response after deadline"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 1000000000,
+      "deadline_ms": 1000000000,
+      "response_ms": 1000000000
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 5,
+      "response_ms": 10
+    },
+    "expected": "Response after deadline"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 5,
+      "response_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 5,
+      "response_ms": 12
+    },
+    "expected": "Response after deadline"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": -1,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 1000000001,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": true,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10.0,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": "10",
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": "{\"n\":1}",
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": {
+        "n": 1
+      },
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": [
+        10
+      ],
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": null,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": -1,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 1000000001,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": true,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20.0,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": "20",
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": "{\"n\":1}",
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": {
+        "n": 1
+      },
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": [
+        20
+      ],
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": null,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": "20"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": [
+        20
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "\t\n",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": " \t",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": " ",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "id\u0000junk",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "\u0000junk",
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": 1,
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": true,
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": null,
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": {
+        "id": "sample-1"
+      },
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sent_ms": 10,
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "deadline_ms": 20,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "response_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_label": "sample-1",
+      "sent_ms": 10,
+      "deadline_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": 1,
+    "expected": "Unverified"
+  },
+  {
+    "record": true,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
