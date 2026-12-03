@@ -1,0 +1,204 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Rate matches"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2000
+    },
+    "expected": "Rate differs"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 0,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": "30000",
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 1.5,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": true,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": null,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": "{\"k\":1}",
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 120000,
+      "want_den": 1001,
+      "got_num": 120000,
+      "got_den": 1000
+    },
+    "expected": "Rate differs"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 0,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": -1,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": -5,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 1001,
+      "got_num": 60000,
+      "got_den": 120001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "want_num": 30000,
+      "want_den": 120001,
+      "got_num": 60000,
+      "got_den": 2002
+    },
+    "expected": "Unverified"
+  }
+]
