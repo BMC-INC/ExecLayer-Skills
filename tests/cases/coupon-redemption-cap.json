@@ -1,0 +1,331 @@
+[
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Redemption cap exhausted"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 0,
+      "maximum": 1
+    },
+    "expected": "Redemptions remaining"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 2,
+      "maximum": 1
+    },
+    "expected": "Redemption cap exceeded"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 0,
+      "maximum": 2
+    },
+    "expected": "Redemptions remaining"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1000000000,
+      "maximum": 1000000000
+    },
+    "expected": "Redemption cap exhausted"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 999999999,
+      "maximum": 1000000000
+    },
+    "expected": "Redemptions remaining"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1000000000,
+      "maximum": 999999999
+    },
+    "expected": "Redemption cap exceeded"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "\t\n",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "\u0000junk",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1\u0000junk",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": " ",
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": 1,
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": true,
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": null,
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": {
+        "id": "x"
+      },
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": [
+        "x"
+      ],
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "redemption_count": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": -1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1000000001,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": "1",
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1.5,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1.0,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": true,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": null,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": "{\"n\":1}",
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": [
+        "1"
+      ],
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1,
+      "maximum": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "coupon_id": "coupon-1",
+      "redemption_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"coupon_id\": \"coupon-1\", \"redemption_count\": 1, \"maximum\": 1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

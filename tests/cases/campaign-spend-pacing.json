@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Spend level with plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 49,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Spend below plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 51,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Spend ahead of plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 0,
+      "elapsed_budget_cents": 0
+    },
+    "expected": "Spend level with plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 0,
+      "elapsed_budget_cents": 1
+    },
+    "expected": "Spend below plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1,
+      "elapsed_budget_cents": 0
+    },
+    "expected": "Spend ahead of plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1000000000,
+      "elapsed_budget_cents": 1000000000
+    },
+    "expected": "Spend level with plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 999999999,
+      "elapsed_budget_cents": 1000000000
+    },
+    "expected": "Spend below plan"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1000000000,
+      "elapsed_budget_cents": 999999999
+    },
+    "expected": "Spend ahead of plan"
+  },
+  {
+    "record": {
+      "campaign_id": "\t\n",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "\u0000junk",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1\u0000junk",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": " ",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": 1,
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": true,
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": null,
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": {
+        "id": "x"
+      },
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": [
+        "x"
+      ],
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "spent_cents": 50,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": -1,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1000000001,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": "1",
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1.5,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 1.0,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": true,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": null,
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": "{\"n\":1}",
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": [
+        "1"
+      ],
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "elapsed_budget_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50,
+      "elapsed_budget_cents": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "spent_cents": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"campaign_id\": \"camp-1\", \"spent_cents\": 50, \"elapsed_budget_cents\": 50}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

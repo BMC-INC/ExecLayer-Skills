@@ -1,0 +1,466 @@
+[
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Destination matches assigned variant"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-b"
+    },
+    "expected": "Destination differs for assigned variant"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "Dest-a"
+    },
+    "expected": "Destination differs for assigned variant"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "\t\n",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue\u0000junk",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a\u0000junk",
+      "served_destination_id": "dest-a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1\u0000junk",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " ",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": null,
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": {
+        "id": "x"
+      },
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": [
+        "x"
+      ],
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "\u0000junk",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": " ",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": 1,
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": true,
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": null,
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": {
+        "id": "x"
+      },
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": [
+        "x"
+      ],
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "\t\n",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "\u0000junk",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a\u0000junk",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": " ",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": 1,
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": true,
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": null,
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": {
+        "id": "x"
+      },
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": [
+        "x"
+      ],
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "served_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": {
+        "id": "x"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a",
+      "served_destination_id": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp-1",
+      "assigned_variant": "blue",
+      "expected_destination_id": "dest-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"experiment_id\": \"exp-1\", \"assigned_variant\": \"blue\", \"expected_destination_id\": \"dest-a\", \"served_destination_id\": \"dest-a\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

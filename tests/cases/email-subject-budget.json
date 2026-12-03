@@ -1,0 +1,505 @@
+[
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 60,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 59,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 61,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Subject over budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 0,
+      "target_max": 0,
+      "unit": "codepoints"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1,
+      "target_max": 0,
+      "unit": "codepoints"
+    },
+    "expected": "Subject over budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 8,
+      "target_max": 8,
+      "unit": "utf16"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "chars"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1000000000,
+      "target_max": 1000000000,
+      "unit": "codepoints"
+    },
+    "expected": "Subject within budget"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1000000000,
+      "target_max": 999999999,
+      "unit": "codepoints"
+    },
+    "expected": "Subject over budget"
+  },
+  {
+    "record": {
+      "campaign_id": "\t\n",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "\u0000junk",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1\u0000junk",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": " ",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": 1,
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": true,
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": null,
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": {
+        "id": "x"
+      },
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": [
+        "x"
+      ],
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": -1,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1000000001,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": "1",
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1.5,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 1.0,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": true,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": null,
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": "{\"n\":1}",
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": [
+        "1"
+      ],
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "target_max": 60,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": -1,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 1000000001,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": "1",
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 1.5,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 1.0,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": true,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": null,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": "{\"n\":1}",
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": [
+        "1"
+      ],
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "unit": "codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": " codepoints"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "CODEPOINTS"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "nope"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60,
+      "unit": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "campaign_id": "camp-1",
+      "subject_units": 40,
+      "target_max": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"campaign_id\": \"camp-1\", \"subject_units\": 40, \"target_max\": 60, \"unit\": \"codepoints\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
