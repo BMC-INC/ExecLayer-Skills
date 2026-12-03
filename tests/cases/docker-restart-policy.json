@@ -1,0 +1,272 @@
+[
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Restarts unless stopped"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "always",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Always restarts"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "no",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "No automatic restart"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": 5
+        }
+      }
+    },
+    "expected": "Restarts on failure with limit"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Restarts on failure without limit"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "always",
+          "MaximumRetryCount": 3
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "Always",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": -1
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": "5"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped"
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "\t\n",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped\u0000junk",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": 1
+        }
+      }
+    },
+    "expected": "Restarts on failure with limit"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": 2147483647
+        }
+      }
+    },
+    "expected": "Restarts on failure with limit"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "on-failure",
+          "MaximumRetryCount": 2147483648
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "no",
+          "MaximumRetryCount": 3
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped",
+          "MaximumRetryCount": 1
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "\t\n",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": 1,
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api",
+      "HostConfig": "{\"RestartPolicy\":{\"Name\":\"always\",\"MaximumRetryCount\":0}}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "Name": "/queueflow-api\u0000junk",
+      "HostConfig": {
+        "RestartPolicy": {
+          "Name": "unless-stopped",
+          "MaximumRetryCount": 0
+        }
+      }
+    },
+    "expected": "Unverified"
+  }
+]
