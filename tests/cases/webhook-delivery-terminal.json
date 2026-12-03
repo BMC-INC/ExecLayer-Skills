@@ -1,0 +1,239 @@
+[
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Delivery acknowledged"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 503,
+      "terminal": true
+    },
+    "expected": "Delivery not acknowledged"
+  },
+  {
+    "record": {
+      "subject": "\t\n",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204,
+      "terminal": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 199,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 600,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 300,
+      "terminal": true
+    },
+    "expected": "Delivery not acknowledged"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 599,
+      "terminal": true
+    },
+    "expected": "Delivery not acknowledged"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "204",
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204,
+      "terminal": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "{\"status\":204}",
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"subject\":\"sample-1\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": " ",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1\u0000junk",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": 1,
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": true,
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "\u0000junk",
+      "status": 204,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": -1,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "1",
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 1.5,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": true,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": "{\"n\":1}",
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 0,
+      "terminal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204,
+      "terminal": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subject": "sample-1",
+      "status": 204,
+      "terminal": 0
+    },
+    "expected": "Unverified"
+  }
+]

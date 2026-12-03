@@ -125,6 +125,11 @@ Passing releases receive a signed decision and a signed export of the exact byte
 | [Document Language Tag Match](skills/document-language-tag-match/SKILL.md) | Compare requested and declared primary language codes as two lowercase ASCII letters. |
 | [Export File Count](skills/export-file-count/SKILL.md) | Reconcile required, produced, and omitted files from one completed export manifest. |
 | [Chapter Marker Order](skills/chapter-marker-order/SKILL.md) | Check that one pair of adjacent chapter markers has strictly increasing start times. |
+| [MCP Protocol Version Match](skills/mcp-protocol-version-match/SKILL.md) | Compare requested and negotiated MCP protocol tokens from one completed handshake. |
+| [MCP Pagination Termination](skills/mcp-pagination-termination/SKILL.md) | Classify one page transition from the current cursor, the successor cursor, and the final flag. |
+| [MCP Tool Schema Revision](skills/mcp-tool-schema-revision/SKILL.md) | Compare registry and served schema revision labels for the same tool and provider. |
+| [Webhook Delivery Terminal](skills/webhook-delivery-terminal/SKILL.md) | Classify one recorded terminal HTTP status for an identified webhook attempt. |
+| [Workflow Disabled Trigger](skills/workflow-disabled-trigger/SKILL.md) | Check the scheduled trigger on a workflow that is recorded as paused. |
 
 Run the offline checks with `python3 -m unittest discover -s tests -v`. Each record worksheet includes a copyable JSON sample. Find regression cases in [the shared fixture file](tests/record-cases.json) and [the per-skill fixtures](tests/cases).
 
