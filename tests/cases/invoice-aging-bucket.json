@@ -1,0 +1,481 @@
+[
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Invoice 1 to 30 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 100,
+      "open_amount": 0
+    },
+    "expected": "Invoice settled"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 10,
+      "open_amount": 1
+    },
+    "expected": "Invoice current"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 9,
+      "open_amount": 1
+    },
+    "expected": "Invoice current"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 11,
+      "open_amount": 1
+    },
+    "expected": "Invoice 1 to 30 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 40,
+      "open_amount": 1
+    },
+    "expected": "Invoice 1 to 30 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 41,
+      "open_amount": 1
+    },
+    "expected": "Invoice 31 to 60 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 70,
+      "open_amount": 1
+    },
+    "expected": "Invoice 31 to 60 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 71,
+      "open_amount": 1
+    },
+    "expected": "Invoice older than 60 days"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 0,
+      "as_of_day": 0,
+      "open_amount": 1
+    },
+    "expected": "Invoice current"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 0,
+      "as_of_day": 61,
+      "open_amount": 1
+    },
+    "expected": "Invoice older than 60 days"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 0,
+      "as_of_day": 60,
+      "open_amount": 1
+    },
+    "expected": "Invoice 31 to 60 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 1000000,
+      "as_of_day": 1000000,
+      "open_amount": 0
+    },
+    "expected": "Invoice settled"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 0,
+      "as_of_day": 1000000,
+      "open_amount": 1000000000
+    },
+    "expected": "Invoice older than 60 days"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 30,
+      "as_of_day": 60,
+      "open_amount": 1
+    },
+    "expected": "Invoice 1 to 30 days past due"
+  },
+  {
+    "record": {
+      "invoice_id": "\t\n",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "\u0000junk",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1\u0000junk",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": " ",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": 1,
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": true,
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": null,
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": {
+        "id": "x"
+      },
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": [
+        "x"
+      ],
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "{\"id\":\"x\"}",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Invoice 1 to 30 days past due"
+  },
+  {
+    "record": {
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": "{\"n\":1}",
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": "1",
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 1.0,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": true,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": null,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": -1,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 1000001,
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "as_of_day": 25,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": "{\"n\":1}",
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": "1",
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 1.0,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": true,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": null,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": -1,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 1000001,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "open_amount": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25,
+      "open_amount": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "due_day": 10,
+      "as_of_day": 25
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
