@@ -1,0 +1,443 @@
+[
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Repeated header within data"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 1
+    },
+    "expected": "First header"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "city",
+      "row_number": 1
+    },
+    "expected": "First row differs from header"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "city",
+      "row_number": 4
+    },
+    "expected": "Ordinary record"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 2
+    },
+    "expected": "Repeated header within data"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 1000000000
+    },
+    "expected": "Repeated header within data"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "Name-age",
+      "row_signature": "name-age",
+      "row_number": 2
+    },
+    "expected": "Ordinary record"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": " name-age ",
+      "row_signature": "name-age",
+      "row_number": 1
+    },
+    "expected": "First header"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "h",
+      "row_signature": "h",
+      "row_number": 1
+    },
+    "expected": "First header"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1\u0000junk",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "{\"id\":\"x\"}",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age",
+      "row_number": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "name-age"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "\t\n",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "\u0000junk",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "x\u0000junk",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "{\"v\":\"x\"}",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": " ",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": 1,
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": true,
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": null,
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "row_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "\t\n",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "\u0000junk",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "x\u0000junk",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "{\"v\":\"x\"}",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": "",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": " ",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": 1,
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": true,
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_signature": null,
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "header_signature": "name-age",
+      "row_number": 4
+    },
+    "expected": "Unverified"
+  }
+]
