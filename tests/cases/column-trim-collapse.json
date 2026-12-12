@@ -1,0 +1,291 @@
+[
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Lost 2 distinctions"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 2,
+      "distinct_trimmed": 1
+    },
+    "expected": "Lost 1 distinction"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": 4
+    },
+    "expected": "No distinctions lost"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 0,
+      "distinct_trimmed": 0
+    },
+    "expected": "No distinctions lost"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 3,
+      "distinct_trimmed": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 1000000000,
+      "distinct_trimmed": 999999999
+    },
+    "expected": "Lost 1 distinction"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 1000000000,
+      "distinct_trimmed": 0
+    },
+    "expected": "Lost 1000000000 distinctions"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 1000000000,
+      "distinct_trimmed": 1000000000
+    },
+    "expected": "No distinctions lost"
+  },
+  {
+    "record": {
+      "column_id": "\t\n",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "\u0000junk",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1\u0000junk",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "{\"id\":\"x\"}",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": " ",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "",
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": 1,
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": true,
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": null,
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "distinct_raw": 4,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": -1,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 1000000001,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": "4",
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": "{\"v\":1}",
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": true,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 1.5,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": null,
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": {
+        "n": 1
+      },
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": [
+        1
+      ],
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_trimmed": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4,
+      "distinct_trimmed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "distinct_raw": 4
+    },
+    "expected": "Unverified"
+  }
+]

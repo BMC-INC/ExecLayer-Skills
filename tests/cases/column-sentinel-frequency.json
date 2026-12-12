@@ -1,0 +1,434 @@
+[
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Sentinel share within limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 21,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Sentinel share above limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 19,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Sentinel share within limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 0,
+      "nonnull_count": 0,
+      "limit_bp": 10000
+    },
+    "expected": "No nonnull values"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 0,
+      "nonnull_count": 0,
+      "limit_bp": 0
+    },
+    "expected": "No nonnull values"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 0,
+      "nonnull_count": 5,
+      "limit_bp": 0
+    },
+    "expected": "Sentinel share within limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 1,
+      "nonnull_count": 5,
+      "limit_bp": 0
+    },
+    "expected": "Sentinel share above limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 1000000000,
+      "nonnull_count": 1000000000,
+      "limit_bp": 10000
+    },
+    "expected": "Sentinel share within limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 1,
+      "nonnull_count": 1000000000,
+      "limit_bp": 0
+    },
+    "expected": "Sentinel share above limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 2,
+      "nonnull_count": 10,
+      "limit_bp": 2000
+    },
+    "expected": "Sentinel share within limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 3,
+      "nonnull_count": 10,
+      "limit_bp": 2000
+    },
+    "expected": "Sentinel share above limit"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 11,
+      "nonnull_count": 10,
+      "limit_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "\t\n",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "\u0000junk",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1\u0000junk",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "{\"id\":\"x\"}",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": " ",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": 1,
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": true,
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": null,
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": -1,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 1000000001,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": "20",
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": "{\"v\":1}",
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": true,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 1.5,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": null,
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": {
+        "n": 1
+      },
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": [
+        1
+      ],
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "nonnull_count": 100,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": -1,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 1000000001,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": "100",
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": "{\"v\":1}",
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": true,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 1.5,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": null,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "limit_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": "2000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100,
+      "limit_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "sentinel_count": 20,
+      "nonnull_count": 100
+    },
+    "expected": "Unverified"
+  }
+]

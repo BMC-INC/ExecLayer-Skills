@@ -1,0 +1,443 @@
+[
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Forbidden nulls"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": true
+    },
+    "expected": "Permitted nulls"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 0,
+      "nulls": 0,
+      "nullable": false
+    },
+    "expected": "Empty sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 0,
+      "nulls": 0,
+      "nullable": true
+    },
+    "expected": "Empty sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 4,
+      "nulls": 0,
+      "nullable": false
+    },
+    "expected": "No nulls in sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 4,
+      "nulls": 0,
+      "nullable": true
+    },
+    "expected": "No nulls in sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1,
+      "nulls": 1,
+      "nullable": false
+    },
+    "expected": "Forbidden nulls"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1,
+      "nulls": 0,
+      "nullable": false
+    },
+    "expected": "No nulls in sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1000000000,
+      "nulls": 1000000000,
+      "nullable": false
+    },
+    "expected": "Forbidden nulls"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1000000000,
+      "nulls": 0,
+      "nullable": true
+    },
+    "expected": "No nulls in sample"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 5,
+      "nulls": 6,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": " col-1 ",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Forbidden nulls"
+  },
+  {
+    "record": {
+      "column_id": "\t\n",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "\u0000junk",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1\u0000junk",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "{\"id\":\"x\"}",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": " ",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": 1,
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": true,
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": null,
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rows": 10,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": -1,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1000000001,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": "10",
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": "{\"v\":1}",
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": true,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 1.5,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": null,
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": {
+        "n": 1
+      },
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": [
+        1
+      ],
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "nulls": 2,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": -1,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 1000000001,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": "2",
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": "{\"v\":1}",
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": true,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 1.5,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": null,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nullable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2,
+      "nullable": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "column_id": "col-1",
+      "rows": 10,
+      "nulls": 2
+    },
+    "expected": "Unverified"
+  }
+]
