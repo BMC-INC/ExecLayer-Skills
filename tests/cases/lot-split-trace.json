@@ -1,0 +1,723 @@
+[
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 8,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Split differs from the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 5,
+      "child_a": 2,
+      "child_b": 3,
+      "waste": 0
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 6,
+      "child_a": 2,
+      "child_b": 3,
+      "waste": 0
+    },
+    "expected": "Split differs from the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 2,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 0
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 3,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 0
+    },
+    "expected": "Split differs from the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 3,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 1
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 2,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 1
+    },
+    "expected": "Split differs from the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 1000000000,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 999999998
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 0,
+      "child_a": 1,
+      "child_b": 1,
+      "waste": 0
+    },
+    "expected": "Split differs from the parent"
+  },
+  {
+    "record": {
+      "lot_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Split accounts for the parent"
+  },
+  {
+    "record": {
+      "lot_id": "\t\n",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "\u0000junk",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "x\u0000junk",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": " leading",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "trail ",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "{\"part\":1}",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": 1,
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": true,
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": null,
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": "10",
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": "{\"part\":1}",
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": "[{\"a\":1}]",
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10.0,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": true,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": false,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": [
+        10
+      ],
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": {
+        "n": 10
+      },
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": -1,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 1000000001,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": null,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": "4",
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": "{\"part\":1}",
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": "[{\"a\":1}]",
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4.0,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": true,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": false,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": [
+        4
+      ],
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": {
+        "n": 4
+      },
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 0,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 1000000001,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": null,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_b": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": "4",
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": "{\"part\":1}",
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": "[{\"a\":1}]",
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4.0,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": true,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": false,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": [
+        4
+      ],
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": {
+        "n": 4
+      },
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 0,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 1000000001,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": null,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "waste": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 2.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": {
+        "n": 2
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4,
+      "waste": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lot_id": "lot-015",
+      "source_qty": 10,
+      "child_a": 4,
+      "child_b": 4
+    },
+    "expected": "Unverified"
+  }
+]
