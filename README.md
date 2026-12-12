@@ -4,7 +4,24 @@ First-party skills authored by ExecLayer Inc. Each skill lives in its own direct
 
 ## Numbered skill queue
 
-For the next batch, use the [Next 100 assignments, items 101–200](docs/skill-queue/wave-2.md). It includes the four agent lanes, five-skill PR rule and per-item acceptance criteria.
+Start Grokbot with [Wave 3, items 201–300](docs/skill-queue/wave-3.md). Each wave uses four lanes of 25 assignments. Within a lane, submit five related skills per PR. Each work order lists the input fields, decision and edge cases for every assignment.
+
+| Wave | Work order | Lane 1 | Lane 2 | Lane 3 | Lane 4 |
+| --- | --- | --- | --- | --- | --- |
+| 3 | [Creator workflows and media production](docs/skill-queue/wave-3.md) | 201–225 | 226–250 | 251–275 | 276–300 |
+| 4 | [Commerce and fulfillment](docs/skill-queue/wave-4.md) | 301–325 | 326–350 | 351–375 | 376–400 |
+| 5 | [Data quality and analytics](docs/skill-queue/wave-5.md) | 401–425 | 426–450 | 451–475 | 476–500 |
+| 6 | [Software delivery and service reliability](docs/skill-queue/wave-6.md) | 501–525 | 526–550 | 551–575 | 576–600 |
+| 7 | [Agent governance and evaluation](docs/skill-queue/wave-7.md) | 601–625 | 626–650 | 651–675 | 676–700 |
+| 8 | [Robotics observation and workshop records](docs/skill-queue/wave-8.md) | 701–725 | 726–750 | 751–775 | 776–800 |
+| 9 | [Customer service and business operations](docs/skill-queue/wave-9.md) | 801–825 | 826–850 | 851–875 | 876–900 |
+| 10 | [Research, learning and knowledge collections](docs/skill-queue/wave-10.md) | 901–925 | 926–950 | 951–975 | 976–1000 |
+
+Use these IDs to track proposed work. Check for equivalent decisions in earlier waves, existing skills, open PRs and Atestiv before starting each topic. Clawbrary independently evaluates merged sources and signs qualifying releases. Record publication only after the Atestiv receipt and served digest verify.
+
+### Earlier work orders
+
+[Wave 2, items 101–200](docs/skill-queue/wave-2.md) covers browser, media, engineering and document checks.
 
 Open the [first 100 numbered assignments](docs/skill-queue/README.md) for the build and review instructions. The [machine-readable queue](docs/skill-queue/skill-queue.json) contains the same item numbers, fixtures and pinned source references.
 
@@ -15,7 +32,7 @@ Open the [first 100 numbered assignments](docs/skill-queue/README.md) for the bu
 | 3 | 41–70 | Author original campaign, document, and operations worksheets. |
 | 4 | 71–100 | Prepare outside submissions from the pinned upstream sources with their original attribution and licenses. |
 
-For a new first-party skill, put its fixtures in `tests/cases/<slug>.json`. The test runner reads that directory and the shared fixture file. Each slug belongs in exactly one location. For lane 4, use the Clawbrary skill intake queue with the upstream source pin.
+For a new first-party skill, put its fixtures in `tests/cases/<slug>.json`. The test runner reads that directory and the shared fixture file. Each slug belongs in exactly one location. For Wave 1 lane 4, use the Clawbrary skill intake queue with the upstream source pin.
 
 ## Add a skill from your agent
 
@@ -36,7 +53,7 @@ LICENSE                                    Original ExecLayer MIT notice
 1. Start a feature branch from current `main`. Choose one job and state exactly what a result establishes. Check the catalog below for an existing skill to extend.
 2. For a single-record worksheet, start with the linked example. Open the file with YAML frontmatter containing `name` and a one-line `description`. Follow with a human-readable title, “Published by ExecLayer”, the input contract, required dependencies and permissions, and the limits of the result.
 3. Include one fenced JSON example, its expected finding, and one fenced SQL block. The SQL must run in an empty in-memory SQLite database using the supplied JSON bound to `:record`. Validate identity, type, scope and required fields before returning a positive finding. Return `Unverified` for insufficient evidence. Keep commands, external references and executable companions out of this single-file worksheet format. Skills requiring other capabilities go through individual review.
-4. Copy the complete root MIT notice into the distribution notice at the end of the file. For items 101–200 the [source catalog](skills/) updates automatically on merge. For other contributions, add the skill to the table below. Add a fixture entry under its slug. Each case contains `record` (the JSON input) and `expected` (the exact result string). Put the public example first. Include a meaningful alternative outcome, missing or malformed evidence and domain-specific counterexamples. For GitHub identities, cover zero and negative IDs. Put regression tests under `tests/`, outside the delivered skill directory.
+4. Copy the complete root MIT notice into the distribution notice at the end of the file. For items 101–1000 the [source catalog](skills/) updates automatically on merge. For other contributions, add the skill to the table below. Add a fixture entry under its slug. Each case contains `record` (the JSON input) and `expected` (the exact result string). Put the public example first. Include a meaningful alternative outcome, missing or malformed evidence and domain-specific counterexamples. For GitHub identities, cover zero and negative IDs. Put regression tests under `tests/`, outside the delivered skill directory.
 5. Run the repository test command below. Review the actual Markdown, including invisible characters, links and claimed permissions. Push the finished branch once and open a PR against `main`. In the PR, identify the author and provenance, exact input and output, dependencies, permissions and test results. Merge after GitHub's **Skill checks / test** job passes and any applicable review is complete.
 
 ```sh
