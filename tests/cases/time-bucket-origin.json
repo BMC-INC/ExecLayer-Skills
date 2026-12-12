@@ -1,0 +1,519 @@
+[
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1009,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1010,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1010
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 999,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 990
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 999,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Bucket differs"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 990,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 990
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 989,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 980
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 999,
+      "origin_s": 1000,
+      "width_s": 1,
+      "bucket_start": 999
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1009,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1010
+    },
+    "expected": "Bucket differs"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -1,
+      "origin_s": 0,
+      "width_s": 10,
+      "bucket_start": -10
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -10,
+      "origin_s": 0,
+      "width_s": 10,
+      "bucket_start": -10
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -11,
+      "origin_s": 0,
+      "width_s": 10,
+      "bucket_start": -20
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -1000000000,
+      "origin_s": -1000000000,
+      "width_s": 1,
+      "bucket_start": -1000000000
+    },
+    "expected": "Bucket matches"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -1,
+      "origin_s": 0,
+      "width_s": 10,
+      "bucket_start": 0
+    },
+    "expected": "Bucket differs"
+  },
+  {
+    "record": {
+      "series_id": "\t\n",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane\u0000junk",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "\u0000junk",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "/lane",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane/extra",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": 12,
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "{\"scope\":\"ops\"}",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": "12",
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": "{\"n\":1}",
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1.5,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": true,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": -1000000001,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000000001,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": "12",
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": "{\"n\":1}",
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1.5,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": true,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": -1000000001,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000000001,
+      "width_s": 10,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": "12",
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": "{\"n\":1}",
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 1.5,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": true,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 0,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 1000000001,
+      "bucket_start": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": -10000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "timestamp_s": 1000,
+      "origin_s": 1000,
+      "width_s": 10,
+      "bucket_start": 10000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
