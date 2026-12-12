@@ -1,0 +1,268 @@
+[
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Embargo gap met"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 15,
+      "required_gap": 5
+    },
+    "expected": "Embargo gap short"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 17,
+      "required_gap": 5
+    },
+    "expected": "Embargo gap met"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 10,
+      "required_gap": 5
+    },
+    "expected": "Inclusive observations overlap"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 11,
+      "required_gap": 0
+    },
+    "expected": "Embargo gap met"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 11,
+      "required_gap": 1
+    },
+    "expected": "Embargo gap short"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 0,
+      "test_start": 0,
+      "required_gap": 0
+    },
+    "expected": "Inclusive observations overlap"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 0,
+      "test_start": 1,
+      "required_gap": 0
+    },
+    "expected": "Embargo gap met"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 9,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": -1,
+      "test_start": 0,
+      "required_gap": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 0,
+      "test_start": 1,
+      "required_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 1000000001,
+      "test_start": 1000000000,
+      "required_gap": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 0,
+      "test_start": 1,
+      "required_gap": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " ",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "1bad id",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"a\":1}",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16,
+      "required_gap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_end": 10,
+      "test_start": 16
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

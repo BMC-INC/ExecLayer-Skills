@@ -1,0 +1,295 @@
+[
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Minority share meets floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5001
+    },
+    "expected": "Minority share below floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 4999
+    },
+    "expected": "Minority share meets floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 2,
+      "floor_bp": 3333
+    },
+    "expected": "Minority share meets floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 2,
+      "floor_bp": 3334
+    },
+    "expected": "Minority share below floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 2,
+      "floor_bp": 3332
+    },
+    "expected": "Minority share meets floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 0,
+      "class_b": 10,
+      "floor_bp": 0
+    },
+    "expected": "Minority class absent"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 10,
+      "class_b": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Minority class absent"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 0,
+      "class_b": 1,
+      "floor_bp": 0
+    },
+    "expected": "Minority class absent"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1000000000,
+      "class_b": 1000000000,
+      "floor_bp": 5000
+    },
+    "expected": "Minority share meets floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1000000000,
+      "class_b": 1000000000,
+      "floor_bp": 5001
+    },
+    "expected": "Minority share below floor"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 0,
+      "class_b": 0,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": -1,
+      "class_b": 1,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1000000001,
+      "class_b": 1,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " ",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "1bad id",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"a\":1}",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1,
+      "floor_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "class_a": 1,
+      "class_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
