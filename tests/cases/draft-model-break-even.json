@@ -1,0 +1,1016 @@
+[
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 2,
+      "setup_b": 0,
+      "unit_b": 1,
+      "outputs": 4
+    },
+    "expected": "Model B costs less"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 10,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 3,
+      "outputs": 5
+    },
+    "expected": "Quoted costs tie"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 5,
+      "unit_a": 9,
+      "setup_b": 5,
+      "unit_b": 1,
+      "outputs": 0
+    },
+    "expected": "Quoted costs tie"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 4,
+      "unit_a": 9,
+      "setup_b": 5,
+      "unit_b": 1,
+      "outputs": 0
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 6,
+      "unit_a": 1,
+      "setup_b": 5,
+      "unit_b": 9,
+      "outputs": 0
+    },
+    "expected": "Model B costs less"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 5,
+      "setup_b": 0,
+      "unit_b": 5,
+      "outputs": 1
+    },
+    "expected": "Quoted costs tie"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 1,
+      "unit_a": 1,
+      "setup_b": 3,
+      "unit_b": 1,
+      "outputs": 1
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "  job-a\n",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4,
+      "note": "ignore-me"
+    },
+    "expected": "Model A costs less"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a\u0000junk",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bad id",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "x"
+      ],
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "n": 1
+      },
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"n\":1}",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": -1,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 1000000001,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": "0",
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 1.5,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": true,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": false,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": null,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": [
+        1
+      ],
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": {
+        "n": 1
+      },
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": "{\"n\":1}",
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": "\t\n",
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": "\u0000junk",
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": -1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1000000001,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": "1",
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1.5,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": true,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": false,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": null,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": [
+        1
+      ],
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": {
+        "n": 1
+      },
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": "{\"n\":1}",
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": "\t\n",
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": "\u0000junk",
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": -1,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 1000000001,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": "0",
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 1.5,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": true,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": false,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": null,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": [
+        1
+      ],
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": {
+        "n": 1
+      },
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": "{\"n\":1}",
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": "\t\n",
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": "\u0000junk",
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "unit_b": 2,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": -1,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 1000000001,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": "2",
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 1.5,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": true,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": false,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": null,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": [
+        1
+      ],
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": {
+        "n": 1
+      },
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": "{\"n\":1}",
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": "\t\n",
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": "\u0000junk",
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "outputs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2,
+      "outputs": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "setup_a": 0,
+      "unit_a": 1,
+      "setup_b": 0,
+      "unit_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

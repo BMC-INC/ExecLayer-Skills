@@ -1,0 +1,814 @@
+[
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 30
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 31
+    },
+    "expected": "Quote exceeds the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 60,
+      "quote": 0
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 10,
+      "spent": 4,
+      "committed": 7,
+      "quote": 0
+    },
+    "expected": "Ledger is already overcommitted"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 0,
+      "spent": 0,
+      "committed": 0,
+      "quote": 0
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 0,
+      "spent": 0,
+      "committed": 0,
+      "quote": 1
+    },
+    "expected": "Quote exceeds the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 0,
+      "spent": 1,
+      "committed": 0,
+      "quote": 0
+    },
+    "expected": "Ledger is already overcommitted"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 10,
+      "spent": 10,
+      "committed": 0,
+      "quote": 0
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 10,
+      "spent": 10,
+      "committed": 0,
+      "quote": 1
+    },
+    "expected": "Quote exceeds the free balance"
+  },
+  {
+    "record": {
+      "job_id": "  job-a\n",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20,
+      "note": "ignore-me"
+    },
+    "expected": "Quote fits the free balance"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a\u0000junk",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bad id",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "x"
+      ],
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "n": 1
+      },
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"n\":1}",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": -1,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 1000000001,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": "100",
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 1.5,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": true,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": false,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": null,
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": [
+        1
+      ],
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": {
+        "n": 1
+      },
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": "{\"n\":1}",
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": "\t\n",
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": "\u0000junk",
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "spent": 40,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": -1,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 1000000001,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": "40",
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 1.5,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": true,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": false,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": null,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": [
+        1
+      ],
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": {
+        "n": 1
+      },
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": "{\"n\":1}",
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": "\t\n",
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": "\u0000junk",
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "committed": 30,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": -1,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 1000000001,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": "30",
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 1.5,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": true,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": false,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": null,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": [
+        1
+      ],
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": {
+        "n": 1
+      },
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": "{\"n\":1}",
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": "\t\n",
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": "\u0000junk",
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "quote": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": "20"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30,
+      "quote": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "cap": 100,
+      "spent": 40,
+      "committed": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

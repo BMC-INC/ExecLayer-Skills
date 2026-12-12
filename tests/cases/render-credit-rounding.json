@@ -1,0 +1,834 @@
+[
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 10
+    },
+    "expected": "Charge does not match started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 0,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 0
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 0,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Charge does not match started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 9,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 11,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 10
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 19,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 10
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 20,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 10
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 20,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 15
+    },
+    "expected": "Charge does not match started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 0,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 1,
+      "block_ms": 1,
+      "credits_per_block": 1,
+      "charged": 1
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 0,
+      "charged": 0
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 0,
+      "charged": 1
+    },
+    "expected": "Charge does not match started blocks"
+  },
+  {
+    "record": {
+      "job_id": "  job-a\n",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5,
+      "note": "ignore-me"
+    },
+    "expected": "Charge matches started blocks"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a\u0000junk",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bad id",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "x"
+      ],
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "n": 1
+      },
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"n\":1}",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": -1,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 1000000001,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": "10",
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 1.5,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": true,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": false,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": null,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": [
+        1
+      ],
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": {
+        "n": 1
+      },
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": "{\"n\":1}",
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": "\t\n",
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": "\u0000junk",
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 1000000001,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": "10",
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 1.5,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": true,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": false,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": null,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": [
+        1
+      ],
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": {
+        "n": 1
+      },
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": "{\"n\":1}",
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": "\t\n",
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": "\u0000junk",
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "credits_per_block": 5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": -1,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 1000001,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": "5",
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 1.5,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": true,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": false,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": null,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": [
+        1
+      ],
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": {
+        "n": 1
+      },
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": "{\"n\":1}",
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": "\t\n",
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": "\u0000junk",
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "charged": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 1000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5,
+      "charged": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "duration_ms": 10,
+      "block_ms": 10,
+      "credits_per_block": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,814 @@
+[
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 8
+    },
+    "expected": "New renders exceed the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 10
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 4,
+      "locked_scenes": 5,
+      "limit": 0
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 1,
+      "locked_scenes": 6,
+      "limit": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 4,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 6
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 1,
+      "variants": 1,
+      "locked_scenes": 0,
+      "limit": 1
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 1,
+      "variants": 1,
+      "locked_scenes": 0,
+      "limit": 0
+    },
+    "expected": "New renders exceed the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 0,
+      "variants": 5,
+      "locked_scenes": 0,
+      "limit": 0
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 0,
+      "locked_scenes": 0,
+      "limit": 0
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "  job-a\n",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9,
+      "note": "ignore-me"
+    },
+    "expected": "New renders within the cap"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a\u0000junk",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bad id",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "x"
+      ],
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "n": 1
+      },
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"n\":1}",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": -1,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 1000001,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": "5",
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 1.5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": true,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": false,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": null,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": [
+        1
+      ],
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": {
+        "n": 1
+      },
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": "{\"n\":1}",
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": "\t\n",
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": "\u0000junk",
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": -1,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 1000001,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": "3",
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 1.5,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": true,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": false,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": null,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": [
+        1
+      ],
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": {
+        "n": 1
+      },
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": "{\"n\":1}",
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": "\t\n",
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": "\u0000junk",
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "locked_scenes": 2,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": -1,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 1000001,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": "2",
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 1.5,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": true,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": false,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": null,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": [
+        1
+      ],
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": {
+        "n": 1
+      },
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": "{\"n\":1}",
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": "\t\n",
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": "\u0000junk",
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "limit": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": "9"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2,
+      "limit": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "scenes": 5,
+      "variants": 3,
+      "locked_scenes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
