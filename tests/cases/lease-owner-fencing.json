@@ -1,0 +1,348 @@
+[
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Stale token refused"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": true
+    },
+    "expected": "Stale token accepted"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 5,
+      "accepted": true
+    },
+    "expected": "Current token accepted"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 5,
+      "accepted": false
+    },
+    "expected": "Current token refused"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 6,
+      "accepted": true
+    },
+    "expected": "Writer token ahead of issuer"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 6,
+      "accepted": false
+    },
+    "expected": "Writer token ahead of issuer"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 1,
+      "writer_token": 1,
+      "accepted": true
+    },
+    "expected": "Current token accepted"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 1,
+      "writer_token": 2,
+      "accepted": false
+    },
+    "expected": "Writer token ahead of issuer"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 0,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 1000000001,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": "6",
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "noslash",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "a/b/c",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 4,
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"id\":\"edge/x\"}",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": "5",
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": "{\"v\":1}",
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": true,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 1.5,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": null,
+      "writer_token": 4,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": "4",
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": "{\"v\":1}",
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": true,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 1.5,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": null,
+      "accepted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": "false\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": "{\"v\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/lease",
+      "active_token": 5,
+      "writer_token": 4,
+      "accepted": null
+    },
+    "expected": "Unverified"
+  }
+]

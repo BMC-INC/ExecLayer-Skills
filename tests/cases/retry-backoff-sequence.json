@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 200
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 399
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 401
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1,
+      "cap_ms": 1000,
+      "observed_ms": 100
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1,
+      "cap_ms": 1000,
+      "observed_ms": 99
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1,
+      "cap_ms": 1000,
+      "observed_ms": 101
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 10,
+      "attempt": 8,
+      "cap_ms": 2000,
+      "observed_ms": 1280
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 10,
+      "attempt": 8,
+      "cap_ms": 2000,
+      "observed_ms": 1279
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 4,
+      "cap_ms": 800,
+      "observed_ms": 800
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 4,
+      "cap_ms": 799,
+      "observed_ms": 799
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 4,
+      "cap_ms": 799,
+      "observed_ms": 800
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 4,
+      "cap_ms": 801,
+      "observed_ms": 800
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 4,
+      "cap_ms": 801,
+      "observed_ms": 801
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1,
+      "cap_ms": 50,
+      "observed_ms": 50
+    },
+    "expected": "Backoff matches sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1,
+      "cap_ms": 50,
+      "observed_ms": 100
+    },
+    "expected": "Backoff differs from sequence"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 0,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 9,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": -1,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": "400"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "noslash",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "a/b/c",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 4,
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"id\":\"edge/x\"}",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": "100",
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": "{\"v\":1}",
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": true,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 1.5,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": null,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": "3",
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": "{\"v\":1}",
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": true,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 1.5,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": null,
+      "cap_ms": 1000,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": "1000",
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": "{\"v\":1}",
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": true,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1.5,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": null,
+      "observed_ms": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": "400"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/retry",
+      "base_ms": 100,
+      "attempt": 3,
+      "cap_ms": 1000,
+      "observed_ms": null
+    },
+    "expected": "Unverified"
+  }
+]

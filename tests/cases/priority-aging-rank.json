@@ -1,0 +1,447 @@
+[
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank raised by aging"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 9,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank unchanged"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 11,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank raised by aging"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 0,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank unchanged"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 39,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank raised by aging"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 40,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank capped at top"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 50,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank capped at top"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 9,
+      "wait_minutes": 0,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank already at top"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 9,
+      "wait_minutes": 40,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Rank already at top"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 0,
+      "wait_minutes": 5,
+      "minutes_per_step": 10,
+      "top_rank": 0
+    },
+    "expected": "Rank already at top"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 10,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 0,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": -1,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "noslash",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "a/b/c",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 4,
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"id\":\"edge/x\"}",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": "5",
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": "{\"v\":1}",
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": true,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 1.5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": null,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": "10",
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": "{\"v\":1}",
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": true,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 1.5,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": null,
+      "minutes_per_step": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": "10",
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": "{\"v\":1}",
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": true,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 1.5,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": null,
+      "top_rank": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": "9"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/job-7",
+      "base_rank": 5,
+      "wait_minutes": 10,
+      "minutes_per_step": 10,
+      "top_rank": null
+    },
+    "expected": "Unverified"
+  }
+]
