@@ -1,0 +1,383 @@
+[
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 19
+    },
+    "expected": "Offset differs from slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 21
+    },
+    "expected": "Offset differs from slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": -20
+    },
+    "expected": "Offset sign displaced"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 80,
+      "clap_frame": 100,
+      "offset_frames": -20
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 80,
+      "clap_frame": 100,
+      "offset_frames": 20
+    },
+    "expected": "Offset sign displaced"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 0,
+      "clap_frame": 0,
+      "offset_frames": 0
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 0,
+      "clap_frame": 1000000000,
+      "offset_frames": -1000000000
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 0,
+      "clap_frame": 1000000000,
+      "offset_frames": 1000000000
+    },
+    "expected": "Offset sign displaced"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 1000000000,
+      "clap_frame": 0,
+      "offset_frames": 1000000000
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 1000000000,
+      "clap_frame": 0,
+      "offset_frames": -1000000000
+    },
+    "expected": "Offset sign displaced"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": -1,
+      "clap_frame": 0,
+      "offset_frames": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 0,
+      "clap_frame": 0,
+      "offset_frames": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 0,
+      "clap_frame": 1000000001,
+      "offset_frames": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": " \ttake-14\n",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Offset matches slate"
+  },
+  {
+    "record": {
+      "take_id": "\t\n",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "\u0000junk",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "\u00a0",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14\u0000junk",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": 7,
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": true,
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": null,
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": {
+        "k": 1
+      },
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": [
+        "a"
+      ],
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": "100",
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": "{\"k\":1}",
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 1.5,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": true,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": null,
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": {
+        "k": 1
+      },
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": [
+        100
+      ],
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": "\t\n",
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": "\u0000junk",
+      "clap_frame": 80,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": "80",
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": "{\"k\":1}",
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "offset_frames": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": "20"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80,
+      "offset_frames": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "slate_frame": 100,
+      "clap_frame": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"take_id\": \"take-14\", \"slate_frame\": 100, \"clap_frame\": 80, \"offset_frames\": 20}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
