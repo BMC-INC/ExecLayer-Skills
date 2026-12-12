@@ -1,0 +1,665 @@
+[
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 13,
+      "acknowledged": 12
+    },
+    "expected": "Acknowledgments stop before the first failure"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 13,
+      "acknowledged": 13
+    },
+    "expected": "Acknowledgment differs from the batch"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 11,
+      "acknowledged": 10
+    },
+    "expected": "Acknowledgments stop before the first failure"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 11,
+      "acknowledged": 11
+    },
+    "expected": "Acknowledgment differs from the batch"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 15,
+      "acknowledged": 14
+    },
+    "expected": "Acknowledgments stop before the first failure"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 15,
+      "acknowledged": 15
+    },
+    "expected": "Acknowledgment differs from the batch"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 0,
+      "batch_size": 1,
+      "first_failed": null,
+      "acknowledged": 1
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 0,
+      "batch_size": 1,
+      "first_failed": 1,
+      "acknowledged": 0
+    },
+    "expected": "Acknowledgments stop before the first failure"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 10,
+      "acknowledged": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 16,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 3,
+      "first_failed": null,
+      "acknowledged": 3
+    },
+    "expected": "Acknowledgment differs from the batch"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 999999999,
+      "batch_size": 1,
+      "first_failed": null,
+      "acknowledged": 1000000000
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 1000000000,
+      "batch_size": 1,
+      "first_failed": null,
+      "acknowledged": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 0,
+      "batch_size": 1000000000,
+      "first_failed": null,
+      "acknowledged": 1000000000
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 0,
+      "batch_size": 1000000000,
+      "first_failed": 1000000000,
+      "acknowledged": 999999999
+    },
+    "expected": "Acknowledgments stop before the first failure"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "\tc1\n",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Failure-free batch fully acknowledged"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\t\n",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\u0000junk",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1\u0000junk",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "has space",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": 1,
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": true,
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "{\"ok\":1}",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": [
+        "c1"
+      ],
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": -1,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 1000000001,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": "1",
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": "{\"ok\":1}",
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": true,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 1.5,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": [
+        1
+      ],
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": {
+        "n": 1
+      },
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 0,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 1000000001,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": "1",
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": "{\"ok\":1}",
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": true,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 1.5,
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": [
+        1
+      ],
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": {
+        "n": 1
+      },
+      "first_failed": null,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": "1",
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": "{\"ok\":1}",
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": true,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": -1,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": 1000000001,
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": [
+        1
+      ],
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": {
+        "n": 1
+      },
+      "acknowledged": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "last_committed": 10,
+      "batch_size": 5,
+      "first_failed": null,
+      "acknowledged": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

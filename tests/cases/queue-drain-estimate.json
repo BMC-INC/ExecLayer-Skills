@@ -1,0 +1,675 @@
+[
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 9,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 11,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog remains past the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 0,
+      "arrival_rate": 5,
+      "service_rate": 4,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 5,
+      "service_rate": 5,
+      "deadline_s": 10
+    },
+    "expected": "Net throughput is not positive"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 6,
+      "service_rate": 5,
+      "deadline_s": 100
+    },
+    "expected": "Net throughput is not positive"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 0
+    },
+    "expected": "Backlog remains past the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 0,
+      "arrival_rate": 0,
+      "service_rate": 0,
+      "deadline_s": 0
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 5,
+      "arrival_rate": 1,
+      "service_rate": 3,
+      "deadline_s": 2
+    },
+    "expected": "Backlog remains past the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 4,
+      "arrival_rate": 1,
+      "service_rate": 3,
+      "deadline_s": 2
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 3,
+      "arrival_rate": 1,
+      "service_rate": 3,
+      "deadline_s": 2
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1,
+      "arrival_rate": 999999999,
+      "service_rate": 1000000000,
+      "deadline_s": 1
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1,
+      "arrival_rate": 1000000000,
+      "service_rate": 1000000000,
+      "deadline_s": 1
+    },
+    "expected": "Net throughput is not positive"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1000000000,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 1000000000
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1000000000,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 999999999
+    },
+    "expected": "Backlog remains past the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1000000000,
+      "arrival_rate": 0,
+      "service_rate": 1000000000,
+      "deadline_s": 1000000000
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "\tc1\n",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Backlog drains by the deadline"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\t\n",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\u0000junk",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1\u0000junk",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "has space",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": 1,
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": true,
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "{\"ok\":1}",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": [
+        "c1"
+      ],
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": -1,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1000000001,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": "1",
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": "{\"ok\":1}",
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": true,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 1.5,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": [
+        1
+      ],
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": {
+        "n": 1
+      },
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": -1,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 1000000001,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": "1",
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": "{\"ok\":1}",
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": true,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 1.5,
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": [
+        1
+      ],
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": {
+        "n": 1
+      },
+      "service_rate": 1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": -1,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1000000001,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": "1",
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": "{\"ok\":1}",
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": true,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1.5,
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": [
+        1
+      ],
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": {
+        "n": 1
+      },
+      "deadline_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "backlog": 10,
+      "arrival_rate": 0,
+      "service_rate": 1,
+      "deadline_s": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
