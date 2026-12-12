@@ -1,0 +1,263 @@
+[
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Reopened incident is active"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": 40
+    },
+    "expected": "Reopened incident was closed again"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": 30
+    },
+    "expected": "Reopened incident was closed again"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": 29
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 20,
+      "last_closed": null
+    },
+    "expected": "Reopened incident is active"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 19,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 9,
+      "reopened": 12,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 20,
+      "resolved": 20,
+      "reopened": 20,
+      "last_closed": null
+    },
+    "expected": "Reopened incident is active"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": "30"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": -1,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 4102444800,
+      "resolved": 4102444800,
+      "reopened": 4102444800,
+      "last_closed": null
+    },
+    "expected": "Reopened incident is active"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 4102444801,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\t\n",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\u0000junk",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": " ",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": 7,
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": "{\"v\":1}",
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": {
+        "v": 1
+      },
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": "1",
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": true,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 1.5,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "reopened": null,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "opened": 10,
+      "resolved": 20,
+      "reopened": 30,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "inc-1",
+      "opened": 10,
+      "resolved": 20,
+      "last_closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
