@@ -1,0 +1,516 @@
+[
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1,
+      "tolerance_tenths": 1
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -1,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -1,
+      "tolerance_tenths": 1
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1800,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1799,
+      "tolerance_tenths": 1
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1799,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 900,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 900,
+      "tolerance_tenths": 900
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 900,
+      "tolerance_tenths": 899
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 901,
+      "tolerance_tenths": 899
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 901,
+      "tolerance_tenths": 898
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 2700,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt beyond tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 3600,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -1800,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -1801,
+      "tolerance_tenths": 1
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": 901
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 36000000,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 36000001,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -36000000,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "  frame-a\n",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0,
+      "note": "ignore-me"
+    },
+    "expected": "Tilt within tolerance"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a\u0000junk",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "bad id",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1,
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1.5,
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": true,
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "x"
+      ],
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "n": 1
+      },
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"n\":1}",
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": null,
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "angle_tenths": 0,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": -36000001,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": "0",
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 1.5,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": true,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": false,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": null,
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": [
+        1
+      ],
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": {
+        "n": 1
+      },
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": "{\"n\":1}",
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": "\t\n",
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": "\u0000junk",
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "tolerance_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": "0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0,
+      "tolerance_tenths": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "angle_tenths": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

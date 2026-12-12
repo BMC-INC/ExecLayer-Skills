@@ -1,0 +1,616 @@
+[
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 7,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Left side deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 7,
+      "required_gap": 8
+    },
+    "expected": "Right side deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 7,
+      "right_gap": 7,
+      "required_gap": 8
+    },
+    "expected": "Both sides deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 9,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": -1,
+      "right_gap": 10,
+      "required_gap": 0
+    },
+    "expected": "Left side deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": -1,
+      "right_gap": -1,
+      "required_gap": 0
+    },
+    "expected": "Both sides deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 0,
+      "right_gap": 0,
+      "required_gap": 0
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 0,
+      "right_gap": -1,
+      "required_gap": 0
+    },
+    "expected": "Right side deficient"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 5,
+      "right_gap": 5,
+      "required_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "  frame-a\n",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8,
+      "note": "ignore-me"
+    },
+    "expected": "Both sides clear"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a\u0000junk",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "bad id",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1,
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1.5,
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": true,
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "x"
+      ],
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "n": 1
+      },
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"n\":1}",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": null,
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": -1000000001,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 1000000001,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": "8",
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 1.5,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": true,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": false,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": null,
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": [
+        1
+      ],
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": {
+        "n": 1
+      },
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": "{\"n\":1}",
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": "\t\n",
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": "\u0000junk",
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "right_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": -1000000001,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 1000000001,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": "8",
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 1.5,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": true,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": false,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": null,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": [
+        1
+      ],
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": {
+        "n": 1
+      },
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": "{\"n\":1}",
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": "\t\n",
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": "\u0000junk",
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "required_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8,
+      "required_gap": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "left_gap": 8,
+      "right_gap": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
