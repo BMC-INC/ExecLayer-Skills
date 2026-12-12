@@ -1,0 +1,273 @@
+[
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unit change has a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": " data-1\t",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unit change has a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": false
+    },
+    "expected": "Unit change lacks a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Units match without a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "kg",
+      "conversion_applied": true
+    },
+    "expected": "Unchanged units are marked converted"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "KG",
+      "display_unit": "kg",
+      "conversion_applied": true
+    },
+    "expected": "Unit change has a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "KG",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unit change lacks a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+      "display_unit": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+      "conversion_applied": false
+    },
+    "expected": "Units match without a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "\t\n",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": " kg",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg\u0000junk",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": {
+        "k": 1
+      },
+      "display_unit": "kg",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "{\"k\":1}",
+      "display_unit": "kg",
+      "conversion_applied": false
+    },
+    "expected": "Unit change lacks a conversion"
+  },
+  {
+    "record": {
+      "dataset_id": "\t\n",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "id\u0000junk",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": " ",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": 1,
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": true,
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": null,
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": {
+        "k": 1
+      },
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g",
+      "conversion_applied": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "source_unit": "kg",
+      "display_unit": "g"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
