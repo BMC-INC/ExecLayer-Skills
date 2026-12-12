@@ -1,0 +1,303 @@
+[
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Tiers continue"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 7
+    },
+    "expected": "Tier gap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 5
+    },
+    "expected": "Tier overlap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 4
+    },
+    "expected": "Tier overlap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1,
+      "upper_start": 2
+    },
+    "expected": "Tiers continue"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1,
+      "upper_start": 1
+    },
+    "expected": "Tier overlap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1,
+      "upper_start": 3
+    },
+    "expected": "Tier gap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 999999999,
+      "upper_start": 1000000000
+    },
+    "expected": "Tiers continue"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1000000000,
+      "upper_start": 1000000000
+    },
+    "expected": "Tier overlap"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 999999998,
+      "upper_start": 1000000000
+    },
+    "expected": "Tier gap"
+  },
+  {
+    "record": {
+      "price_id": "\t\n",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "id\u0000junk",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "{\"id\":\"a\"}",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "9bad",
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": null,
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lower_end": 5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 0,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1000000001,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": "1",
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": "{\"n\":1}",
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": {
+        "n": 1
+      },
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": [
+        1
+      ],
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 1.5,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": true,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": null,
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "upper_start": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5,
+      "upper_start": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "lower_end": 5
+    },
+    "expected": "Unverified"
+  }
+]
