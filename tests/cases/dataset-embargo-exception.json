@@ -1,0 +1,487 @@
+[
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": " rel-1\t",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 11,
+      "exception_until": 0,
+      "exception_granted": false
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 9,
+      "exception_until": 10,
+      "exception_granted": true
+    },
+    "expected": "Active early exception"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 8,
+      "exception_until": 9,
+      "exception_granted": true
+    },
+    "expected": "Active early exception"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 9,
+      "exception_until": 9,
+      "exception_granted": true
+    },
+    "expected": "Expired override"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 9,
+      "exception_until": 12,
+      "exception_granted": false
+    },
+    "expected": "Embargo holds before release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 20,
+      "exception_granted": true
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 9,
+      "exception_until": 9,
+      "exception_granted": false
+    },
+    "expected": "Embargo holds before release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 0,
+      "request_day": 0,
+      "exception_until": 1,
+      "exception_granted": false
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 5,
+      "request_day": 0,
+      "exception_until": 1,
+      "exception_granted": true
+    },
+    "expected": "Active early exception"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 5,
+      "request_day": 0,
+      "exception_until": 0,
+      "exception_granted": true
+    },
+    "expected": "Expired override"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 100000,
+      "request_day": 100000,
+      "exception_until": 0,
+      "exception_granted": false
+    },
+    "expected": "Ordinary release"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": -1,
+      "request_day": 0,
+      "exception_until": 0,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 0,
+      "request_day": 100001,
+      "exception_until": 0,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 0,
+      "request_day": 0,
+      "exception_until": 100001,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "id\u0000junk",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": " ",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 1,
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": null,
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "k": 1
+      },
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": "{\"k\":1}",
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": "1",
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 1.5,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": true,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": null,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": "{\"k\":1}",
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": "1",
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 1.5,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": true,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": null,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "exception_until": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": "{\"k\":1}",
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": "1",
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 1.5,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": true,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": null,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_granted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10,
+      "exception_granted": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "release_day": 10,
+      "request_day": 10,
+      "exception_until": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

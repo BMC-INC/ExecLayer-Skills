@@ -1,0 +1,386 @@
+[
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Direct successor"
+  },
+  {
+    "record": {
+      "release_id": " rel-1\t",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Direct successor"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 6,
+      "correction_of": null
+    },
+    "expected": "Publication is not a direct successor"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 5,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 6,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": 2
+    },
+    "expected": "Correction of an earlier edition"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": 4
+    },
+    "expected": "Correction of an earlier edition"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": 5
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": 6
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 5,
+      "revision": 5,
+      "correction_of": 3
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 0,
+      "revision": 1,
+      "correction_of": null
+    },
+    "expected": "Direct successor"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 1,
+      "revision": 2,
+      "correction_of": 0
+    },
+    "expected": "Correction of an earlier edition"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 999999999,
+      "revision": 1000000000,
+      "correction_of": null
+    },
+    "expected": "Direct successor"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 1000000000,
+      "revision": 1000000000,
+      "correction_of": null
+    },
+    "expected": "Invalid future citation"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": -1,
+      "revision": 1,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 1,
+      "revision": 1000000001,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 1,
+      "revision": 2,
+      "correction_of": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "id\u0000junk",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": " ",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 1,
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": null,
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "k": 1
+      },
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": "{\"k\":1}",
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": "1",
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 1.5,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": true,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": null,
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "revision": 5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": "{\"k\":1}",
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": "1",
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 1.5,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": true,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": null,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "correction_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "predecessor": 4,
+      "revision": 5,
+      "correction_of": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
