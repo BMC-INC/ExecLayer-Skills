@@ -1,0 +1,427 @@
+[
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Handoff milestones in order"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 9,
+      "acceptance_at": 12
+    },
+    "expected": "Pickup precedes label"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 9
+    },
+    "expected": "Acceptance precedes pickup"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 0,
+      "pickup_at": 0,
+      "acceptance_at": 0
+    },
+    "expected": "Handoff milestones in order"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 1,
+      "pickup_at": 0,
+      "acceptance_at": 0
+    },
+    "expected": "Pickup precedes label"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 4102444800,
+      "pickup_at": 4102444800,
+      "acceptance_at": 4102444800
+    },
+    "expected": "Handoff milestones in order"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 4102444800,
+      "pickup_at": 4102444800,
+      "acceptance_at": 4102444799
+    },
+    "expected": "Acceptance precedes pickup"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 5,
+      "pickup_at": 4,
+      "acceptance_at": 6
+    },
+    "expected": "Pickup precedes label"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 5,
+      "pickup_at": 7,
+      "acceptance_at": 6
+    },
+    "expected": "Acceptance precedes pickup"
+  },
+  {
+    "record": {
+      "shipment_id": "\t\n",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "\u0000junk",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1\u0000junk",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": " ",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": 1,
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": true,
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": null,
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": {
+        "id": "x"
+      },
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": [
+        "x"
+      ],
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "{\"id\":\"x\"}",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Handoff milestones in order"
+  },
+  {
+    "record": {
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": "{\"n\":1}",
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": "1",
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 1.0,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": true,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": null,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": -1,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 4102444801,
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "pickup_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": "{\"n\":1}",
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": "1",
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 1.0,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": true,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": null,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": -1,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 4102444801,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "acceptance_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10,
+      "acceptance_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "label_at": 10,
+      "pickup_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
