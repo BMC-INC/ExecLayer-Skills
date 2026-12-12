@@ -1,0 +1,407 @@
+[
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Lines merge"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-b",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Lines stay separate"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "blue",
+      "custom_b": ""
+    },
+    "expected": "Lines stay separate"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "blue",
+      "custom_b": "blue"
+    },
+    "expected": "Lines merge"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "Sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Lines stay separate"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "navy-2",
+      "custom_b": "navy-2"
+    },
+    "expected": "Lines merge"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "x",
+      "custom_b": "y"
+    },
+    "expected": "Lines stay separate"
+  },
+  {
+    "record": {
+      "cart_id": "\t\n",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "id\u0000junk",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "{\"id\":\"a\"}",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "9bad",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": null,
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "\t\n",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "id\u0000junk",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "{\"id\":\"a\"}",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "9bad",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": null,
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "\t\n",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "id\u0000junk",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "{\"id\":\"a\"}",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "9bad",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": null,
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "custom_a": "",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "\t\n",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "x\u0000junk",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "{\"c\":\"blue\"}",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": null,
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": "x\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": "{\"c\":\"blue\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "",
+      "custom_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "sku_a": "sku-a",
+      "sku_b": "sku-a",
+      "custom_a": "x\u0000junk",
+      "custom_b": "x\u0000junk"
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Gift eligible and added"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": false
+    },
+    "expected": "Gift eligible but missing"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 40,
+      "minimum": 70,
+      "gift_added": false
+    },
+    "expected": "Gift not eligible"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 40,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Gift added below threshold"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 30,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Gift eligible and added"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 31,
+      "minimum": 70,
+      "gift_added": false
+    },
+    "expected": "Gift not eligible"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 19,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Gift eligible and added"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 101,
+      "minimum": 70,
+      "gift_added": false
+    },
+    "expected": "Exclusions exceed subtotal"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 100,
+      "minimum": 70,
+      "gift_added": false
+    },
+    "expected": "Gift not eligible"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 100,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Gift added below threshold"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 0,
+      "excluded": 0,
+      "minimum": 1,
+      "gift_added": false
+    },
+    "expected": "Gift not eligible"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 1,
+      "excluded": 0,
+      "minimum": 1,
+      "gift_added": true
+    },
+    "expected": "Gift eligible and added"
+  },
+  {
+    "record": {
+      "cart_id": "\t\n",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "id\u0000junk",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "{\"id\":\"a\"}",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "9bad",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": null,
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": -1,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 1000000001,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": "1",
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": "{\"n\":1}",
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": {
+        "n": 1
+      },
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": [
+        1
+      ],
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 1.5,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": true,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": null,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": -1,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 1000000001,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": "1",
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": "{\"n\":1}",
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": {
+        "n": 1
+      },
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": [
+        1
+      ],
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 1.5,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": true,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": null,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "minimum": 70,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 0,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 1000000001,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": "1",
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": "{\"n\":1}",
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": {
+        "n": 1
+      },
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": [
+        1
+      ],
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 1.5,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": true,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": null,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "gift_added": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70,
+      "gift_added": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "subtotal": 100,
+      "excluded": 20,
+      "minimum": 70
+    },
+    "expected": "Unverified"
+  }
+]

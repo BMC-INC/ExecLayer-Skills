@@ -1,0 +1,451 @@
+[
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Complete bundles covered"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 7
+    },
+    "expected": "Partial bundle remainder"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 5
+    },
+    "expected": "Partial bundle remainder"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 4
+    },
+    "expected": "Short of complete bundles"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 0
+    },
+    "expected": "Short of complete bundles"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 9
+    },
+    "expected": "Units exceed requested bundles"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1,
+      "per_bundle": 1,
+      "available": 1
+    },
+    "expected": "Complete bundles covered"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1,
+      "per_bundle": 1,
+      "available": 0
+    },
+    "expected": "Short of complete bundles"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1,
+      "per_bundle": 1,
+      "available": 2
+    },
+    "expected": "Units exceed requested bundles"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 3
+    },
+    "expected": "Partial bundle remainder"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1000,
+      "per_bundle": 1000000,
+      "available": 1000000000
+    },
+    "expected": "Complete bundles covered"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1001,
+      "per_bundle": 1000000,
+      "available": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "\t\n",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "id\u0000junk",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "{\"id\":\"a\"}",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "9bad",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": null,
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 0,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1000000001,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": "1",
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": "{\"n\":1}",
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": {
+        "n": 1
+      },
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": [
+        1
+      ],
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 1.5,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": true,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": null,
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "per_bundle": 4,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 0,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 1000000001,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": "1",
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": "{\"n\":1}",
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": {
+        "n": 1
+      },
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": [
+        1
+      ],
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 1.5,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": true,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": null,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "available": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4,
+      "available": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "bundles": 2,
+      "per_bundle": 4
+    },
+    "expected": "Unverified"
+  }
+]

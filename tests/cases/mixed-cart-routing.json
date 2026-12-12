@@ -1,0 +1,424 @@
+[
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Physical delivery only"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 0,
+      "digital": 3,
+      "service": 0
+    },
+    "expected": "Digital delivery only"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 0,
+      "digital": 0,
+      "service": 1
+    },
+    "expected": "Service delivery only"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1,
+      "digital": 1,
+      "service": 0
+    },
+    "expected": "Split routing"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1,
+      "digital": 1,
+      "service": 1
+    },
+    "expected": "Split routing"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 0,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Empty cart"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1,
+      "digital": 0,
+      "service": 1
+    },
+    "expected": "Split routing"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Physical delivery only"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 0,
+      "digital": 1,
+      "service": 0
+    },
+    "expected": "Digital delivery only"
+  },
+  {
+    "record": {
+      "cart_id": "\t\n",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "id\u0000junk",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "{\"id\":\"a\"}",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "9bad",
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": null,
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "physical": 2,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": -1,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1000000001,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": "1",
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": "{\"n\":1}",
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": {
+        "n": 1
+      },
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": [
+        1
+      ],
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 1.5,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": true,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": null,
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "digital": 0,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": -1,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 1000000001,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": "1",
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": "{\"n\":1}",
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": {
+        "n": 1
+      },
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": [
+        1
+      ],
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 1.5,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": true,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": null,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "service": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0,
+      "service": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_id": "cart-1",
+      "physical": 2,
+      "digital": 0
+    },
+    "expected": "Unverified"
+  }
+]
