@@ -1,0 +1,489 @@
+[
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Output matches true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 5
+    },
+    "expected": "Unknown rows included"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 4
+    },
+    "expected": "Output differs from true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 0,
+      "matched": 0,
+      "unknown": 0,
+      "output_rows": 0
+    },
+    "expected": "Output matches true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 4,
+      "unknown": 6,
+      "output_rows": 4
+    },
+    "expected": "Output matches true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 4,
+      "unknown": 6,
+      "output_rows": 10
+    },
+    "expected": "Unknown rows included"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 4,
+      "unknown": 7,
+      "output_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 8,
+      "matched": 8,
+      "unknown": 0,
+      "output_rows": 8
+    },
+    "expected": "Output matches true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 8,
+      "matched": 8,
+      "unknown": 0,
+      "output_rows": 7
+    },
+    "expected": "Output differs from true rows"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 8,
+      "matched": 0,
+      "unknown": 1,
+      "output_rows": 1
+    },
+    "expected": "Unknown rows included"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 1000000000,
+      "matched": 1000000000,
+      "unknown": 0,
+      "output_rows": 1000000000
+    },
+    "expected": "Output matches true rows"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane\u0000junk",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "/lane",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane/extra",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 12,
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"scope\":\"ops\"}",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": "12",
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": "{\"n\":1}",
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 1.5,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": true,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": -1,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 1000000001,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": "12",
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": "{\"n\":1}",
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 1.5,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": true,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": -1,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 1000000001,
+      "unknown": 2,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": "12",
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": "{\"n\":1}",
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 1.5,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": true,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": -1,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 1000000001,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "input_rows": 10,
+      "matched": 3,
+      "unknown": 2,
+      "output_rows": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

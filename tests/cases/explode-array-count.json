@@ -1,0 +1,668 @@
+[
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Explode matches elements"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": true,
+      "output_rows": 7
+    },
+    "expected": "Explode matches elements"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1,
+      "elements": 6,
+      "outer_mode": true,
+      "output_rows": 7
+    },
+    "expected": "Outer explode keeps empty arrays"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1,
+      "elements": 6,
+      "outer_mode": false,
+      "output_rows": 6
+    },
+    "expected": "Inner explode drops empty arrays"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1,
+      "elements": 6,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Explode output differs"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1,
+      "elements": 6,
+      "outer_mode": true,
+      "output_rows": 6
+    },
+    "expected": "Explode output differs"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 5,
+      "empty_arrays": 0,
+      "elements": 3,
+      "outer_mode": false,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 5,
+      "empty_arrays": 0,
+      "elements": 5,
+      "outer_mode": false,
+      "output_rows": 5
+    },
+    "expected": "Explode matches elements"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 2,
+      "empty_arrays": 2,
+      "elements": 0,
+      "outer_mode": true,
+      "output_rows": 2
+    },
+    "expected": "Outer explode keeps empty arrays"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 2,
+      "empty_arrays": 2,
+      "elements": 0,
+      "outer_mode": false,
+      "output_rows": 0
+    },
+    "expected": "Inner explode drops empty arrays"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 2,
+      "empty_arrays": 3,
+      "elements": 0,
+      "outer_mode": true,
+      "output_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 0,
+      "empty_arrays": 0,
+      "elements": 0,
+      "outer_mode": false,
+      "output_rows": 0
+    },
+    "expected": "Explode matches elements"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 3,
+      "empty_arrays": 1,
+      "elements": 2,
+      "outer_mode": true,
+      "output_rows": 3
+    },
+    "expected": "Outer explode keeps empty arrays"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 3,
+      "empty_arrays": 1,
+      "elements": 1,
+      "outer_mode": true,
+      "output_rows": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane\u0000junk",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "/lane",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane/extra",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 12,
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"scope\":\"ops\"}",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": "12",
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": "{\"n\":1}",
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 1.5,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": true,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": -1,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 1000000001,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": "12",
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": "{\"n\":1}",
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1.5,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": true,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": -1,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 1000000001,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": "12",
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": "{\"n\":1}",
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 1.5,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": true,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": -1,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 1000000001,
+      "outer_mode": false,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": "true",
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": "false",
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": 0,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": 1,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": null,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": "{\"on\":true}",
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": "\t\n",
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": "true\u0000junk",
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "parents": 4,
+      "empty_arrays": 0,
+      "elements": 7,
+      "outer_mode": false,
+      "output_rows": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
