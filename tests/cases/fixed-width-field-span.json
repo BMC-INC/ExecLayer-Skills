@@ -1,0 +1,487 @@
+[
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Field is contained without overlap"
+  },
+  {
+    "record": {
+      "export_id": " export-1\t",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Field is contained without overlap"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 5
+    },
+    "expected": "Field is contained without overlap"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 3
+    },
+    "expected": "Field overlaps the next field"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 5,
+      "record_bytes": 3,
+      "next_start": 5
+    },
+    "expected": "Field extends outside the record"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 1,
+      "record_bytes": 1,
+      "next_start": 1
+    },
+    "expected": "Field is contained without overlap"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 1,
+      "record_bytes": 1,
+      "next_start": 0
+    },
+    "expected": "Field overlaps the next field"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 1,
+      "width": 1,
+      "record_bytes": 1,
+      "next_start": 1
+    },
+    "expected": "Field extends outside the record"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 2,
+      "width": 3,
+      "record_bytes": 5,
+      "next_start": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 2,
+      "record_bytes": 10,
+      "next_start": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 999999999,
+      "width": 1,
+      "record_bytes": 1000000000,
+      "next_start": 1000000000
+    },
+    "expected": "Field is contained without overlap"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 1000000000,
+      "width": 1,
+      "record_bytes": 1000000000,
+      "next_start": 1000000000
+    },
+    "expected": "Field extends outside the record"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": -1,
+      "width": 1,
+      "record_bytes": 1,
+      "next_start": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 0,
+      "record_bytes": 1,
+      "next_start": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 1,
+      "record_bytes": 0,
+      "next_start": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 1000000001,
+      "width": 1,
+      "record_bytes": 1,
+      "next_start": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "id\u0000junk",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": " ",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "k": 1
+      },
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": "{\"k\":1}",
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": "1",
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 1.5,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": true,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": null,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": "{\"k\":1}",
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": "1",
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 1.5,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": true,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": null,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "record_bytes": 10,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": "{\"k\":1}",
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": "1",
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 1.5,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": true,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": null,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10,
+      "next_start": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "start": 0,
+      "width": 4,
+      "record_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,589 @@
+[
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": " export-1\t",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 0
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 2
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 4
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 0,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 0
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 2,
+      "two_byte": 1,
+      "three_byte": 1,
+      "four_byte": 1,
+      "reported_bytes": 11
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 2,
+      "two_byte": 1,
+      "three_byte": 2,
+      "four_byte": 1,
+      "reported_bytes": 11
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 0,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 1,
+      "reported_bytes": 4
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 0,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 1,
+      "reported_bytes": 3
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 100000000,
+      "two_byte": 100000000,
+      "three_byte": 100000000,
+      "four_byte": 100000000,
+      "reported_bytes": 1000000000
+    },
+    "expected": "Encoded length matches scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 100000000,
+      "two_byte": 100000000,
+      "three_byte": 100000000,
+      "four_byte": 100000000,
+      "reported_bytes": 999999999
+    },
+    "expected": "Encoded length differs from scalar widths"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 100000001,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 0,
+      "two_byte": -1,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 0,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "id\u0000junk",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": " ",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "k": 1
+      },
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": "{\"k\":1}",
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": "1",
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1.5,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": true,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": null,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": "{\"k\":1}",
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": "1",
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 1.5,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": true,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": null,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": "{\"k\":1}",
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": "1",
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 1.5,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": true,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": null,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": "{\"k\":1}",
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": "1",
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 1.5,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": true,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": null,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "reported_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0,
+      "reported_bytes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "ascii": 1,
+      "two_byte": 0,
+      "three_byte": 0,
+      "four_byte": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

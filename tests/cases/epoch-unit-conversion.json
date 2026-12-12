@@ -1,0 +1,386 @@
+[
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": " export-1\t",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5499,
+      "remainder_ms": 500
+    },
+    "expected": "Epoch decomposition differs"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5501,
+      "remainder_ms": 500
+    },
+    "expected": "Epoch decomposition differs"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5000,
+      "remainder_ms": 0
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5000,
+      "remainder_ms": 500
+    },
+    "expected": "Epoch decomposition differs"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 0,
+      "remainder_ms": 0
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 999,
+      "remainder_ms": 999
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 1000,
+      "remainder_ms": 999
+    },
+    "expected": "Epoch decomposition differs"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 4102444800,
+      "milliseconds": 4102444800999,
+      "remainder_ms": 999
+    },
+    "expected": "Epoch decomposition matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 4102444800,
+      "milliseconds": 4102444800998,
+      "remainder_ms": 999
+    },
+    "expected": "Epoch decomposition differs"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 4102444801,
+      "milliseconds": 0,
+      "remainder_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 0,
+      "remainder_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 0,
+      "remainder_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 0,
+      "milliseconds": 4102444801000,
+      "remainder_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": -1,
+      "milliseconds": 0,
+      "remainder_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "id\u0000junk",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": " ",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "k": 1
+      },
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": "{\"k\":1}",
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": "1",
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 1.5,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": true,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": null,
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "milliseconds": 5500,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": "{\"k\":1}",
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": "1",
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 1.5,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": true,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": null,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "remainder_ms": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500,
+      "remainder_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "seconds": 5,
+      "milliseconds": 5500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
