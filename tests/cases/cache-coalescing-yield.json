@@ -1,0 +1,239 @@
+[
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Coalescing avoided extra origin calls"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 1,
+      "origin_calls": 1
+    },
+    "expected": "One miss used one origin call"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 2,
+      "origin_calls": 1
+    },
+    "expected": "Coalescing avoided extra origin calls"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": 0
+    },
+    "expected": "Origin call missing"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 1,
+      "origin_calls": 0
+    },
+    "expected": "Origin call missing"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": 2
+    },
+    "expected": "Excess origin calls"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": 4
+    },
+    "expected": "Excess origin calls"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 1,
+      "origin_calls": 2
+    },
+    "expected": "Excess origin calls"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 0,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 1000000001,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\t\n",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\u0000junk",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "noslash",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "a/b/c",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": 4,
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "{\"id\":\"edge/x\"}",
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "simultaneous_misses": 4,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": "4",
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": "{\"v\":1}",
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": true,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 1.5,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": null,
+      "origin_calls": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/join",
+      "simultaneous_misses": 4,
+      "origin_calls": null
+    },
+    "expected": "Unverified"
+  }
+]
