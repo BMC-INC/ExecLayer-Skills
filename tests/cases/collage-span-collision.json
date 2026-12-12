@@ -1,0 +1,1288 @@
+[
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Spans are adjacent"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 3,
+      "end_b": 6
+    },
+    "expected": "Spans collide"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 5,
+      "end_b": 8
+    },
+    "expected": "Spans are separated"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 2,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 1,
+      "end_b": 3
+    },
+    "expected": "Spans are on different rows"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 2,
+      "start_b": 1,
+      "end_b": 3
+    },
+    "expected": "Spans collide"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 4,
+      "end_a": 8,
+      "start_b": 0,
+      "end_b": 4
+    },
+    "expected": "Spans are adjacent"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 10,
+      "start_b": 2,
+      "end_b": 4
+    },
+    "expected": "Spans collide"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 0,
+      "end_b": 4
+    },
+    "expected": "Spans collide"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 5,
+      "end_a": 5,
+      "start_b": 0,
+      "end_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 5,
+      "end_a": 4,
+      "start_b": 0,
+      "end_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "  board-a\n",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Spans are adjacent"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Spans are adjacent"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7,
+      "note": "ignore-me"
+    },
+    "expected": "Spans are adjacent"
+  },
+  {
+    "record": {
+      "board_id": "\t\n",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "\u0000junk",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a\u0000junk",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "bad id",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1,
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1.5,
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": true,
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": [
+        "x"
+      ],
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": {
+        "n": 1
+      },
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "{\"n\":1}",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": null,
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 0,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1000000001,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": "1",
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1.5,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": true,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": false,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": null,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": [
+        1
+      ],
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": {
+        "n": 1
+      },
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": "{\"n\":1}",
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": "\t\n",
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": "\u0000junk",
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 0,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1000000001,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": "1",
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1.5,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": true,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": false,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": null,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": [
+        1
+      ],
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": {
+        "n": 1
+      },
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": "{\"n\":1}",
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": "\t\n",
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": "\u0000junk",
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": -1,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 1000000001,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": "0",
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 1.5,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": true,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": false,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": null,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": [
+        1
+      ],
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": {
+        "n": 1
+      },
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": "{\"n\":1}",
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": "\t\n",
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": "\u0000junk",
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": -1,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 1000000001,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": "4",
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 1.5,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": true,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": false,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": null,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": [
+        1
+      ],
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": {
+        "n": 1
+      },
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": "{\"n\":1}",
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": "\t\n",
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": "\u0000junk",
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "start_b": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": -1,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 1000000001,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": "4",
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 1.5,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": true,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": false,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": null,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": [
+        1
+      ],
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": {
+        "n": 1
+      },
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": "{\"n\":1}",
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": "\t\n",
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": "\u0000junk",
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "end_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": "7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4,
+      "end_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "row_a": 1,
+      "row_b": 1,
+      "start_a": 0,
+      "end_a": 4,
+      "start_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

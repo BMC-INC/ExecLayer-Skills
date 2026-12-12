@@ -1,0 +1,804 @@
+[
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Beat duration matches"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 7,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Beat duration does not match"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 9,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Beat duration does not match"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 2,
+      "hold_in": 1,
+      "hold_out": 1,
+      "action_frames": 0
+    },
+    "expected": "Beat has an empty action"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 1,
+      "hold_in": 0,
+      "hold_out": 0,
+      "action_frames": 1
+    },
+    "expected": "Beat duration matches"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 0,
+      "hold_in": 0,
+      "hold_out": 0,
+      "action_frames": 0
+    },
+    "expected": "Beat has an empty action"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 1,
+      "hold_in": 0,
+      "hold_out": 0,
+      "action_frames": 0
+    },
+    "expected": "Beat duration does not match"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 5,
+      "hold_in": 5,
+      "hold_out": 0,
+      "action_frames": 0
+    },
+    "expected": "Beat has an empty action"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 4,
+      "hold_in": 2,
+      "hold_out": 2,
+      "action_frames": 1
+    },
+    "expected": "Beat duration does not match"
+  },
+  {
+    "record": {
+      "board_id": "  board-a\n",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Beat duration matches"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Beat duration matches"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3,
+      "note": "ignore-me"
+    },
+    "expected": "Beat duration matches"
+  },
+  {
+    "record": {
+      "board_id": "\t\n",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "\u0000junk",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a\u0000junk",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "bad id",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1,
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1.5,
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": true,
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": [
+        "x"
+      ],
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": {
+        "n": 1
+      },
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "{\"n\":1}",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": null,
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": -1,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 1000000001,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": "8",
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 1.5,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": true,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": false,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": null,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": [
+        1
+      ],
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": {
+        "n": 1
+      },
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": "{\"n\":1}",
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": "\t\n",
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": "\u0000junk",
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": -1,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 1000000001,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": "2",
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 1.5,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": true,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": false,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": null,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": [
+        1
+      ],
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": {
+        "n": 1
+      },
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": "{\"n\":1}",
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": "\t\n",
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": "\u0000junk",
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_out": 3,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": -1,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 1000000001,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": "3",
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 1.5,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": true,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": false,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": null,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": [
+        1
+      ],
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": {
+        "n": 1
+      },
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": "{\"n\":1}",
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": "\t\n",
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": "\u0000junk",
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "action_frames": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3,
+      "action_frames": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "beat_frames": 8,
+      "hold_in": 2,
+      "hold_out": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
