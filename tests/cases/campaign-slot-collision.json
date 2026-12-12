@@ -1,0 +1,734 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Accounts share a slot"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-2"
+    },
+    "expected": "Booking does not collide"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-b",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Booking does not collide"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-A",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Booking does not collide"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": " acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Accounts share a slot"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-b",
+      "slot_a": "slot-1",
+      "slot_b": "slot-2"
+    },
+    "expected": "Booking does not collide"
+  },
+  {
+    "record": {
+      "batch_id": "  batch-a\n",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Accounts share a slot"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Accounts share a slot"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "note": "ignore-me"
+    },
+    "expected": "Accounts share a slot"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a\u0000junk",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "bad id",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1.5,
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "n": 1
+      },
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"n\":1}",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "\t\n",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "\u0000junk",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a\u0000junk",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "bad id",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": 1,
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": 1.5,
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": true,
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": [
+        "x"
+      ],
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": {
+        "n": 1
+      },
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "{\"n\":1}",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": null,
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "\t\n",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "\u0000junk",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a\u0000junk",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "bad id",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": 1,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": 1.5,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": true,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": [
+        "x"
+      ],
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": {
+        "n": 1
+      },
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "{\"n\":1}",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": null,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "\t\n",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "\u0000junk",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1\u0000junk",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "bad id",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": 1,
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": 1.5,
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": true,
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": [
+        "x"
+      ],
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": {
+        "n": 1
+      },
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "{\"n\":1}",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": null,
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_b": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "bad id"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1",
+      "slot_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "slot_a": "slot-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

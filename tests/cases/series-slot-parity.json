@@ -1,0 +1,834 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 2,
+      "planned_week": 6,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 2,
+      "planned_week": 5,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is early"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 2,
+      "planned_week": 7,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is late"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 2,
+      "planned_week": 3,
+      "first_week": 1,
+      "cadence_weeks": 1
+    },
+    "expected": "Issue is late"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 3,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is early"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 5,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is late"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 0,
+      "first_week": 0,
+      "cadence_weeks": 1
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1000000,
+      "planned_week": 999999000,
+      "first_week": 0,
+      "cadence_weeks": 1000
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1000000,
+      "planned_week": 0,
+      "first_week": 1000000,
+      "cadence_weeks": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 0,
+      "planned_week": 1,
+      "first_week": 1,
+      "cadence_weeks": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 1,
+      "first_week": 1,
+      "cadence_weeks": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "  batch-a\n",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2,
+      "note": "ignore-me"
+    },
+    "expected": "Issue is on its cadence week"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a\u0000junk",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "bad id",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1.5,
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "n": 1
+      },
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"n\":1}",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 0,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1000001,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": "1",
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1.5,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": true,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": false,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": null,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": [
+        1
+      ],
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": {
+        "n": 1
+      },
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": "{\"n\":1}",
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": "\t\n",
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": "\u0000junk",
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": -1,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 1000000001,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": "4",
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 1.5,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": true,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": false,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": null,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": [
+        1
+      ],
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": {
+        "n": 1
+      },
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": "{\"n\":1}",
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": "\t\n",
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": "\u0000junk",
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "first_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": -1,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 1000000001,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": "4",
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 1.5,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": true,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": false,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": null,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": [
+        1
+      ],
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": {
+        "n": 1
+      },
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": "{\"n\":1}",
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": "\t\n",
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": "\u0000junk",
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "cadence_weeks": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 1001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4,
+      "cadence_weeks": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "issue": 1,
+      "planned_week": 4,
+      "first_week": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
