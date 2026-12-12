@@ -1,0 +1,366 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 0
+    },
+    "expected": "Floor allocation differs"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 2
+    },
+    "expected": "Floor allocation differs"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 5,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 2
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 5,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Floor allocation differs"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 5,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 3
+    },
+    "expected": "Floor allocation differs"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 0,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 0
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 5,
+      "population": 10,
+      "sample_size": 0,
+      "assigned": 0
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 5,
+      "population": 10,
+      "sample_size": 0,
+      "assigned": 1
+    },
+    "expected": "Floor allocation differs"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 1,
+      "population": 1,
+      "sample_size": 1,
+      "assigned": 1
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 1,
+      "population": 2,
+      "sample_size": 1,
+      "assigned": 0
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 1000000000,
+      "population": 1000000000,
+      "sample_size": 1000000000,
+      "assigned": 1000000000
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 999999999,
+      "population": 999999999,
+      "sample_size": 999999999,
+      "assigned": 999999999
+    },
+    "expected": "Floor allocation matches"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 0,
+      "sample_size": 1,
+      "assigned": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 11,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 11,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 1000000001,
+      "population": 1000000000,
+      "sample_size": 1,
+      "assigned": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 1,
+      "population": 1000000001,
+      "sample_size": 1,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": -1,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": " ",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "1bad id",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"a\":1}",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4,
+      "assigned": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "stratum_size": 3,
+      "population": 10,
+      "sample_size": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

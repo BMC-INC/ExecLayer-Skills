@@ -1,0 +1,365 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "No repeats without replacement"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 4,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Repeats without replacement"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 4,
+      "distinct": 4,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "No repeats without replacement"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 6,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Impossible distinct total"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 6,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Impossible distinct total"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 0,
+      "distinct": 0,
+      "population": 0,
+      "replacement": false
+    },
+    "expected": "No repeats without replacement"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 1,
+      "distinct": 1,
+      "population": 0,
+      "replacement": false
+    },
+    "expected": "Impossible distinct total"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": true
+    },
+    "expected": "Replacement draws feasible"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 6,
+      "distinct": 5,
+      "population": 5,
+      "replacement": true
+    },
+    "expected": "Replacement draws feasible"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 6,
+      "distinct": 6,
+      "population": 5,
+      "replacement": true
+    },
+    "expected": "Impossible distinct total"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 0,
+      "distinct": 0,
+      "population": 0,
+      "replacement": true
+    },
+    "expected": "Replacement draws feasible"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 0,
+      "distinct": 1,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Impossible distinct total"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 1000000000,
+      "distinct": 1000000000,
+      "population": 1000000000,
+      "replacement": false
+    },
+    "expected": "No repeats without replacement"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 1000000001,
+      "distinct": 1000000000,
+      "population": 1000000000,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": " ",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "1bad id",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"a\":1}",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": "1",
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": "{\"a\":1}",
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 1.5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": true,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": null,
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "distinct": 5,
+      "population": 5,
+      "replacement": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5,
+      "replacement": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "draws": 5,
+      "distinct": 5,
+      "population": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Frame matches eligible units"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 4,
+      "eligible": 5,
+      "in_frame": 4
+    },
+    "expected": "Eligible units omitted"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 4,
+      "in_frame": 4
+    },
+    "expected": "Excess frame entries"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 4
+    },
+    "expected": "Eligible units omitted and frame has excess"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 0,
+      "eligible": 0,
+      "in_frame": 0
+    },
+    "expected": "Frame matches eligible units"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 3,
+      "eligible": 0,
+      "in_frame": 0
+    },
+    "expected": "Excess frame entries"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 0,
+      "eligible": 3,
+      "in_frame": 0
+    },
+    "expected": "Eligible units omitted"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 1,
+      "eligible": 1,
+      "in_frame": 1
+    },
+    "expected": "Frame matches eligible units"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 1000000000,
+      "eligible": 1000000000,
+      "in_frame": 1000000000
+    },
+    "expected": "Frame matches eligible units"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 4,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": -1,
+      "eligible": 0,
+      "in_frame": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 0,
+      "eligible": -1,
+      "in_frame": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 1000000001,
+      "eligible": 0,
+      "in_frame": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": " ",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "1bad id",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"a\":1}",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5,
+      "in_frame": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "frame_size": 5,
+      "eligible": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
