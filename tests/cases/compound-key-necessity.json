@@ -1,0 +1,561 @@
+[
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unique pair only"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 4,
+      "distinct_b": 2,
+      "distinct_pairs": 4
+    },
+    "expected": "Part A alone is a key"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 4,
+      "distinct_pairs": 4
+    },
+    "expected": "Part B alone is a key"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 4,
+      "distinct_b": 4,
+      "distinct_pairs": 4
+    },
+    "expected": "Either part is a key"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 2,
+      "distinct_pairs": 3
+    },
+    "expected": "Pair is not unique"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 0,
+      "distinct_a": 0,
+      "distinct_b": 0,
+      "distinct_pairs": 0
+    },
+    "expected": "Empty sample"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 1,
+      "distinct_a": 1,
+      "distinct_b": 1,
+      "distinct_pairs": 1
+    },
+    "expected": "Either part is a key"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 1000000000,
+      "distinct_a": 1000000000,
+      "distinct_b": 1000000000,
+      "distinct_pairs": 1000000000
+    },
+    "expected": "Either part is a key"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 2,
+      "distinct_pairs": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 3,
+      "distinct_b": 2,
+      "distinct_pairs": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 10,
+      "distinct_a": 3,
+      "distinct_b": 3,
+      "distinct_pairs": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 0,
+      "distinct_a": 0,
+      "distinct_b": 0,
+      "distinct_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "\t\n",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "\u0000junk",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1\u0000junk",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "{\"id\":\"x\"}",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": " ",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": 1,
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": true,
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": null,
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": -1,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 1000000001,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": "4",
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": "{\"v\":1}",
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": true,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 1.5,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": null,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": {
+        "n": 1
+      },
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": [
+        1
+      ],
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": -1,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 1000000001,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": "2",
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": "{\"v\":1}",
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": true,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 1.5,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": null,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_b": 3,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": -1,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 1000000001,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": "3",
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": "{\"v\":1}",
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": true,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 1.5,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": null,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_pairs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3,
+      "distinct_pairs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "rows": 4,
+      "distinct_a": 2,
+      "distinct_b": 3
+    },
+    "expected": "Unverified"
+  }
+]

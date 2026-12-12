@@ -1,0 +1,581 @@
+[
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 3
+    },
+    "expected": "Left join output differs"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 4,
+      "matched_left": 4,
+      "matched_pairs": 7,
+      "output_rows": 7
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 4,
+      "matched_left": 4,
+      "matched_pairs": 7,
+      "output_rows": 4
+    },
+    "expected": "Left join output differs"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 0,
+      "matched_left": 0,
+      "matched_pairs": 0,
+      "output_rows": 0
+    },
+    "expected": "Empty left side"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 0,
+      "matched_left": 0,
+      "matched_pairs": 0,
+      "output_rows": 1
+    },
+    "expected": "Left join output differs"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1,
+      "matched_left": 0,
+      "matched_pairs": 0,
+      "output_rows": 1
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1,
+      "matched_left": 1,
+      "matched_pairs": 1,
+      "output_rows": 1
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1000000000,
+      "matched_left": 1,
+      "matched_pairs": 1000000000,
+      "output_rows": 1999999999
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1000000000,
+      "matched_left": 1,
+      "matched_pairs": 1000000000,
+      "output_rows": 1999999998
+    },
+    "expected": "Left join output differs"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1000000000,
+      "matched_left": 0,
+      "matched_pairs": 0,
+      "output_rows": 1000000000
+    },
+    "expected": "Left join output matches"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 2,
+      "output_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 0,
+      "matched_pairs": 2,
+      "output_rows": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 2000000000
+    },
+    "expected": "Left join output differs"
+  },
+  {
+    "record": {
+      "key_id": "\t\n",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "\u0000junk",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1\u0000junk",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "{\"id\":\"x\"}",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": " ",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": 1,
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": true,
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": null,
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": -1,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1000000001,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": "5",
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": "{\"v\":1}",
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": true,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 1.5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": null,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": {
+        "n": 1
+      },
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": [
+        1
+      ],
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": -1,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 1000000001,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": "3",
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": "{\"v\":1}",
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": true,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 1.5,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": null,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_pairs": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": -1,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 1000000001,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": "3",
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": "{\"v\":1}",
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": true,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 1.5,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": null,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "output_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3,
+      "output_rows": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "left_rows": 5,
+      "matched_left": 3,
+      "matched_pairs": 3
+    },
+    "expected": "Unverified"
+  }
+]
