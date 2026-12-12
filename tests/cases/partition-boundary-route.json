@@ -1,0 +1,549 @@
+[
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Member routed here"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": false
+    },
+    "expected": "Member routed elsewhere"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 10,
+      "lower": 0,
+      "upper": 10,
+      "selected": false
+    },
+    "expected": "Outsider excluded"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 10,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Outsider selected"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 9,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Member routed here"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -1,
+      "lower": 0,
+      "upper": 10,
+      "selected": false
+    },
+    "expected": "Outsider excluded"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -1,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Outsider selected"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 5,
+      "lower": 5,
+      "upper": 5,
+      "selected": false
+    },
+    "expected": "Outsider excluded"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 5,
+      "lower": 5,
+      "upper": 5,
+      "selected": true
+    },
+    "expected": "Outsider selected"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 8,
+      "upper": 3,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -1000000000,
+      "lower": -1000000000,
+      "upper": 1000000000,
+      "selected": true
+    },
+    "expected": "Member routed here"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 1000000000,
+      "lower": -1000000000,
+      "upper": 1000000000,
+      "selected": false
+    },
+    "expected": "Outsider excluded"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 999999999,
+      "lower": -1000000000,
+      "upper": 1000000000,
+      "selected": true
+    },
+    "expected": "Member routed here"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -1000000000,
+      "lower": -1000000000,
+      "upper": -999999999,
+      "selected": true
+    },
+    "expected": "Member routed here"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -999999999,
+      "lower": -1000000000,
+      "upper": -999999999,
+      "selected": false
+    },
+    "expected": "Outsider excluded"
+  },
+  {
+    "record": {
+      "partition_id": "\t\n",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane\u0000junk",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "\u0000junk",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane/extra",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": 12,
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "{\"scope\":\"ops\"}",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": "12",
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": "{\"n\":1}",
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 1.5,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": true,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": -1000000001,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 1000000001,
+      "lower": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": "12",
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": "{\"n\":1}",
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 1.5,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": true,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": -1000000001,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 1000000001,
+      "upper": 10,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": "12",
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": "{\"n\":1}",
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 1.5,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": true,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": -1000000001,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 1000000001,
+      "selected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "value": 0,
+      "lower": 0,
+      "upper": 10,
+      "selected": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

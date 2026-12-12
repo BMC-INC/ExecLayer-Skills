@@ -1,0 +1,509 @@
+[
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Prune matched eligible set"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 1,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 1
+    },
+    "expected": "Omitted eligible partitions"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 3,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unnecessary scans"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 1
+    },
+    "expected": "Omitted eligible and extra scans"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 0,
+      "total": 0,
+      "eligible": 0,
+      "eligible_scanned": 0
+    },
+    "expected": "Prune matched eligible set"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 4,
+      "total": 5,
+      "eligible": 4,
+      "eligible_scanned": 3
+    },
+    "expected": "Omitted eligible and extra scans"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 4,
+      "total": 5,
+      "eligible": 4,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 6,
+      "total": 5,
+      "eligible": 1,
+      "eligible_scanned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 1,
+      "total": 5,
+      "eligible": 6,
+      "eligible_scanned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 1000000000,
+      "total": 1000000000,
+      "eligible": 1000000000,
+      "eligible_scanned": 1000000000
+    },
+    "expected": "Prune matched eligible set"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 0,
+      "total": 4,
+      "eligible": 2,
+      "eligible_scanned": 0
+    },
+    "expected": "Omitted eligible partitions"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 4,
+      "eligible": 0,
+      "eligible_scanned": 0
+    },
+    "expected": "Unnecessary scans"
+  },
+  {
+    "record": {
+      "partition_id": "\t\n",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane\u0000junk",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "\u0000junk",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane/extra",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": 12,
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "{\"scope\":\"ops\"}",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": "12",
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": "{\"n\":1}",
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 1.5,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": true,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": -1,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 1000000001,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": "12",
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": "{\"n\":1}",
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 1.5,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": true,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": -1,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 1000000001,
+      "eligible": 2,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": "12",
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": "{\"n\":1}",
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 1.5,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": true,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": -1,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 1000000001,
+      "eligible_scanned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "scanned": 2,
+      "total": 5,
+      "eligible": 2,
+      "eligible_scanned": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
