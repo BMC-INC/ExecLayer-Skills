@@ -1,0 +1,463 @@
+[
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 3,
+      "approve": 3,
+      "reject": 0,
+      "required": 3
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 2,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Quorum still possible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 2,
+      "reject": 1,
+      "required": 2
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 1,
+      "reject": 1,
+      "required": 2
+    },
+    "expected": "Quorum still possible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 1,
+      "reject": 4,
+      "required": 2
+    },
+    "expected": "Quorum impossible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 0,
+      "reject": 0,
+      "required": 5
+    },
+    "expected": "Quorum still possible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 0,
+      "reject": 0,
+      "required": 6
+    },
+    "expected": "Quorum impossible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 0,
+      "approve": 0,
+      "reject": 0,
+      "required": 1
+    },
+    "expected": "Quorum impossible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 0,
+      "approve": 0,
+      "reject": 0,
+      "required": 0
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 3,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 1000000000,
+      "approve": 1000000000,
+      "reject": 0,
+      "required": 1000000000
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 1000000000,
+      "approve": 999999999,
+      "reject": 0,
+      "required": 1000000000
+    },
+    "expected": "Quorum still possible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 1000000000,
+      "approve": 0,
+      "reject": 1,
+      "required": 1000000000
+    },
+    "expected": "Quorum impossible"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": -1,
+      "reject": 0,
+      "required": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": " \treview-6\n",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Quorum met"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u00a0",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6\u0000junk",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": 7,
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": true,
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": null,
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": {
+        "k": 1
+      },
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": [
+        "a"
+      ],
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": "5",
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": "{\"k\":1}",
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 1.5,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": true,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": null,
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": {
+        "k": 1
+      },
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": [
+        5
+      ],
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": "\t\n",
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": "\u0000junk",
+      "approve": 3,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": "3",
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": "{\"k\":1}",
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "reject": 1,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": "1",
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": "{\"k\":1}",
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1,
+      "required": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "eligible": 5,
+      "approve": 3,
+      "reject": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"review_id\": \"review-6\", \"eligible\": 5, \"approve\": 3, \"reject\": 1, \"required\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]

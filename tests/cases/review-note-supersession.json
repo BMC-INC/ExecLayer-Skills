@@ -1,0 +1,383 @@
+[
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 2,
+      "current_revision": 2
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 1,
+      "current_revision": 4
+    },
+    "expected": "Closure predates note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 5,
+      "closed_revision": 5,
+      "current_revision": 4
+    },
+    "expected": "Note is ahead of current revision"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 4,
+      "closed_revision": 5,
+      "current_revision": 4
+    },
+    "expected": "Closure is ahead of current revision"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1,
+      "closed_revision": 1,
+      "current_revision": 1
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1000000000,
+      "closed_revision": 1000000000,
+      "current_revision": 1000000000
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1000000000,
+      "closed_revision": 999999999,
+      "current_revision": 1000000000
+    },
+    "expected": "Closure predates note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1000000000,
+      "closed_revision": 1000000000,
+      "current_revision": 999999999
+    },
+    "expected": "Note is ahead of current revision"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1,
+      "closed_revision": 1000000000,
+      "current_revision": 999999999
+    },
+    "expected": "Closure is ahead of current revision"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 0,
+      "closed_revision": 1,
+      "current_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 4,
+      "closed_revision": 4,
+      "current_revision": 4
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 3,
+      "closed_revision": 2,
+      "current_revision": 4
+    },
+    "expected": "Closure predates note"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1,
+      "closed_revision": 1,
+      "current_revision": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": " \treview-6\n",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Closure covers note"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u00a0",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6\u0000junk",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": 7,
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": true,
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": null,
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": {
+        "k": 1
+      },
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": [
+        "a"
+      ],
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": "2",
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": "{\"k\":1}",
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 1.5,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": true,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": null,
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": {
+        "k": 1
+      },
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": [
+        2
+      ],
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": "\t\n",
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": "\u0000junk",
+      "closed_revision": 3,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": "3",
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": "{\"k\":1}",
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "current_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 3,
+      "current_revision": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "note_revision": 2,
+      "closed_revision": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"review_id\": \"review-6\", \"note_revision\": 2, \"closed_revision\": 3, \"current_revision\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
