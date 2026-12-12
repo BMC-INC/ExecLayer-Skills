@@ -1,0 +1,298 @@
+[
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Restored version is a fresh copy"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v1"
+    },
+    "expected": "Restored version reuses the source identity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v9",
+      "new_version": "v2"
+    },
+    "expected": "Restored version has a different source"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v9",
+      "new_version": "v1"
+    },
+    "expected": "Restored version has a different source"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": " v1 ",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Restored version is a fresh copy"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "\t\n",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "\u0000junk",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1\u0000junk",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+    },
+    "expected": "Restored version is a fresh copy"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v 1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": 1,
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "{\"id\":\"v2\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "\t\n",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "\u0000junk",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name\u0000junk",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "/name",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name/extra",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/bad name",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Restored version is a fresh copy"
+  },
+  {
+    "record": {
+      "volume_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Restored version is a fresh copy"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": 12,
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": true,
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "{\"id\":\"ab/name\"}",
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "version_requested": "v1",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "restored_from": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "new_version": "v2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/docs",
+      "version_requested": "v1",
+      "restored_from": "v1"
+    },
+    "expected": "Unverified"
+  }
+]

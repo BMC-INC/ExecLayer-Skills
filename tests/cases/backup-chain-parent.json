@@ -1,0 +1,402 @@
+[
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 6,
+      "parent_seq": 4
+    },
+    "expected": "Incremental sequence has a gap"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 3
+    },
+    "expected": "Incremental parent reference is broken"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 4,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 3,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 5,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 4,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 0,
+      "previous_seq": 0,
+      "increment_seq": 1,
+      "parent_seq": 0
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 0,
+      "previous_seq": 1000000000,
+      "increment_seq": 1000000000,
+      "parent_seq": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 0,
+      "previous_seq": 999999999,
+      "increment_seq": 1000000000,
+      "parent_seq": 999999999
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 0,
+      "previous_seq": 999999998,
+      "increment_seq": 1000000000,
+      "parent_seq": 999999998
+    },
+    "expected": "Incremental sequence has a gap"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 0,
+      "previous_seq": 4,
+      "increment_seq": 6,
+      "parent_seq": 1
+    },
+    "expected": "Incremental parent reference is broken"
+  },
+  {
+    "record": {
+      "volume_id": "\t\n",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "\u0000junk",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name\u0000junk",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "/name",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name/extra",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/bad name",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Incremental parent is the previous sequence"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": 12,
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": true,
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "{\"id\":\"ab/name\"}",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "increment_seq": 5,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": 5,
+      "parent_seq": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/backup",
+      "base_seq": 1,
+      "previous_seq": 4,
+      "increment_seq": "{\"seq\":5}",
+      "parent_seq": 4
+    },
+    "expected": "Unverified"
+  }
+]
