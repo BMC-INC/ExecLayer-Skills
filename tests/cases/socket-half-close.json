@@ -1,0 +1,339 @@
+[
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Connection half-closed"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": false,
+      "peer_fin": true,
+      "reset": false
+    },
+    "expected": "Connection half-closed"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": false,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Connection open"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": true,
+      "reset": false
+    },
+    "expected": "Connection fully closed"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": true,
+      "reset": true
+    },
+    "expected": "Connection reset"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": false,
+      "peer_fin": false,
+      "reset": true
+    },
+    "expected": "Connection reset"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": 1,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\t\n",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\u0000junk",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "noslash",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "a/b/c",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": 4,
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "{\"id\":\"edge/x\"}",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": 1,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": "true",
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": "\t\n",
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": "false\u0000junk",
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": "{\"v\":false}",
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": null,
+      "peer_fin": false,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": 1,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": "true",
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": "\t\n",
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": "false\u0000junk",
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": "{\"v\":false}",
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": null,
+      "reset": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": "false\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": "{\"v\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/sock",
+      "local_fin": true,
+      "peer_fin": false,
+      "reset": null
+    },
+    "expected": "Unverified"
+  }
+]

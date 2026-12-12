@@ -1,0 +1,417 @@
+[
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Credit permits next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 4
+    },
+    "expected": "Credit permits next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 6
+    },
+    "expected": "Credit short for next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 100,
+      "consumed": 80,
+      "returned": 0,
+      "next_bytes": 50
+    },
+    "expected": "Credit short for next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 100,
+      "consumed": 80,
+      "returned": 80,
+      "next_bytes": 100
+    },
+    "expected": "Credit permits next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 100,
+      "consumed": 80,
+      "returned": 81,
+      "next_bytes": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 11,
+      "returned": 0,
+      "next_bytes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 0,
+      "consumed": 0,
+      "returned": 0,
+      "next_bytes": 1
+    },
+    "expected": "Credit short for next chunk"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": -1,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\t\n",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\u0000junk",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "noslash",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "a/b/c",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": 4,
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "{\"id\":\"edge/x\"}",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": "10",
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": "{\"v\":1}",
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": true,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 1.5,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": null,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": "7",
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": "{\"v\":1}",
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": true,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 1.5,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": null,
+      "returned": 2,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": "2",
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": "{\"v\":1}",
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": true,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 1.5,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": null,
+      "next_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/credit",
+      "granted": 10,
+      "consumed": 7,
+      "returned": 2,
+      "next_bytes": null
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,417 @@
+[
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Post-handshake wait present"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 15
+    },
+    "expected": "No post-handshake wait"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 16
+    },
+    "expected": "Post-handshake wait present"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 0,
+      "connect_ms": 0,
+      "tls_ms": 0,
+      "first_byte_ms": 0
+    },
+    "expected": "No post-handshake wait"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 0,
+      "connect_ms": 0,
+      "tls_ms": 0,
+      "first_byte_ms": 1
+    },
+    "expected": "Post-handshake wait present"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 5,
+      "connect_ms": 5,
+      "tls_ms": 5,
+      "first_byte_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 5,
+      "connect_ms": 12,
+      "tls_ms": 20,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": -1,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 3000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": "5",
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\t\n",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\u0000junk",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "noslash",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "a/b/c",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": 4,
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "{\"id\":\"edge/x\"}",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": "4",
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": "{\"v\":1}",
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": true,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 1.5,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": null,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": "6",
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": "{\"v\":1}",
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": true,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 1.5,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": null,
+      "tls_ms": 5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": "5",
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": "{\"v\":1}",
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": true,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 1.5,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": null,
+      "first_byte_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": "20"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/hs",
+      "dns_ms": 4,
+      "connect_ms": 6,
+      "tls_ms": 5,
+      "first_byte_ms": null
+    },
+    "expected": "Unverified"
+  }
+]

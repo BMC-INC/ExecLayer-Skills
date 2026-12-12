@@ -1,0 +1,407 @@
+[
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Connection reusable"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 100,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Idle deadline reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 101,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Idle deadline reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 5,
+      "max_requests": 5
+    },
+    "expected": "Request cap reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 6,
+      "max_requests": 5
+    },
+    "expected": "Request cap reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 100,
+      "idle_limit_ms": 100,
+      "requests": 5,
+      "max_requests": 5
+    },
+    "expected": "Idle deadline and request cap reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 0,
+      "idle_limit_ms": 0,
+      "requests": 0,
+      "max_requests": 1
+    },
+    "expected": "Idle deadline reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 0,
+      "idle_limit_ms": 1,
+      "requests": 0,
+      "max_requests": 0
+    },
+    "expected": "Request cap reached"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": -1,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\t\n",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\u0000junk",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "noslash",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "a/b/c",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": 4,
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "{\"id\":\"edge/x\"}",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": "99",
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": "{\"v\":1}",
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": true,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 1.5,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": null,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": "100",
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": "{\"v\":1}",
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": true,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 1.5,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": null,
+      "requests": 4,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": "4",
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": "{\"v\":1}",
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": true,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 1.5,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": null,
+      "max_requests": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/reuse",
+      "idle_ms": 99,
+      "idle_limit_ms": 100,
+      "requests": 4,
+      "max_requests": null
+    },
+    "expected": "Unverified"
+  }
+]
