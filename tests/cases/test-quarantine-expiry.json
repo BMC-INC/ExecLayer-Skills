@@ -1,0 +1,343 @@
+[
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Active quarantine"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 19,
+      "still_failing": true
+    },
+    "expected": "Active quarantine"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 19,
+      "still_failing": false
+    },
+    "expected": "Recovered before review"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 20,
+      "still_failing": true
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 20,
+      "still_failing": false
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 21,
+      "still_failing": false
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 20,
+      "review_day": 20,
+      "today": 20,
+      "still_failing": true
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 0,
+      "review_day": 1,
+      "today": 0,
+      "still_failing": true
+    },
+    "expected": "Active quarantine"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 0,
+      "review_day": 1,
+      "today": 0,
+      "still_failing": false
+    },
+    "expected": "Recovered before review"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 0,
+      "review_day": 0,
+      "today": 0,
+      "still_failing": true
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 9,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 9,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": -1,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 1000000,
+      "review_day": 1000000,
+      "today": 1000000,
+      "still_failing": true
+    },
+    "expected": "Review due"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 1000001,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 1000001,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "\t\n",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "\u0000junk",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": " ",
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": 7,
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": "{\"v\":1}",
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": {
+        "v": 1
+      },
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": "1",
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": true,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": 1.5,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "review_day": null,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "quarantined_day": 10,
+      "review_day": 20,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "test_id": "quar-1",
+      "quarantined_day": 10,
+      "today": 10,
+      "still_failing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
