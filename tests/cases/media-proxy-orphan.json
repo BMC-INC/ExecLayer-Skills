@@ -1,0 +1,655 @@
+[
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Paired media"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": false,
+      "source_offline": false
+    },
+    "expected": "Orphan proxy"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": false,
+      "source_offline": true
+    },
+    "expected": "Source offline"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": false,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Source-only inventory"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": false,
+      "source_present": false,
+      "source_offline": true
+    },
+    "expected": "Source offline"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": false,
+      "source_present": false,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": false,
+      "source_present": true,
+      "source_offline": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "/name",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "a/b/c",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\u0000x",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "sche d/ok",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\tname",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ok",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"scope\":\"a/b\"}",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "a": "b/c"
+      },
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "a/b"
+      ],
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "true",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "false",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "\t\n",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "\u0000junk",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": 1,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": 0,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": null,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "true\n",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": "{\"a\":true}",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": {
+        "a": true
+      },
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": [
+        true
+      ],
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": 1.0,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "true",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "false",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "\t\n",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "\u0000junk",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": 1,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": 0,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": null,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "true\n",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": "{\"a\":true}",
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": {
+        "a": true
+      },
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": [
+        true
+      ],
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": 1.0,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "true\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": "{\"a\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " \tlib/proxy\n",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Paired media"
+  },
+  {
+    "record": {
+      "asset_id": "lib/proxy",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false,
+      "note": "ignored"
+    },
+    "expected": "Paired media"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Paired media"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Paired media"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "proxy_present": true,
+      "source_present": true,
+      "source_offline": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

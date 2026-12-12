@@ -1,0 +1,719 @@
+[
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 10,
+      "expedited_minutes": 5
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 10,
+      "expedited_minutes": 10
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 11,
+      "expedited_minutes": 10
+    },
+    "expected": "Expedited retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 11,
+      "expedited_minutes": 11
+    },
+    "expected": "Neither retrieval tier is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": 0,
+      "expedited_minutes": 0
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": 1,
+      "expedited_minutes": 0
+    },
+    "expected": "Expedited retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": 1,
+      "expedited_minutes": 1
+    },
+    "expected": "Neither retrieval tier is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 9,
+      "expedited_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 10,
+      "standard_minutes": 11,
+      "expedited_minutes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 1000000000,
+      "standard_minutes": 1000000000,
+      "expedited_minutes": 1000000000
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 1000000000,
+      "standard_minutes": 1000000000,
+      "expedited_minutes": 999999999
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 999999999,
+      "standard_minutes": 1000000000,
+      "expedited_minutes": 999999999
+    },
+    "expected": "Expedited retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 999999998,
+      "standard_minutes": 1000000000,
+      "expedited_minutes": 999999999
+    },
+    "expected": "Neither retrieval tier is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": -1,
+      "standard_minutes": 0,
+      "expedited_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": -1,
+      "expedited_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": 0,
+      "expedited_minutes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 1000000001,
+      "standard_minutes": 0,
+      "expedited_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 0,
+      "standard_minutes": 1000000001,
+      "expedited_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 5,
+      "standard_minutes": 5,
+      "expedited_minutes": 4
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 5,
+      "standard_minutes": 6,
+      "expedited_minutes": 5
+    },
+    "expected": "Expedited retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 5,
+      "standard_minutes": 6,
+      "expedited_minutes": 6
+    },
+    "expected": "Neither retrieval tier is timely"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "/name",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "a/b/c",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\u0000x",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "sche d/ok",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\tname",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ok",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"scope\":\"a/b\"}",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "a": "b/c"
+      },
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "a/b"
+      ],
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": "1",
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": "{\"a\":1}",
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": {
+        "a": 1
+      },
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": [
+        1
+      ],
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": true,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": false,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": null,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 1.0,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": "\t\n",
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": "\u0000junk",
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": "1",
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": "{\"a\":1}",
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": {
+        "a": 1
+      },
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": [
+        1
+      ],
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": true,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": false,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": null,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 1.0,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": "\t\n",
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": "\u0000junk",
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " \tlib/tier\n",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "lib/tier",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5,
+      "note": "ignored"
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Standard retrieval is timely"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_minutes": 30,
+      "standard_minutes": 20,
+      "expedited_minutes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

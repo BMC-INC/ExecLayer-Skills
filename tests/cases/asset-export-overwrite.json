@@ -1,0 +1,746 @@
+[
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/cut"
+    },
+    "expected": "Export reuses intermediate"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/fresh"
+    },
+    "expected": "Fresh export"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/master",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/master",
+      "export_asset": "lib/fresh"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/fresh"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/\u0000cut",
+      "export_asset": "lib/fresh"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": " lib/master ",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "a/b",
+      "remix_asset": "a/c",
+      "export_asset": "a/d"
+    },
+    "expected": "Fresh export"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "/name",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "a/b/c",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\u0000x",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "sche d/ok",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "scope/\tname",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ok",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"scope\":\"a/b\"}",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "a": "b/c"
+      },
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "a/b"
+      ],
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "\t\n",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "\u0000junk",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "scope/",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "/name",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "a/b/c",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "scope/\u0000x",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "sche d/ok",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "scope/\tname",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": 1,
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": null,
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": true,
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "ok",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "{\"scope\":\"a/b\"}",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": {
+        "a": "b/c"
+      },
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": [
+        "a/b"
+      ],
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "\t\n",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "\u0000junk",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "scope/",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "/name",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "a/b/c",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "scope/\u0000x",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "sche d/ok",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "scope/\tname",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": 1,
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": null,
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": true,
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "ok",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "{\"scope\":\"a/b\"}",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": {
+        "a": "b/c"
+      },
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": [
+        "a/b"
+      ],
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "scope/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "a/b/c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "scope/\u0000x"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "sche d/ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "scope/\tname"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "{\"scope\":\"a/b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": {
+        "a": "b/c"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": [
+        "a/b"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": " \tlib/export\n",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "lib/export",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master",
+      "note": "ignored"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Export overwrites original"
+  },
+  {
+    "record": {
+      "asset_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_asset": "lib/master",
+      "remix_asset": "lib/cut",
+      "export_asset": "lib/master"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
