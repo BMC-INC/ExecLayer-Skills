@@ -1,0 +1,974 @@
+[
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 39
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 41
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 10,
+      "discount": 11,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 5
+    },
+    "expected": "Discount exceeds merchandise"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 10,
+      "discount": 10,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 5
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 10,
+      "discount": 9,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 6
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 0,
+      "discount": 0,
+      "shipping": 0,
+      "tax": 0,
+      "charged": 0
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 0,
+      "discount": 1,
+      "shipping": 0,
+      "tax": 0,
+      "charged": 0
+    },
+    "expected": "Discount exceeds merchandise"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 1000000000,
+      "discount": 0,
+      "shipping": 1000000000,
+      "tax": 1000000000,
+      "charged": 3000000000
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 1000000000,
+      "discount": 0,
+      "shipping": 1000000000,
+      "tax": 1000000000,
+      "charged": 2999999999
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\t\n",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000junk",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": " ",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": 1,
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": null,
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": true,
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "  ord-326\n",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge matches bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": "1",
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": "{\"a\":1}",
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": true,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": false,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 1.5,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": null,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": [
+        1
+      ],
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": {
+        "a": 1
+      },
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": -1,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 1000000001,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 0,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Discount exceeds merchandise"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 1000000000,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": "1",
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": "{\"a\":1}",
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": true,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": false,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 1.5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": null,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": [
+        1
+      ],
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": {
+        "a": 1
+      },
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": -1,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 1000000001,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 0,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 1000000000,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Discount exceeds merchandise"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": "1",
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": "{\"a\":1}",
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": true,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": false,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 1.5,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": null,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": [
+        1
+      ],
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": {
+        "a": 1
+      },
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": -1,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 1000000001,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 0,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 1000000000,
+      "tax": 2,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": "1",
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": "{\"a\":1}",
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": true,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": false,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 1.5,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": null,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": [
+        1
+      ],
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": {
+        "a": 1
+      },
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": -1,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 1000000001,
+      "charged": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 0,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 1000000000,
+      "charged": 40
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 3000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 0
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 3000000000
+    },
+    "expected": "Charge differs from bridge"
+  },
+  {
+    "record": {
+      "order_id": "ord-326",
+      "merchandise": 40,
+      "discount": 5,
+      "shipping": 3,
+      "tax": 2,
+      "charged": 40,
+      "note": "ignored"
+    },
+    "expected": "Charge matches bridge"
+  }
+]
