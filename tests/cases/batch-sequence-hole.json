@@ -1,0 +1,386 @@
+[
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": " feed-1\t",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 2
+    },
+    "expected": "Batch sequence has holes"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 5,
+      "last": 5,
+      "distinct_batches": 1
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 5,
+      "last": 5,
+      "distinct_batches": 0
+    },
+    "expected": "Batch sequence has holes"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 5,
+      "last": 5,
+      "distinct_batches": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 5,
+      "last": 4,
+      "distinct_batches": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 0,
+      "last": 0,
+      "distinct_batches": 1
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1000000000,
+      "last": 1000000000,
+      "distinct_batches": 1
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1000000000,
+      "last": 1000000000,
+      "distinct_batches": 0
+    },
+    "expected": "Batch sequence has holes"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 0,
+      "last": 1000000000,
+      "distinct_batches": 1000000001
+    },
+    "expected": "Batch sequence is complete"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 0,
+      "last": 1000000000,
+      "distinct_batches": 1000000000
+    },
+    "expected": "Batch sequence has holes"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": -1,
+      "last": 1,
+      "distinct_batches": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 0,
+      "last": 1000000001,
+      "distinct_batches": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 0,
+      "last": 0,
+      "distinct_batches": 1000000002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "\t\n",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "id\u0000junk",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": " ",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": 1,
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": true,
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": null,
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": {
+        "k": 1
+      },
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": "{\"k\":1}",
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": "1",
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1.5,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": true,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": null,
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "last": 3,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": "{\"k\":1}",
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": "1",
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 1.5,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": true,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": null,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "distinct_batches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3,
+      "distinct_batches": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "first": 1,
+      "last": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

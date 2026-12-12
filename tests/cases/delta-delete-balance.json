@@ -1,0 +1,578 @@
+[
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": " feed-1\t",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 7
+    },
+    "expected": "Row count does not balance"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 10
+    },
+    "expected": "Row count does not balance"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 0,
+      "updates": 10,
+      "deletes": 0,
+      "after_rows": 10
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 0,
+      "updates": 11,
+      "deletes": 0,
+      "after_rows": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 0,
+      "updates": 6,
+      "deletes": 5,
+      "after_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 0,
+      "inserts": 0,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 0
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 0,
+      "inserts": 1,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 1
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 0,
+      "inserts": 1,
+      "updates": 0,
+      "deletes": 1,
+      "after_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 1000000000,
+      "inserts": 0,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 1000000000
+    },
+    "expected": "Row count balances"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": -1,
+      "inserts": 0,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 0,
+      "inserts": 1000000001,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 1,
+      "inserts": 0,
+      "updates": 0,
+      "deletes": 0,
+      "after_rows": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "\t\n",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "id\u0000junk",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": " ",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": 1,
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": true,
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": null,
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": {
+        "k": 1
+      },
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": "{\"k\":1}",
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": "1",
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 1.5,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": true,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": null,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": "{\"k\":1}",
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": "1",
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 1.5,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": true,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": null,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": "{\"k\":1}",
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": "1",
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 1.5,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": true,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": null,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "deletes": 2,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": "{\"k\":1}",
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": "1",
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 1.5,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": true,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": null,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "after_rows": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2,
+      "after_rows": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "before_rows": 10,
+      "inserts": 3,
+      "updates": 4,
+      "deletes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

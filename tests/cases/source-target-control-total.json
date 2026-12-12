@@ -1,0 +1,477 @@
+[
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": " feed-1\t",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 46
+    },
+    "expected": "Control total differs"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 44
+    },
+    "expected": "Control total differs"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 0,
+      "rejected_sum": 0,
+      "adjustment": 0,
+      "target_sum": 0
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": -20,
+      "rejected_sum": -5,
+      "adjustment": 3,
+      "target_sum": -12
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": -20,
+      "rejected_sum": -5,
+      "adjustment": 3,
+      "target_sum": -11
+    },
+    "expected": "Control total differs"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 5,
+      "adjustment": 0,
+      "target_sum": 100
+    },
+    "expected": "Control total differs"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 10,
+      "rejected_sum": 3,
+      "adjustment": 0,
+      "target_sum": 13
+    },
+    "expected": "Control total differs"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 1000000000000,
+      "rejected_sum": 0,
+      "adjustment": 0,
+      "target_sum": 1000000000000
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": -1000000000000,
+      "rejected_sum": 0,
+      "adjustment": 0,
+      "target_sum": -1000000000000
+    },
+    "expected": "Control total matches"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 1000000000001,
+      "rejected_sum": 0,
+      "adjustment": 0,
+      "target_sum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 0,
+      "rejected_sum": -1000000000001,
+      "adjustment": 0,
+      "target_sum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 0,
+      "rejected_sum": 0,
+      "adjustment": 1000000000001,
+      "target_sum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 0,
+      "rejected_sum": 0,
+      "adjustment": 0,
+      "target_sum": -1000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "\t\n",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "id\u0000junk",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": " ",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": 1,
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": true,
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": null,
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": {
+        "k": 1
+      },
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": "{\"k\":1}",
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": "1",
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 1.5,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": true,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": null,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": "{\"k\":1}",
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": "1",
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 1.5,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": true,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": null,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "adjustment": -15,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": "{\"k\":1}",
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": "1",
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": 1.5,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": true,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": null,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "target_sum": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15,
+      "target_sum": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "source_sum": 100,
+      "rejected_sum": 40,
+      "adjustment": -15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
