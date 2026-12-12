@@ -1,0 +1,609 @@
+[
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Territory included"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "CA",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Territory outside inclusion"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "US"
+    },
+    "expected": "Territory excluded"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "CA",
+      "included_territory": "US",
+      "excluded_territory": "CA"
+    },
+    "expected": "Territory excluded"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "CA"
+    },
+    "expected": "Territory included"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "MX",
+      "included_territory": "US",
+      "excluded_territory": "CA"
+    },
+    "expected": "Territory outside inclusion"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "AA",
+      "included_territory": "AA",
+      "excluded_territory": "ZZ"
+    },
+    "expected": "Territory included"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "U\u0000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "us"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Territory included"
+  },
+  {
+    "record": {
+      "brief_id": "a",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Territory included"
+  },
+  {
+    "record": {
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": null,
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\t\n",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\u0000junk",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1\u0000junk",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "{\"brief_id\":\"brief-1\"}",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": 1,
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": true,
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "Brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": " brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1 ",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": null,
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "\t\n",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "\u0000junk",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US\u0000junk",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "us",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "USA",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "U",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "U1",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": 1,
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": true,
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "{\"territory\":\"US\"}",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": " US",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US ",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "null",
+      "included_territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": null,
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "\t\n",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "\u0000junk",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US\u0000junk",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "us",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "USA",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "U",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "U1",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": 1,
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": true,
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "{\"territory\":\"US\"}",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": " US",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US ",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "null",
+      "excluded_territory": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "US\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "USA"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "U"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "U1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "{\"territory\":\"US\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": " US"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "territory": "US",
+      "included_territory": "US",
+      "excluded_territory": "US "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
