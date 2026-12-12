@@ -1,0 +1,611 @@
+[
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 129,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval short"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 131,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": null,
+      "next_min": 100,
+      "min_interval": 30,
+      "attempt_number": 1
+    },
+    "expected": "First attempt has no interval"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 0,
+      "next_min": 100,
+      "min_interval": 30,
+      "attempt_number": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": null,
+      "next_min": 100,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 50,
+      "next_min": 49,
+      "min_interval": 0,
+      "attempt_number": 2
+    },
+    "expected": "Delivery attempts reversed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 0,
+      "next_min": 0,
+      "min_interval": 0,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 0,
+      "next_min": 0,
+      "min_interval": 1,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval short"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 0,
+      "next_min": 1439,
+      "min_interval": 1439,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 0,
+      "next_min": 1438,
+      "min_interval": 1439,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval short"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": null,
+      "next_min": 0,
+      "min_interval": 0,
+      "attempt_number": 1
+    },
+    "expected": "First attempt has no interval"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": null,
+      "next_min": 1439,
+      "min_interval": 1439,
+      "attempt_number": 1
+    },
+    "expected": "First attempt has no interval"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 10,
+      "next_min": 20,
+      "min_interval": 10,
+      "attempt_number": 1000000
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "tracking_id": "\t\n",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "\u0000junk",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1\u0000junk",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": " ",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": 1,
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": true,
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": null,
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": {
+        "id": "x"
+      },
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": [
+        "x"
+      ],
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "{\"id\":\"x\"}",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Retry interval met"
+  },
+  {
+    "record": {
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": "{\"n\":1}",
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": "1",
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 1.0,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": true,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": null,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": -1,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 1440,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": "{\"n\":1}",
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": "1",
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 1.0,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": true,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": null,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": -1,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 1440,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 100,
+      "next_min": 130,
+      "min_interval": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": "{\"n\":1}",
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": "1",
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 1.0,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": true,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": -1,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": 1440,
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": "\t\n",
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "previous_min": "\u0000junk",
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "next_min": 130,
+      "min_interval": 30,
+      "attempt_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

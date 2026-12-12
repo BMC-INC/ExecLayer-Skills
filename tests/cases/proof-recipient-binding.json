@@ -1,0 +1,527 @@
+[
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "bev",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to named delegate"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "cam",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to other recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "cam",
+      "delegate": null
+    },
+    "expected": "Delivered to other recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": null
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "ada"
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "Ada",
+      "recorded": "ada",
+      "delegate": "ada"
+    },
+    "expected": "Delivered to named delegate"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "\u0000ada",
+      "recorded": "\u0000ada",
+      "delegate": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada\u0000junk",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": " ada ",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "\t\n",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "\u0000junk",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1\u0000junk",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": " ",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": 1,
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": true,
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": null,
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": {
+        "id": "x"
+      },
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": [
+        "x"
+      ],
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "{\"id\":\"x\"}",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "\t\n",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "\u0000junk",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada\u0000junk",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": " ",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": 1,
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": true,
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": null,
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": {
+        "id": "x"
+      },
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": [
+        "x"
+      ],
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "{\"id\":\"x\"}",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to other recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "recorded": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "\t\n",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "\u0000junk",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": " ",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": 1,
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": true,
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": null,
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": {
+        "id": "x"
+      },
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": [
+        "x"
+      ],
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "{\"id\":\"x\"}",
+      "delegate": "bev"
+    },
+    "expected": "Delivered to other recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "delegate": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "ada\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": {
+        "id": "x"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada",
+      "delegate": "{\"id\":\"x\"}"
+    },
+    "expected": "Delivered to intended recipient"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "intended": "ada",
+      "recorded": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
