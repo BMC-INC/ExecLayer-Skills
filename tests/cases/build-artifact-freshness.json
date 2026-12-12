@@ -1,0 +1,363 @@
+[
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 6,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Input changed during the build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 5,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 3,
+      "build_started": 5
+    },
+    "expected": "Artifact is stale"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 4,
+      "build_started": 5
+    },
+    "expected": "Artifact predates the build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 5,
+      "build_started": 5
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 4,
+      "build_started": 4
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 0,
+      "output_modified": 0,
+      "build_started": 0
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 1000000000,
+      "output_modified": 1000000000,
+      "build_started": 1000000000
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 1000000000,
+      "output_modified": 999999999,
+      "build_started": 1000000000
+    },
+    "expected": "Artifact is stale"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 1000000000,
+      "output_modified": 1000000000,
+      "build_started": 999999999
+    },
+    "expected": "Input changed during the build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 10,
+      "output_modified": 9,
+      "build_started": 9
+    },
+    "expected": "Input changed during the build"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 0,
+      "output_modified": 1000000000,
+      "build_started": 1000000000
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "\t\n",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "\u0000junk",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name\u0000junk",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "/name",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name/extra",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/bad name",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Artifact is fresh for this build"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": 12,
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": true,
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "{\"id\":\"ab/name\"}",
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "input_modified": 4,
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": "8",
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": "{\"n\":8}",
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": true,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 1.5,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": null,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": [
+        8
+      ],
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": -1,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": 4,
+      "output_modified": 1000000001,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "input_modified": "{\"t\":4}",
+      "output_modified": 8,
+      "build_started": 5
+    },
+    "expected": "Unverified"
+  }
+]

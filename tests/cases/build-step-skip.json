@@ -1,0 +1,426 @@
+[
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Success-only step ran after success"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "failure",
+      "always_run": false,
+      "executed": false
+    },
+    "expected": "Success-only step skipped after failure"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "cancelled",
+      "always_run": false,
+      "executed": false
+    },
+    "expected": "Success-only step skipped after cancellation"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": true,
+      "executed": true
+    },
+    "expected": "Unconditional step ran after success"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "failure",
+      "always_run": true,
+      "executed": true
+    },
+    "expected": "Unconditional step ran after failure"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "cancelled",
+      "always_run": true,
+      "executed": true
+    },
+    "expected": "Unconditional step ran after cancellation"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": false
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "failure",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "cancelled",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": true,
+      "executed": false
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "failure",
+      "always_run": true,
+      "executed": false
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "cancelled",
+      "always_run": true,
+      "executed": false
+    },
+    "expected": "Step execution breaks the dependency rule"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": " success ",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Success-only step ran after success"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "skipped",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "\t\n",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "\u0000junk",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name\u0000junk",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "/name",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name/extra",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/bad name",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Success-only step ran after success"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Success-only step ran after success"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": 12,
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": true,
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "{\"id\":\"ab/name\"}",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": false,
+      "executed": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "\t\n",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "\u0000junk",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success\u0000junk",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": 1,
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": true,
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": null,
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "{\"v\":\"success\"}",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "always_run": false,
+      "executed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "upstream_result": "success",
+      "always_run": "{\"run\":false}",
+      "executed": true
+    },
+    "expected": "Unverified"
+  }
+]
