@@ -1,0 +1,511 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "References agree"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-b"
+    },
+    "expected": "Remittance reference disagrees"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-b",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Payment reference disagrees"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-b",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Invoice reference disagrees"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-b",
+      "remit_ref": "ref-c"
+    },
+    "expected": "All references disagree"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "Ref-a"
+    },
+    "expected": "Remittance reference disagrees"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "A",
+      "payment_ref": "A",
+      "remit_ref": "A"
+    },
+    "expected": "References agree"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "A",
+      "payment_ref": "B",
+      "remit_ref": "A"
+    },
+    "expected": "Payment reference disagrees"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "References agree"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "x\u0000junk",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": " leading",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "trail ",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"part\":1}",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "\t\n",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "\u0000junk",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "x\u0000junk",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": " leading",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "trail ",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "{\"part\":1}",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": 1,
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": true,
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": null,
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "payment_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "\t\n",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "\u0000junk",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "x\u0000junk",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": " leading",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "trail ",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "{\"part\":1}",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": 1,
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": true,
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": null,
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "remit_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "x\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": " leading"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "trail "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a",
+      "remit_ref": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-018",
+      "invoice_ref": "ref-a",
+      "payment_ref": "ref-a"
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,803 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2000,
+      "charged": 2000
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2000,
+      "charged": 2500
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 3000,
+      "charged": 2500
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 3000,
+      "charged": 3000
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 3,
+      "rate_bp": 5000,
+      "cap": 10,
+      "charged": 1
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 3,
+      "rate_bp": 5000,
+      "cap": 10,
+      "charged": 2
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1,
+      "rate_bp": 5000,
+      "cap": 10,
+      "charged": 0
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1,
+      "rate_bp": 5000,
+      "cap": 10,
+      "charged": 1
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10,
+      "rate_bp": 0,
+      "cap": 0,
+      "charged": 0
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10,
+      "rate_bp": 10000,
+      "cap": 10,
+      "charged": 10
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10,
+      "rate_bp": 10000,
+      "cap": 9,
+      "charged": 9
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10,
+      "rate_bp": 10000,
+      "cap": 9,
+      "charged": 10
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 0,
+      "rate_bp": 10000,
+      "cap": 0,
+      "charged": 0
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1000000000,
+      "rate_bp": 10000,
+      "cap": 1000000000,
+      "charged": 1000000000
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1000000000,
+      "rate_bp": 10000,
+      "cap": 999999999,
+      "charged": 999999999
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1000000000,
+      "rate_bp": 10000,
+      "cap": 999999999,
+      "charged": 1000000000
+    },
+    "expected": "Fee differs"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Fee matches the capped commission"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "x\u0000junk",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": " leading",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "trail ",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"part\":1}",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": "10000",
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": "{\"part\":1}",
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": "[{\"a\":1}]",
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000.0,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": true,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": false,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": [
+        10000
+      ],
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": {
+        "n": 10000
+      },
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": -1,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 1000000001,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": null,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": "2500",
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": "{\"part\":1}",
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": "[{\"a\":1}]",
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500.0,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": true,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": false,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": [
+        2500
+      ],
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": {
+        "n": 2500
+      },
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": -1,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 10001,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": null,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "cap": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": "2500",
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": "{\"part\":1}",
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": "[{\"a\":1}]",
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500.0,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": true,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": false,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": [
+        2500
+      ],
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": {
+        "n": 2500
+      },
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": -1,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 1000000001,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": null,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "charged": 2500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": "2500"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 2500.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": [
+        2500
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": {
+        "n": 2500
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500,
+      "charged": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-017",
+      "basis": 10000,
+      "rate_bp": 2500,
+      "cap": 2500
+    },
+    "expected": "Unverified"
+  }
+]

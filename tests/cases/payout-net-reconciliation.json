@@ -1,0 +1,951 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 90
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 10,
+      "fees": 0,
+      "refunds": 25,
+      "withheld": 0,
+      "net": -15
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 10,
+      "fees": 0,
+      "refunds": 25,
+      "withheld": 0,
+      "net": -14
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 10,
+      "fees": 0,
+      "refunds": 25,
+      "withheld": 0,
+      "net": 0
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 0,
+      "fees": 0,
+      "refunds": 0,
+      "withheld": 0,
+      "net": 0
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 0,
+      "fees": 0,
+      "refunds": 0,
+      "withheld": 0,
+      "net": 1
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 0,
+      "fees": 0,
+      "refunds": 0,
+      "withheld": 0,
+      "net": -1
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 0,
+      "fees": 1000000000,
+      "refunds": 1000000000,
+      "withheld": 1000000000,
+      "net": -3000000000
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 1000000000,
+      "fees": 0,
+      "refunds": 0,
+      "withheld": 0,
+      "net": 1000000000
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 1000000000,
+      "fees": 0,
+      "refunds": 0,
+      "withheld": 0,
+      "net": 999999999
+    },
+    "expected": "Payout differs"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 40,
+      "fees": 10,
+      "refunds": 0,
+      "withheld": 0,
+      "net": 30
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Payout matches"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "x\u0000junk",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": " leading",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "trail ",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"part\":1}",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": "100",
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": "{\"part\":1}",
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": "[{\"a\":1}]",
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100.0,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": true,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": false,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": [
+        100
+      ],
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": {
+        "n": 100
+      },
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": -1,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 1000000001,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": null,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": "10",
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": "{\"part\":1}",
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": "[{\"a\":1}]",
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10.0,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": true,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": false,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": [
+        10
+      ],
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": {
+        "n": 10
+      },
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": -1,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 1000000001,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": null,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": "5",
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": "{\"part\":1}",
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": "[{\"a\":1}]",
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5.0,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": true,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": false,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": [
+        5
+      ],
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": {
+        "n": 5
+      },
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": -1,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 1000000001,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": null,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "withheld": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": "5",
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": "{\"part\":1}",
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": "[{\"a\":1}]",
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5.0,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": true,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": false,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": [
+        5
+      ],
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": {
+        "n": 5
+      },
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": -1,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 1000000001,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": null,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "net": 80
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": "80"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 80.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": [
+        80
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": {
+        "n": 80
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": -3000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5,
+      "net": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-014",
+      "gross": 100,
+      "fees": 10,
+      "refunds": 5,
+      "withheld": 5
+    },
+    "expected": "Unverified"
+  }
+]
