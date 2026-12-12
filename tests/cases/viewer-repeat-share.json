@@ -1,0 +1,737 @@
+[
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2500
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 24,
+      "threshold_bp": 2500
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 0,
+      "repeat_viewers": 0,
+      "threshold_bp": 0
+    },
+    "expected": "No repeat rate"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 0,
+      "repeat_viewers": 0,
+      "threshold_bp": 10000
+    },
+    "expected": "No repeat rate"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 0,
+      "repeat_viewers": 1,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 0,
+      "threshold_bp": 1
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 1,
+      "threshold_bp": 10000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 0,
+      "threshold_bp": 10000
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 3,
+      "repeat_viewers": 2,
+      "threshold_bp": 6666
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 3,
+      "repeat_viewers": 2,
+      "threshold_bp": 6667
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 3,
+      "repeat_viewers": 1,
+      "threshold_bp": 3333
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 3,
+      "repeat_viewers": 1,
+      "threshold_bp": 3334
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1000000000,
+      "repeat_viewers": 1000000000,
+      "threshold_bp": 10000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1000000000,
+      "repeat_viewers": 999999999,
+      "threshold_bp": 10000
+    },
+    "expected": "Repeat share below threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1000000000,
+      "repeat_viewers": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 101,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": -1,
+      "repeat_viewers": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 0,
+      "repeat_viewers": -1,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 0,
+      "threshold_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 0,
+      "threshold_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1000000001,
+      "repeat_viewers": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1,
+      "repeat_viewers": 1,
+      "threshold_bp": 9999
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "\t\n",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "\u0000junk",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "/name",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "a/b/c",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/\u0000x",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "sche d/ok",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/\tname",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": 1,
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": null,
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": true,
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "ok",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "{\"scope\":\"a/b\"}",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": {
+        "a": "b/c"
+      },
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": [
+        "a/b"
+      ],
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": "1",
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": "{\"a\":1}",
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": {
+        "a": 1
+      },
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": [
+        1
+      ],
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": true,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": false,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": null,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 1.0,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": "\t\n",
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": "\u0000junk",
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": "1",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": "{\"a\":1}",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": {
+        "a": 1
+      },
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": [
+        1
+      ],
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": true,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": false,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": null,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 1.0,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": "\t\n",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": "\u0000junk",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": " \taud/repeat\n",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "aud/repeat",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000,
+      "note": "ignored"
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Repeat share meets threshold"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unique_viewers": 100,
+      "repeat_viewers": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
