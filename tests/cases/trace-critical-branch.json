@@ -1,0 +1,810 @@
+[
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 25
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 19
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 21
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 7,
+      "branch_b_ms": 5,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1,
+      "branch_a_ms": 5,
+      "branch_b_ms": 5,
+      "join_ms": 1,
+      "total_ms": 7
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1,
+      "branch_a_ms": 5,
+      "branch_b_ms": 5,
+      "join_ms": 1,
+      "total_ms": 12
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 0,
+      "branch_a_ms": 0,
+      "branch_b_ms": 0,
+      "join_ms": 0,
+      "total_ms": 0
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1,
+      "branch_a_ms": 0,
+      "branch_b_ms": 0,
+      "join_ms": 0,
+      "total_ms": 1
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1,
+      "branch_a_ms": 0,
+      "branch_b_ms": 0,
+      "join_ms": 0,
+      "total_ms": 0
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1000000000,
+      "branch_a_ms": 0,
+      "branch_b_ms": 0,
+      "join_ms": 0,
+      "total_ms": 1000000000
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1000000000,
+      "branch_a_ms": 1,
+      "branch_b_ms": 0,
+      "join_ms": 0,
+      "total_ms": 1000000000
+    },
+    "expected": "Total differs from the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 0,
+      "branch_a_ms": 1000000000,
+      "branch_b_ms": 1000000000,
+      "join_ms": 0,
+      "total_ms": 1000000000
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "\tt1\n",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Total matches the critical branch"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1\u0000junk",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "has space",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"ok\":1}",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": [
+        "c1"
+      ],
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": -1,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1000000001,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": "1",
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": "{\"ok\":1}",
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": true,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 1.5,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": [
+        1
+      ],
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": {
+        "n": 1
+      },
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": -1,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 1000000001,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": "1",
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": "{\"ok\":1}",
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": true,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 1.5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": [
+        1
+      ],
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": {
+        "n": 1
+      },
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": -1,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 1000000001,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": "1",
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": "{\"ok\":1}",
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": true,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 1.5,
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": [
+        1
+      ],
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": {
+        "n": 1
+      },
+      "join_ms": 3,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": -1,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 1000000001,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": "1",
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": "{\"ok\":1}",
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": true,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 1.5,
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": [
+        1
+      ],
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": {
+        "n": 1
+      },
+      "total_ms": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "fork_ms": 10,
+      "branch_a_ms": 5,
+      "branch_b_ms": 7,
+      "join_ms": 3,
+      "total_ms": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
