@@ -1,0 +1,433 @@
+[
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Percent first yields less"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 1,
+      "percent_bp": 50
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 5,
+      "fixed_cut": 9,
+      "percent_bp": 2500
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 80,
+      "fixed_cut": 0,
+      "percent_bp": 0
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 0,
+      "percent_bp": 1000
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 20,
+      "percent_bp": 0
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 40,
+      "fixed_cut": 15,
+      "percent_bp": 10000
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 0,
+      "fixed_cut": 5,
+      "percent_bp": 1000
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 10,
+      "fixed_cut": 3,
+      "percent_bp": 5000
+    },
+    "expected": "Percent first yields less"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 2,
+      "fixed_cut": 1,
+      "percent_bp": 1
+    },
+    "expected": "Discount order agrees"
+  },
+  {
+    "record": {
+      "offer_id": "\t\n",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "id\u0000junk",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "{\"id\":\"a\"}",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "9bad",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": null,
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": -1,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 1000000001,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": "1",
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": "{\"n\":1}",
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": {
+        "n": 1
+      },
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": [
+        1
+      ],
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 1.5,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": true,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": null,
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "fixed_cut": 30,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": -1,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 1000000001,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": "1",
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": "{\"n\":1}",
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": {
+        "n": 1
+      },
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": [
+        1
+      ],
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 1.5,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": true,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": null,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "percent_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30,
+      "percent_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "subtotal": 100,
+      "fixed_cut": 30
+    },
+    "expected": "Unverified"
+  }
+]
