@@ -1,0 +1,569 @@
+[
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 100
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 109
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 110
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 99
+    },
+    "expected": "Payment before hold"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 1,
+      "paid_at": 0
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 1,
+      "paid_at": 1
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 1000000000,
+      "ttl_s": 1,
+      "paid_at": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 1000000000,
+      "paid_at": 999999999
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 1000000000,
+      "paid_at": 1000000000
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 0,
+      "paid_at": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\t\n",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000junk",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": " ",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": 1,
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": null,
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": true,
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "  hold-331\n",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Payment inside reservation"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": "1",
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": "{\"a\":1}",
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": true,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": false,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 1.5,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": null,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": [
+        1
+      ],
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": {
+        "a": 1
+      },
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": -1,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 1000000001,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 0,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 1000000000,
+      "ttl_s": 10,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": "1",
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": "{\"a\":1}",
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": true,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": false,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 1.5,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": null,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": [
+        1
+      ],
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": {
+        "a": 1
+      },
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 0,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 1000000001,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 1,
+      "paid_at": 105
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 1000000000,
+      "paid_at": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 0
+    },
+    "expected": "Payment before hold"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 1000000000
+    },
+    "expected": "Payment at or after reservation expiry"
+  },
+  {
+    "record": {
+      "hold_id": "hold-331",
+      "held_at": 100,
+      "ttl_s": 10,
+      "paid_at": 105,
+      "note": "ignored"
+    },
+    "expected": "Payment inside reservation"
+  }
+]

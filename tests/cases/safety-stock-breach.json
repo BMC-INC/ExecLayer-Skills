@@ -1,0 +1,560 @@
+[
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 7,
+      "buffer": 3
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 8,
+      "buffer": 3
+    },
+    "expected": "Order consumes buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 10,
+      "buffer": 3
+    },
+    "expected": "Order consumes buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 11,
+      "buffer": 3
+    },
+    "expected": "Order exceeds free units"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 10,
+      "buffer": 0
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 11,
+      "buffer": 0
+    },
+    "expected": "Order exceeds free units"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 12
+    },
+    "expected": "Order consumes buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 11,
+      "buffer": 12
+    },
+    "expected": "Order exceeds free units"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 8,
+      "buffer": 4
+    },
+    "expected": "Order consumes buffer"
+  },
+  {
+    "record": {
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\t\n",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000junk",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": " ",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": 1,
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": null,
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": true,
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "  hold-334\n",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": "1",
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": "{\"a\":1}",
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": true,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": false,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 1.5,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": null,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": [
+        1
+      ],
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": {
+        "a": 1
+      },
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": -1,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 1000000001,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 0,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Order exceeds free units"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 1000000000,
+      "order_units": 4,
+      "buffer": 3
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": "1",
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": "{\"a\":1}",
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": true,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": false,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 1.5,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": null,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": [
+        1
+      ],
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": {
+        "a": 1
+      },
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 0,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 1000000001,
+      "buffer": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 1,
+      "buffer": 3
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 1000000000,
+      "buffer": 3
+    },
+    "expected": "Order exceeds free units"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 0
+    },
+    "expected": "Order stays above buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 1000000000
+    },
+    "expected": "Order consumes buffer"
+  },
+  {
+    "record": {
+      "hold_id": "hold-334",
+      "free_units": 10,
+      "order_units": 4,
+      "buffer": 3,
+      "note": "ignored"
+    },
+    "expected": "Order stays above buffer"
+  }
+]

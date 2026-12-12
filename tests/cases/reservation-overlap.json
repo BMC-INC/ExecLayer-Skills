@@ -1,0 +1,1140 @@
+[
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 4,
+      "end_b": 9
+    },
+    "expected": "Concurrent claim on one resource"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 6,
+      "end_b": 9
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-2",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 0,
+      "end_b": 5
+    },
+    "expected": "Resources differ"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 10,
+      "end_a": 4,
+      "start_b": 20,
+      "end_b": 25
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 5,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 10,
+      "end_a": 15,
+      "start_b": 5,
+      "end_b": 10
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 10,
+      "end_a": 15,
+      "start_b": 5,
+      "end_b": 11
+    },
+    "expected": "Concurrent claim on one resource"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1\u0000junk",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\t\n",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000junk",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": " ",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": 1,
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": null,
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": true,
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "  hold-333\n",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "\t\n",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "\u0000junk",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": " ",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": 1,
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": null,
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": true,
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "\u0000",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "  bay-1\n",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "\t\n",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "\u0000junk",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": " ",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": 1,
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": null,
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": true,
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "\u0000",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "  bay-1\n",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": "1",
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": "{\"a\":1}",
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": true,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": false,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 1.5,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": null,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": [
+        1
+      ],
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": {
+        "a": 1
+      },
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": -1,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 1000000001,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 1000000000,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": "1",
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": "{\"a\":1}",
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": true,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": false,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 1.5,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": null,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": [
+        1
+      ],
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": {
+        "a": 1
+      },
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": -1,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 1000000001,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 0,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 1000000000,
+      "start_b": 5,
+      "end_b": 9
+    },
+    "expected": "Concurrent claim on one resource"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": "1",
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": "{\"a\":1}",
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": true,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": false,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 1.5,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": null,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": [
+        1
+      ],
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": {
+        "a": 1
+      },
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": -1,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 1000000001,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 0,
+      "end_b": 9
+    },
+    "expected": "Concurrent claim on one resource"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 1000000000,
+      "end_b": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 1000000000
+    },
+    "expected": "No concurrent claim"
+  },
+  {
+    "record": {
+      "hold_id": "hold-333",
+      "resource_a": "bay-1",
+      "resource_b": "bay-1",
+      "start_a": 0,
+      "end_a": 5,
+      "start_b": 5,
+      "end_b": 9,
+      "note": "ignored"
+    },
+    "expected": "No concurrent claim"
+  }
+]
