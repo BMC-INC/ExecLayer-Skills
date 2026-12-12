@@ -1,0 +1,259 @@
+[
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Source skew within limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 14,
+      "max_skew": 5
+    },
+    "expected": "Source skew within limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 16,
+      "max_skew": 5
+    },
+    "expected": "Source skew exceeds limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 10,
+      "max_skew": 0
+    },
+    "expected": "Source skew within limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 11,
+      "max_skew": 0
+    },
+    "expected": "Source skew exceeds limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 9,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 0,
+      "latest_source": 4102444800,
+      "max_skew": 4102444800
+    },
+    "expected": "Source skew within limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 0,
+      "latest_source": 4102444800,
+      "max_skew": 4102444799
+    },
+    "expected": "Source skew exceeds limit"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": -1,
+      "latest_source": 0,
+      "max_skew": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 0,
+      "latest_source": 0,
+      "max_skew": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 0,
+      "latest_source": 4102444801,
+      "max_skew": 4102444800
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 0,
+      "latest_source": 0,
+      "max_skew": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\t\n",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\u0000junk",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": " ",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "1bad id",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": 1,
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": true,
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "{\"a\":1}",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15,
+      "max_skew": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "earliest_source": 10,
+      "latest_source": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

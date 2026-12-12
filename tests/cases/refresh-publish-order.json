@@ -1,0 +1,241 @@
+[
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Refresh published in order"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 9
+    },
+    "expected": "Published before refresh ended"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 11,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Extraction ended after refresh"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 11,
+      "refresh_end": 10,
+      "published_at": 9
+    },
+    "expected": "Extraction and publication out of order"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 11,
+      "refresh_end": 10,
+      "published_at": 12
+    },
+    "expected": "Extraction ended after refresh"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 0,
+      "refresh_end": 0,
+      "published_at": 0
+    },
+    "expected": "Refresh published in order"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 1,
+      "refresh_end": 0,
+      "published_at": 0
+    },
+    "expected": "Extraction ended after refresh"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 4102444800,
+      "refresh_end": 4102444800,
+      "published_at": 4102444800
+    },
+    "expected": "Refresh published in order"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": -1,
+      "refresh_end": 0,
+      "published_at": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 0,
+      "refresh_end": 4102444801,
+      "published_at": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\t\n",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\u0000junk",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": " ",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "1bad id",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": 1,
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": true,
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "{\"a\":1}",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10,
+      "published_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "extraction_end": 10,
+      "refresh_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
