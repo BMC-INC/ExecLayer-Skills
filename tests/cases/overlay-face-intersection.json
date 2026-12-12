@@ -1,0 +1,473 @@
+[
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "No vertical overlap"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 20,
+      "bar_bottom": 30
+    },
+    "expected": "No vertical overlap"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 9,
+      "bar_bottom": 10
+    },
+    "expected": "No vertical overlap"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 10,
+      "bar_bottom": 11
+    },
+    "expected": "Partial face coverage"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 10,
+      "bar_bottom": 20
+    },
+    "expected": "Bar covers face"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 9,
+      "bar_bottom": 21
+    },
+    "expected": "Bar covers face"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 10,
+      "bar_bottom": 19
+    },
+    "expected": "Partial face coverage"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 11,
+      "bar_bottom": 20
+    },
+    "expected": "Partial face coverage"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 12,
+      "bar_bottom": 18
+    },
+    "expected": "Partial face coverage"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 0,
+      "face_bottom": 1,
+      "bar_top": 0,
+      "bar_bottom": 1
+    },
+    "expected": "Bar covers face"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 0,
+      "face_bottom": 1,
+      "bar_top": 1,
+      "bar_bottom": 2
+    },
+    "expected": "No vertical overlap"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 20,
+      "face_bottom": 10,
+      "bar_top": 0,
+      "bar_bottom": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 12,
+      "bar_bottom": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 0,
+      "face_bottom": 1000000000,
+      "bar_top": 0,
+      "bar_bottom": 1000000000
+    },
+    "expected": "Bar covers face"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 0,
+      "face_bottom": 1000000000,
+      "bar_top": 0,
+      "bar_bottom": 999999999
+    },
+    "expected": "Partial face coverage"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": -1,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": " \tedit-2\n",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "No vertical overlap"
+  },
+  {
+    "record": {
+      "edit_id": "\t\n",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "\u0000junk",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "\u00a0",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2\u0000junk",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": 7,
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": true,
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": null,
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": {
+        "k": 1
+      },
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": [
+        "a"
+      ],
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": "10",
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": "{\"k\":1}",
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 1.5,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": true,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": null,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": {
+        "k": 1
+      },
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": [
+        10
+      ],
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": "\t\n",
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": "\u0000junk",
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": "20",
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": "{\"k\":1}",
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "bar_top": 0,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": "0",
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": "{\"k\":1}",
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_bottom": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0,
+      "bar_bottom": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "edit_id": "edit-2",
+      "face_top": 10,
+      "face_bottom": 20,
+      "bar_top": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"edit_id\": \"edit-2\", \"face_top\": 10, \"face_bottom\": 20, \"bar_top\": 0, \"bar_bottom\": 10}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
