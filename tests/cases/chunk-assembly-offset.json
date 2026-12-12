@@ -1,0 +1,322 @@
+[
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk appends"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 11,
+      "chunk_bytes": 1,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk leaves a hole"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 9,
+      "chunk_bytes": 1,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk fully duplicate"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 9,
+      "chunk_bytes": 2,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk overlaps partially"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 0,
+      "chunk_bytes": 10,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk fully duplicate"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 0,
+      "chunk_bytes": 11,
+      "assembled_bytes": 10
+    },
+    "expected": "Chunk overlaps partially"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 0,
+      "chunk_bytes": 1,
+      "assembled_bytes": 0
+    },
+    "expected": "Chunk appends"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 1,
+      "chunk_bytes": 1,
+      "assembled_bytes": 0
+    },
+    "expected": "Chunk leaves a hole"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 0,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": -1,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": "10",
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "noslash",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "a/b/c",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 4,
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"edge/x\"}",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": "10",
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": "{\"v\":1}",
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": true,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 1.5,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": null,
+      "chunk_bytes": 4,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": "4",
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": "{\"v\":1}",
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": true,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 1.5,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": null,
+      "assembled_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/chunk",
+      "chunk_start": 10,
+      "chunk_bytes": 4,
+      "assembled_bytes": null
+    },
+    "expected": "Unverified"
+  }
+]

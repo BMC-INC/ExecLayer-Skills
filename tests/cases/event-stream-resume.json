@@ -1,0 +1,255 @@
+[
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Stream continues"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 5
+    },
+    "expected": "Stream replays seen events"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 4
+    },
+    "expected": "Stream replays seen events"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 7
+    },
+    "expected": "Stream has a gap"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 8
+    },
+    "expected": "Stream has a gap"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": -1,
+      "first_received": 0
+    },
+    "expected": "Stream continues"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": -1,
+      "first_received": 1
+    },
+    "expected": "Stream has a gap"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 0,
+      "first_received": 0
+    },
+    "expected": "Stream replays seen events"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 0,
+      "first_received": 1
+    },
+    "expected": "Stream continues"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 0,
+      "first_received": 2
+    },
+    "expected": "Stream has a gap"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": -2,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "noslash",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "a/b/c",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 4,
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"edge/x\"}",
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "last_seen": 5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": "5",
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": "{\"v\":1}",
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": true,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 1.5,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": null,
+      "first_received": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": "6"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/feed",
+      "last_seen": 5,
+      "first_received": null
+    },
+    "expected": "Unverified"
+  }
+]

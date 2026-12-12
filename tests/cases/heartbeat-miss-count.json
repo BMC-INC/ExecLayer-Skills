@@ -1,0 +1,457 @@
+[
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeats overdue within limit"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 100,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "No heartbeat overdue"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 99,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "No heartbeat overdue"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 200,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeats overdue within limit"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 201,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeats overdue within limit"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 301,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeat miss limit exceeded"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 110,
+      "period_ms": 100,
+      "grace_ms": 10,
+      "miss_limit": 2
+    },
+    "expected": "No heartbeat overdue"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 111,
+      "period_ms": 100,
+      "grace_ms": 10,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeats overdue within limit"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 210,
+      "period_ms": 100,
+      "grace_ms": 10,
+      "miss_limit": 2
+    },
+    "expected": "Heartbeats overdue within limit"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 211,
+      "period_ms": 100,
+      "grace_ms": 10,
+      "miss_limit": 1
+    },
+    "expected": "Heartbeat miss limit exceeded"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 0
+    },
+    "expected": "Heartbeat miss limit exceeded"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 100,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 0
+    },
+    "expected": "No heartbeat overdue"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 0,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": -1,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 1000000001,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "noslash",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "a/b/c",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 4,
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"edge/x\"}",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": "101",
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": "{\"v\":1}",
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": true,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 1.5,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": null,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": "100",
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": "{\"v\":1}",
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": true,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 1.5,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": null,
+      "grace_ms": 0,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": "0",
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": "{\"v\":1}",
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": true,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 1.5,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": null,
+      "miss_limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/beat",
+      "elapsed_ms": 101,
+      "period_ms": 100,
+      "grace_ms": 0,
+      "miss_limit": null
+    },
+    "expected": "Unverified"
+  }
+]
