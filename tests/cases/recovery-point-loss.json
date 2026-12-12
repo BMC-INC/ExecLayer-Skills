@@ -1,0 +1,489 @@
+[
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 111,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss exceeds the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 109,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 100,
+      "allowed_loss": 0
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 101,
+      "allowed_loss": 0
+    },
+    "expected": "Data loss exceeds the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 10,
+      "failure_time": 40,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss exceeds the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 10,
+      "failure_time": 20,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 10,
+      "failure_time": 9,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 0,
+      "failure_time": 0,
+      "allowed_loss": 0
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 0,
+      "failure_time": 1000000000,
+      "allowed_loss": 1000000000
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 0,
+      "failure_time": 1000000000,
+      "allowed_loss": 999999999
+    },
+    "expected": "Data loss exceeds the objective"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 1000000000,
+      "failure_time": 1000000000,
+      "allowed_loss": 0
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "\ts1\n",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Data loss is within the objective"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\t\n",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\u0000junk",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1\u0000junk",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "has space",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": 1,
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": true,
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "{\"ok\":1}",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": [
+        "c1"
+      ],
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": -1,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 1000000001,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": "1",
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": "{\"ok\":1}",
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": true,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 1.5,
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": [
+        1
+      ],
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": {
+        "n": 1
+      },
+      "failure_time": 110,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": -1,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 1000000001,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": "1",
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": "{\"ok\":1}",
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": true,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 1.5,
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": [
+        1
+      ],
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": {
+        "n": 1
+      },
+      "allowed_loss": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "last_saved": 100,
+      "failure_time": 110,
+      "allowed_loss": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
