@@ -1,0 +1,539 @@
+[
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Full window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 5,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Full window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 3,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Partial window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 1,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Partial window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 0,
+      "width": 4,
+      "min_periods": 1,
+      "reported": false
+    },
+    "expected": "Warmup silent"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 0,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Reported during warmup"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 3,
+      "width": 4,
+      "min_periods": 4,
+      "reported": false
+    },
+    "expected": "Warmup silent"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 3,
+      "width": 4,
+      "min_periods": 4,
+      "reported": true
+    },
+    "expected": "Reported during warmup"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 4,
+      "reported": false
+    },
+    "expected": "Result withheld"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 4,
+      "reported": true
+    },
+    "expected": "Full window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 5,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 0,
+      "width": 1,
+      "min_periods": 1,
+      "reported": false
+    },
+    "expected": "Warmup silent"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 1,
+      "width": 1,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Full window reported"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 1000000000,
+      "width": 1000000000,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Full window reported"
+  },
+  {
+    "record": {
+      "window_id": "\t\n",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane\u0000junk",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\u0000junk",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "/lane",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane/extra",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": 12,
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "{\"scope\":\"ops\"}",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": "12",
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": "{\"n\":1}",
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 1.5,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": true,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": -1,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 1000000001,
+      "width": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": "12",
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": "{\"n\":1}",
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 1.5,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": true,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 0,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 1000000001,
+      "min_periods": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": "12",
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": "{\"n\":1}",
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1.5,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": true,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 0,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1000000001,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "observations": 4,
+      "width": 4,
+      "min_periods": 1,
+      "reported": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

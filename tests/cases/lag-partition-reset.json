@@ -1,0 +1,397 @@
+[
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Lag available"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1,
+      "lag_distance": 1,
+      "previous_present": false
+    },
+    "expected": "Lag reset at boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Lag crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 3,
+      "lag_distance": 2,
+      "previous_present": false
+    },
+    "expected": "Lag missing inside group"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 2,
+      "previous_present": false
+    },
+    "expected": "Lag reset at boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 2,
+      "previous_present": true
+    },
+    "expected": "Lag crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 3,
+      "lag_distance": 2,
+      "previous_present": true
+    },
+    "expected": "Lag available"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1000000000,
+      "lag_distance": 1000000000,
+      "previous_present": false
+    },
+    "expected": "Lag reset at boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1000000000,
+      "lag_distance": 1000000000,
+      "previous_present": true
+    },
+    "expected": "Lag crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1000000000,
+      "lag_distance": 999999999,
+      "previous_present": true
+    },
+    "expected": "Lag available"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 4,
+      "lag_distance": 3,
+      "previous_present": false
+    },
+    "expected": "Lag missing inside group"
+  },
+  {
+    "record": {
+      "window_id": "\t\n",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane\u0000junk",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\u0000junk",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "/lane",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane/extra",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": 12,
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "{\"scope\":\"ops\"}",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": "12",
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": "{\"n\":1}",
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1.5,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": true,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 0,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 1000000001,
+      "lag_distance": 1,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": "12",
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": "{\"n\":1}",
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1.5,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": true,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 0,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1000000001,
+      "previous_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "row_in_group": 2,
+      "lag_distance": 1,
+      "previous_present": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

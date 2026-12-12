@@ -1,0 +1,539 @@
+[
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 14
+    },
+    "expected": "Sum crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": false,
+      "reported": 14
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": false,
+      "reported": 4
+    },
+    "expected": "Running sum differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 0,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 0,
+      "current_value": 4,
+      "new_group": false,
+      "reported": 4
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": -5,
+      "current_value": 2,
+      "new_group": true,
+      "reported": 2
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": -5,
+      "current_value": 2,
+      "new_group": true,
+      "reported": -3
+    },
+    "expected": "Sum crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": -5,
+      "current_value": 2,
+      "new_group": false,
+      "reported": -3
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": false,
+      "reported": 13
+    },
+    "expected": "Running sum differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": false,
+      "reported": 15
+    },
+    "expected": "Running sum differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 1000000000000000,
+      "current_value": 1000000000000000,
+      "new_group": false,
+      "reported": 2000000000000000
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 1000000000000000,
+      "current_value": 1000000000000000,
+      "new_group": true,
+      "reported": 1000000000000000
+    },
+    "expected": "Running sum matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 1000000000000000,
+      "current_value": 1000000000000000,
+      "new_group": true,
+      "reported": 2000000000000000
+    },
+    "expected": "Sum crossed group boundary"
+  },
+  {
+    "record": {
+      "window_id": "\t\n",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane\u0000junk",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\u0000junk",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "/lane",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane/extra",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": 12,
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "{\"scope\":\"ops\"}",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": "12",
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": "{\"n\":1}",
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 1.5,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": true,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": -1000000000000001,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 1000000000000001,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": "12",
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": "{\"n\":1}",
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 1.5,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": true,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": -1000000000000001,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 1000000000000001,
+      "new_group": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": "true",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": "false",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": 0,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": 1,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": null,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": "{\"on\":true}",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": "\t\n",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": "true\u0000junk",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": -2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "prior_total": 10,
+      "current_value": 4,
+      "new_group": true,
+      "reported": 2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
