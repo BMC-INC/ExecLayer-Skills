@@ -1,0 +1,584 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 29
+    },
+    "expected": "Billed day differs from the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 31
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 30,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 31,
+      "billed_day": 31
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 28,
+      "billed_day": 28
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 28,
+      "billed_day": 27
+    },
+    "expected": "Billed day differs from the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 28,
+      "billed_day": 29
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 29,
+      "month_days": 29,
+      "billed_day": 29
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 30,
+      "month_days": 29,
+      "billed_day": 29
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 1,
+      "month_days": 28,
+      "billed_day": 1
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 1,
+      "month_days": 28,
+      "billed_day": 2
+    },
+    "expected": "Billed day differs from the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 27,
+      "billed_day": 27
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 32,
+      "billed_day": 31
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 0,
+      "month_days": 31,
+      "billed_day": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 32,
+      "month_days": 31,
+      "billed_day": 31
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Billed day matches the clamped anchor"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "x\u0000junk",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": " leading",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "trail ",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "{\"part\":1}",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": 1,
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": true,
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": "31",
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": "{\"part\":1}",
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": "[{\"a\":1}]",
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31.0,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": true,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": false,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": [
+        31
+      ],
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": {
+        "n": 31
+      },
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 0,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 32,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": null,
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "month_days": 30,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 27,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 32,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 0,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 1,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30.0,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": "30",
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": true,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": null,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": "{\"part\":1}",
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": [
+        30
+      ],
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "billed_day": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": "30"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 30.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": [
+        30
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": {
+        "n": 30
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": 32
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30,
+      "billed_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-016",
+      "anchor_day": 31,
+      "month_days": 30
+    },
+    "expected": "Unverified"
+  }
+]

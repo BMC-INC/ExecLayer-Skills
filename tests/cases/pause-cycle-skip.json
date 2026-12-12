@@ -1,0 +1,568 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 10
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 9
+    },
+    "expected": "Billing day is billable"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 19
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 20
+    },
+    "expected": "Billing day is billable"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 21
+    },
+    "expected": "Billing day is billable"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 20,
+      "resume_at": 10,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 10,
+      "billing_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 0,
+      "resume_at": 1,
+      "billing_day": 0
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 0,
+      "resume_at": 1,
+      "billing_day": 1
+    },
+    "expected": "Billing day is billable"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 999999999,
+      "resume_at": 1000000000,
+      "billing_day": 999999999
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 999999999,
+      "resume_at": 1000000000,
+      "billing_day": 1000000000
+    },
+    "expected": "Billing day is billable"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 1000000000,
+      "resume_at": 1000000000,
+      "billing_day": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Billing day falls in the pause"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "x\u0000junk",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": " leading",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "trail ",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "{\"part\":1}",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": 1,
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": true,
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": "10",
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": "{\"part\":1}",
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": "[{\"a\":1}]",
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10.0,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": true,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": false,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": [
+        10
+      ],
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": {
+        "n": 10
+      },
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": -1,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 1000000001,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": null,
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "resume_at": 20,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": "20",
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": "{\"part\":1}",
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": "[{\"a\":1}]",
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20.0,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": true,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": false,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": [
+        20
+      ],
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": {
+        "n": 20
+      },
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": -1,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 1000000001,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": null,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "billing_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": "15"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 15.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": [
+        15
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": {
+        "n": 15
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20,
+      "billing_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-017",
+      "pause_from": 10,
+      "resume_at": 20
+    },
+    "expected": "Unverified"
+  }
+]
