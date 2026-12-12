@@ -1,0 +1,763 @@
+[
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 1
+    },
+    "expected": "Clawback differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 4,
+      "points": 10,
+      "removed": 2
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 2,
+      "original": 4,
+      "points": 10,
+      "removed": 5
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 3,
+      "original": 4,
+      "points": 10,
+      "removed": 7
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 3,
+      "original": 4,
+      "points": 10,
+      "removed": 8
+    },
+    "expected": "Clawback differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 4,
+      "original": 4,
+      "points": 10,
+      "removed": 10
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 0,
+      "original": 4,
+      "points": 10,
+      "removed": 0
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 0,
+      "original": 4,
+      "points": 10,
+      "removed": 1
+    },
+    "expected": "Clawback differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 5,
+      "original": 4,
+      "points": 10,
+      "removed": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1000000000,
+      "original": 1000000000,
+      "points": 1000000000,
+      "removed": 1000000000
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 1,
+      "points": 0,
+      "removed": 0
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 0,
+      "original": 1,
+      "points": 1000000000,
+      "removed": 0
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 1000000000,
+      "points": 1000000000,
+      "removed": 1000000000
+    },
+    "expected": "Clawback differs"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Clawback matches"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "x\u0000junk",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": " leading",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "trail ",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "{\"part\":1}",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": 1,
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": true,
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": null,
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": "1",
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": "{\"part\":1}",
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": "[{\"a\":1}]",
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1.0,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": true,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": false,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": [
+        1
+      ],
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": {
+        "n": 1
+      },
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": -1,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1000000001,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": null,
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "original": 2,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": "2",
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": "{\"part\":1}",
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": "[{\"a\":1}]",
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2.0,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": true,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": false,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": [
+        2
+      ],
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": {
+        "n": 2
+      },
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 0,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 1000000001,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": null,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "points": 1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": "1",
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": "{\"part\":1}",
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": "[{\"a\":1}]",
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1.0,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": true,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": false,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": [
+        1
+      ],
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": {
+        "n": 1
+      },
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": -1,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1000000001,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": null,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": "0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 0.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": [
+        0
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": {
+        "n": 0
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1,
+      "removed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-017",
+      "refunded": 1,
+      "original": 2,
+      "points": 1
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,753 @@
+[
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Grace keeps the prior tier"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 1
+    },
+    "expected": "Shown tier differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": false,
+      "shown_tier": 1
+    },
+    "expected": "Shown tier matches the downgrade"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": false,
+      "shown_tier": 3
+    },
+    "expected": "Shown tier differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 2,
+      "qualified_tier": 2,
+      "grace_active": false,
+      "shown_tier": 2
+    },
+    "expected": "Shown tier stays unchanged"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 2,
+      "qualified_tier": 2,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Shown tier differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 1,
+      "qualified_tier": 2,
+      "grace_active": true,
+      "shown_tier": 2
+    },
+    "expected": "Shown tier matches the upgrade"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 1,
+      "qualified_tier": 2,
+      "grace_active": true,
+      "shown_tier": 1
+    },
+    "expected": "Shown tier differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 1,
+      "qualified_tier": 2,
+      "grace_active": false,
+      "shown_tier": 2
+    },
+    "expected": "Shown tier matches the upgrade"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 1,
+      "qualified_tier": 5,
+      "grace_active": false,
+      "shown_tier": 5
+    },
+    "expected": "Shown tier matches the upgrade"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 5,
+      "qualified_tier": 4,
+      "grace_active": true,
+      "shown_tier": 5
+    },
+    "expected": "Grace keeps the prior tier"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 5,
+      "qualified_tier": 4,
+      "grace_active": false,
+      "shown_tier": 4
+    },
+    "expected": "Shown tier matches the downgrade"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 1,
+      "qualified_tier": 1,
+      "grace_active": false,
+      "shown_tier": 1
+    },
+    "expected": "Shown tier stays unchanged"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 5,
+      "qualified_tier": 5,
+      "grace_active": true,
+      "shown_tier": 5
+    },
+    "expected": "Shown tier stays unchanged"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Grace keeps the prior tier"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "x\u0000junk",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": " leading",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "trail ",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "{\"part\":1}",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": 1,
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": true,
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": null,
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": "3",
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": "{\"part\":1}",
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": "[{\"a\":1}]",
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3.0,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": true,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": false,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": [
+        3
+      ],
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": {
+        "n": 3
+      },
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 0,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 6,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": null,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": "1",
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": "{\"part\":1}",
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": "[{\"a\":1}]",
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1.0,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": true,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": false,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": [
+        1
+      ],
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": {
+        "n": 1
+      },
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 0,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 6,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": null,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "grace_active": true,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": "true",
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": "false",
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": "\t\n",
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": "\u0000junk",
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": "\u0000",
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": 0,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": 1,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": null,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": [
+        true
+      ],
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": {
+        "ok": false
+      },
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "shown_tier": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 3.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": [
+        3
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": {
+        "n": 3
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true,
+      "shown_tier": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-016",
+      "prior_tier": 3,
+      "qualified_tier": 1,
+      "grace_active": true
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 40,
+      "closing": 100
+    },
+    "expected": "Store credit differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 40,
+      "closing": 60
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 0,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 0
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 50,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 50,
+      "closing": 0
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 50,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 50,
+      "closing": 1
+    },
+    "expected": "Store credit differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 10,
+      "issued": 0,
+      "redeemed": 11,
+      "expired": 0,
+      "closing": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 1000000000,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 1000000000
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 1000000000,
+      "issued": 1,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 500000000,
+      "issued": 500000000,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 1000000000
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 500000000,
+      "issued": 500000001,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 10,
+      "issued": 0,
+      "redeemed": 0,
+      "expired": 0,
+      "closing": 9
+    },
+    "expected": "Store credit differs"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 10,
+      "issued": 0,
+      "redeemed": 4,
+      "expired": 6,
+      "closing": 0
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Store credit balances"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "x\u0000junk",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": " leading",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "trail ",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "{\"part\":1}",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": 1,
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": true,
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": null,
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": "100",
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": "{\"part\":1}",
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": "[{\"a\":1}]",
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100.0,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": true,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": false,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": [
+        100
+      ],
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": {
+        "n": 100
+      },
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": -1,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 1000000001,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": null,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": "20",
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": "{\"part\":1}",
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": "[{\"a\":1}]",
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20.0,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": true,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": false,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": [
+        20
+      ],
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": {
+        "n": 20
+      },
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": -1,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 1000000001,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": null,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": "10",
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": "{\"part\":1}",
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": "[{\"a\":1}]",
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10.0,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": true,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": false,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": [
+        10
+      ],
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": {
+        "n": 10
+      },
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": -1,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 1000000001,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": null,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "expired": 5,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": "5",
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": "{\"part\":1}",
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": "[{\"a\":1}]",
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5.0,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": true,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": false,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": [
+        5
+      ],
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": {
+        "n": 5
+      },
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": -1,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 1000000001,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": null,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "closing": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": "105"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 105.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": [
+        105
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": {
+        "n": 105
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5,
+      "closing": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "acct-018",
+      "opening": 100,
+      "issued": 20,
+      "redeemed": 10,
+      "expired": 5
+    },
+    "expected": "Unverified"
+  }
+]
