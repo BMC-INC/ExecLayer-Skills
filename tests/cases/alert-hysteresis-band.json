@@ -1,0 +1,661 @@
+[
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 19,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 10,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 9,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 15,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 15,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 100,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 0,
+      "clear_below": 0,
+      "fire_at": 1,
+      "prior_state": true
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 0,
+      "clear_below": 0,
+      "fire_at": 1,
+      "prior_state": false
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 1,
+      "clear_below": 0,
+      "fire_at": 1,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 10,
+      "clear_below": 10,
+      "fire_at": 10,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 10,
+      "clear_below": 11,
+      "fire_at": 10,
+      "prior_state": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 19,
+      "clear_below": 19,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 18,
+      "clear_below": 19,
+      "fire_at": 20,
+      "prior_state": true
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 1000000000,
+      "clear_below": 0,
+      "fire_at": 1000000000,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 999999999,
+      "clear_below": 0,
+      "fire_at": 1000000000,
+      "prior_state": false
+    },
+    "expected": "Alert is clear"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "\ta1\n",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Alert is active"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\t\n",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\u0000junk",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1\u0000junk",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "has space",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": 1,
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": true,
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "{\"ok\":1}",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": [
+        "c1"
+      ],
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": -1,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 1000000001,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": "1",
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": "{\"ok\":1}",
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": true,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 1.5,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": [
+        1
+      ],
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": {
+        "n": 1
+      },
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": -1,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 1000000001,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": "1",
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": "{\"ok\":1}",
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": true,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 1.5,
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": [
+        1
+      ],
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": {
+        "n": 1
+      },
+      "fire_at": 20,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": -1,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 1000000001,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": "1",
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": "{\"ok\":1}",
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": true,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 1.5,
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": [
+        1
+      ],
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": {
+        "n": 1
+      },
+      "prior_state": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "reading": 20,
+      "clear_below": 10,
+      "fire_at": 20,
+      "prior_state": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]
