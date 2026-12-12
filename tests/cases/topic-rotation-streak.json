@@ -1,0 +1,735 @@
+[
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Streak within limit"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 3,
+      "maximum": 3
+    },
+    "expected": "Streak would exceed limit"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "kitchens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Topic run resets"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "kitchens",
+      "streak": 3,
+      "maximum": 3
+    },
+    "expected": "Topic run resets"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 1,
+      "maximum": 1
+    },
+    "expected": "Streak would exceed limit"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "kitchens",
+      "streak": 1,
+      "maximum": 1
+    },
+    "expected": "Topic run resets"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 9999,
+      "maximum": 10000
+    },
+    "expected": "Streak within limit"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 10000,
+      "maximum": 10000
+    },
+    "expected": "Streak would exceed limit"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 4,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 0,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "Gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Topic run resets"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Streak within limit"
+  },
+  {
+    "record": {
+      "idea_id": "a",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Streak within limit"
+  },
+  {
+    "record": {
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": null,
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\t\n",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\u0000junk",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1\u0000junk",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "{\"idea_id\":\"idea-1\"}",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": 1,
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": true,
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "Brief-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": " brief-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "brief-1 ",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": null,
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "\t\n",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "\u0000junk",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens\u0000junk",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": " gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens ",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "{\"a\":\"b\"}",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": 1,
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": true,
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": null,
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "\t\n",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "\u0000junk",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens\u0000junk",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": " gardens",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens ",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "{\"a\":\"b\"}",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": 1,
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": true,
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "",
+      "streak": 2,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": null,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 10001,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 1.0,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": true,
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "1",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "{\"value\":1}",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "\t\n",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "\u0000junk",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "1\u0000junk",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": "null",
+      "maximum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "recent_topic": "gardens",
+      "next_topic": "gardens",
+      "streak": 2,
+      "maximum": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

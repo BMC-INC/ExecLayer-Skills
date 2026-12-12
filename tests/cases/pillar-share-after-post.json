@@ -1,0 +1,735 @@
+[
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": false,
+      "target_bp": 5000
+    },
+    "expected": "Projected share below target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 1,
+      "in_pillar": false,
+      "target_bp": 5000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 1,
+      "in_pillar": false,
+      "target_bp": 5001
+    },
+    "expected": "Projected share below target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 1,
+      "in_pillar": false,
+      "target_bp": 4999
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 0,
+      "total_posts": 0,
+      "in_pillar": false,
+      "target_bp": 0
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 0,
+      "total_posts": 0,
+      "in_pillar": false,
+      "target_bp": 1
+    },
+    "expected": "Projected share below target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 0,
+      "total_posts": 0,
+      "in_pillar": true,
+      "target_bp": 10000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1000000000,
+      "total_posts": 1000000000,
+      "in_pillar": true,
+      "target_bp": 10000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1000000000,
+      "total_posts": 1000000000,
+      "in_pillar": false,
+      "target_bp": 10000
+    },
+    "expected": "Projected share below target"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 0,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "true",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 1000000001,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "idea_id": "a",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Projected share meets target"
+  },
+  {
+    "record": {
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": null,
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\t\n",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\u0000junk",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1\u0000junk",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "{\"idea_id\":\"idea-1\"}",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": 1,
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": true,
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "Brief-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": " brief-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "brief-1 ",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": null,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": -1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1000000001,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1.0,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": true,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "1",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "{\"value\":1}",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "\t\n",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "\u0000junk",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "1\u0000junk",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": "null",
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": null,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": -1,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 1.0,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": true,
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "1",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "{\"value\":1}",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "\t\n",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "\u0000junk",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "1\u0000junk",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": "null",
+      "in_pillar": true,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": null,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "false",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": 1,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": 0,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "\t\n",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "\u0000junk",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "true\u0000junk",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "{\"enabled\":true}",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": "null",
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "pillar_posts": 1,
+      "total_posts": 3,
+      "in_pillar": true,
+      "target_bp": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

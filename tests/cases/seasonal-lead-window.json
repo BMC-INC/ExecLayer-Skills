@@ -1,0 +1,755 @@
+[
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 11,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Missed event"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 6,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Short lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 4,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Premature draft"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 10,
+      "lead_min": 0,
+      "lead_max": 0
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 10,
+      "lead_min": 1,
+      "lead_max": 5
+    },
+    "expected": "Short lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 9,
+      "lead_min": 0,
+      "lead_max": 0
+    },
+    "expected": "Premature draft"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 0,
+      "draft_day": 0,
+      "lead_min": 0,
+      "lead_max": 0
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 1000000,
+      "draft_day": 1000000,
+      "lead_min": 0,
+      "lead_max": 0
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 1000000,
+      "draft_day": 0,
+      "lead_min": 0,
+      "lead_max": 1000000
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 1000000,
+      "draft_day": 0,
+      "lead_min": 0,
+      "lead_max": 999999
+    },
+    "expected": "Premature draft"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 6,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": -1,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "idea_id": "a",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Usable lead"
+  },
+  {
+    "record": {
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": null,
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\t\n",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\u0000junk",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1\u0000junk",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "{\"idea_id\":\"idea-1\"}",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": 1,
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": true,
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "Brief-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": " brief-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "brief-1 ",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": null,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 1000001,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 1.0,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": true,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "1",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "{\"value\":1}",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "\t\n",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "\u0000junk",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "1\u0000junk",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": "null",
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": null,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": -1,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 1000001,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 1.0,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": true,
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "1",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "{\"value\":1}",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "\t\n",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "\u0000junk",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "1\u0000junk",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": "null",
+      "lead_min": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": null,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": -1,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 1000001,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 1.0,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": true,
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "1",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "{\"value\":1}",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "\t\n",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "\u0000junk",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "1\u0000junk",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": "null",
+      "lead_max": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "event_day": 10,
+      "draft_day": 5,
+      "lead_min": 5,
+      "lead_max": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

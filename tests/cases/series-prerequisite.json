@@ -1,0 +1,564 @@
+[
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Prerequisite published"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 1
+    },
+    "expected": "Prerequisite missing"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 3,
+      "last_published": 3
+    },
+    "expected": "Prerequisite published"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 3,
+      "last_published": 2
+    },
+    "expected": "Prerequisite missing"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 4,
+      "last_published": 4
+    },
+    "expected": "Forward reference"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 5,
+      "last_published": 5
+    },
+    "expected": "Forward reference"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 0,
+      "last_published": 0
+    },
+    "expected": "No prerequisite"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 1,
+      "required_episode": 0,
+      "last_published": 0
+    },
+    "expected": "No prerequisite"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 0,
+      "last_published": 9
+    },
+    "expected": "No prerequisite"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 10000,
+      "required_episode": 9999,
+      "last_published": 9999
+    },
+    "expected": "Prerequisite published"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 10000,
+      "required_episode": 10000,
+      "last_published": 10000
+    },
+    "expected": "Forward reference"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 0,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": -1,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Prerequisite published"
+  },
+  {
+    "record": {
+      "idea_id": "a",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Prerequisite published"
+  },
+  {
+    "record": {
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": null,
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\t\n",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\u0000junk",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1\u0000junk",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "{\"idea_id\":\"idea-1\"}",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": 1,
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": true,
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "Brief-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": " brief-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "brief-1 ",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": null,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 10001,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 1.0,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": true,
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "1",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "{\"value\":1}",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "\t\n",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "\u0000junk",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "1\u0000junk",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": "null",
+      "required_episode": 2,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": null,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 10001,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 1.0,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": true,
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "1",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "{\"value\":1}",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "\t\n",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "\u0000junk",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "1\u0000junk",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": "null",
+      "last_published": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "episode": 4,
+      "required_episode": 2,
+      "last_published": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "New angle"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "budget",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Repeated pairing"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "budget",
+      "prior_segment": "parents",
+      "segment": "students"
+    },
+    "expected": "New segment"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "students"
+    },
+    "expected": "Angle and segment changed"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "Budget",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "New angle"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "angle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_segment": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "segment": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Repeated pairing"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "New angle"
+  },
+  {
+    "record": {
+      "idea_id": "a",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "New angle"
+  },
+  {
+    "record": {
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": null,
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\t\n",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "\u0000junk",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1\u0000junk",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "{\"idea_id\":\"idea-1\"}",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": 1,
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": true,
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "Brief-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": " brief-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "brief-1 ",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": null,
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "\t\n",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "\u0000junk",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget\u0000junk",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": " budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget ",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "{\"a\":\"b\"}",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": 1,
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": true,
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": null,
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "\t\n",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "\u0000junk",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift\u0000junk",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": " thrift",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift ",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "{\"a\":\"b\"}",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": 1,
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": true,
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "",
+      "prior_segment": "parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": null,
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "\t\n",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "\u0000junk",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents\u0000junk",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": " parents",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents ",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "{\"a\":\"b\"}",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": 1,
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": true,
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "",
+      "segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": " parents"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "parents "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "{\"a\":\"b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "idea_id": "idea-1",
+      "prior_angle": "budget",
+      "angle": "thrift",
+      "prior_segment": "parents",
+      "segment": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
