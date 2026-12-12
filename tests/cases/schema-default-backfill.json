@@ -1,0 +1,425 @@
+[
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Explicit backfill required"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": true,
+      "existing_rows": 4
+    },
+    "expected": "Default covers existing rows"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": false,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Optional column needs no backfill"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": false,
+      "has_default": true,
+      "existing_rows": 4
+    },
+    "expected": "Optional column needs no backfill"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 0
+    },
+    "expected": "No existing rows"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": false,
+      "has_default": true,
+      "existing_rows": 0
+    },
+    "expected": "No existing rows"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 1
+    },
+    "expected": "Explicit backfill required"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 1000000000
+    },
+    "expected": "Explicit backfill required"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": true,
+      "existing_rows": 1000000000
+    },
+    "expected": "Default covers existing rows"
+  },
+  {
+    "record": {
+      "table_id": "\t\n",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "\u0000junk",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1\u0000junk",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "{\"id\":\"x\"}",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": " ",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": 1,
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": true,
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": null,
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false,
+      "existing_rows": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": "true",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": "false",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": "\t\n",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": "\u0000junk",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": "true\u0000junk",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": 1,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": 0,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": null,
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "has_default": false,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": "true",
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": "false",
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": "\t\n",
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": "\u0000junk",
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": "true\u0000junk",
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": 1,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": 0,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "has_default": null,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added_required": true,
+      "existing_rows": 4
+    },
+    "expected": "Unverified"
+  }
+]
