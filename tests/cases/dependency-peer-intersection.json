@@ -1,0 +1,412 @@
+[
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Peer ranges share a wider interval"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 2,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 2,
+      "min_b": 3,
+      "max_b": 4
+    },
+    "expected": "Peer ranges are disjoint"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 2,
+      "min_b": 4,
+      "max_b": 5
+    },
+    "expected": "Peer ranges are disjoint"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 2,
+      "max_a": 2,
+      "min_b": 2,
+      "max_b": 2
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 0,
+      "min_b": 0,
+      "max_b": 1
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 0,
+      "min_b": 1,
+      "max_b": 1
+    },
+    "expected": "Peer ranges are disjoint"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 1,
+      "min_b": 1,
+      "max_b": 2
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 2,
+      "min_b": 1,
+      "max_b": 3
+    },
+    "expected": "Peer ranges share a wider interval"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 5,
+      "max_a": 1,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1000000000,
+      "max_a": 1000000000,
+      "min_b": 1000000000,
+      "max_b": 1000000000
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 1000000000,
+      "min_b": 1000000000,
+      "max_b": 1000000000
+    },
+    "expected": "Peer ranges share one major"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 0,
+      "max_a": 1000000000,
+      "min_b": 0,
+      "max_b": 1000000000
+    },
+    "expected": "Peer ranges share a wider interval"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\u0000junk",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name\u0000junk",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "/name",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name/extra",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/bad name",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Peer ranges share a wider interval"
+  },
+  {
+    "record": {
+      "release_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Peer ranges share a wider interval"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 12,
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "{\"id\":\"ab/name\"}",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 5,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": "8",
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": "{\"n\":8}",
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": true,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 1.5,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": null,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": [
+        8
+      ],
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": -1,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 1000000001,
+      "min_b": 2,
+      "max_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "min_a": 1,
+      "max_a": 5,
+      "min_b": 2,
+      "max_b": "{\"max\":4}"
+    },
+    "expected": "Unverified"
+  }
+]

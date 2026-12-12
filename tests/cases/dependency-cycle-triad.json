@@ -1,0 +1,330 @@
+[
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Dependency continues to a distinct package"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "gamma"
+    },
+    "expected": "Dependency returns to itself"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "beta"
+    },
+    "expected": "Dependency returns in two steps"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "alpha"
+    },
+    "expected": "Dependency returns in three steps"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "lib",
+      "package_b": "lib",
+      "package_c": "core",
+      "next_package": "lib"
+    },
+    "expected": "Dependency returns in two steps"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "lib",
+      "package_b": "lib",
+      "package_c": "lib",
+      "next_package": "lib"
+    },
+    "expected": "Dependency returns to itself"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "\t\n",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "\u0000junk",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "beta\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    },
+    "expected": "Dependency continues to a distinct package"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "bad name",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "{\"name\":\"gamma\"}",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\u0000junk",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name\u0000junk",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "/name",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name/extra",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/bad name",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Dependency continues to a distinct package"
+  },
+  {
+    "record": {
+      "release_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Dependency continues to a distinct package"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 12,
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "{\"id\":\"ab/name\"}",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_b": "beta",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_c": "gamma",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "next_package": "delta"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "package_a": "alpha",
+      "package_b": "beta",
+      "package_c": "gamma"
+    },
+    "expected": "Unverified"
+  }
+]
