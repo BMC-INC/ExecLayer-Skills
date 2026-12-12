@@ -1,0 +1,463 @@
+[
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Refund settlement pending"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 9,
+      "expected_days": 10
+    },
+    "expected": "Refund settlement reversed"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 10,
+      "expected_days": 0
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 11,
+      "expected_days": 0
+    },
+    "expected": "Refund settlement lag exceeded"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 15,
+      "expected_days": 5
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 14,
+      "expected_days": 5
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 16,
+      "expected_days": 5
+    },
+    "expected": "Refund settlement lag exceeded"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 0,
+      "posted_day": 0,
+      "expected_days": 0
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 0,
+      "posted_day": null,
+      "expected_days": 0
+    },
+    "expected": "Refund settlement pending"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 1000000,
+      "posted_day": 1000000,
+      "expected_days": 0
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 0,
+      "posted_day": 1000000,
+      "expected_days": 1000000
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 1,
+      "posted_day": 1000000,
+      "expected_days": 999999
+    },
+    "expected": "Refund settled within expected lag"
+  },
+  {
+    "record": {
+      "refund_id": "\t\n",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "\u0000junk",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1\u0000junk",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": " ",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": 1,
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": true,
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": null,
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": {
+        "id": "x"
+      },
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": [
+        "x"
+      ],
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "{\"id\":\"x\"}",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Refund settlement pending"
+  },
+  {
+    "record": {
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": "{\"n\":1}",
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": "1",
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 1.0,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": true,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": null,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": -1,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 1000001,
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "posted_day": null,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null,
+      "expected_days": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": "{\"n\":1}",
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": "1",
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 1.0,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": true,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": -1,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": 1000001,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": "\t\n",
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "posted_day": "\u0000junk",
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "issued_day": 10,
+      "expected_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
