@@ -1,0 +1,407 @@
+[
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Same-family variant link"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-2"
+    },
+    "expected": "Cross-family link"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-a",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Self-parent link"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-a",
+      "parent_family": "fam-1",
+      "child_family": "fam-2"
+    },
+    "expected": "Self-parent link"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "Sku-a",
+      "child": "sku-a",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Same-family variant link"
+  },
+  {
+    "record": {
+      "sku_id": "\t\n",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "id\u0000junk",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "{\"id\":\"a\"}",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "9bad",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": null,
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "\t\n",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "id\u0000junk",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "{\"id\":\"a\"}",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "9bad",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": null,
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "\t\n",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "id\u0000junk",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "{\"id\":\"a\"}",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "9bad",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": null,
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "\t\n",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "id\u0000junk",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "{\"id\":\"a\"}",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "9bad",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": null,
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "id\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "{\"id\":\"a\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": "9bad"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1",
+      "child_family": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "sku-a",
+      "child": "sku-b",
+      "parent_family": "fam-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "parent": "id\u0000junk",
+      "child": "id\u0000junk",
+      "parent_family": "fam-1",
+      "child_family": "fam-1"
+    },
+    "expected": "Unverified"
+  }
+]

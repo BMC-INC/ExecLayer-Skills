@@ -1,0 +1,613 @@
+[
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 2
+    },
+    "expected": "Listed combinations differ"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 5,
+      "listed": 0
+    },
+    "expected": "Excess exclusions"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 4,
+      "listed": 0
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 0,
+      "listed": 4
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1,
+      "colors": 1,
+      "excluded": 0,
+      "listed": 1
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 3,
+      "colors": 2,
+      "excluded": 5,
+      "listed": 1
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 3,
+      "colors": 2,
+      "excluded": 6,
+      "listed": 0
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 3,
+      "colors": 2,
+      "excluded": 7,
+      "listed": 0
+    },
+    "expected": "Excess exclusions"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1000000,
+      "colors": 1000,
+      "excluded": 0,
+      "listed": 1000000000
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1000000,
+      "colors": 999,
+      "excluded": 0,
+      "listed": 999000000
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1000000,
+      "colors": 1001,
+      "excluded": 0,
+      "listed": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1,
+      "colors": 1000000000,
+      "excluded": 0,
+      "listed": 1000000000
+    },
+    "expected": "Listed combinations match"
+  },
+  {
+    "record": {
+      "sku_id": "\t\n",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "id\u0000junk",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "{\"id\":\"a\"}",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "9bad",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": null,
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 0,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1000000001,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": "1",
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": "{\"n\":1}",
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": {
+        "n": 1
+      },
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": [
+        1
+      ],
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 1.5,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": true,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": null,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "colors": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 0,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 1000000001,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": "1",
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": "{\"n\":1}",
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": {
+        "n": 1
+      },
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": [
+        1
+      ],
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 1.5,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": true,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": null,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "excluded": 1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": -1,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1000000001,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": "1",
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": "{\"n\":1}",
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": {
+        "n": 1
+      },
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": [
+        1
+      ],
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1.5,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": true,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": null,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "listed": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1,
+      "listed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "sizes": 2,
+      "colors": 2,
+      "excluded": 1
+    },
+    "expected": "Unverified"
+  }
+]

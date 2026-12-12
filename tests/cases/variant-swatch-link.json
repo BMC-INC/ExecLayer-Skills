@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Exact swatch"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "112233",
+      "fallback_used": true
+    },
+    "expected": "Labeled fallback"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": true
+    },
+    "expected": "Wrong swatch mapping"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "112233",
+      "fallback_used": false
+    },
+    "expected": "Wrong swatch mapping"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcb",
+      "fallback_used": false
+    },
+    "expected": "Wrong swatch mapping"
+  },
+  {
+    "record": {
+      "sku_id": "\t\n",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "id\u0000junk",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "{\"id\":\"a\"}",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "9bad",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": null,
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "\t\n",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc\u0000junk",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbzz",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "AABBCC",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "{\"c\":\"aabbcc\"}",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": null,
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "swatch_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "\t\n",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc\u0000junk",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbzz",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "AABBCC",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "{\"c\":\"aabbcc\"}",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": null,
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc",
+      "fallback_used": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc",
+      "swatch_code": "aabbcc"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "color_code": "aabbcc\u0000junk",
+      "swatch_code": "aabbcc\u0000junk",
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  }
+]
