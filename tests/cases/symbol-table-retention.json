@@ -1,0 +1,354 @@
+[
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Symbols match the strip policy"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 1
+    },
+    "expected": "Private symbols were retained"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 2
+    },
+    "expected": "Private symbols were retained"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 2,
+      "private_after": 0
+    },
+    "expected": "Public symbols were lost"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 1,
+      "public_after": 0,
+      "private_after": 0
+    },
+    "expected": "Public symbols were lost"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 2,
+      "private_after": 1
+    },
+    "expected": "Public symbols were lost and private symbols were retained"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 4,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 0,
+      "public_after": 0,
+      "private_after": 0
+    },
+    "expected": "Symbols match the strip policy"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 0,
+      "public_after": 0,
+      "private_after": 1
+    },
+    "expected": "Private symbols were retained"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 1000000000,
+      "public_after": 1000000000,
+      "private_after": 0
+    },
+    "expected": "Symbols match the strip policy"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 999999999,
+      "public_after": 1000000000,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 1000000000,
+      "public_after": 999999999,
+      "private_after": 0
+    },
+    "expected": "Public symbols were lost"
+  },
+  {
+    "record": {
+      "build_id": "\t\n",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\u0000junk",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name\u0000junk",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "/name",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name/extra",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/bad name",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Symbols match the strip policy"
+  },
+  {
+    "record": {
+      "build_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Symbols match the strip policy"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": 12,
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": true,
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "{\"id\":\"ab/name\"}",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_after": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": 3,
+      "private_after": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "public_before": 3,
+      "public_after": "{\"n\":3}",
+      "private_after": 0
+    },
+    "expected": "Unverified"
+  }
+]
