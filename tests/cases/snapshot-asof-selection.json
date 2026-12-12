@@ -1,0 +1,386 @@
+[
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": " snap-1\t",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": 101
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 99,
+      "next_at": 101
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 99,
+      "next_at": 100
+    },
+    "expected": "Later snapshot already available"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 50,
+      "next_at": 80
+    },
+    "expected": "Later snapshot already available"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 101,
+      "next_at": null
+    },
+    "expected": "Chosen snapshot is after the cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 101,
+      "next_at": 102
+    },
+    "expected": "Chosen snapshot is after the cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 0,
+      "chosen_at": 0,
+      "next_at": null
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 4102444800,
+      "chosen_at": 4102444800,
+      "next_at": null
+    },
+    "expected": "Latest snapshot at cutoff"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 50,
+      "next_at": 49
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 50,
+      "next_at": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": -1,
+      "chosen_at": 0,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 4102444801,
+      "chosen_at": 0,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": -1,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "\t\n",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "id\u0000junk",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": " ",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": 1,
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": true,
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": null,
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": {
+        "k": 1
+      },
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": "{\"k\":1}",
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": "1",
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 1.5,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": true,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": null,
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "chosen_at": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": "{\"k\":1}",
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": "1",
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 1.5,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": true,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": null,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "next_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "as_of": 100,
+      "chosen_at": 100,
+      "next_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

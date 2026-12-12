@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": " snap-1\t",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 19,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 20,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 20,
+      "is_current": true
+    },
+    "expected": "Current flag disagrees with membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 9,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 9,
+      "is_current": true
+    },
+    "expected": "Current flag disagrees with membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 21,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": null,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": null,
+      "as_of": 9,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": null,
+      "as_of": 9,
+      "is_current": true
+    },
+    "expected": "Current flag disagrees with membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": null,
+      "as_of": 4102444800,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 0,
+      "valid_until": 1,
+      "as_of": 0,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 0,
+      "valid_until": 1,
+      "as_of": 1,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 4102444799,
+      "valid_until": 4102444800,
+      "as_of": 4102444799,
+      "is_current": true
+    },
+    "expected": "Current flag matches active membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 4102444799,
+      "valid_until": 4102444800,
+      "as_of": 4102444800,
+      "is_current": false
+    },
+    "expected": "Current flag matches inactive membership"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 20,
+      "valid_until": 20,
+      "as_of": 20,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 21,
+      "valid_until": 20,
+      "as_of": 20,
+      "is_current": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": -1,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 4102444801,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "\t\n",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "id\u0000junk",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": " ",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": 1,
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": true,
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": null,
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": {
+        "k": 1
+      },
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": "{\"k\":1}",
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": "1",
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 1.5,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": true,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": null,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": "{\"k\":1}",
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": "1",
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 1.5,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": true,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": null,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10,
+      "is_current": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 20,
+      "as_of": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": "{\"k\":1}",
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": "1",
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": true,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "valid_from": 10,
+      "valid_until": 1.5,
+      "as_of": 10,
+      "is_current": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
