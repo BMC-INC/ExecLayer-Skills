@@ -1,0 +1,525 @@
+[
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 3,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 2,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is below the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 7,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 8,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is above the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 4
+    },
+    "expected": "Schema is above the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 5,
+      "old_max": 5
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 4,
+      "old_min": 5,
+      "old_max": 5
+    },
+    "expected": "Schema is below the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 6,
+      "old_min": 5,
+      "old_max": 5
+    },
+    "expected": "Schema is above the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 7,
+      "old_max": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 4,
+      "old_min": 4,
+      "old_max": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 0,
+      "old_min": 0,
+      "old_max": 0
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 1,
+      "old_min": 0,
+      "old_max": 0
+    },
+    "expected": "Schema is above the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 1000000000,
+      "old_min": 1000000000,
+      "old_max": 1000000000
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 999999999,
+      "old_min": 1000000000,
+      "old_max": 1000000000
+    },
+    "expected": "Schema is below the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 1000000000,
+      "old_min": 0,
+      "old_max": 1000000000
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "\td1\n",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Schema is inside the support interval"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\t\n",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\u0000junk",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1\u0000junk",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "has space",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": 1,
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": true,
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "{\"ok\":1}",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": [
+        "c1"
+      ],
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": -1,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 1000000001,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": "1",
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": "{\"ok\":1}",
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": true,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 1.5,
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": [
+        1
+      ],
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": {
+        "n": 1
+      },
+      "old_min": 3,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": -1,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 1000000001,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": "1",
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": "{\"ok\":1}",
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": true,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 1.5,
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": [
+        1
+      ],
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": {
+        "n": 1
+      },
+      "old_max": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_schema": 5,
+      "old_min": 3,
+      "old_max": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
