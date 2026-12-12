@@ -1,0 +1,457 @@
+[
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Byte range matches body"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 4
+    },
+    "expected": "Inclusive byte count differs"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 6
+    },
+    "expected": "Inclusive byte count differs"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 5,
+      "total_bytes": 5,
+      "body_bytes": 6
+    },
+    "expected": "Last byte beyond resource"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 4,
+      "body_bytes": 5
+    },
+    "expected": "Last byte beyond resource"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 6,
+      "body_bytes": 5
+    },
+    "expected": "Byte range matches body"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 0,
+      "total_bytes": 1,
+      "body_bytes": 1
+    },
+    "expected": "Byte range matches body"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 0,
+      "total_bytes": 1,
+      "body_bytes": 0
+    },
+    "expected": "Inclusive byte count differs"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 0,
+      "total_bytes": 0,
+      "body_bytes": 1
+    },
+    "expected": "Last byte beyond resource"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 3,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Inclusive byte count differs"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 5,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": -1,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 1000000001,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\tedge/span\n",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Byte range matches body"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": "4",
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "noslash",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/b/c",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 4,
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"edge/x\"}",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": "0",
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": "{\"v\":1}",
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": true,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 1.5,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": null,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": "4",
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": "{\"v\":1}",
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": true,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 1.5,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": null,
+      "total_bytes": 5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": "5",
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": "{\"v\":1}",
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": true,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 1.5,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": null,
+      "body_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/span",
+      "start_byte": 0,
+      "end_byte": 4,
+      "total_bytes": 5,
+      "body_bytes": null
+    },
+    "expected": "Unverified"
+  }
+]
