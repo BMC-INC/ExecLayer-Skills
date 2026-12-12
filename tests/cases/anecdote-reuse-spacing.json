@@ -1,0 +1,546 @@
+[
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 12,
+      "minimum_gap": 2
+    },
+    "expected": "Reuse gap short"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1,
+      "current_issue": 2,
+      "minimum_gap": 0
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1,
+      "current_issue": 2,
+      "minimum_gap": 1
+    },
+    "expected": "Reuse gap short"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 999999,
+      "current_issue": 1000000,
+      "minimum_gap": 0
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1,
+      "current_issue": 1000000,
+      "minimum_gap": 999998
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1,
+      "current_issue": 1000000,
+      "minimum_gap": 999999
+    },
+    "expected": "Reuse gap short"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 10,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 9,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 0,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 1000001,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "story_id": "a",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Reuse gap sufficient"
+  },
+  {
+    "record": {
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": null,
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\t\n",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\u0000junk",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1\u0000junk",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "{\"story_id\":\"story-1\"}",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": 1,
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": true,
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "Brief-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": " brief-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "brief-1 ",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": null,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1000001,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 1.0,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": true,
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "1",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "{\"value\":1}",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "\t\n",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "\u0000junk",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "1\u0000junk",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": "null",
+      "current_issue": 13,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": null,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 0,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 1.0,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": true,
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "1",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "{\"value\":1}",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "\t\n",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "\u0000junk",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "1\u0000junk",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": "null",
+      "minimum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "last_issue": 10,
+      "current_issue": 13,
+      "minimum_gap": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
