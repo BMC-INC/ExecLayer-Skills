@@ -1,0 +1,523 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Repeated series opener"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": false
+    },
+    "expected": "Unmarked repeat"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate.",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Changed opener"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Changed opener"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "A",
+      "previous_phrase": "A",
+      "series_tag": true
+    },
+    "expected": "Repeated series opener"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "previous_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "series_tag": true
+    },
+    "expected": "Repeated series opener"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "previous_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate ",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Repeated series opener"
+  },
+  {
+    "record": {
+      "draft_id": "a",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Repeated series opener"
+  },
+  {
+    "record": {
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "{\"draft_id\":\"draft-1\"}",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "Brief-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " brief-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "brief-1 ",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": null,
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "\t\n",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "\u0000junk",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate\u0000junk",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": " Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate ",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": {
+        "text": "excerpt"
+      },
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": 1,
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": true,
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "",
+      "previous_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": null,
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "\t\n",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "\u0000junk",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate\u0000junk",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": " Open the gate",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": {
+        "text": "excerpt"
+      },
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": 1,
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": true,
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "",
+      "series_tag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "{\"enabled\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_phrase": "Open the gate",
+      "previous_phrase": "Open the gate",
+      "series_tag": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
