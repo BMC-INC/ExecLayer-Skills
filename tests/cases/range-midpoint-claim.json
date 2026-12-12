@@ -1,0 +1,406 @@
+[
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 2
+    },
+    "expected": "Midrange differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 4
+    },
+    "expected": "Midrange differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 7,
+      "maximum": 7,
+      "stated_midpoint_x2": 14
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 7,
+      "maximum": 7,
+      "stated_midpoint_x2": 13
+    },
+    "expected": "Midrange differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 7,
+      "maximum": 7,
+      "stated_midpoint_x2": 15
+    },
+    "expected": "Midrange differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 3,
+      "maximum": 2,
+      "stated_midpoint_x2": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -5,
+      "maximum": 2,
+      "stated_midpoint_x2": -3
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -5,
+      "maximum": 2,
+      "stated_midpoint_x2": -4
+    },
+    "expected": "Midrange differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -4,
+      "maximum": -2,
+      "stated_midpoint_x2": -6
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -5,
+      "maximum": 1,
+      "stated_midpoint_x2": -4
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 0,
+      "maximum": 0,
+      "stated_midpoint_x2": 0
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -1000000000000000,
+      "maximum": -1000000000000000,
+      "stated_midpoint_x2": -2000000000000000
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1000000000000000,
+      "maximum": 1000000000000000,
+      "stated_midpoint_x2": 2000000000000000
+    },
+    "expected": "Midrange matches"
+  },
+  {
+    "record": {
+      "metric_id": "\t\n",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane\u0000junk",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "\u0000junk",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "/lane",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane/extra",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": 12,
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "{\"scope\":\"ops\"}",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": "12",
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": "{\"n\":1}",
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1.5,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": true,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": -1000000000000001,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1000000000000001,
+      "maximum": 2,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": "12",
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": "{\"n\":1}",
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 1.5,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": true,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": -1000000000000001,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 1000000000000001,
+      "stated_midpoint_x2": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": -2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "minimum": 1,
+      "maximum": 2,
+      "stated_midpoint_x2": 2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

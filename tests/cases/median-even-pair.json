@@ -1,0 +1,388 @@
+[
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 2
+    },
+    "expected": "Doubled median differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 4
+    },
+    "expected": "Doubled median differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 4,
+      "upper_middle": 4,
+      "twice_median": 8
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 5,
+      "upper_middle": 4,
+      "twice_median": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -3,
+      "upper_middle": -1,
+      "twice_median": -4
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -1,
+      "upper_middle": 1,
+      "twice_median": 0
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -3,
+      "upper_middle": -2,
+      "twice_median": -5
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -3,
+      "upper_middle": -2,
+      "twice_median": -4
+    },
+    "expected": "Doubled median differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -3,
+      "upper_middle": -2,
+      "twice_median": -6
+    },
+    "expected": "Doubled median differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -1000000000000000,
+      "upper_middle": -1000000000000000,
+      "twice_median": -2000000000000000
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1000000000000000,
+      "upper_middle": 1000000000000000,
+      "twice_median": 2000000000000000
+    },
+    "expected": "Doubled median matches"
+  },
+  {
+    "record": {
+      "metric_id": "\t\n",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane\u0000junk",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "\u0000junk",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "/lane",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane/extra",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": 12,
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "{\"scope\":\"ops\"}",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": "12",
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": "{\"n\":1}",
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1.5,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": true,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": -1000000000000001,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1000000000000001,
+      "upper_middle": 2,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": "12",
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": "{\"n\":1}",
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 1.5,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": true,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": -1000000000000001,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 1000000000000001,
+      "twice_median": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": -2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "lower_middle": 1,
+      "upper_middle": 2,
+      "twice_median": 2000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

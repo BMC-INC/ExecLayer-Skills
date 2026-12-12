@@ -1,0 +1,624 @@
+[
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 2
+    },
+    "expected": "Weighted mean differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 0
+    },
+    "expected": "Weighted mean differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": -1,
+      "count_a": 1,
+      "mean_b": -2,
+      "count_b": 1,
+      "reported": -1
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": -1,
+      "count_a": 1,
+      "mean_b": -2,
+      "count_b": 1,
+      "reported": -2
+    },
+    "expected": "Weighted mean differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 9,
+      "count_a": 0,
+      "mean_b": 5,
+      "count_b": 4,
+      "reported": 5
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 9,
+      "count_a": 0,
+      "mean_b": 5,
+      "count_b": 4,
+      "reported": 9
+    },
+    "expected": "Weighted mean differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 9,
+      "count_a": 0,
+      "mean_b": 5,
+      "count_b": 0,
+      "reported": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 5,
+      "count_a": 1,
+      "mean_b": 5,
+      "count_b": 2,
+      "reported": 5
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1000000000,
+      "count_a": 1000000000,
+      "mean_b": 1000000000,
+      "count_b": 1000000000,
+      "reported": 1000000000
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": -1000000000,
+      "count_a": 1000000000,
+      "mean_b": 0,
+      "count_b": 0,
+      "reported": -1000000000
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 0,
+      "count_a": 1,
+      "mean_b": 0,
+      "count_b": 0,
+      "reported": 0
+    },
+    "expected": "Weighted mean matches"
+  },
+  {
+    "record": {
+      "metric_id": "\t\n",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane\u0000junk",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "\u0000junk",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "/lane",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane/extra",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": 12,
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "{\"scope\":\"ops\"}",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": "12",
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": "{\"n\":1}",
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1.5,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": true,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": -1000000001,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1000000001,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": "12",
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": "{\"n\":1}",
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1.5,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": true,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": -1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1000000001,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": "12",
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": "{\"n\":1}",
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 1.5,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": true,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": -1000000001,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 1000000001,
+      "count_b": 1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": "12",
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": "{\"n\":1}",
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1.5,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": true,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": -1,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1000000001,
+      "reported": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "mean_a": 1,
+      "count_a": 1,
+      "mean_b": 2,
+      "count_b": 1,
+      "reported": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
