@@ -1,0 +1,434 @@
+[
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "On time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 9,
+      "watermark": 10,
+      "grace": 1
+    },
+    "expected": "Recoverably late"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 8,
+      "watermark": 10,
+      "grace": 1
+    },
+    "expected": "Beyond grace"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 0
+    },
+    "expected": "On time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 9,
+      "watermark": 10,
+      "grace": 0
+    },
+    "expected": "Beyond grace"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 11,
+      "watermark": 10,
+      "grace": 0
+    },
+    "expected": "On time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 0,
+      "watermark": 0,
+      "grace": 0
+    },
+    "expected": "On time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 1000000000000000,
+      "watermark": 1000000000000000,
+      "grace": 0
+    },
+    "expected": "On time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 999999999999999,
+      "watermark": 1000000000000000,
+      "grace": 1
+    },
+    "expected": "Recoverably late"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 999999999999998,
+      "watermark": 1000000000000000,
+      "grace": 1
+    },
+    "expected": "Beyond grace"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 0,
+      "watermark": 5,
+      "grace": 5
+    },
+    "expected": "Recoverably late"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 0,
+      "watermark": 5,
+      "grace": 4
+    },
+    "expected": "Beyond grace"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1\u0000junk",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"x\"}",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": " ",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 1,
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": true,
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": null,
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": -1,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 1000000000000001,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": "10",
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": "{\"v\":1}",
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": true,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 1.5,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": null,
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": {
+        "n": 1
+      },
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": [
+        1
+      ],
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "watermark": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": -1,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 1000000000000001,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": "10",
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": "{\"v\":1}",
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": true,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 1.5,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": null,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "grace": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10,
+      "grace": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "event_time": 10,
+      "watermark": 10
+    },
+    "expected": "Unverified"
+  }
+]

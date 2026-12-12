@@ -1,0 +1,551 @@
+[
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Rows removed before write"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 10
+    },
+    "expected": "All read rows written"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 0,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 0
+    },
+    "expected": "Empty read"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 7
+    },
+    "expected": "Output does not reconcile"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 4,
+      "duplicates": 1,
+      "rejected": 3,
+      "written": 0
+    },
+    "expected": "Rows removed before write"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 1,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 1
+    },
+    "expected": "All read rows written"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 1000000000,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 1000000000
+    },
+    "expected": "All read rows written"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 1000000000,
+      "duplicates": 1000000000,
+      "rejected": 0,
+      "written": 0
+    },
+    "expected": "Rows removed before write"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 8,
+      "rejected": 8,
+      "written": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 11
+    },
+    "expected": "Output does not reconcile"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 0,
+      "duplicates": 0,
+      "rejected": 0,
+      "written": 1
+    },
+    "expected": "Output does not reconcile"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1\u0000junk",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"x\"}",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": " ",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 1,
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": true,
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": null,
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": -1,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 1000000001,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": "10",
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": "{\"v\":1}",
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": true,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 1.5,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": null,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": {
+        "n": 1
+      },
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": [
+        1
+      ],
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": -1,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 1000000001,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": "3",
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": "{\"v\":1}",
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": true,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 1.5,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": null,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "rejected": 2,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": -1,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 1000000001,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": "2",
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": "{\"v\":1}",
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": true,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 1.5,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": null,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "written": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2,
+      "written": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "read_rows": 10,
+      "duplicates": 3,
+      "rejected": 2
+    },
+    "expected": "Unverified"
+  }
+]
