@@ -1,0 +1,295 @@
+[
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 200,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 201,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate overcounts"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 199,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 50,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 49,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Estimate undercounts"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 0,
+      "actual_rows": 0,
+      "factor": 2
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 0,
+      "actual_rows": 10,
+      "factor": 5
+    },
+    "expected": "Estimate undercounts"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 10,
+      "actual_rows": 0,
+      "factor": 5
+    },
+    "expected": "Estimate overcounts"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 2,
+      "actual_rows": 1,
+      "factor": 1
+    },
+    "expected": "Estimate overcounts"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 1,
+      "actual_rows": 1,
+      "factor": 1
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 1000000000,
+      "actual_rows": 1000000000,
+      "factor": 1000000
+    },
+    "expected": "Estimate within factor"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": -1,
+      "actual_rows": 0,
+      "factor": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 1,
+      "actual_rows": 1,
+      "factor": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 1,
+      "actual_rows": 1,
+      "factor": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 1000000001,
+      "actual_rows": 1,
+      "factor": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\t\n",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\u0000junk",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": " ",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "1bad id",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": 1,
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": true,
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "{\"a\":1}",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100,
+      "factor": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "estimated_rows": 100,
+      "actual_rows": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

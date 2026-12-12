@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 11
+    },
+    "expected": "Loop row total differs"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 13
+    },
+    "expected": "Loop row total differs"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 0,
+      "total_rows": 0
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 0,
+      "loops": 3,
+      "total_rows": 0
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 0,
+      "loops": 0,
+      "total_rows": 0
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 0,
+      "total_rows": 1
+    },
+    "expected": "Loop row total differs"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 1000000000,
+      "loops": 1000000000,
+      "total_rows": 1000000000000000000
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 999999999,
+      "loops": 1,
+      "total_rows": 999999999
+    },
+    "expected": "Loop row total matches"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": -1,
+      "loops": 1,
+      "total_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 1,
+      "loops": -1,
+      "total_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 1000000001,
+      "loops": 1,
+      "total_rows": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 1,
+      "loops": 1,
+      "total_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 1000000000,
+      "loops": 1000000000,
+      "total_rows": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\t\n",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\u0000junk",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": " ",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "1bad id",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": 1,
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": true,
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "{\"a\":1}",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3,
+      "total_rows": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "rows_per_loop": 4,
+      "loops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
