@@ -1,0 +1,580 @@
+[
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Pull quote has one speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 1
+    },
+    "expected": "Mixed attribution returns to the opening speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "bev",
+      "speaker_changes": 1
+    },
+    "expected": "Mixed attribution ends on another speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "bev",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 2
+    },
+    "expected": "Mixed attribution returns to the opening speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 1000000
+    },
+    "expected": "Mixed attribution returns to the opening speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "Ada",
+      "end_speaker": "ada",
+      "speaker_changes": 1
+    },
+    "expected": "Mixed attribution ends on another speaker"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "bev",
+      "speaker_changes": 1000000
+    },
+    "expected": "Mixed attribution ends on another speaker"
+  },
+  {
+    "record": {
+      "asset_id": "  quote-a\n",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Pull quote has one speaker"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Pull quote has one speaker"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0,
+      "note": "ignore-me"
+    },
+    "expected": "Pull quote has one speaker"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a\u0000junk",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1.5,
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "n": 1
+      },
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"n\":1}",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "\t\n",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "\u0000junk",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada\u0000junk",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "bad id",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": 1,
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": 1.5,
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": true,
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": [
+        "x"
+      ],
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": {
+        "n": 1
+      },
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "{\"n\":1}",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": null,
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "end_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "\t\n",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "\u0000junk",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada\u0000junk",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "bad id",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": 1,
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": 1.5,
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": true,
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": [
+        "x"
+      ],
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": {
+        "n": 1
+      },
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "{\"n\":1}",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": null,
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "speaker_changes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": "0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada",
+      "speaker_changes": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "quote-a",
+      "start_speaker": "ada",
+      "end_speaker": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
