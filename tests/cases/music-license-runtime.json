@@ -1,0 +1,383 @@
+[
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 9,
+      "loop_count": 0
+    },
+    "expected": "Aggregate use exceeds license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 11,
+      "loop_count": 0
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 20,
+      "loop_count": 1
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 19,
+      "loop_count": 1
+    },
+    "expected": "Aggregate use exceeds license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 21,
+      "loop_count": 1
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 2
+    },
+    "expected": "Aggregate use exceeds license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 0,
+      "licensed_seconds": 0,
+      "loop_count": 5
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 1000000000,
+      "licensed_seconds": 1000000000,
+      "loop_count": 0
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 1000000000,
+      "licensed_seconds": 1000000000,
+      "loop_count": 1
+    },
+    "expected": "Aggregate use exceeds license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 1,
+      "licensed_seconds": 1000000000,
+      "loop_count": 1000000000
+    },
+    "expected": "Aggregate use exceeds license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 0,
+      "licensed_seconds": 0,
+      "loop_count": 1000000000
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": -1,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": " \tmix-8\n",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Aggregate use within license"
+  },
+  {
+    "record": {
+      "mix_id": "\t\n",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u0000junk",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u00a0",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8\u0000junk",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": 7,
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": true,
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": null,
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": {
+        "k": 1
+      },
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": [
+        "a"
+      ],
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": "10",
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": "{\"k\":1}",
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 1.5,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": true,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": null,
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": {
+        "k": 1
+      },
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": [
+        10
+      ],
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": "\t\n",
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": "\u0000junk",
+      "licensed_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": "10",
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": "{\"k\":1}",
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "loop_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": "0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10,
+      "loop_count": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "used_seconds": 10,
+      "licensed_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"mix_id\": \"mix-8\", \"used_seconds\": 10, \"licensed_seconds\": 10, \"loop_count\": 0}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]

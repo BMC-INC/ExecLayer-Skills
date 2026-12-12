@@ -1,0 +1,419 @@
+[
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Narration matches slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1001
+    },
+    "expected": "Narration fits in slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 999
+    },
+    "expected": "Narration exceeds slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 0,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "No narration words"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 0,
+      "wpm": 1,
+      "slot_ms": 0
+    },
+    "expected": "No narration words"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 100,
+      "slot_ms": 600
+    },
+    "expected": "Narration matches slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 100,
+      "slot_ms": 599
+    },
+    "expected": "Narration exceeds slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 100,
+      "slot_ms": 601
+    },
+    "expected": "Narration fits in slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 3,
+      "slot_ms": 1
+    },
+    "expected": "Narration exceeds slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 3,
+      "slot_ms": 20000
+    },
+    "expected": "Narration matches slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 3,
+      "slot_ms": 19999
+    },
+    "expected": "Narration exceeds slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1,
+      "wpm": 3,
+      "slot_ms": 20001
+    },
+    "expected": "Narration fits in slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 0,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 0,
+      "wpm": 0,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1000000000,
+      "wpm": 1000000000,
+      "slot_ms": 60000
+    },
+    "expected": "Narration matches slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1000000000,
+      "wpm": 1000000000,
+      "slot_ms": 59999
+    },
+    "expected": "Narration exceeds slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1000000000,
+      "wpm": 1000000000,
+      "slot_ms": 60001
+    },
+    "expected": "Narration fits in slot"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": -1,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": " \tmix-8\n",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Narration matches slot"
+  },
+  {
+    "record": {
+      "mix_id": "\t\n",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u0000junk",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "\u00a0",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8\u0000junk",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": 7,
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": true,
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": null,
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": {
+        "k": 1
+      },
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": [
+        "a"
+      ],
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": "2",
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": "{\"k\":1}",
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 1.5,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": true,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": null,
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": {
+        "k": 1
+      },
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": [
+        2
+      ],
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": "\t\n",
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": "\u0000junk",
+      "wpm": 120,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": "120",
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": "{\"k\":1}",
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "slot_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": "1000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120,
+      "slot_ms": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mix_id": "mix-8",
+      "words": 2,
+      "wpm": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"mix_id\": \"mix-8\", \"words\": 2, \"wpm\": 120, \"slot_ms\": 1000}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
