@@ -1,0 +1,324 @@
+[
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1
+    },
+    "expected": "Train index is not first eligible"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 101,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 101,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Train index is not first eligible"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 110,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 110,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 2
+    },
+    "expected": "Train index is not first eligible"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 111,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 2
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 111,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1
+    },
+    "expected": "Train index is not first eligible"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 0,
+      "cutoff_tick": 0,
+      "train_interval": 1,
+      "train_index": 0
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 50,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 50,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1
+    },
+    "expected": "Train index is not first eligible"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 97,
+      "cutoff_tick": 90,
+      "train_interval": 7,
+      "train_index": 1
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 90,
+      "train_interval": 7,
+      "train_index": 2
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 0,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": -1,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": -1,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 1000000001,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 1000000000,
+      "cutoff_tick": 0,
+      "train_interval": 1,
+      "train_index": 1000000000
+    },
+    "expected": "First eligible train confirmed"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 7,
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10,
+      "train_index": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "train-1",
+      "merged_tick": 100,
+      "cutoff_tick": 100,
+      "train_interval": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

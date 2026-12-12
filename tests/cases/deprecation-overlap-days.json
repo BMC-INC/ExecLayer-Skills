@@ -1,0 +1,266 @@
+[
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Coexistence meets requirement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 16,
+      "required_days": 5
+    },
+    "expected": "Coexistence meets requirement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 14,
+      "required_days": 5
+    },
+    "expected": "Coexistence shorter than required"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 11,
+      "required_days": 5
+    },
+    "expected": "Coexistence shorter than required"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 10,
+      "required_days": 5
+    },
+    "expected": "Service gap before replacement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 9,
+      "required_days": 5
+    },
+    "expected": "Service gap before replacement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 11,
+      "required_days": 1
+    },
+    "expected": "Coexistence meets requirement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 10,
+      "required_days": 1
+    },
+    "expected": "Service gap before replacement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 0,
+      "withdrawal_day": 1,
+      "required_days": 1
+    },
+    "expected": "Coexistence meets requirement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 0,
+      "withdrawal_day": 0,
+      "required_days": 1
+    },
+    "expected": "Service gap before replacement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 100001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": -1,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 1000001,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 0,
+      "withdrawal_day": 1000000,
+      "required_days": 100000
+    },
+    "expected": "Coexistence meets requirement"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 0,
+      "withdrawal_day": 99999,
+      "required_days": 100000
+    },
+    "expected": "Coexistence shorter than required"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 7,
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "replacement_day": 10,
+      "withdrawal_day": 15,
+      "required_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "dep-1",
+      "replacement_day": 10,
+      "withdrawal_day": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
