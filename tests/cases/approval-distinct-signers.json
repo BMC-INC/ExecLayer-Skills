@@ -1,0 +1,509 @@
+[
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Distinct eligible signers meet threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 1,
+      "submissions": 1,
+      "unique_signers": 1,
+      "eligible_signers": 1
+    },
+    "expected": "Distinct eligible signers meet threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 1,
+      "submissions": 0,
+      "unique_signers": 0,
+      "eligible_signers": 0
+    },
+    "expected": "Distinct eligible signers below threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 1
+    },
+    "expected": "Distinct eligible signers below threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 1000000000,
+      "submissions": 1000000000,
+      "unique_signers": 1000000000,
+      "eligible_signers": 1000000000
+    },
+    "expected": "Distinct eligible signers meet threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 4,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 0,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 1000000001,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": -1,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 1000000001,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 1000000001,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1\u0000junk",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "has space",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "-bad",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Distinct eligible signers meet threshold"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": "1",
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": true,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 1.0,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": "{\"n\":1}",
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": [],
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": {},
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": "1",
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": true,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 1.0,
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": "{\"n\":1}",
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": [],
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": {},
+      "unique_signers": 2,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": "1",
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": true,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 1.0,
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": "{\"n\":1}",
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": [],
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": {},
+      "eligible_signers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "required": 2,
+      "submissions": 3,
+      "unique_signers": 2,
+      "eligible_signers": {}
+    },
+    "expected": "Unverified"
+  }
+]

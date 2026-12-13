@@ -1,0 +1,388 @@
+[
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Retraction before commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 199,
+      "committed_at": 200
+    },
+    "expected": "Retraction before commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 200,
+      "committed_at": 200
+    },
+    "expected": "Retraction at commit instant"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 201,
+      "committed_at": 200
+    },
+    "expected": "Retraction after commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 200,
+      "retracted_at": 200,
+      "committed_at": 200
+    },
+    "expected": "Retraction at commit instant"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 0,
+      "retracted_at": 0,
+      "committed_at": 1
+    },
+    "expected": "Retraction before commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 4102444799,
+      "retracted_at": 4102444800,
+      "committed_at": 4102444799
+    },
+    "expected": "Retraction after commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 201,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 160,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": -1,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": -1,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1\u0000junk",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "has space",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "-bad",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Retraction before commit"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": "1",
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": true,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 1.0,
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": "{\"n\":1}",
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": [],
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": {},
+      "retracted_at": 150,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": "1",
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": true,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 1.0,
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": "{\"n\":1}",
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": [],
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": {},
+      "committed_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_at": 100,
+      "retracted_at": 150,
+      "committed_at": {}
+    },
+    "expected": "Unverified"
+  }
+]

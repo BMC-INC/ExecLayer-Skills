@@ -1,0 +1,442 @@
+[
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/ada",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Self-approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/cy",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Beneficiary approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/ada",
+      "beneficiary": "team/ada"
+    },
+    "expected": "Self-approval and beneficiary approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/ada"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/Ada",
+      "approver": "team/ada",
+      "beneficiary": "team/cy"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1\u0000junk",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "has space",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "-bad",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "\t\n",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "\u0000junk",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada\u0000junk",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada/extra",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/a da",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "\tteam/ada\n",
+      "approver": "team/bea",
+      "beneficiary": "team/cy"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "\t\n",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "\u0000junk",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea\u0000junk",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "/ada",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/ada/extra",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/a da",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "",
+      "beneficiary": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "\tteam/bea\n",
+      "beneficiary": "team/cy"
+    },
+    "expected": "No approval conflict"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/cy\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "/ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/ada/extra"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "team/a da"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requester": "team/ada",
+      "approver": "team/bea",
+      "beneficiary": "\tteam/cy\n"
+    },
+    "expected": "No approval conflict"
+  }
+]
