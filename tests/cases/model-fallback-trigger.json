@@ -1,0 +1,406 @@
+[
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Fallback on retryable failure"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": false
+    },
+    "expected": "Retryable failure without fallback"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": false,
+      "fallback_used": false
+    },
+    "expected": "Nonretryable failure"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": false,
+      "fallback_used": true
+    },
+    "expected": "Fallback on nonretryable failure"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "success",
+      "retryable": false,
+      "fallback_used": false
+    },
+    "expected": "Primary success"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "success",
+      "retryable": false,
+      "fallback_used": true
+    },
+    "expected": "Fallback after success"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "refusal",
+      "retryable": false,
+      "fallback_used": false
+    },
+    "expected": "Primary refusal"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "refusal",
+      "retryable": false,
+      "fallback_used": true
+    },
+    "expected": "Fallback after refusal"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "success",
+      "retryable": true,
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "refusal",
+      "retryable": true,
+      "fallback_used": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "error",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"a\":1}",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "bad id",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "a/b",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "\t\n",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "\u0000junk",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "{\"a\":1}",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "SUCCESS",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "success ",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "success\u0000junk",
+      "retryable": true,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": "true",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": "false",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": 1,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": 0,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": null,
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": "{\"a\":1}",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": "\t\n",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": "\u0000junk",
+      "fallback_used": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "run-667",
+      "primary_result": "failure",
+      "retryable": true,
+      "fallback_used": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
