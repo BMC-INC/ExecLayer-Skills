@@ -1,0 +1,222 @@
+[
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Distinct editions of the same study"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "pre-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Repeated record of one edition"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "pre-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-b"
+    },
+    "expected": "Different studies"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-b"
+    },
+    "expected": "Different studies"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "\u0000junk",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "\t\n",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "\u0000junk",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Distinct editions of the same study"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Distinct editions of the same study"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": {
+        "n": 1
+      },
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": [
+        "1"
+      ],
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": 1,
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": 1.5,
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": true,
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "\u0000junk",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "\t\n",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a\u0000junk",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "preprint_ref": "pre-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "journal_ref": "jour-1",
+      "study_ref_a": "study-a",
+      "study_ref_b": "study-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

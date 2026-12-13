@@ -1,0 +1,232 @@
+[
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Reviewers agree to include"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "exclude",
+      "second_vote": "exclude",
+      "override_vote": null
+    },
+    "expected": "Reviewers agree to exclude"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "exclude",
+      "override_vote": null
+    },
+    "expected": "Reviewer tie needs adjudication"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "exclude",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Reviewer tie needs adjudication"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": "exclude"
+    },
+    "expected": "Override records exclude"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": "include"
+    },
+    "expected": "Override records include"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "exclude",
+      "second_vote": "include",
+      "override_vote": "include"
+    },
+    "expected": "Override records include"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "INCLUDE",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "include\u0000junk",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "\t\n",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "\u0000junk",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Reviewers agree to include"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Reviewers agree to include"
+  },
+  {
+    "record": {
+      "paper_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "{\"n\":1}",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": "1",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": 1.5,
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "second_vote": true,
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "\u0000junk",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "\t\n",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include\u0000junk",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_vote": "include",
+      "second_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paper_id": "sample-1",
+      "first_vote": "include",
+      "override_vote": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
