@@ -1,0 +1,436 @@
+[
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Replay inputs match"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": false,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Model changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": false,
+      "settings_same": true
+    },
+    "expected": "Toolset changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": false
+    },
+    "expected": "Sampling settings changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": false,
+      "tools_same": false,
+      "settings_same": true
+    },
+    "expected": "Multiple inputs changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": false,
+      "tools_same": true,
+      "settings_same": false
+    },
+    "expected": "Multiple inputs changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": false,
+      "settings_same": false
+    },
+    "expected": "Multiple inputs changed"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": false,
+      "tools_same": false,
+      "settings_same": false
+    },
+    "expected": "Multiple inputs changed"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "9bad",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Replay inputs match"
+  },
+  {
+    "record": {
+      "trace_id": "\ttrace-1\n",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Replay inputs match"
+  },
+  {
+    "record": {
+      "trace_id": 7,
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": null,
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": null,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": "true",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": "false",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": "\t\n",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": "\u0000junk",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": "{\"flag\":true}",
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": 0,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": 1,
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": [
+        true
+      ],
+      "tools_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": null,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": "true",
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": "false",
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": "\t\n",
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": "\u0000junk",
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": "{\"flag\":true}",
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": 0,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": 1,
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": [
+        true
+      ],
+      "settings_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": "{\"flag\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "model_same": true,
+      "tools_same": true,
+      "settings_same": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
