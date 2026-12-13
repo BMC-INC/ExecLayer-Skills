@@ -1,0 +1,708 @@
+[
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 0,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Below minimum choices"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 2,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Above maximum choices"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 2,
+      "minimum": 0,
+      "maximum": 2
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 3,
+      "minimum": 0,
+      "maximum": 2
+    },
+    "expected": "Above maximum choices"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 0,
+      "minimum": 1,
+      "maximum": 2
+    },
+    "expected": "Below minimum choices"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 3,
+      "minimum": 0,
+      "maximum": 3
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 3,
+      "minimum": 0,
+      "maximum": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 3,
+      "selected": 1,
+      "minimum": 2,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 0,
+      "selected": 0,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 0,
+      "selected": 1,
+      "minimum": 0,
+      "maximum": 0
+    },
+    "expected": "Above maximum choices"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 1000000000,
+      "selected": 1000000000,
+      "minimum": 0,
+      "maximum": 1000000000
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 999999999,
+      "selected": 999999999,
+      "minimum": 0,
+      "maximum": 999999999
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 1000000000,
+      "selected": 1000000000,
+      "minimum": 1000000000,
+      "maximum": 1000000000
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 5,
+      "selected": 3,
+      "minimum": 1,
+      "maximum": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1,
+      "note": "memo"
+    },
+    "expected": "Choices within limits"
+  },
+  {
+    "record": {
+      "survey_id": "\t\n",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "\u0000junk",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1\u0000junk",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": " ",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": 1,
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": true,
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": null,
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": {
+        "v": 1
+      },
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": [
+        "v"
+      ],
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": -1,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 1000000001,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": "1",
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 1.5,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": true,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": "{\"n\":1}",
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": null,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": [
+        1
+      ],
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": {
+        "n": 1
+      },
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": -1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1000000001,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": "1",
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1.5,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": true,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": "{\"n\":1}",
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": null,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": [
+        1
+      ],
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": {
+        "n": 1
+      },
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "minimum": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": -1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1000000001,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": "1",
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1.5,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": true,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": "{\"n\":1}",
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": null,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": [
+        1
+      ],
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": {
+        "n": 1
+      },
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "maximum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1,
+      "maximum": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "available": 2,
+      "selected": 1,
+      "minimum": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

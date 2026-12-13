@@ -1,0 +1,512 @@
+[
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 2,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 4,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Order counts exceed difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 0,
+      "second_count": 0,
+      "max_difference": 0
+    },
+    "expected": "No assignments"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 0,
+      "second_count": 0,
+      "max_difference": 5
+    },
+    "expected": "No assignments"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1,
+      "second_count": 0,
+      "max_difference": 0
+    },
+    "expected": "Order counts exceed difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 0,
+      "second_count": 5,
+      "max_difference": 5
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 0,
+      "second_count": 6,
+      "max_difference": 5
+    },
+    "expected": "Order counts exceed difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1000000000,
+      "second_count": 1000000000,
+      "max_difference": 0
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1000000000,
+      "second_count": 0,
+      "max_difference": 1000000000
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1000000000,
+      "second_count": 0,
+      "max_difference": 999999999
+    },
+    "expected": "Order counts exceed difference"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2,
+      "note": "memo"
+    },
+    "expected": "Order counts within difference"
+  },
+  {
+    "record": {
+      "survey_id": "\t\n",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "\u0000junk",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1\u0000junk",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": " ",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": 1,
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": true,
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": null,
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": {
+        "v": 1
+      },
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": [
+        "v"
+      ],
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": -1,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1000000001,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": "1",
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 1.5,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": true,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": "{\"n\":1}",
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": null,
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": [
+        1
+      ],
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": {
+        "n": 1
+      },
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "second_count": 1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": -1,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1000000001,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": "1",
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1.5,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": true,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": "{\"n\":1}",
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": null,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": [
+        1
+      ],
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": {
+        "n": 1
+      },
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "max_difference": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1,
+      "max_difference": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "first_count": 3,
+      "second_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
