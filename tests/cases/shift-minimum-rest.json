@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 29,
+      "required_minutes": 30
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 31,
+      "required_minutes": 30
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 100,
+      "next_start": 100,
+      "required_minutes": 0
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 100,
+      "next_start": 100,
+      "required_minutes": 1
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 100,
+      "next_start": 99,
+      "required_minutes": 0
+    },
+    "expected": "Shifts overlap"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 100,
+      "next_start": 99,
+      "required_minutes": 30
+    },
+    "expected": "Shifts overlap"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 100,
+      "next_start": 110,
+      "required_minutes": 30
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 1000000000,
+      "required_minutes": 1000000000
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 1,
+      "next_start": 1000000000,
+      "required_minutes": 1000000000
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 1000000000,
+      "next_start": 1000000000,
+      "required_minutes": 0
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 1000000000,
+      "next_start": 999999999,
+      "required_minutes": 0
+    },
+    "expected": "Shifts overlap"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": -1,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 1000000000,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Shifts overlap"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 1000000001,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": -1,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 0,
+      "required_minutes": 30
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 1000000000,
+      "required_minutes": 30
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 1000000001,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 0
+    },
+    "expected": "Rest meets requirement"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 1000000000
+    },
+    "expected": "Rest shorter than required"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "\t\n",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "\u0000junk",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": "{\"prior_end\":1}",
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": true,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": "{\"next_start\":1}",
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_end": 0,
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "next_start": 30,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "required_minutes": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shift_id": "sh-1",
+      "prior_end": 0,
+      "next_start": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"shift_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
