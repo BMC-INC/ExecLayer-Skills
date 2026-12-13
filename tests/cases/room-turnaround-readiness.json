@@ -1,0 +1,523 @@
+[
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Room is ready"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": true
+    },
+    "expected": "Room is occupied"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": true
+    },
+    "expected": "Room is occupied"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": false,
+      "equipment_checked": false,
+      "booking_active": true
+    },
+    "expected": "Room is occupied"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": false,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Room is awaiting preparation"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": false,
+      "booking_active": false
+    },
+    "expected": "Room is awaiting preparation"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": false,
+      "equipment_checked": false,
+      "booking_active": false
+    },
+    "expected": "Room is awaiting preparation"
+  },
+  {
+    "record": {
+      "location_id": "  loc-2  ",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Room is ready"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Room is ready"
+  },
+  {
+    "record": {
+      "location_id": "\t\n",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "\u0000junk",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2\u0000junk",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "{\"id\":\"x\"}",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "bad id",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": 7,
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": true,
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": null,
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": [
+        "x"
+      ],
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": {
+        "id": "x"
+      },
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "true",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "false",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "\t\n",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "\u0000junk",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "yes\u0000junk",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": "{\"on\":true}",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": 0,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": 1,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": null,
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": [
+        true
+      ],
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "equipment_checked": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "true",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "false",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "\t\n",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "\u0000junk",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "yes\u0000junk",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": "{\"on\":true}",
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": 0,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": 1,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": null,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": [
+        true
+      ],
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "booking_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "yes\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true,
+      "booking_active": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-2",
+      "cleaning_done": true,
+      "equipment_checked": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"location_id\": \"loc-2\", \"cleaning_done\": true, \"equipment_checked\": true, \"booking_active\": false}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

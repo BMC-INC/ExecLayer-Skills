@@ -1,0 +1,707 @@
+[
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 3
+    },
+    "expected": "Occupancy does not match"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 5
+    },
+    "expected": "Occupancy does not match"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 0,
+      "opening": 0,
+      "reported": 0
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 1,
+      "leaving": 1,
+      "opening": 0,
+      "reported": 0
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 1,
+      "leaving": 1,
+      "opening": 0,
+      "reported": 1
+    },
+    "expected": "Occupancy does not match"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 5,
+      "opening": 5,
+      "reported": 0
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 4,
+      "opening": 5,
+      "reported": 1
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 1,
+      "opening": 0,
+      "reported": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 6,
+      "opening": 5,
+      "reported": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 1000000000,
+      "leaving": 0,
+      "opening": 1000000000,
+      "reported": 1000000000
+    },
+    "expected": "Occupancy does not match"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 0,
+      "leaving": 1000000000,
+      "opening": 1000000000,
+      "reported": 0
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "  loc-1  ",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Occupancy matches"
+  },
+  {
+    "record": {
+      "location_id": "\t\n",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "\u0000junk",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1\u0000junk",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "{\"id\":\"x\"}",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "bad id",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": 7,
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": true,
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": null,
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": [
+        "x"
+      ],
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": {
+        "id": "x"
+      },
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": -1,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 1000000001,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": "1",
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": "{\"n\":1}",
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 1.5,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": true,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": null,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": [
+        1
+      ],
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": {
+        "n": 1
+      },
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "leaving": 1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": -1,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1000000001,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": "1",
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": "{\"n\":1}",
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1.5,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": true,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": null,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": [
+        1
+      ],
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": {
+        "n": 1
+      },
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "opening": 3,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": -1,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 1000000001,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": "1",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": "{\"n\":1}",
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 1.5,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": true,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": null,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": [
+        1
+      ],
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": {
+        "n": 1
+      },
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "reported": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3,
+      "reported": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-1",
+      "entering": 2,
+      "leaving": 1,
+      "opening": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"location_id\": \"loc-1\", \"entering\": 2, \"leaving\": 1, \"opening\": 3, \"reported\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
