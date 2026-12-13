@@ -1,0 +1,503 @@
+[
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Distinct access copy served"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "m"
+    },
+    "expected": "Master served instead of access copy"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "m",
+      "served_ref": "m"
+    },
+    "expected": "Access reference repeats the master"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "m",
+      "served_ref": "a"
+    },
+    "expected": "Access reference repeats the master"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "x"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "M",
+      "access_ref": "m",
+      "served_ref": "m"
+    },
+    "expected": "Distinct access copy served"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": " m ",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Distinct access copy served"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a",
+      "note": "memo"
+    },
+    "expected": "Distinct access copy served"
+  },
+  {
+    "record": {
+      "item_id": "\t\n",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "\u0000junk",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1\u0000junk",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": " ",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": 1,
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": true,
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": null,
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": {
+        "v": 1
+      },
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": [
+        "v"
+      ],
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "\t\n",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "\u0000junk",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "sample-1\u0000junk",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": " ",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": 1,
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": true,
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": null,
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": {
+        "v": 1
+      },
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": [
+        "v"
+      ],
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "access_ref": "a",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "\t\n",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "\u0000junk",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "sample-1\u0000junk",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": " ",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": 1,
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": true,
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": null,
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": {
+        "v": 1
+      },
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": [
+        "v"
+      ],
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "served_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": "sample-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a",
+      "served_ref": [
+        "v"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "master_ref": "m",
+      "access_ref": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
