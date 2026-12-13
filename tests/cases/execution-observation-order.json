@@ -1,0 +1,539 @@
+[
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Observed completion"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "refused"
+    },
+    "expected": "Observed refusal"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 100,
+      "observed_at": 100,
+      "outcome": "completed"
+    },
+    "expected": "Observed completion"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": null,
+      "outcome": null
+    },
+    "expected": "Observation missing"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 100,
+      "observed_at": null,
+      "outcome": null
+    },
+    "expected": "Observation missing"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 0,
+      "accepted_at": 0,
+      "observed_at": null,
+      "outcome": null
+    },
+    "expected": "Observation missing"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 90,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Event order invalid"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 100,
+      "outcome": "completed"
+    },
+    "expected": "Event order invalid"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 90,
+      "observed_at": null,
+      "outcome": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": null,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "pending"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": -1,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 4102444801,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 4102444801,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\t\n",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\u0000junk",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1\u0000junk",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "has space",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "-bad",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Observed completion"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "CREATE"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "{\"kind\":\"create\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "\tcompleted\n"
+    },
+    "expected": "Observed completion"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": "1",
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": true,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 1.0,
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": "{\"n\":1}",
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": [],
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": {},
+      "accepted_at": 110,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": "1",
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": true,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 1.0,
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": "{\"n\":1}",
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": [],
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": {},
+      "observed_at": 120,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": "1",
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": true,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": 1.0,
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": "{\"n\":1}",
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": [],
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "requested_at": 100,
+      "accepted_at": 110,
+      "observed_at": {},
+      "outcome": "completed"
+    },
+    "expected": "Unverified"
+  }
+]

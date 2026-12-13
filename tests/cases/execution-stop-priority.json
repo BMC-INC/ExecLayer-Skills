@@ -1,0 +1,433 @@
+[
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop at finish"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 10,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop by start"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 0,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop by start"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 0,
+      "start_tick": 0,
+      "finish_tick": 1
+    },
+    "expected": "Stop by start"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 15,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop during execution"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 11,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop during execution"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 19,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop during execution"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 1,
+      "start_tick": 0,
+      "finish_tick": 2
+    },
+    "expected": "Stop during execution"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 1,
+      "start_tick": 0,
+      "finish_tick": 1
+    },
+    "expected": "Stop at finish"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 21,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop after finish"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 1000000000,
+      "start_tick": 0,
+      "finish_tick": 1
+    },
+    "expected": "Stop after finish"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 20,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 15,
+      "start_tick": 20,
+      "finish_tick": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": -1,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 1000000001,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 1000000000,
+      "start_tick": 999999999,
+      "finish_tick": 1000000000
+    },
+    "expected": "Stop at finish"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\t\n",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\u0000junk",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1\u0000junk",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "has space",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "-bad",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Stop at finish"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": "1",
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": true,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 1.0,
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": "{\"n\":1}",
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": [],
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": {},
+      "start_tick": 10,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": "1",
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": true,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 1.0,
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": "{\"n\":1}",
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": [],
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": {},
+      "finish_tick": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "stop_tick": 20,
+      "start_tick": 10,
+      "finish_tick": {}
+    },
+    "expected": "Unverified"
+  }
+]

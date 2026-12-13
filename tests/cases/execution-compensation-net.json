@@ -1,0 +1,442 @@
+[
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": -5,
+      "compensation_delta": 5,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 0,
+      "compensation_delta": 0,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 1000000000,
+      "compensation_delta": -1000000000,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": -1000000000,
+      "compensation_delta": 1000000000,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -4,
+      "final_delta": 1
+    },
+    "expected": "Compensation undercorrects"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": -5,
+      "compensation_delta": 4,
+      "final_delta": -1
+    },
+    "expected": "Compensation undercorrects"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": 1,
+      "final_delta": 6
+    },
+    "expected": "Compensation undercorrects"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 1000000000,
+      "compensation_delta": -999999999,
+      "final_delta": 1
+    },
+    "expected": "Compensation undercorrects"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -6,
+      "final_delta": -1
+    },
+    "expected": "Compensation overshoots"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": -5,
+      "compensation_delta": 6,
+      "final_delta": 1
+    },
+    "expected": "Compensation overshoots"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 0,
+      "compensation_delta": 1,
+      "final_delta": 1
+    },
+    "expected": "Compensation overshoots"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 999999999,
+      "compensation_delta": -1000000000,
+      "final_delta": -1
+    },
+    "expected": "Compensation overshoots"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 1000000001,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": -1000000001,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": 1000000001,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\t\n",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\u0000junk",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1\u0000junk",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "has space",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "-bad",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Compensation nets to zero"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": "1",
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": true,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 1.0,
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": "{\"n\":1}",
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": [],
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": {},
+      "compensation_delta": -5,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": "1",
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": true,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": 1.0,
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": "{\"n\":1}",
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": [],
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": {},
+      "final_delta": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "initial_delta": 5,
+      "compensation_delta": -5,
+      "final_delta": {}
+    },
+    "expected": "Unverified"
+  }
+]
