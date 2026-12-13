@@ -1,0 +1,534 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 9,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 11,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1,
+      "period_ms": 10,
+      "threshold_ms": 0
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1,
+      "period_ms": 10,
+      "threshold_ms": 1
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 3,
+      "period_ms": 5,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 3,
+      "period_ms": 5,
+      "threshold_ms": 11
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 100,
+      "period_ms": 0,
+      "threshold_ms": 0
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 100,
+      "period_ms": 0,
+      "threshold_ms": 1
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1000000000,
+      "period_ms": 1000000000,
+      "threshold_ms": 0
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1000000000,
+      "period_ms": 1000000000,
+      "threshold_ms": 999999999000000000
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1000000000,
+      "period_ms": 1000000000,
+      "threshold_ms": 999999999000000001
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1,
+      "period_ms": 1000000000,
+      "threshold_ms": 1000000000000000000
+    },
+    "expected": "Flatline below threshold"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1,
+      "period_ms": 0,
+      "threshold_ms": 0
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": " sample-1\t",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Flatline meets threshold"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1\u0000junk",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "bad id",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"id\":\"sample-1\"}",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": "2",
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": "{\"n\":1}",
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": true,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1.5,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": null,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": [
+        2
+      ],
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": {
+        "n": 2
+      },
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 0,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 1000000001,
+      "period_ms": 10,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": "10",
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": "{\"n\":1}",
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": true,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 1.5,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": null,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": [
+        10
+      ],
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": {
+        "n": 10
+      },
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": -1,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 1000000001,
+      "threshold_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": [
+        10
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": {
+        "n": 10
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "equal_samples": 2,
+      "period_ms": 10,
+      "threshold_ms": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,639 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 13,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Hysteresis gap excessive"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 10,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 0
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 11,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 0
+    },
+    "expected": "Hysteresis gap excessive"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": false,
+      "maximum_gap": 2
+    },
+    "expected": "Different reference input"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 10,
+      "falling_value": 12,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": -1000000000,
+      "falling_value": -1000000000,
+      "same_input": true,
+      "maximum_gap": 0
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 1000000000,
+      "falling_value": -1000000000,
+      "same_input": true,
+      "maximum_gap": 1000000000
+    },
+    "expected": "Hysteresis gap excessive"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 1000000000,
+      "falling_value": 1000000000,
+      "same_input": false,
+      "maximum_gap": 1000000000
+    },
+    "expected": "Different reference input"
+  },
+  {
+    "record": {
+      "sample_id": " sample-1\t",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Hysteresis gap within limit"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1\u0000junk",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "bad id",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"id\":\"sample-1\"}",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": "12",
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": "{\"n\":1}",
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": true,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 1.5,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": null,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": [
+        12
+      ],
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": {
+        "n": 12
+      },
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": -1000000001,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 1000000001,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": "10",
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": "{\"n\":1}",
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": true,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 1.5,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": null,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": [
+        10
+      ],
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": {
+        "n": 10
+      },
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": -1000000001,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 1000000001,
+      "same_input": true,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": {
+        "n": 2
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": true,
+      "maximum_gap": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "true",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "false",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "\t\n",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "\u0000junk",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "true\u0000junk",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": 1,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": 0,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": null,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "same_input": "{\"flag\":true}",
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "rising_value": 12,
+      "falling_value": 10,
+      "maximum_gap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
