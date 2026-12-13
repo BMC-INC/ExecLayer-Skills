@@ -1,0 +1,373 @@
+[
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 1
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 1,
+      "blocked": 1,
+      "limit": 2
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 1,
+      "blocked": 0,
+      "limit": 2
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 1,
+      "blocked": 1,
+      "limit": 3
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1,
+      "reviewing": 1,
+      "blocked": 0,
+      "limit": 3
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 1,
+      "limit": 0
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 1,
+      "limit": 1
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": -1,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1000000000,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 1000000001,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": -1,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 1000000000,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 1000000001,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": -1,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 1000000000,
+      "limit": 0
+    },
+    "expected": "WIP above limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 1000000001,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 1000000000
+    },
+    "expected": "WIP within limit"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "\t\n",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "\u0000junk",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": "{\"in_progress\":1}",
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": true,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": "{\"blocked\":1}",
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "reviewing": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "blocked": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sprint_id": "s-1",
+      "in_progress": 0,
+      "reviewing": 0,
+      "blocked": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"sprint_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
