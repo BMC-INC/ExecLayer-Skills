@@ -1,0 +1,308 @@
+[
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 3
+    },
+    "expected": "Charged absences differ from late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 2,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 1
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 3,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 3,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 1
+    },
+    "expected": "Charged absences differ from late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 4,
+      "late_per_absence": 3,
+      "full_absences": 0,
+      "charged_absences": 1
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 4,
+      "late_per_absence": 3,
+      "full_absences": 0,
+      "charged_absences": 2
+    },
+    "expected": "Charged absences differ from late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 0,
+      "late_per_absence": 2,
+      "full_absences": 0,
+      "charged_absences": 0
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 2,
+      "late_per_absence": 1,
+      "full_absences": 0,
+      "charged_absences": 2
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 2,
+      "late_per_absence": 1,
+      "full_absences": 0,
+      "charged_absences": 1
+    },
+    "expected": "Charged absences differ from late conversion"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 5,
+      "late_per_absence": 0,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 1,
+      "late_per_absence": 3,
+      "full_absences": 0,
+      "charged_absences": 0
+    },
+    "expected": "Charged absences match late conversion"
+  },
+  {
+    "record": {
+      "class_id": "\t\n",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "\u0000junk",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": 7,
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": true,
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "   ",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "",
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": "{\"n\":1}",
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": {
+        "n": 1
+      },
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": [
+        "1"
+      ],
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 1.5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": true,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": "1",
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": -1,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 1000000001,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "late_count": 5,
+      "late_per_absence": 3,
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "late_count": 5,
+      "late_per_absence": "{\"n\":3}",
+      "full_absences": 1,
+      "charged_absences": 2
+    },
+    "expected": "Unverified"
+  }
+]
