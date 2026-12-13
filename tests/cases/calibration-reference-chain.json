@@ -1,0 +1,278 @@
+[
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers match"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-2"
+    },
+    "expected": "Reference identifiers differ"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-2",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers differ"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "other/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers differ"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": " \tlab/meter-1\n",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers match"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter 1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/\u0000junk",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1\u0000junk",
+      "certificate_ref": "lab/meter-1\u0000junk",
+      "session_ref": "lab/meter-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "\t\n",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "{\"k\":1}",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "\t\n",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "\u0000junk",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "target/board-1\u0000junk",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "cam/\u0000junk",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "\u0000junk/frame",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "cam/fra me",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "cam/",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "/frame",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "cam/frame/extra",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": 7,
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "{\"k\":1}",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": [
+        "cam/frame-7"
+      ],
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": {
+        "k": "cam/frame-7"
+      },
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_id": " \ttarget/board-1\n",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers match"
+  },
+  {
+    "record": {
+      "target_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "instrument_ref": "lab/meter-1",
+      "certificate_ref": "lab/meter-1",
+      "session_ref": "lab/meter-1"
+    },
+    "expected": "Reference identifiers match"
+  }
+]
