@@ -1,0 +1,403 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "No dependency cycle"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-a",
+      "successor": "step-b"
+    },
+    "expected": "Direct self-edge"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-a"
+    },
+    "expected": "Direct self-edge"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-a",
+      "successor": "step-a"
+    },
+    "expected": "Direct self-edge"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-b"
+    },
+    "expected": "Two-node feedback"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-c",
+      "successor": "step-b"
+    },
+    "expected": "No dependency cycle"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "Step-a",
+      "successor": "step-b"
+    },
+    "expected": "No dependency cycle"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": " step-b",
+      "successor": "step-b"
+    },
+    "expected": "Two-node feedback"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "9bad",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "No dependency cycle"
+  },
+  {
+    "record": {
+      "plan_id": "\tplan-1\n",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "No dependency cycle"
+  },
+  {
+    "record": {
+      "plan_id": 7,
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": null,
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "\t\n",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "\u0000junk",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "9bad",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": true,
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "{\"id\":\"step-a\"}",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": 4,
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "predecessor": "step-b",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": null,
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "\t\n",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "\u0000junk",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "9bad",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": true,
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "{\"id\":\"step-a\"}",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": 4,
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "successor": "step-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "9bad"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "{\"id\":\"step-a\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "node": "step-a",
+      "predecessor": "step-b",
+      "successor": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  }
+]

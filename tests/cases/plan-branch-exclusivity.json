@@ -1,0 +1,436 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Correct branch selected"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": false,
+      "then_ran": false,
+      "else_ran": true
+    },
+    "expected": "Correct branch selected"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": true
+    },
+    "expected": "Both paths executed"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": false,
+      "then_ran": true,
+      "else_ran": true
+    },
+    "expected": "Both paths executed"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": false,
+      "else_ran": false
+    },
+    "expected": "Neither path executed"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": false,
+      "then_ran": false,
+      "else_ran": false
+    },
+    "expected": "Neither path executed"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": false,
+      "else_ran": true
+    },
+    "expected": "Incorrect branch selected"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": false,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Incorrect branch selected"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "9bad",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Correct branch selected"
+  },
+  {
+    "record": {
+      "plan_id": "\tplan-1\n",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Correct branch selected"
+  },
+  {
+    "record": {
+      "plan_id": 7,
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "condition": true,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": null,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": "true",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": "false",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": "\t\n",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": "\u0000junk",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": "{\"flag\":true}",
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": 0,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": 1,
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": [
+        true
+      ],
+      "then_ran": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": null,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": "true",
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": "false",
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": "\t\n",
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": "\u0000junk",
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": "{\"flag\":true}",
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": 0,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": 1,
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": [
+        true
+      ],
+      "else_ran": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": "{\"flag\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-1",
+      "condition": true,
+      "then_ran": true,
+      "else_ran": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
