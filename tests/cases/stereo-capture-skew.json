@@ -1,0 +1,399 @@
+[
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 106,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Left leads beyond limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 104,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 100,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Captures simultaneous"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 100,
+      "right_us": 100,
+      "limit_us": 0
+    },
+    "expected": "Captures simultaneous"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 100,
+      "right_us": 105,
+      "limit_us": 5
+    },
+    "expected": "Right leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 100,
+      "right_us": 106,
+      "limit_us": 5
+    },
+    "expected": "Right leads beyond limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 100,
+      "right_us": 104,
+      "limit_us": 5
+    },
+    "expected": "Right leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 101,
+      "right_us": 100,
+      "limit_us": 0
+    },
+    "expected": "Left leads beyond limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 0,
+      "right_us": 1,
+      "limit_us": 0
+    },
+    "expected": "Right leads beyond limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 1000000000,
+      "right_us": 0,
+      "limit_us": 1000000000
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 1000000000,
+      "right_us": 0,
+      "limit_us": 999999999
+    },
+    "expected": "Left leads beyond limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 0,
+      "right_us": 1000000000,
+      "limit_us": 1000000000
+    },
+    "expected": "Right leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 1000000001,
+      "right_us": 0,
+      "limit_us": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 0,
+      "right_us": 0,
+      "limit_us": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": -1,
+      "right_us": 0,
+      "limit_us": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "\t\n",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "\u0000junk",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a\u0000junk",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "cam/\u0000junk",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "\u0000junk/frame",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "cam/fra me",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "cam/",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "/frame",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "cam/frame/extra",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": 7,
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "{\"k\":1}",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": [
+        "cam/frame-7"
+      ],
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": {
+        "k": "cam/frame-7"
+      },
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": " \tpair/rig-a\n",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 5,
+      "note": "bench"
+    },
+    "expected": "Left leads within limit"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100,
+      "limit_us": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "left_us": 105,
+      "right_us": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pair_id": "pair/rig-a",
+      "right_us": 100,
+      "limit_us": 5
+    },
+    "expected": "Unverified"
+  }
+]
