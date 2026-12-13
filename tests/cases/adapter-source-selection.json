@@ -1,0 +1,437 @@
+[
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Configured source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-b",
+      "declared_fallback": "lidar-b"
+    },
+    "expected": "Fallback source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-c",
+      "declared_fallback": "lidar-b"
+    },
+    "expected": "Unexpected source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-c",
+      "declared_fallback": null
+    },
+    "expected": "Unexpected source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": "lidar-b"
+    },
+    "expected": "Configured source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-b",
+      "observed_source": "lidar-b",
+      "declared_fallback": "lidar-b"
+    },
+    "expected": "Configured source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": " lidar-a ",
+      "declared_fallback": null
+    },
+    "expected": "Configured source observed"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-b",
+      "declared_fallback": " lidar-b "
+    },
+    "expected": "Fallback source observed"
+  },
+  {
+    "record": {
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "id\u0000junk",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1,
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "a": 1
+      },
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "a"
+      ],
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1.5,
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "\t\n",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "\u0000junk",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "id\u0000junk",
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": 1,
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": true,
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": null,
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": {
+        "a": 1
+      },
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": [
+        "a"
+      ],
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": 1.5,
+      "observed_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "\t\n",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "\u0000junk",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "id\u0000junk",
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": 1,
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": true,
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": null,
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": {
+        "a": 1
+      },
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": [
+        "a"
+      ],
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": 1.5,
+      "declared_fallback": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": "ref\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": [
+        "a"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "configured_source": "lidar-a",
+      "observed_source": "lidar-a",
+      "declared_fallback": 1.5
+    },
+    "expected": "Unverified"
+  }
+]

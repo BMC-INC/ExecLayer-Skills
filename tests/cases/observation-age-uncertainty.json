@@ -1,0 +1,757 @@
+[
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 2000,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 2001,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval stale"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1999,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 2000,
+      "clock_error_ms": 1,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval indeterminate"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 999,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Age interval future"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1000,
+      "clock_error_ms": 0,
+      "max_age_ms": 0
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1001,
+      "clock_error_ms": 0,
+      "max_age_ms": 0
+    },
+    "expected": "Age interval stale"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1000,
+      "clock_error_ms": 1,
+      "max_age_ms": 100
+    },
+    "expected": "Age interval indeterminate"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 999,
+      "clock_error_ms": 1,
+      "max_age_ms": 100
+    },
+    "expected": "Age interval indeterminate"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1005,
+      "clock_error_ms": 5,
+      "max_age_ms": 100
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1005,
+      "clock_error_ms": 6,
+      "max_age_ms": 100
+    },
+    "expected": "Age interval indeterminate"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 0,
+      "received_ms": 0,
+      "clock_error_ms": 0,
+      "max_age_ms": 0
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 0,
+      "received_ms": 1000000000,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000000000
+    },
+    "expected": "Age interval fresh"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 0,
+      "received_ms": 1000000000,
+      "clock_error_ms": 0,
+      "max_age_ms": 999999999
+    },
+    "expected": "Age interval stale"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1,
+      "received_ms": 0,
+      "clock_error_ms": 0,
+      "max_age_ms": 0
+    },
+    "expected": "Age interval future"
+  },
+  {
+    "record": {
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "id\u0000junk",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1,
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "a": 1
+      },
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "a"
+      ],
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1.5,
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": "1",
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": "{\"a\": 1}",
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": "01",
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1.5,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": true,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": false,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": null,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": {
+        "a": 1
+      },
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": [
+        1
+      ],
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": -1,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000000001,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": "1",
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": "{\"a\": 1}",
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": "01",
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1.5,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": true,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": false,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": null,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": {
+        "a": 1
+      },
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": [
+        1
+      ],
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": -1,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1000000001,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": "1",
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": "{\"a\": 1}",
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": "01",
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 1.5,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": true,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": false,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": null,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": {
+        "a": 1
+      },
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": [
+        1
+      ],
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": -1,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 1000000001,
+      "max_age_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": "{\"a\": 1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": "01"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "captured_ms": 1000,
+      "received_ms": 1500,
+      "clock_error_ms": 0,
+      "max_age_ms": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]
