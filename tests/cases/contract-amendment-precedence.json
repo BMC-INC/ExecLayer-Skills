@@ -1,0 +1,698 @@
+[
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Original value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 10,
+      "applied": 80
+    },
+    "expected": "Amended value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 11,
+      "applied": 80
+    },
+    "expected": "Amended value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 80
+    },
+    "expected": "Applied value differs"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 10,
+      "applied": 100
+    },
+    "expected": "Applied value differs"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 5,
+      "amended_value": 5,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 5
+    },
+    "expected": "Original value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 5,
+      "amended_value": 5,
+      "effective_day": 10,
+      "as_of": 10,
+      "applied": 5
+    },
+    "expected": "Amended value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 0,
+      "as_of": 0,
+      "applied": 80
+    },
+    "expected": "Amended value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 0,
+      "amended_value": 1,
+      "effective_day": 1,
+      "as_of": 0,
+      "applied": 0
+    },
+    "expected": "Original value applies"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 1000000000,
+      "amended_value": 0,
+      "effective_day": 1000000000,
+      "as_of": 1000000000,
+      "applied": 0
+    },
+    "expected": "Amended value applies"
+  },
+  {
+    "record": {
+      "contract_id": "\t\n",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "\u0000junk",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "{\"id\":1}",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": 1,
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": true,
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": "1",
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": "{\"n\":1}",
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": true,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 1.5,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": [
+        1
+      ],
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": {
+        "n": 1
+      },
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": -1,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 1000000001,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": "1",
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": "{\"n\":1}",
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": true,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 1.5,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": [
+        1
+      ],
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": {
+        "n": 1
+      },
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": -1,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 1000000001,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": "1",
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": "{\"n\":1}",
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": true,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 1.5,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": [
+        1
+      ],
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": {
+        "n": 1
+      },
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": -1,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 1000000001,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "as_of": 9,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": "1",
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": "{\"n\":1}",
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": true,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 1.5,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": [
+        1
+      ],
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": {
+        "n": 1
+      },
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": -1,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 1000000001,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "applied": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9,
+      "applied": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "original_value": 100,
+      "amended_value": 80,
+      "effective_day": 10,
+      "as_of": 9
+    },
+    "expected": "Unverified"
+  }
+]
