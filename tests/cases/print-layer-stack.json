@@ -1,0 +1,747 @@
+[
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 399
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 401
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 1,
+      "height_um": 100
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 1,
+      "height_um": 200
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 1,
+      "height_um": 300
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 2,
+      "height_um": 300
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 2,
+      "height_um": 299
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 100,
+      "regular_um": 200,
+      "layers": 2,
+      "height_um": 301
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1,
+      "regular_um": 1,
+      "layers": 1,
+      "height_um": 1
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1000000000,
+      "regular_um": 1,
+      "layers": 1,
+      "height_um": 1000000000
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1,
+      "regular_um": 1,
+      "layers": 1000000000,
+      "height_um": 1000000000
+    },
+    "expected": "Build height matches"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1,
+      "regular_um": 1,
+      "layers": 1000000000,
+      "height_um": 999999999
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1000000000,
+      "regular_um": 1,
+      "layers": 2,
+      "height_um": 1000000000
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 0
+    },
+    "expected": "Build height differs"
+  },
+  {
+    "record": {
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "id\u0000junk",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "a": 1
+      },
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "a"
+      ],
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": "1",
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": "{\"a\": 1}",
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": "01",
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1.5,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": true,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": false,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": null,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": {
+        "a": 1
+      },
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": [
+        1
+      ],
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 0,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 1000000001,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": "1",
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": "{\"a\": 1}",
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": "01",
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 1.5,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": true,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": false,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": null,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": {
+        "a": 1
+      },
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": [
+        1
+      ],
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 0,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 1000000001,
+      "layers": 3,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": "1",
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": "{\"a\": 1}",
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": "01",
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 1.5,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": true,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": false,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": null,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": {
+        "a": 1
+      },
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": [
+        1
+      ],
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 0,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 1000000001,
+      "height_um": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": "{\"a\": 1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": "01"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bracket-7",
+      "first_um": 200,
+      "regular_um": 100,
+      "layers": 3,
+      "height_um": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]
