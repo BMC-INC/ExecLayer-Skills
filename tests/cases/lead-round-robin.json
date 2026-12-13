@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Assigned slot is next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 3,
+      "active_reps": 3,
+      "assigned_slot": 1
+    },
+    "expected": "Assigned slot is next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 3,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Assigned slot is not next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 1
+    },
+    "expected": "Assigned slot is not next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1,
+      "active_reps": 1,
+      "assigned_slot": 1
+    },
+    "expected": "Assigned slot is next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1,
+      "active_reps": 3,
+      "assigned_slot": 2
+    },
+    "expected": "Assigned slot is next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1,
+      "active_reps": 3,
+      "assigned_slot": 1
+    },
+    "expected": "Assigned slot is not next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 3,
+      "active_reps": 3,
+      "assigned_slot": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 0,
+      "active_reps": 3,
+      "assigned_slot": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1000000000,
+      "active_reps": 1000000000,
+      "assigned_slot": 1
+    },
+    "expected": "Assigned slot is next"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1000000000,
+      "active_reps": 1000000000,
+      "assigned_slot": 1000000000
+    },
+    "expected": "Assigned slot is not next"
+  },
+  {
+    "record": {
+      "lead_id": "\t\n",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "\u0000junk",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "{\"id\":1}",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": 1,
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": true,
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": "1",
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": "{\"n\":1}",
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": true,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1.5,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": [
+        1
+      ],
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": {
+        "n": 1
+      },
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": -1,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 1000000001,
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "active_reps": 3,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": "1",
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": "{\"n\":1}",
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": true,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 1.5,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": [
+        1
+      ],
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": {
+        "n": 1
+      },
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 0,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 1000000001,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "assigned_slot": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3,
+      "assigned_slot": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "previous_slot": 2,
+      "active_reps": 3
+    },
+    "expected": "Unverified"
+  }
+]

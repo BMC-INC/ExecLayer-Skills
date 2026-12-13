@@ -1,0 +1,543 @@
+[
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Touch interval matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 1,
+      "last_touch_day": null,
+      "next_due_day": null,
+      "step_days": null
+    },
+    "expected": "First touch has no prior day"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 16,
+      "step_days": 7
+    },
+    "expected": "Touch interval differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 18,
+      "step_days": 7
+    },
+    "expected": "Touch interval differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 11,
+      "step_days": 1
+    },
+    "expected": "Touch interval matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 1,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": null,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 1000000000,
+      "next_due_day": 1000000000,
+      "step_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 999999999,
+      "next_due_day": 1000000000,
+      "step_days": 1
+    },
+    "expected": "Touch interval matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 999999999,
+      "next_due_day": 999999999,
+      "step_days": 1
+    },
+    "expected": "Touch interval differs"
+  },
+  {
+    "record": {
+      "lead_id": "\t\n",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "\u0000junk",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "{\"id\":1}",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": 1,
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": true,
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": "1",
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": "{\"n\":1}",
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": true,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 1.5,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": [
+        1
+      ],
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": {
+        "n": 1
+      },
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 0,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 1000000001,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": "1",
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": "{\"n\":1}",
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": true,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 1.5,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": [
+        1
+      ],
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": {
+        "n": 1
+      },
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": -1,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 1000000001,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "next_due_day": 17,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": "1",
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": "{\"n\":1}",
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": true,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 1.5,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": [
+        1
+      ],
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": {
+        "n": 1
+      },
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": -1,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 1000000001,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "step_days": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17,
+      "step_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "touches": 2,
+      "last_touch_day": 10,
+      "next_due_day": 17
+    },
+    "expected": "Unverified"
+  }
+]
