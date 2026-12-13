@@ -1,0 +1,465 @@
+[
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room applied"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Usual room on exception occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "elm"
+    },
+    "expected": "Unexpected room"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 3,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Usual room kept"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 3,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room on wrong occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 3,
+      "exception_number": 2,
+      "actual_room": "elm"
+    },
+    "expected": "Unexpected room"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 1,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Usual room kept"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 1,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room on wrong occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "oak",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "Oak",
+      "instance_number": 3,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Usual room kept"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": " oak ",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "oak"
+    },
+    "expected": "Usual room on exception occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 0,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 1000000000,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room on wrong occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 1000000001,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 0,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 1,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room on wrong occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 1000000000,
+      "actual_room": "pine"
+    },
+    "expected": "Exception room on wrong occurrence"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 1000000001,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "\t\n",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "\u0000junk",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "\t\n",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "\u0000junk",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "\t\n",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "\u0000junk",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": "{\"instance_number\":1}",
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": true,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 1.5,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": "1",
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": null,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": [
+        1
+      ],
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": {
+        "a": 1
+      },
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": {
+        "part": 1
+      },
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": 1,
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "instance_number": 2,
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "exception_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "actual_room": "pine"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "usual_room": "oak",
+      "exception_room": "pine",
+      "instance_number": 2,
+      "exception_number": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"meeting_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
