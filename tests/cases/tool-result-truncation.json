@@ -1,0 +1,713 @@
+[
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 19,
+      "truncated": true,
+      "continuation_present": true
+    },
+    "expected": "Truncation has a continuation"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 19,
+      "truncated": true,
+      "continuation_present": false
+    },
+    "expected": "Truncation has no continuation"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": true,
+      "continuation_present": false
+    },
+    "expected": "Truncation label disagrees with the byte counts"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 19,
+      "truncated": false,
+      "continuation_present": true
+    },
+    "expected": "Truncation label disagrees with the byte counts"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 21,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1,
+      "returned_bytes": 0,
+      "truncated": true,
+      "continuation_present": true
+    },
+    "expected": "Truncation has a continuation"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1,
+      "returned_bytes": 1,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 0,
+      "returned_bytes": 0,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 0,
+      "returned_bytes": 0,
+      "truncated": true,
+      "continuation_present": false
+    },
+    "expected": "Truncation label disagrees with the byte counts"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1000000000,
+      "returned_bytes": 1000000000,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1000000000,
+      "returned_bytes": 999999999,
+      "truncated": true,
+      "continuation_present": false
+    },
+    "expected": "Truncation has no continuation"
+  },
+  {
+    "record": {
+      "call_id": "\t\n",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\u0000junk",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/\u0000r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1/extra",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "noslash",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": [
+        "ex",
+        "r1"
+      ],
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": 1,
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": true,
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": null,
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "\tex/r1\n",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Result bytes are complete"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": "{\"a\":1}",
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": -1,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1000000001,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": "1",
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 1.5,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": true,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": null,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": "\t\n",
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": "\u0000junk",
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": "{\"a\":1}",
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": -1,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 1000000001,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": "1",
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 1.5,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": true,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": null,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": "\t\n",
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": "\u0000junk",
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "{\"a\":1}",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "true",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "false",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": 1,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": 0,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": null,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "\t\n",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "\u0000junk",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": "{\"ok\":true}",
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_bytes": 20,
+      "returned_bytes": 20,
+      "truncated": false,
+      "continuation_present": false
+    },
+    "expected": "Unverified"
+  }
+]

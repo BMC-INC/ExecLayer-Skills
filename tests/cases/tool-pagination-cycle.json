@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-2",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor repeats the current page"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-2",
+      "previous_cursor": "page-2"
+    },
+    "expected": "Cursor repeats the current page"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-1",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor returns to the previous page"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": null,
+      "previous_cursor": "page-1"
+    },
+    "expected": "Next cursor is absent"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": null
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-2",
+      "previous_cursor": null
+    },
+    "expected": "Cursor repeats the current page"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": null,
+      "previous_cursor": null
+    },
+    "expected": "Next cursor is absent"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "aa\u0000junk",
+      "next_cursor": "aa\u0000junk",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\t\n",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\u0000junk",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/\u0000r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1/extra",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "noslash",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": [
+        "ex",
+        "r1"
+      ],
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": 1,
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": true,
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": null,
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "\tex/r1\n",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "{\"a\":1}",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "\t\n",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "\u0000junk",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2\u0000junk",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "bad/name",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": " page-2 ",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "{\"a\":1}",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "\t\n",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "\u0000junk",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3\u0000junk",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "bad/name",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": " page-3 ",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": 1,
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": true,
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "{\"id\":\"ex/old\"}",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": " page-1 "
+    },
+    "expected": "Cursor advances"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "{\"id\":\"ex/old\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "current_cursor": "page-2",
+      "next_cursor": "page-3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "current_cursor": "page-2",
+      "next_cursor": "page-3",
+      "previous_cursor": "page-1"
+    },
+    "expected": "Unverified"
+  }
+]
