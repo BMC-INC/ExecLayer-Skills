@@ -1,0 +1,525 @@
+[
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -2,
+      "ma": 3,
+      "reported_uw": -6
+    },
+    "expected": "Reverse power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -2,
+      "ma": -3,
+      "reported_uw": 6
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 0,
+      "ma": 5,
+      "reported_uw": 0
+    },
+    "expected": "Zero power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 5,
+      "ma": 0,
+      "reported_uw": 0
+    },
+    "expected": "Zero power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 5
+    },
+    "expected": "Power product mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Power product mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 7
+    },
+    "expected": "Power product mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 1000000000,
+      "ma": 1000000000,
+      "reported_uw": 1000000000000000000
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -1000000000,
+      "ma": 1000000000,
+      "reported_uw": -1000000000000000000
+    },
+    "expected": "Reverse power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -1000000000,
+      "ma": -1000000000,
+      "reported_uw": 1000000000000000000
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 1,
+      "ma": -1,
+      "reported_uw": -1
+    },
+    "expected": "Reverse power"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 1000000000,
+      "ma": 1000000000,
+      "reported_uw": 999999999999999999
+    },
+    "expected": "Power product mismatch"
+  },
+  {
+    "record": {
+      "meter_id": " meter-1\t",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Forward power"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\t\n",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\u0000junk",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1\u0000junk",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "bad id",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": 1,
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": true,
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "{\"id\":\"sample-1\"}",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": "2",
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": "{\"n\":1}",
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": true,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 1.5,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": null,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": [
+        2
+      ],
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": {
+        "n": 2
+      },
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": -1000000001,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 1000000001,
+      "ma": 3,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": "3",
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": "{\"n\":1}",
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": true,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 1.5,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": null,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": [
+        3
+      ],
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": {
+        "n": 3
+      },
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": -1000000001,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 1000000001,
+      "reported_uw": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": "6"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": [
+        6
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": {
+        "n": 6
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": -1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "mv": 2,
+      "ma": 3,
+      "reported_uw": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

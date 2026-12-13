@@ -1,0 +1,850 @@
+[
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 5,
+      "out_mah": 1,
+      "closing_mah": 10,
+      "capacity_mah": 20
+    },
+    "expected": "Charge movement mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 0,
+      "in_mah": 5,
+      "out_mah": 0,
+      "closing_mah": 5,
+      "capacity_mah": 4
+    },
+    "expected": "Endpoint outside capacity"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 0,
+      "out_mah": 0,
+      "closing_mah": 10,
+      "capacity_mah": 10
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 11,
+      "in_mah": 0,
+      "out_mah": 0,
+      "closing_mah": 11,
+      "capacity_mah": 10
+    },
+    "expected": "Endpoint outside capacity"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 0,
+      "in_mah": 0,
+      "out_mah": 0,
+      "closing_mah": 0,
+      "capacity_mah": 0
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 0,
+      "in_mah": 1,
+      "out_mah": 0,
+      "closing_mah": 1,
+      "capacity_mah": 0
+    },
+    "expected": "Endpoint outside capacity"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 5,
+      "in_mah": 0,
+      "out_mah": 0,
+      "closing_mah": 4,
+      "capacity_mah": 10
+    },
+    "expected": "Charge movement mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 1000000000,
+      "in_mah": 0,
+      "out_mah": 0,
+      "closing_mah": 1000000000,
+      "capacity_mah": 1000000000
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 0,
+      "in_mah": 1000000000,
+      "out_mah": 1000000000,
+      "closing_mah": 0,
+      "capacity_mah": 0
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 1000000000,
+      "in_mah": 1000000000,
+      "out_mah": 1000000000,
+      "closing_mah": 1000000000,
+      "capacity_mah": 1000000000
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 0,
+      "in_mah": 0,
+      "out_mah": 1,
+      "closing_mah": 0,
+      "capacity_mah": 10
+    },
+    "expected": "Charge movement mismatch"
+  },
+  {
+    "record": {
+      "meter_id": " meter-1\t",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Charge accounting matches"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\t\n",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\u0000junk",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1\u0000junk",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "bad id",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": 1,
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": true,
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "{\"id\":\"sample-1\"}",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": "10",
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": "{\"n\":1}",
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": true,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 1.5,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": null,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": [
+        10
+      ],
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": {
+        "n": 10
+      },
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": -1,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 1000000001,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": "3",
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": "{\"n\":1}",
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": true,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 1.5,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": null,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": [
+        3
+      ],
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": {
+        "n": 3
+      },
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": -1,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 1000000001,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": "2",
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": "{\"n\":1}",
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": true,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 1.5,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": null,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": [
+        2
+      ],
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": {
+        "n": 2
+      },
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": -1,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 1000000001,
+      "closing_mah": 11,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": "11",
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": "{\"n\":1}",
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": true,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 1.5,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": null,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": [
+        11
+      ],
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": {
+        "n": 11
+      },
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": -1,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 1000000001,
+      "capacity_mah": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": "100"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": [
+        100
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": {
+        "n": 100
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "opening_mah": 10,
+      "in_mah": 3,
+      "out_mah": 2,
+      "closing_mah": 11,
+      "capacity_mah": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
