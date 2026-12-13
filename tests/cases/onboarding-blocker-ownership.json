@@ -1,0 +1,113 @@
+[
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": false,
+      "due_present": true
+    },
+    "expected": "Missing owner"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": true,
+      "due_present": false
+    },
+    "expected": "Missing deadline"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": false,
+      "due_present": false
+    },
+    "expected": "Missing owner and deadline"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": true,
+      "due_present": true
+    },
+    "expected": "Blocker owned"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": false,
+      "owner_present": false,
+      "due_present": false
+    },
+    "expected": "Not blocking"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": false,
+      "owner_present": true,
+      "due_present": true
+    },
+    "expected": "Not blocking"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "blocking": true,
+      "owner_present": false,
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "blocking": true,
+      "owner_present": false,
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": "true",
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": 1,
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "owner_present": "{\"v\":true}",
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "blocking": true,
+      "due_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"account_id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

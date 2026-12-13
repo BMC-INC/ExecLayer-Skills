@@ -1,0 +1,265 @@
+[
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 4,
+      "target_bp": 5000
+    },
+    "expected": "Activation below target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 4,
+      "activated": 4,
+      "target_bp": 5000
+    },
+    "expected": "Activation below target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 4,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 11,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 100,
+      "invited": 50,
+      "activated": 20,
+      "target_bp": 2000
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 100,
+      "invited": 50,
+      "activated": 20,
+      "target_bp": 2001
+    },
+    "expected": "Activation below target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 100,
+      "invited": 50,
+      "activated": 20,
+      "target_bp": 1999
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 1,
+      "invited": 1,
+      "activated": 1,
+      "target_bp": 10000
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 1,
+      "invited": 1,
+      "activated": 0,
+      "target_bp": 0
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 1,
+      "invited": 1,
+      "activated": 0,
+      "target_bp": 1
+    },
+    "expected": "Activation below target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 0,
+      "invited": 0,
+      "activated": 0,
+      "target_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 0,
+      "activated": 0,
+      "target_bp": 0
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 0,
+      "activated": 1,
+      "target_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 1000000000,
+      "invited": 1000000000,
+      "activated": 1000000000,
+      "target_bp": 10000
+    },
+    "expected": "Activation meets target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 1000000001,
+      "invited": 1,
+      "activated": 1,
+      "target_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": " sample",
+      "purchased": 10,
+      "invited": 10,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": "{\"v\":1}",
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": true,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": 1.5,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "invited": "1",
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "purchased": 10,
+      "activated": 5,
+      "target_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"account_id\":\"sample-1\",\"invited\":1}",
+    "expected": "Unverified"
+  }
+]

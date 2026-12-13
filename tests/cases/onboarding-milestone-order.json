@@ -1,0 +1,158 @@
+[
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Invited"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 20,
+      "activated_at": null
+    },
+    "expected": "Joined"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 20,
+      "activated_at": 30
+    },
+    "expected": "Activated"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 10,
+      "activated_at": null
+    },
+    "expected": "Joined"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 9,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": null,
+      "activated_at": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": null,
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Not invited"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": null,
+      "joined_at": 10,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 20,
+      "activated_at": 19
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 20,
+      "activated_at": 20
+    },
+    "expected": "Activated"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": "10",
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 10,
+      "joined_at": 20,
+      "activated_at": "{\"activated_at\":30}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 4102444800,
+      "joined_at": 4102444800,
+      "activated_at": 4102444800
+    },
+    "expected": "Activated"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "invited_at": 4102444801,
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "invited_at": 10,
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "invited_at": 10,
+      "joined_at": null,
+      "activated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"account_id\":\"sample-1\",\"invited_at\":10}",
+    "expected": "Unverified"
+  }
+]

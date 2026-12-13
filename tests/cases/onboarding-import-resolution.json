@@ -1,0 +1,175 @@
+[
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 7,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Imports resolved"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 8,
+      "duplicates": 0,
+      "needs_review": 2
+    },
+    "expected": "Imports need review"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 8,
+      "duplicates": 1,
+      "needs_review": 2
+    },
+    "expected": "Import counts do not balance"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 8,
+      "duplicates": 2,
+      "needs_review": 0
+    },
+    "expected": "Imports resolved"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 0,
+      "imported": 0,
+      "duplicates": 0,
+      "needs_review": 0
+    },
+    "expected": "Imports resolved"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 1,
+      "imported": 0,
+      "duplicates": 0,
+      "needs_review": 1
+    },
+    "expected": "Imports need review"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 1,
+      "imported": 0,
+      "duplicates": 0,
+      "needs_review": 0
+    },
+    "expected": "Import counts do not balance"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 1000000000,
+      "imported": 1000000000,
+      "duplicates": 0,
+      "needs_review": 0
+    },
+    "expected": "Imports resolved"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 1000000001,
+      "imported": 0,
+      "duplicates": 0,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": -1,
+      "imported": 0,
+      "duplicates": 0,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 7,
+      "duplicates": "{\"duplicates\":3}",
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 7,
+      "duplicates": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "submitted": 10,
+      "imported": 7,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "submitted": 10,
+      "imported": 7,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": "10",
+      "imported": 7,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": true,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "submitted": 10,
+      "imported": 7.5,
+      "duplicates": 3,
+      "needs_review": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"account_id\":\"sample-1\",\"submitted\":10}",
+    "expected": "Unverified"
+  }
+]
