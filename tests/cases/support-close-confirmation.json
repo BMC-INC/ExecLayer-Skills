@@ -1,0 +1,135 @@
+[
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": true,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Confirmed closure"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": false,
+      "auto_close_elapsed": true,
+      "closed": true
+    },
+    "expected": "Timed closure"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": false,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Premature closure"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": false,
+      "customer_confirmed": true,
+      "auto_close_elapsed": true,
+      "closed": true
+    },
+    "expected": "Premature closure"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": true,
+      "auto_close_elapsed": true,
+      "closed": false
+    },
+    "expected": "Still open"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": false,
+      "customer_confirmed": false,
+      "auto_close_elapsed": false,
+      "closed": false
+    },
+    "expected": "Still open"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": true,
+      "auto_close_elapsed": true,
+      "closed": true
+    },
+    "expected": "Confirmed closure"
+  },
+  {
+    "record": {
+      "case_id": "\t\n",
+      "resolved": true,
+      "customer_confirmed": true,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\u0000junk",
+      "resolved": true,
+      "customer_confirmed": true,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": "true",
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": 1,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "customer_confirmed": "{\"v\":true}",
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "resolved": true,
+      "auto_close_elapsed": false,
+      "closed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"case_id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
