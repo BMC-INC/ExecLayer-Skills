@@ -1,0 +1,625 @@
+[
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Handoff pending"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": true,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Handoff accepted"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": true,
+      "closed": false
+    },
+    "expected": "Handoff returned"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": true
+    },
+    "expected": "Handoff closed"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": true,
+      "returned": true,
+      "closed": false
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": true,
+      "returned": false,
+      "closed": true
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": true,
+      "closed": true
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": true,
+      "returned": true,
+      "closed": true
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": false,
+      "accepted": true,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": false,
+      "accepted": false,
+      "returned": true,
+      "closed": false
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": false,
+      "accepted": false,
+      "returned": false,
+      "closed": true
+    },
+    "expected": "Contradictory terminal flags"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": false,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "\t\n",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "\u0000junk",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "9bad",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Handoff pending"
+  },
+  {
+    "record": {
+      "handover_id": "\thand-1\n",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Handoff pending"
+  },
+  {
+    "record": {
+      "handover_id": 7,
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": null,
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": null,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": "true",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": "false",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": "\t\n",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": "\u0000junk",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": "{\"flag\":true}",
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": 0,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": 1,
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": [
+        true
+      ],
+      "accepted": false,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": null,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": "true",
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": "false",
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": "\t\n",
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": "\u0000junk",
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": "{\"flag\":true}",
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": 0,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": 1,
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": [
+        true
+      ],
+      "returned": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": null,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": "true",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": "false",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": "\t\n",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": "\u0000junk",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": "{\"flag\":true}",
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": 0,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": 1,
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": [
+        true
+      ],
+      "closed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": "{\"flag\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "sent": true,
+      "accepted": false,
+      "returned": false,
+      "closed": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
