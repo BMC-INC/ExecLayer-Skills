@@ -1,0 +1,617 @@
+[
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Endpoints known and distinct"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "loop",
+      "child_link": "loop",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Self-edge on known links"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "loop",
+      "child_link": "loop",
+      "parent_known": false,
+      "child_known": false
+    },
+    "expected": "Self-edge with missing endpoint"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "loop",
+      "child_link": "loop",
+      "parent_known": true,
+      "child_known": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "loop",
+      "child_link": "loop",
+      "parent_known": false,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": false,
+      "child_known": true
+    },
+    "expected": "Parent endpoint missing"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": false
+    },
+    "expected": "Child endpoint missing"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": false,
+      "child_known": false
+    },
+    "expected": "Both endpoints missing"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": " base ",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Endpoints known and distinct"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "base",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Self-edge on known links"
+  },
+  {
+    "record": {
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "\t\n",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "\u0000junk",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "id\u0000junk",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": 1,
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": true,
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": null,
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": {
+        "a": 1
+      },
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": [
+        "a"
+      ],
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": 1.5,
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "\t\n",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "\u0000junk",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "id\u0000junk",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": 1,
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": true,
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": null,
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": {
+        "a": 1
+      },
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": [
+        "a"
+      ],
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": 1.5,
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "\t\n",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "\u0000junk",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "id\u0000junk",
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": 1,
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": true,
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": null,
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": {
+        "a": 1
+      },
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": [
+        "a"
+      ],
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": 1.5,
+      "parent_known": true,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": "true",
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": "false",
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": "{\"a\": true}",
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": 1,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": 0,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": null,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": 1.5,
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": {
+        "a": true
+      },
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": [
+        "true"
+      ],
+      "child_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": "{\"a\": true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "parent_link": "base",
+      "child_link": "forearm",
+      "parent_known": true,
+      "child_known": [
+        "true"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
