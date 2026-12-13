@@ -1,0 +1,549 @@
+[
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Throughput meets target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 999,
+      "target_per_s": 1
+    },
+    "expected": "Throughput meets target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1001,
+      "target_per_s": 1
+    },
+    "expected": "Throughput below target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 2
+    },
+    "expected": "Throughput below target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 3,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 2
+    },
+    "expected": "Throughput meets target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 3,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 3
+    },
+    "expected": "Throughput below target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 5,
+      "last_token_ms": 5,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 6,
+      "last_token_ms": 5,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 0
+    },
+    "expected": "Throughput meets target"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 10,
+      "last_token_ms": 1010,
+      "target_per_s": 1
+    },
+    "expected": "Throughput meets target"
+  },
+  {
+    "record": {
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\t\n",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\u0000junk",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "{\"a\":1}",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "bad id",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "a/b",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": "1",
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": "{\"a\":1}",
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": true,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 1.5,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": "\t\n",
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": "\u0000junk",
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 1,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 1000001,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": "1",
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": "{\"a\":1}",
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": true,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 1.5,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": "\t\n",
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": "\u0000junk",
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": -1,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 1000000001,
+      "last_token_ms": 1000,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": "1",
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": "{\"a\":1}",
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": true,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1.5,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": "\t\n",
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": "\u0000junk",
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": -1,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000000001,
+      "target_per_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-674",
+      "output_tokens": 2,
+      "first_token_ms": 0,
+      "last_token_ms": 1000,
+      "target_per_s": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
