@@ -1,0 +1,201 @@
+[
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Key preserved"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-2",
+      "reimported_key": "k-1"
+    },
+    "expected": "Remap is reversible"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-2"
+    },
+    "expected": "Identity lost"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-2",
+      "reimported_key": "k-3"
+    },
+    "expected": "Identity lost"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-2",
+      "reimported_key": "k-2"
+    },
+    "expected": "Identity lost"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\t\n",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\u0000junk",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Key preserved"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Key preserved"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "\u0000junk",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "\t\n",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1\u0000junk",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "local_key": "k-1",
+      "export_key": "k-1",
+      "reimported_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "local_key": "k-1",
+      "export_key": "k-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

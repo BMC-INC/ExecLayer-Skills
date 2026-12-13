@@ -1,0 +1,212 @@
+[
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Label reused for different sources"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020a",
+      "label_b": "Ex2020b",
+      "source_a": "src-a",
+      "source_b": "src-a"
+    },
+    "expected": "Source repeated under different labels"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-a"
+    },
+    "expected": "Identical label and source"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020a",
+      "label_b": "Ex2020b",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Distinct references"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\t\n",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\u0000junk",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Label reused for different sources"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Label reused for different sources"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "\u0000junk",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "\t\n",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020\u0000junk",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a",
+      "source_b": "src-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "label_a": "Ex2020",
+      "label_b": "Ex2020",
+      "source_a": "src-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
