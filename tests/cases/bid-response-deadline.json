@@ -1,0 +1,423 @@
+[
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 100,
+      "deadline_at": 100,
+      "extension_until": null
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 101,
+      "deadline_at": 100,
+      "extension_until": null
+    },
+    "expected": "Response late"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 99,
+      "deadline_at": 100,
+      "extension_until": null
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 100,
+      "deadline_at": 100,
+      "extension_until": 100
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 151,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Response late"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 100,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 95,
+      "deadline_at": 100,
+      "extension_until": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 100,
+      "deadline_at": 100,
+      "extension_until": 99
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 0,
+      "deadline_at": 0,
+      "extension_until": null
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 1000000000,
+      "deadline_at": 1000000000,
+      "extension_until": null
+    },
+    "expected": "Response on time"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "deadline_at": 100,
+      "submitted_at": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "\t\n",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "\u0000junk",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "{\"id\":1}",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": 1,
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": true,
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": "1",
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": "{\"n\":1}",
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": true,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 1.5,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": [
+        1
+      ],
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": {
+        "n": 1
+      },
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": -1,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 1000000001,
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "deadline_at": 100,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": "1",
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": "{\"n\":1}",
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": true,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 1.5,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": [
+        1
+      ],
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": {
+        "n": 1
+      },
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": -1,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 1000000001,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "extension_until": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100,
+      "extension_until": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "submitted_at": 150,
+      "deadline_at": 100
+    },
+    "expected": "Unverified"
+  }
+]
