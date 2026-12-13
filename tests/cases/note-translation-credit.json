@@ -1,0 +1,250 @@
+[
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Translation credits a translator"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": false
+    },
+    "expected": "Cross-language note lacks translator"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "en",
+      "translator_present": false
+    },
+    "expected": "Note stays in the source language"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "en",
+      "translator_present": true
+    },
+    "expected": "Translator recorded for the same language"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "EN",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "e",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "eng",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en\u0000junk",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "\t\n",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "\t\n",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "\u0000junk",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Translation credits a translator"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Translation credits a translator"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "{\"n\":1}",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "1",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": 1.5,
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": true,
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "note_language": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "\u0000junk",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "\t\n",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en\u0000junk",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_language": "en",
+      "note_language": "fr",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "source_language": "en",
+      "translator_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
