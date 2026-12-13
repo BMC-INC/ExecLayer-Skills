@@ -1,0 +1,683 @@
+[
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/renamed",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Artifact name changed and the bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+    },
+    "expected": "Artifact bytes differ"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/renamed",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+    },
+    "expected": "Artifact bytes differ"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+      "served_digest": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdeF"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdefa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\u0000junk",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/\u0000r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1/extra",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "noslash",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": [
+        "ex",
+        "r1"
+      ],
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "\tex/r1\n",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "{\"a\":1}",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "\t\n",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "\u0000junk",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app\u0000junk",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "ex/",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "/kept",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "ex/kept/extra",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "noslash",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": " out/app ",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "{\"a\":1}",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "\t\n",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "\u0000junk",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app\u0000junk",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "ex/",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "/kept",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "ex/kept/extra",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "noslash",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": " out/app ",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Recorded and served bytes match"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "{\"a\":1}",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "\t\n",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "\u0000junk",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdeg",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": " 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef\u0000123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdeg"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": " 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef\u0000123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "recorded_artifact": "out/app",
+      "served_artifact": "out/app",
+      "recorded_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "served_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "expected": "Unverified"
+  }
+]

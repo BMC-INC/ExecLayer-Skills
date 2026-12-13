@@ -1,0 +1,703 @@
+[
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 2,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is missed"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 4,
+      "matching": 4,
+      "independent_matches": 4,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 2,
+      "matching": 2,
+      "independent_matches": 2,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is missed"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 2,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 3,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 0,
+      "matching": 0,
+      "independent_matches": 0,
+      "minimum": 1
+    },
+    "expected": "Independent rebuild quorum is missed"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 1,
+      "matching": 1,
+      "independent_matches": 1,
+      "minimum": 1
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 1,
+      "matching": 1,
+      "independent_matches": 0,
+      "minimum": 1
+    },
+    "expected": "Independent rebuild quorum is missed"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 0,
+      "matching": 0,
+      "independent_matches": 0,
+      "minimum": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 1000000000,
+      "matching": 1000000000,
+      "independent_matches": 1000000000,
+      "minimum": 1000000000
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 999999999,
+      "matching": 999999999,
+      "independent_matches": 999999999,
+      "minimum": 1000000000
+    },
+    "expected": "Independent rebuild quorum is missed"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\u0000junk",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/\u0000r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1/extra",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "noslash",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": [
+        "ex",
+        "r1"
+      ],
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "\tex/r1\n",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Independent rebuild quorum is met"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": "{\"a\":1}",
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": -1,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 1000000001,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": "1",
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 1.5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": true,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": null,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": "\t\n",
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": "\u0000junk",
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": "{\"a\":1}",
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": -1,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 1000000001,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": "1",
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 1.5,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": true,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": null,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": "\t\n",
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": "\u0000junk",
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": "{\"a\":1}",
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": -1,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 1000000001,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": "1",
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 1.5,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": true,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": null,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": "\t\n",
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": "\u0000junk",
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rebuilds": 5,
+      "matching": 4,
+      "independent_matches": 3,
+      "minimum": 3
+    },
+    "expected": "Unverified"
+  }
+]

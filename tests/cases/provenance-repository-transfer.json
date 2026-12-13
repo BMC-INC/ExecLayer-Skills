@@ -1,0 +1,490 @@
+[
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/ada",
+      "transfer_recorded": false
+    },
+    "expected": "Repository owner is unchanged"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": false
+    },
+    "expected": "Ownership change is not documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/ada",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "Org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "aa\u0000junk",
+      "current_owner": "aa\u0000junk",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\u0000junk",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/\u0000r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1/extra",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "noslash",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": [
+        "ex",
+        "r1"
+      ],
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "\tex/r1\n",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "{\"a\":1}",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "\t\n",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "\u0000junk",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada\u0000junk",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "ex/",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "/kept",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "ex/kept/extra",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "noslash",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": " org/ada ",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "{\"a\":1}",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "\t\n",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "\u0000junk",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau\u0000junk",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "ex/",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "/kept",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "ex/kept/extra",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "noslash",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": " org/beau ",
+      "transfer_recorded": true
+    },
+    "expected": "Ownership transfer is documented"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "original_owner": "org/ada",
+      "current_owner": "org/beau"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_owner": "org/ada",
+      "current_owner": "org/beau",
+      "transfer_recorded": true
+    },
+    "expected": "Unverified"
+  }
+]
