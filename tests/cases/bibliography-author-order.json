@@ -1,0 +1,236 @@
+[
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "First author matches"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Bea Example",
+      "group_author": false
+    },
+    "expected": "First author mismatches"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Bea Example",
+      "group_author": true
+    },
+    "expected": "Group authorship declared"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": true
+    },
+    "expected": "Group authorship declared"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "First author mismatches"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\t\n",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\u0000junk",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "First author matches"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "First author matches"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": {
+        "n": 1
+      },
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": [
+        "1"
+      ],
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": 1,
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": 1.5,
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": true,
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "\u0000junk",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "\t\n",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example\u0000junk",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submitted_first": "Ada Example",
+      "indexed_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "submitted_first": "Ada Example",
+      "group_author": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
