@@ -1,0 +1,931 @@
+[
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 3
+    },
+    "expected": "Promotion count does not match"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 5
+    },
+    "expected": "Promotion count does not match"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 10,
+      "cancellations": 3,
+      "waiting": 2,
+      "promoted": 2
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 10,
+      "cancellations": 3,
+      "waiting": 2,
+      "promoted": 3
+    },
+    "expected": "Promotion count does not match"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 10,
+      "cancellations": 3,
+      "waiting": 5,
+      "promoted": 0
+    },
+    "expected": "Promotion count does not match"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 10,
+      "cancellations": 0,
+      "waiting": 0,
+      "promoted": 0
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 5,
+      "cancellations": 0,
+      "waiting": 5,
+      "promoted": 5
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 5,
+      "cancellations": 0,
+      "waiting": 4,
+      "promoted": 4
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 5,
+      "cancellations": 0,
+      "waiting": 6,
+      "promoted": 5
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 5,
+      "cancellations": 0,
+      "waiting": 6,
+      "promoted": 6
+    },
+    "expected": "Promotion count does not match"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 0,
+      "confirmed": 0,
+      "cancellations": 0,
+      "waiting": 3,
+      "promoted": 0
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 1000000000,
+      "confirmed": 1000000000,
+      "cancellations": 1000000000,
+      "waiting": 1000000000,
+      "promoted": 1000000000
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 11,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 9,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 10,
+      "cancellations": 11,
+      "waiting": 0,
+      "promoted": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "  evt-1  ",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Promotion count matches"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1\u0000junk",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "{\"id\":\"x\"}",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "bad id",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": null,
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": [
+        "x"
+      ],
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": {
+        "id": "x"
+      },
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": -1,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 1000000001,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": "1",
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": "{\"n\":1}",
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 1.5,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": true,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": null,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": [
+        1
+      ],
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": {
+        "n": 1
+      },
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": -1,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 1000000001,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": "1",
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": "{\"n\":1}",
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 1.5,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": true,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": null,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": [
+        1
+      ],
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": {
+        "n": 1
+      },
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": -1,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 1000000001,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": "1",
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": "{\"n\":1}",
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 1.5,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": true,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": null,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": [
+        1
+      ],
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": {
+        "n": 1
+      },
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "waiting": 5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": -1,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 1000000001,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": "1",
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": "{\"n\":1}",
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 1.5,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": true,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": null,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": [
+        1
+      ],
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": {
+        "n": 1
+      },
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "promoted": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5,
+      "promoted": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-1",
+      "capacity": 10,
+      "confirmed": 8,
+      "cancellations": 2,
+      "waiting": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"event_id\": \"evt-1\", \"capacity\": 10, \"confirmed\": 8, \"cancellations\": 2, \"waiting\": 5, \"promoted\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

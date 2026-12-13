@@ -1,0 +1,1231 @@
+[
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Room and speaker conflict"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ben",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Room conflict"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-b"
+    },
+    "expected": "Speaker conflict"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ben",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-b"
+    },
+    "expected": "Same slot without a conflict"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-2",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Sessions are in different slots"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-2",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Sessions are in different slots"
+  },
+  {
+    "record": {
+      "event_id": "  evt-5  ",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Room and speaker conflict"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Room and speaker conflict"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5\u0000junk",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "{\"id\":\"x\"}",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "bad id",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": null,
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": [
+        "x"
+      ],
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": {
+        "id": "x"
+      },
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "\t\n",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "\u0000junk",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada\u0000junk",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "{\"id\":\"x\"}",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "bad id",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": 7,
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": true,
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": null,
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": [
+        "x"
+      ],
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": {
+        "id": "x"
+      },
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "\t\n",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "\u0000junk",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada\u0000junk",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "{\"id\":\"x\"}",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "bad id",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": 7,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": true,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": null,
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": [
+        "x"
+      ],
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": {
+        "id": "x"
+      },
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "\t\n",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "\u0000junk",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1\u0000junk",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "{\"id\":\"x\"}",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "bad id",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": 7,
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": true,
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": null,
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": [
+        "x"
+      ],
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": {
+        "id": "x"
+      },
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "\t\n",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "\u0000junk",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1\u0000junk",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "{\"id\":\"x\"}",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "bad id",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": 7,
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": true,
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": null,
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": [
+        "x"
+      ],
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": {
+        "id": "x"
+      },
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "\t\n",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "\u0000junk",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a\u0000junk",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "{\"id\":\"x\"}",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "bad id",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": 7,
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": true,
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": null,
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": [
+        "x"
+      ],
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": {
+        "id": "x"
+      },
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_b": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "room-a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "{\"id\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "bad id"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a",
+      "room_b": {
+        "id": "x"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-5",
+      "speaker_a": "ada",
+      "speaker_b": "ada",
+      "slot_a": "slot-1",
+      "slot_b": "slot-1",
+      "room_a": "room-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"event_id\": \"evt-5\", \"speaker_a\": \"ada\", \"speaker_b\": \"ada\", \"slot_a\": \"slot-1\", \"slot_b\": \"slot-1\", \"room_a\": \"room-a\", \"room_b\": \"room-a\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

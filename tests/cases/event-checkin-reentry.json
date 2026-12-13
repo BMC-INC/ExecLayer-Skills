@@ -1,0 +1,697 @@
+[
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 5
+    },
+    "expected": "Turnstile count does not match scans"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 7
+    },
+    "expected": "Turnstile count does not match scans"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 5,
+      "first_scans": 5,
+      "repeat_scans": 0,
+      "turnstile_count": 5
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 5,
+      "first_scans": 5,
+      "repeat_scans": 1,
+      "turnstile_count": 6
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 0,
+      "first_scans": 0,
+      "repeat_scans": 0,
+      "turnstile_count": 0
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 0,
+      "turnstile_count": 0
+    },
+    "expected": "Turnstile count does not match scans"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 5,
+      "first_scans": 6,
+      "repeat_scans": 0,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 0,
+      "first_scans": 1,
+      "repeat_scans": 0,
+      "turnstile_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 1000000000,
+      "first_scans": 1000000000,
+      "repeat_scans": 0,
+      "turnstile_count": 1000000000
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 1000000000,
+      "first_scans": 1000000000,
+      "repeat_scans": 1,
+      "turnstile_count": 1000000000
+    },
+    "expected": "Turnstile count does not match scans"
+  },
+  {
+    "record": {
+      "event_id": "  evt-2  ",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Entries reconcile"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2\u0000junk",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "{\"id\":\"x\"}",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "bad id",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": null,
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": [
+        "x"
+      ],
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": {
+        "id": "x"
+      },
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": -1,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 1000000001,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": "1",
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": "{\"n\":1}",
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 1.5,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": true,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": null,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": [
+        1
+      ],
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": {
+        "n": 1
+      },
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": -1,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 1000000001,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": "1",
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": "{\"n\":1}",
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 1.5,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": true,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": null,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": [
+        1
+      ],
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": {
+        "n": 1
+      },
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "repeat_scans": 2,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": -1,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 1000000001,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": "1",
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": "{\"n\":1}",
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 1.5,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": true,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": null,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": [
+        1
+      ],
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": {
+        "n": 1
+      },
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "turnstile_count": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2,
+      "turnstile_count": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "evt-2",
+      "registrations": 10,
+      "first_scans": 4,
+      "repeat_scans": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"event_id\": \"evt-2\", \"registrations\": 10, \"first_scans\": 4, \"repeat_scans\": 2, \"turnstile_count\": 6}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
