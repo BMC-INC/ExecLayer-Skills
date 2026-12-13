@@ -1,0 +1,534 @@
+[
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 49,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Illumination below uniformity"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 51,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 0,
+      "average_lux": 0,
+      "threshold_bp": 5000
+    },
+    "expected": "Dark scene"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 0,
+      "average_lux": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Dark scene"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1,
+      "average_lux": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 101,
+      "average_lux": 100,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 0,
+      "average_lux": 1,
+      "threshold_bp": 0
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 100,
+      "average_lux": 100,
+      "threshold_bp": 10000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 99,
+      "average_lux": 100,
+      "threshold_bp": 10000
+    },
+    "expected": "Illumination below uniformity"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1,
+      "average_lux": 3,
+      "threshold_bp": 3334
+    },
+    "expected": "Illumination below uniformity"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1,
+      "average_lux": 3,
+      "threshold_bp": 3333
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1000000000,
+      "average_lux": 1000000000,
+      "threshold_bp": 10000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 0,
+      "average_lux": 1000000000,
+      "threshold_bp": 1
+    },
+    "expected": "Illumination below uniformity"
+  },
+  {
+    "record": {
+      "sensor_id": " sensor-1\t",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Illumination uniform"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\t\n",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\u0000junk",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1\u0000junk",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "bad id",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": 1,
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": true,
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "{\"id\":\"sample-1\"}",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": "50",
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": "{\"n\":1}",
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": true,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1.5,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": null,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": [
+        50
+      ],
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": {
+        "n": 50
+      },
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": -1,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 1000000001,
+      "average_lux": 100,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": "100",
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": "{\"n\":1}",
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": true,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 1.5,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": null,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": [
+        100
+      ],
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": {
+        "n": 100
+      },
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": -1,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 1000000001,
+      "threshold_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": "5000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": [
+        5000
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": {
+        "n": 5000
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "minimum_lux": 50,
+      "average_lux": 100,
+      "threshold_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

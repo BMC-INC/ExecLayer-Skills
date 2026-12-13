@@ -1,0 +1,516 @@
+[
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 199,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Narrow dewpoint margin"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 150,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Narrow dewpoint margin"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 149,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Below dewpoint"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 150,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 0
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 149,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 0
+    },
+    "expected": "Below dewpoint"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 100,
+      "dewpoint_c10": 200,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Below dewpoint"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 1000000000,
+      "dewpoint_c10": 1000000000,
+      "minimum_gap_c10": 0
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": -1000000000,
+      "dewpoint_c10": -1000000000,
+      "minimum_gap_c10": 0
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 1000000000,
+      "dewpoint_c10": -1000000000,
+      "minimum_gap_c10": 1000000000
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": -1000000000,
+      "dewpoint_c10": 1000000000,
+      "minimum_gap_c10": 0
+    },
+    "expected": "Below dewpoint"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 1000000000,
+      "dewpoint_c10": 1000000000,
+      "minimum_gap_c10": 1
+    },
+    "expected": "Narrow dewpoint margin"
+  },
+  {
+    "record": {
+      "sensor_id": " sensor-1\t",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Dewpoint margin adequate"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\t\n",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\u0000junk",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1\u0000junk",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "bad id",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": 1,
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": true,
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "{\"id\":\"sample-1\"}",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": "200",
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": "{\"n\":1}",
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": true,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 1.5,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": null,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": [
+        200
+      ],
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": {
+        "n": 200
+      },
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": -1000000001,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 1000000001,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": "150",
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": "{\"n\":1}",
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": true,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 1.5,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": null,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": [
+        150
+      ],
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": {
+        "n": 150
+      },
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": -1000000001,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 1000000001,
+      "minimum_gap_c10": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": "50"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": [
+        50
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": {
+        "n": 50
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "surface_c10": 200,
+      "dewpoint_c10": 150,
+      "minimum_gap_c10": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
