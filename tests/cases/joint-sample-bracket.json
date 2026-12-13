@@ -1,0 +1,693 @@
+[
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 19,
+      "max_span_ms": 10
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 20,
+      "max_span_ms": 10
+    },
+    "expected": "Event outside bracket"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 9,
+      "max_span_ms": 10
+    },
+    "expected": "Event outside bracket"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 21,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Sample span too wide"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 21,
+      "event_ms": 15,
+      "max_span_ms": 11
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 21,
+      "event_ms": 20,
+      "max_span_ms": 11
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 10,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 9,
+      "event_ms": 9,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 0,
+      "after_ms": 1,
+      "event_ms": 0,
+      "max_span_ms": 1
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 0,
+      "after_ms": 1,
+      "event_ms": 0,
+      "max_span_ms": 0
+    },
+    "expected": "Sample span too wide"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 0,
+      "after_ms": 1000000000,
+      "event_ms": 0,
+      "max_span_ms": 1000000000
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 999999999,
+      "after_ms": 1000000000,
+      "event_ms": 999999999,
+      "max_span_ms": 1
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 0,
+      "after_ms": 1000000000,
+      "event_ms": 1000000000,
+      "max_span_ms": 1000000000
+    },
+    "expected": "Event outside bracket"
+  },
+  {
+    "record": {
+      "joint_id": " joint-1\t",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Event bracketed"
+  },
+  {
+    "record": {
+      "joint_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "\t\n",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "\u0000junk",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1\u0000junk",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "bad id",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": 1,
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": true,
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "{\"id\":\"sample-1\"}",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": "10",
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": "{\"n\":1}",
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": true,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 1.5,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": null,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": [
+        10
+      ],
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": {
+        "n": 10
+      },
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": -1,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 1000000001,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": "20",
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": "{\"n\":1}",
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": true,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 1.5,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": null,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": [
+        20
+      ],
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": {
+        "n": 20
+      },
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": -1,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 1000000001,
+      "event_ms": 10,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": "10",
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": "{\"n\":1}",
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": true,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 1.5,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": null,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": [
+        10
+      ],
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": {
+        "n": 10
+      },
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": -1,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 1000000001,
+      "max_span_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": [
+        10
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": {
+        "n": 10
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "before_ms": 10,
+      "after_ms": 20,
+      "event_ms": 10,
+      "max_span_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
