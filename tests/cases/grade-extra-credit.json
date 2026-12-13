@@ -1,0 +1,737 @@
+[
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 20,
+      "maximum": 100,
+      "capped": false,
+      "reported": 100
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 21,
+      "maximum": 100,
+      "capped": true,
+      "reported": 100
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 30,
+      "maximum": 100,
+      "capped": false,
+      "reported": 110
+    },
+    "expected": "Extra credit report differs"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 30,
+      "maximum": 100,
+      "capped": true,
+      "reported": 100
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 30,
+      "maximum": 100,
+      "capped": true,
+      "reported": 110
+    },
+    "expected": "Extra credit report differs"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 100,
+      "bonus": 0,
+      "maximum": 100,
+      "capped": false,
+      "reported": 100
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 101,
+      "bonus": 0,
+      "maximum": 100,
+      "capped": true,
+      "reported": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 0,
+      "bonus": 0,
+      "maximum": 0,
+      "capped": false,
+      "reported": 0
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 1000000000,
+      "bonus": 0,
+      "maximum": 1000000000,
+      "capped": false,
+      "reported": 1000000000
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 0,
+      "bonus": 1000000000,
+      "maximum": 1000000000,
+      "capped": false,
+      "reported": 1000000000
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 1,
+      "bonus": 1000000000,
+      "maximum": 1000000000,
+      "capped": true,
+      "reported": 1000000000
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 1,
+      "bonus": 1000000000,
+      "maximum": 1000000000,
+      "capped": false,
+      "reported": 1000000000
+    },
+    "expected": "Extra credit report differs"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 40,
+      "bonus": 0,
+      "maximum": 100,
+      "capped": true,
+      "reported": 40
+    },
+    "expected": "Extra credit report differs"
+  },
+  {
+    "record": {
+      "grade_id": "\t\n",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "\u0000junk",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "   ",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": 7,
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": {
+        "id": "c-1"
+      },
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": [
+        "c-1"
+      ],
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "c",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "grade_id": "\tgrade-6\n",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Extra credit report matches"
+  },
+  {
+    "record": {
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": null,
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": null,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": null,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": null,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": null,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": -1,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 1000000001,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": "1",
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": "{\"n\":1}",
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 1.0,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": true,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": -1,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 1000000001,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": "1",
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": "{\"n\":1}",
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 1.0,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": true,
+      "maximum": 100,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": -1,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 1000000001,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": "1",
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": "{\"n\":1}",
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 1.0,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": true,
+      "capped": false,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": false,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": "true",
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": "false",
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": "{\"ok\":true}",
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": 1,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grade_id": "grade-6",
+      "base": 80,
+      "bonus": 10,
+      "maximum": 100,
+      "capped": 0,
+      "reported": 90
+    },
+    "expected": "Unverified"
+  }
+]
