@@ -1,0 +1,379 @@
+[
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Genesis entry without parent"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 2,
+      "parent_present": true,
+      "genesis_flag": false
+    },
+    "expected": "Linked later entry"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1000000000,
+      "parent_present": true,
+      "genesis_flag": false
+    },
+    "expected": "Linked later entry"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": true,
+      "genesis_flag": true
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": true,
+      "genesis_flag": false
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": false
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 2,
+      "parent_present": false,
+      "genesis_flag": false
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 2,
+      "parent_present": true,
+      "genesis_flag": true
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 2,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Genesis shape conflict"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 0,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1000000001,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1\u0000junk",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "has space",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "-bad",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Genesis entry without parent"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": "1",
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": true,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1.0,
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": "{\"n\":1}",
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": [],
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": {},
+      "parent_present": false,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": "true",
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": "false",
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": 1,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": 0,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": "{\"ok\":true}",
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": null,
+      "genesis_flag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "sequence": 1,
+      "parent_present": false,
+      "genesis_flag": null
+    },
+    "expected": "Unverified"
+  }
+]

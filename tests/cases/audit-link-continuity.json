@@ -1,0 +1,459 @@
+[
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Audit link continues"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1000000000,
+      "prior_sequence": 999999999
+    },
+    "expected": "Audit link continues"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\t",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Audit link continues"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdee",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Predecessor digest differs"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 3,
+      "prior_sequence": 1
+    },
+    "expected": "Sequence is not adjacent"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1,
+      "prior_sequence": 1
+    },
+    "expected": "Sequence is not adjacent"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1000000000,
+      "prior_sequence": 1000000000
+    },
+    "expected": "Sequence is not adjacent"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdee",
+      "sequence": 4,
+      "prior_sequence": 1
+    },
+    "expected": "Sequence and digest differ"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      "claimed_parent": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+      "claimed_parent": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdefa",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdefa",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\u0000junk",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1,
+      "prior_sequence": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 0,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1000000001,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "\t\n",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "\u0000junk",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1\u0000junk",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "has space",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "-bad",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1
+    },
+    "expected": "Audit link continues"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": "1",
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": true,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 1.0,
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": "{\"n\":1}",
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": [],
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": {},
+      "prior_sequence": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "prior_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "claimed_parent": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sequence": 2,
+      "prior_sequence": {}
+    },
+    "expected": "Unverified"
+  }
+]
