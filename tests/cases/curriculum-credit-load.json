@@ -1,0 +1,601 @@
+[
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 5
+    },
+    "expected": "Distinct credits short of requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 3
+    },
+    "expected": "Distinct credits exceed requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 0,
+      "elective_credits": 0,
+      "overlap": 0,
+      "required_total": 0
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 0,
+      "elective_credits": 0,
+      "overlap": 0,
+      "required_total": 1
+    },
+    "expected": "Distinct credits short of requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1,
+      "elective_credits": 0,
+      "overlap": 0,
+      "required_total": 0
+    },
+    "expected": "Distinct credits exceed requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 4,
+      "elective_credits": 5,
+      "overlap": 4,
+      "required_total": 5
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 4,
+      "elective_credits": 5,
+      "overlap": 5,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 5,
+      "elective_credits": 4,
+      "overlap": 5,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1000000000,
+      "elective_credits": 1000000000,
+      "overlap": 1000000000,
+      "required_total": 1000000000
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1000000000,
+      "elective_credits": 1000000000,
+      "overlap": 0,
+      "required_total": 2000000000
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1000000000,
+      "elective_credits": 1000000000,
+      "overlap": 0,
+      "required_total": 1999999999
+    },
+    "expected": "Distinct credits exceed requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1,
+      "elective_credits": 1,
+      "overlap": 0,
+      "required_total": 2
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1,
+      "elective_credits": 1,
+      "overlap": 1,
+      "required_total": 1
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "\t\n",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "\u0000junk",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "   ",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": 7,
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": {
+        "id": "c-1"
+      },
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": [
+        "c-1"
+      ],
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "c",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "course_id": "\tc-214\n",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Distinct credits meet requirement"
+  },
+  {
+    "record": {
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": null,
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": null,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": null,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": null,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": -1,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1000000001,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": "1",
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": "{\"n\":1}",
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 1.0,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": true,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": -1,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 1000000001,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": "1",
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": "{\"n\":1}",
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 1.0,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": true,
+      "overlap": 2,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": -1,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 1000000001,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": "1",
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": "{\"n\":1}",
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 1.0,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": true,
+      "required_total": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-214",
+      "core_credits": 3,
+      "elective_credits": 3,
+      "overlap": 2,
+      "required_total": true
+    },
+    "expected": "Unverified"
+  }
+]
