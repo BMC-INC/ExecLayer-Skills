@@ -1,0 +1,601 @@
+[
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 5,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 7,
+      "available_freezes": 1,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 7,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Continuation claimed without enough freezes"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 7,
+      "available_freezes": 0,
+      "claimed_continuation": false
+    },
+    "expected": "Missed days exceed freezes"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 7,
+      "available_freezes": 1,
+      "claimed_continuation": false
+    },
+    "expected": "Covered span was not claimed"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": false
+    },
+    "expected": "Covered span was not claimed"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 4,
+      "available_freezes": 1,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 1,
+      "current_day": 10,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Continuation claimed without enough freezes"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 0,
+      "current_day": 11,
+      "available_freezes": 10,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 0,
+      "current_day": 11,
+      "available_freezes": 9,
+      "claimed_continuation": true
+    },
+    "expected": "Continuation claimed without enough freezes"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 0,
+      "current_day": 0,
+      "available_freezes": 0,
+      "claimed_continuation": false
+    },
+    "expected": "Covered span was not claimed"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 1000000000,
+      "current_day": 1000000000,
+      "available_freezes": 1000000000,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 0,
+      "current_day": 1000000000,
+      "available_freezes": 999999999,
+      "claimed_continuation": false
+    },
+    "expected": "Covered span was not claimed"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 0,
+      "current_day": 1000000000,
+      "available_freezes": 999999998,
+      "claimed_continuation": false
+    },
+    "expected": "Missed days exceed freezes"
+  },
+  {
+    "record": {
+      "learner_id": "\t\n",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "\u0000junk",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "   ",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": 7,
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": {
+        "id": "c-1"
+      },
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": [
+        "c-1"
+      ],
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "c",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "learner_id": "\tlearner-11\n",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Claimed continuation is covered"
+  },
+  {
+    "record": {
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": null,
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": null,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": null,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": null,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": -1,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 1000000001,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": "1",
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": "{\"n\":1}",
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 1.0,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": true,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": -1,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 1000000001,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": "1",
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": "{\"n\":1}",
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 1.0,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": true,
+      "available_freezes": 0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": -1,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 1000000001,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": "1",
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": "{\"n\":1}",
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 1.0,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": true,
+      "claimed_continuation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learner_id": "learner-11",
+      "last_day": 5,
+      "current_day": 6,
+      "available_freezes": 0,
+      "claimed_continuation": 0
+    },
+    "expected": "Unverified"
+  }
+]
