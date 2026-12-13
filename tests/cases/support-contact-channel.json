@@ -1,0 +1,175 @@
+[
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Requested channel permitted"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_email": false,
+      "permitted_phone": true,
+      "permitted_chat": true
+    },
+    "expected": "Requested channel refused"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "phone",
+      "permitted_email": false,
+      "permitted_phone": true,
+      "permitted_chat": false
+    },
+    "expected": "Requested channel permitted"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "chat",
+      "permitted_email": true,
+      "permitted_phone": true,
+      "permitted_chat": false
+    },
+    "expected": "Requested channel refused"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "chat",
+      "permitted_email": false,
+      "permitted_phone": false,
+      "permitted_chat": true
+    },
+    "expected": "Requested channel permitted"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "sms",
+      "permitted_email": true,
+      "permitted_phone": true,
+      "permitted_chat": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "Email",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "\t\n",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "\u0000junk",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": " email",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "EMAIL",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\t\n",
+      "requested": "email",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\u0000junk",
+      "requested": "email",
+      "permitted_email": true,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_email": "true",
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_email": 1,
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_email": "{\"v\":true}",
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "requested": "email",
+      "permitted_phone": false,
+      "permitted_chat": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"ticket_id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Duplicate of an open issue"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": false
+    },
+    "expected": "Closed predecessor"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-b",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Not the same open issue"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "access",
+      "open_a": true
+    },
+    "expected": "Not the same open issue"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "Acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Not the same open issue"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "\t\n",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "\u0000junk",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "\u0000junk",
+      "open_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": "{\"open_a\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\t\n",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\u0000junk",
+      "account_a": "acct-a",
+      "account_b": "acct-a",
+      "issue_a": "billing",
+      "issue_b": "billing",
+      "open_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"ticket_id\":\"sample-1\",\"open_a\":true}",
+    "expected": "Unverified"
+  }
+]
