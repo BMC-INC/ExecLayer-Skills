@@ -1,0 +1,761 @@
+[
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Expense variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 11,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Expense variance is unfavorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 11,
+      "kind": "revenue",
+      "reported_favorable": true
+    },
+    "expected": "Revenue variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "revenue",
+      "reported_favorable": false
+    },
+    "expected": "Revenue variance is unfavorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 10,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Variance is neutral"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 10,
+      "kind": "revenue",
+      "reported_favorable": false
+    },
+    "expected": "Variance is neutral"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 10,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Reported favorability does not match"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Reported favorability does not match"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 11,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Reported favorability does not match"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "revenue",
+      "reported_favorable": true
+    },
+    "expected": "Reported favorability does not match"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 11,
+      "kind": "revenue",
+      "reported_favorable": false
+    },
+    "expected": "Reported favorability does not match"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1,
+      "actual": 0,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Expense variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 0,
+      "actual": 1,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Expense variance is unfavorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 0,
+      "actual": 0,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Variance is neutral"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1000000000,
+      "actual": 1000000000,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Variance is neutral"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1000000000,
+      "actual": 999999999,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Expense variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 999999999,
+      "actual": 1000000000,
+      "kind": "expense",
+      "reported_favorable": false
+    },
+    "expected": "Expense variance is unfavorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 999999999,
+      "actual": 1000000000,
+      "kind": "revenue",
+      "reported_favorable": true
+    },
+    "expected": "Revenue variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1000000000,
+      "actual": 999999999,
+      "kind": "revenue",
+      "reported_favorable": false
+    },
+    "expected": "Revenue variance is unfavorable"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": " expense ",
+      "reported_favorable": true
+    },
+    "expected": "Expense variance is favorable"
+  },
+  {
+    "record": {
+      "budget_id": "\t\n",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "\u0000junk",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1\u0000junk",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "{\"id\":\"x\"}",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bad id",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": 7,
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": true,
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": null,
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": [
+        "x"
+      ],
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": {
+        "id": "x"
+      },
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "\t\n",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "\u0000junk",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense\u0000junk",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "EXPENSE",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "{\"k\":\"expense\"}",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": 1,
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": null,
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "yes\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 9,
+      "kind": "expense"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": -1,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1000000001,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": "1",
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": "{\"n\":1}",
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 1.5,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": true,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": null,
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": [
+        1
+      ],
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": {
+        "n": 1
+      },
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": -1,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 1000000001,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": "1",
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": "{\"n\":1}",
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": 1.5,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": true,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": null,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": [
+        1
+      ],
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "actual": {
+        "n": 1
+      },
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-1",
+      "planned": 10,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "  bgt-1  ",
+      "planned": "{\"n\":10}",
+      "actual": 9,
+      "kind": "expense",
+      "reported_favorable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"budget_id\": \"bgt-1\", \"planned\": 10, \"actual\": 9, \"kind\": \"expense\", \"reported_favorable\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
