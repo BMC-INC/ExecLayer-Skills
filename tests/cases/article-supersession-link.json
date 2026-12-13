@@ -1,0 +1,723 @@
+[
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Article supersedes itself"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": false,
+      "archived": true
+    },
+    "expected": "Article supersedes itself"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-2",
+      "replacement_live": false,
+      "archived": true
+    },
+    "expected": "Archived article points to an unavailable replacement"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-2",
+      "replacement_live": true,
+      "archived": true
+    },
+    "expected": "Archived article points to a live replacement"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-2",
+      "replacement_live": false,
+      "archived": false
+    },
+    "expected": "Current article points to an unavailable replacement"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-2",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Current article points to a live replacement"
+  },
+  {
+    "record": {
+      "record_id": "  art-1  ",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Article supersedes itself"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Article supersedes itself"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1\u0000junk",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "{\"id\":\"x\"}",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "bad id",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 7,
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "x"
+      ],
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "id": "x"
+      },
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "\t\n",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "\u0000junk",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1\u0000junk",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "{\"id\":\"x\"}",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "bad id",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": 7,
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": true,
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": null,
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": [
+        "x"
+      ],
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": {
+        "id": "x"
+      },
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "\t\n",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "\u0000junk",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1\u0000junk",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "{\"id\":\"x\"}",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "bad id",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": 7,
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": true,
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": null,
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": [
+        "x"
+      ],
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": {
+        "id": "x"
+      },
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement_live": true,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "true",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "false",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "\t\n",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "\u0000junk",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "yes\u0000junk",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": "{\"on\":true}",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": 0,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": 1,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": null,
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": [
+        true
+      ],
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "archived": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "yes\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true,
+      "archived": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-1",
+      "article": "art-1",
+      "replacement": "art-1",
+      "replacement_live": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"record_id\": \"art-1\", \"article\": \"art-1\", \"replacement\": \"art-1\", \"replacement_live\": true, \"archived\": false}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
