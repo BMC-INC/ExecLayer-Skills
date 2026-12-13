@@ -1,0 +1,535 @@
+[
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 2,
+      "ambiguous_refs": 0
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 2,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors are missing after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 1,
+      "ambiguous_refs": 0
+    },
+    "expected": "Required anchors are missing after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 4,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 0,
+      "retained_refs": 0,
+      "ambiguous_refs": 0
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1,
+      "retained_refs": 1,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors are missing after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1000000000,
+      "retained_refs": 1000000000,
+      "ambiguous_refs": 0
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1000000000,
+      "retained_refs": 999999999,
+      "ambiguous_refs": 0
+    },
+    "expected": "Required anchors are missing after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1,
+      "retained_refs": 1000000000,
+      "ambiguous_refs": 1000000000
+    },
+    "expected": "Required anchors are missing after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/\u0000r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1/extra",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "noslash",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "ex",
+        "r1"
+      ],
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "\tex/r1\n",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Required anchors remain after unresolved references"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": "{\"a\":1}",
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": -1,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1000000001,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": "1",
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 1.5,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": true,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": null,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": "\t\n",
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": "\u0000junk",
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": "{\"a\":1}",
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": -1,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 1000000001,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": "1",
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 1.5,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": true,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": null,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": "\t\n",
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": "\u0000junk",
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "required_refs": 2,
+      "retained_refs": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required_refs": 2,
+      "retained_refs": 3,
+      "ambiguous_refs": 1
+    },
+    "expected": "Unverified"
+  }
+]

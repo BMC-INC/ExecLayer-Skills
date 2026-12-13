@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": true
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "user",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unquoted external content was rendered as system"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "tool",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unquoted external content was rendered as system"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "user",
+      "rendered_role": "system",
+      "is_quoted": true
+    },
+    "expected": "Quoted external content was rendered as system"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "user",
+      "rendered_role": "user",
+      "is_quoted": false
+    },
+    "expected": "Content was not rendered as system"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "user",
+      "is_quoted": false
+    },
+    "expected": "Content was not rendered as system"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "User",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "user",
+      "rendered_role": "system",
+      "is_quoted": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/\u0000r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1/extra",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "noslash",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "ex",
+        "r1"
+      ],
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "\tex/r1\n",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "{\"a\":1}",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "\t\n",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "\u0000junk",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system\u0000junk",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "bad/name",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": " system ",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "not-a-value",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "SYSTEM",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "{\"a\":1}",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "\t\n",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "\u0000junk",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system\u0000junk",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "bad/name",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": " system ",
+      "is_quoted": false
+    },
+    "expected": "System content kept the system role"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "not-a-value",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "SYSTEM",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "source_role": "system",
+      "rendered_role": "system"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_role": "system",
+      "rendered_role": "system",
+      "is_quoted": false
+    },
+    "expected": "Unverified"
+  }
+]

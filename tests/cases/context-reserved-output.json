@@ -1,0 +1,733 @@
+[
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 9
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 11
+    },
+    "expected": "Output request exceeds the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 60
+    },
+    "expected": "Output request exceeds the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 61
+    },
+    "expected": "Output request exceeds remaining capacity"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 59
+    },
+    "expected": "Output request exceeds the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 60,
+      "requested_output": 60
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 60,
+      "requested_output": 61
+    },
+    "expected": "Output request exceeds remaining capacity"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 61,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 100,
+      "output_reserve": 0,
+      "requested_output": 0
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 100,
+      "output_reserve": 0,
+      "requested_output": 1
+    },
+    "expected": "Output request exceeds remaining capacity"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 101,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 99,
+      "output_reserve": 1,
+      "requested_output": 1
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 0,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 1000000000,
+      "input_tokens": 0,
+      "output_reserve": 1,
+      "requested_output": 1
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/\u0000r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1/extra",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "noslash",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "ex",
+        "r1"
+      ],
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "\tex/r1\n",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Output request fits the reserve"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": "{\"a\":1}",
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": -1,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 1000000001,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": "1",
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 1.5,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": true,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": null,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": "\t\n",
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": "\u0000junk",
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": "{\"a\":1}",
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": -1,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 1000000001,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": "1",
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 1.5,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": true,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": null,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": "\t\n",
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": "\u0000junk",
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": "{\"a\":1}",
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": -1,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 1000000001,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": "1",
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 1.5,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": true,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": null,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": "\t\n",
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": "\u0000junk",
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_tokens": 100,
+      "input_tokens": 40,
+      "output_reserve": 10,
+      "requested_output": 10
+    },
+    "expected": "Unverified"
+  }
+]
