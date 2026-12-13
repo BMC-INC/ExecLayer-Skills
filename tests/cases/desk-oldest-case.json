@@ -1,0 +1,302 @@
+[
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "b"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 20,
+      "priority_a": 3,
+      "priority_b": 3,
+      "selected": "a"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 20,
+      "opened_b": 10,
+      "priority_a": 3,
+      "priority_b": 3,
+      "selected": "b"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 10,
+      "priority_a": 3,
+      "priority_b": 3,
+      "selected": "tie"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 10,
+      "priority_a": 3,
+      "priority_b": 3,
+      "selected": "a"
+    },
+    "expected": "Selection differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 1,
+      "opened_b": 100,
+      "priority_a": 1,
+      "priority_b": 2,
+      "selected": "a"
+    },
+    "expected": "Selection differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 0,
+      "opened_b": 0,
+      "priority_a": 0,
+      "priority_b": 0,
+      "selected": "tie"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 0,
+      "opened_b": 1,
+      "priority_a": 4,
+      "priority_b": 4,
+      "selected": "a"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 1,
+      "opened_b": 0,
+      "priority_a": 4,
+      "priority_b": 4,
+      "selected": "b"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 5,
+      "opened_b": 5,
+      "priority_a": 100,
+      "priority_b": 99,
+      "selected": "a"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 5,
+      "opened_b": 5,
+      "priority_a": 100,
+      "priority_b": 99,
+      "selected": "tie"
+    },
+    "expected": "Selection differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 5,
+      "opened_b": 5,
+      "priority_a": 101,
+      "priority_b": 99,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 5,
+      "opened_b": 5,
+      "priority_a": -1,
+      "priority_b": 0,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 4102444800,
+      "opened_b": 4102444800,
+      "priority_a": 1,
+      "priority_b": 1,
+      "selected": "tie"
+    },
+    "expected": "Selection matches"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 4102444801,
+      "opened_b": 1,
+      "priority_a": 1,
+      "priority_b": 1,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": " b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "B"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\t\n",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\u0000junk",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": " sample",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 5,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": "{\"v\":1}",
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": true,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": 1.5,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "priority_b": "1",
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opened_a": 10,
+      "opened_b": 90,
+      "priority_a": 1,
+      "selected": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"queue_id\":\"sample-1\",\"priority_b\":1}",
+    "expected": "Unverified"
+  }
+]

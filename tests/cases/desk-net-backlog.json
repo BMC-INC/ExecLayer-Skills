@@ -1,0 +1,214 @@
+[
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": 2,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 0,
+      "reopened": 2,
+      "resolved": 0,
+      "closing": 10
+    },
+    "expected": "Backlog does not reconcile"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 0,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 0
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 1,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 1,
+      "closing": 0
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 1,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 0
+    },
+    "expected": "Backlog does not reconcile"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 5,
+      "arrivals": 1,
+      "reopened": 1,
+      "resolved": 7,
+      "closing": 0
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 5,
+      "arrivals": 1,
+      "reopened": 1,
+      "resolved": 8,
+      "closing": 0
+    },
+    "expected": "Backlog does not reconcile"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 1000000000,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 1000000000
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 999999999,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 999999999
+    },
+    "expected": "Backlog reconciles"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 1000000001,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": -1,
+      "arrivals": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "closing": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\t\n",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": 2,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\u0000junk",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": 2,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": " sample",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": 2,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": "{\"v\":1}",
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": true,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": 1.5,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "reopened": "1",
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "opening": 10,
+      "arrivals": 3,
+      "resolved": 5,
+      "closing": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"queue_id\":\"sample-1\",\"reopened\":1}",
+    "expected": "Unverified"
+  }
+]

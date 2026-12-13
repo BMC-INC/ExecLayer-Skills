@@ -1,0 +1,195 @@
+[
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": 2,
+      "in_flight": 2
+    },
+    "expected": "Transfer balances"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 10,
+      "returned": 2,
+      "in_flight": 0
+    },
+    "expected": "Transfer does not balance"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 8,
+      "returned": 2,
+      "in_flight": 0
+    },
+    "expected": "Transfer balances"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 0,
+      "incoming": 0,
+      "returned": 0,
+      "in_flight": 0
+    },
+    "expected": "Transfer balances"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 0,
+      "incoming": 0,
+      "returned": 1,
+      "in_flight": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 0,
+      "returned": 10,
+      "in_flight": 0
+    },
+    "expected": "Transfer balances"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 0,
+      "returned": 11,
+      "in_flight": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 5,
+      "incoming": 5,
+      "returned": 0,
+      "in_flight": 1
+    },
+    "expected": "Transfer does not balance"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 1000000000,
+      "incoming": 1000000000,
+      "returned": 0,
+      "in_flight": 0
+    },
+    "expected": "Transfer balances"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 1000000001,
+      "incoming": 0,
+      "returned": 0,
+      "in_flight": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": -1,
+      "incoming": 0,
+      "returned": 0,
+      "in_flight": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\t\n",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": 2,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\u0000junk",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": 2,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": " sample",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": 2,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": "{\"v\":1}",
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": true,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": 1.5,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "returned": "1",
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "outgoing": 10,
+      "incoming": 6,
+      "in_flight": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"queue_id\":\"sample-1\",\"returned\":1}",
+    "expected": "Unverified"
+  }
+]

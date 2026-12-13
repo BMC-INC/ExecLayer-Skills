@@ -1,0 +1,265 @@
+[
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 2
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 1
+    },
+    "expected": "Shift count differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 3
+    },
+    "expected": "Shift count differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 4,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 1
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 3,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 1
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 8,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 2
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 9,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 3
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 0,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 0
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 0,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 1
+    },
+    "expected": "Shift count differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 1
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 0
+    },
+    "expected": "Shift count differs"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 0,
+      "cases_per_shift": 1,
+      "shifts": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 1,
+      "cases_per_shift": 0,
+      "shifts": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 1000000,
+      "cases_per_shift": 1000000,
+      "shifts": 1
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 0,
+      "agents": 1000000,
+      "cases_per_shift": 1000000,
+      "shifts": 0
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1,
+      "agents": 1000001,
+      "cases_per_shift": 1,
+      "shifts": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1000000000,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 1000000000
+    },
+    "expected": "Shift count matches minimum"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 1000000001,
+      "agents": 1,
+      "cases_per_shift": 1,
+      "shifts": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\t\n",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\u0000junk",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": " sample",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 2,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": "{\"v\":1}",
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": true,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": 1.5,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "cases_per_shift": "1",
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "cases": 5,
+      "agents": 2,
+      "shifts": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"queue_id\":\"sample-1\",\"cases_per_shift\":1}",
+    "expected": "Unverified"
+  }
+]
