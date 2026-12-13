@@ -1,0 +1,436 @@
+[
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r2",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Behavior revision is absent from the description"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r2",
+      "reviewed_revision": "r1"
+    },
+    "expected": "Behavior revision is absent from the description"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r2"
+    },
+    "expected": "Behavior revision is absent from the review"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3.1",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Behavior revision is absent from the description"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "aa\u0000junk",
+      "description_revision": "aa\u0000junk",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\t\n",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\u0000junk",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/\u0000r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1/extra",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "noslash",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": [
+        "ex",
+        "r1"
+      ],
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": 1,
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": true,
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": null,
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "\tex/r1\n",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "{\"a\":1}",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "\t\n",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "\u0000junk",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3\u0000junk",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "bad/name",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": " r3 ",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "{\"a\":1}",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "\t\n",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "\u0000junk",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3\u0000junk",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "bad/name",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": " r3 ",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": " r3 "
+    },
+    "expected": "Description and review name the behavior revision"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "behavior_revision": "r3",
+      "description_revision": "r3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "behavior_revision": "r3",
+      "description_revision": "r3",
+      "reviewed_revision": "r3"
+    },
+    "expected": "Unverified"
+  }
+]

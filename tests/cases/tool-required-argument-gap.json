@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 2,
+      "provided_optional": 9
+    },
+    "expected": "Required arguments are missing"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 2,
+      "provided_optional": 0
+    },
+    "expected": "Required arguments are missing"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 4,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 0,
+      "provided_required": 0,
+      "provided_optional": 4
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1,
+      "provided_required": 0,
+      "provided_optional": 1
+    },
+    "expected": "Required arguments are missing"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1,
+      "provided_required": 1,
+      "provided_optional": 0
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1000000000,
+      "provided_required": 1000000000,
+      "provided_optional": 0
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1000000000,
+      "provided_required": 999999999,
+      "provided_optional": 1000000000
+    },
+    "expected": "Required arguments are missing"
+  },
+  {
+    "record": {
+      "tool_id": "\t\n",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\u0000junk",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/\u0000r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1/extra",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "noslash",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": [
+        "ex",
+        "r1"
+      ],
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": 1,
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": true,
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": null,
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "\tex/r1\n",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Required arguments are present"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": "{\"a\":1}",
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": -1,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1000000001,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": "1",
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 1.5,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": true,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": null,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": "\t\n",
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": "\u0000junk",
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": "{\"a\":1}",
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": -1,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 1000000001,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": "1",
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 1.5,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": true,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": null,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": "\t\n",
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": "\u0000junk",
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "required": 3,
+      "provided_required": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required": 3,
+      "provided_required": 3,
+      "provided_optional": 2
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,490 @@
+[
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Read-only declaration matches the observation"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": true,
+      "observed_sends": false
+    },
+    "expected": "Read-only tool observed a write"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": true
+    },
+    "expected": "Read-only tool observed a send"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": true,
+      "observed_sends": true
+    },
+    "expected": "Read-only tool observed a write and a send"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": false,
+      "observed_writes": true,
+      "observed_sends": true
+    },
+    "expected": "Tool is not declared read-only"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": false,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Tool is not declared read-only"
+  },
+  {
+    "record": {
+      "tool_id": "\t\n",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\u0000junk",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/\u0000r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1/extra",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "noslash",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": [
+        "ex",
+        "r1"
+      ],
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": 1,
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": true,
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": null,
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Read-only declaration matches the observation"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Read-only declaration matches the observation"
+  },
+  {
+    "record": {
+      "tool_id": "\tex/r1\n",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Read-only declaration matches the observation"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "{\"a\":1}",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "true",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "false",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": 1,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": 0,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": null,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "\t\n",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "\u0000junk",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": "{\"ok\":true}",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "{\"a\":1}",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "true",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "false",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": 1,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": 0,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": null,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "\t\n",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "\u0000junk",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": "{\"ok\":true}",
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "documented_readonly": true,
+      "observed_writes": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "documented_readonly": true,
+      "observed_writes": false,
+      "observed_sends": false
+    },
+    "expected": "Unverified"
+  }
+]
