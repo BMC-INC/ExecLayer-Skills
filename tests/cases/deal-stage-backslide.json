@@ -1,0 +1,565 @@
+[
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Backward after close"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": false,
+      "reopened": false
+    },
+    "expected": "Ordinary regression"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 4,
+      "current_rank": 5,
+      "won": false,
+      "reopened": false
+    },
+    "expected": "No backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 4,
+      "current_rank": 4,
+      "won": false,
+      "reopened": false
+    },
+    "expected": "No backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 5,
+      "won": true,
+      "reopened": false
+    },
+    "expected": "No backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 4,
+      "current_rank": 5,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Reopened without backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 4,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Reopened without backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": false,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 1,
+      "current_rank": 1,
+      "won": false,
+      "reopened": false
+    },
+    "expected": "No backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 2,
+      "current_rank": 1,
+      "won": false,
+      "reopened": false
+    },
+    "expected": "Ordinary regression"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 1000000000,
+      "current_rank": 999999999,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Backward after close"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 1000000000,
+      "current_rank": 1000000000,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Reopened without backward movement"
+  },
+  {
+    "record": {
+      "deal_id": "\t\n",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "\u0000junk",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "{\"id\":1}",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": 1,
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": true,
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": "1",
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": "{\"n\":1}",
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": true,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 1.5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": [
+        1
+      ],
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": {
+        "n": 1
+      },
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 0,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 1000000001,
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "current_rank": 4,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": "1",
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": "{\"n\":1}",
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": true,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 1.5,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": [
+        1
+      ],
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": {
+        "n": 1
+      },
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 0,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 1000000001,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "won": true,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": "true",
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": "{\"ok\":true}",
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": "\t\n",
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": "\u0000junk",
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": 1,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": 0,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": null,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": 1.0,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "reopened": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true,
+      "reopened": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "previous_rank": 5,
+      "current_rank": 4,
+      "won": true
+    },
+    "expected": "Unverified"
+  }
+]

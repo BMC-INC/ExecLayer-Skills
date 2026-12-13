@@ -1,0 +1,543 @@
+[
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Both sides complete"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 2,
+      "seller_done": 3
+    },
+    "expected": "Buyer commitments outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 2
+    },
+    "expected": "Seller commitments outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 2,
+      "seller_done": 1
+    },
+    "expected": "Both sides outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 0,
+      "seller_tasks": 0,
+      "buyer_done": 0,
+      "seller_done": 0
+    },
+    "expected": "Both sides complete"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 0,
+      "seller_tasks": 1,
+      "buyer_done": 0,
+      "seller_done": 0
+    },
+    "expected": "Seller commitments outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 1,
+      "seller_tasks": 0,
+      "buyer_done": 0,
+      "seller_done": 0
+    },
+    "expected": "Buyer commitments outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 4,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 1000000000,
+      "seller_tasks": 1000000000,
+      "buyer_done": 1000000000,
+      "seller_done": 1000000000
+    },
+    "expected": "Both sides complete"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 1000000000,
+      "seller_tasks": 1000000000,
+      "buyer_done": 999999999,
+      "seller_done": 999999999
+    },
+    "expected": "Both sides outstanding"
+  },
+  {
+    "record": {
+      "deal_id": "\t\n",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "\u0000junk",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "{\"id\":1}",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": 1,
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": true,
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": "1",
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": "{\"n\":1}",
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": true,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 1.5,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": [
+        1
+      ],
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": {
+        "n": 1
+      },
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": -1,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 1000000001,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": "1",
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": "{\"n\":1}",
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": true,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 1.5,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": [
+        1
+      ],
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": {
+        "n": 1
+      },
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": -1,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 1000000001,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": "1",
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": "{\"n\":1}",
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": true,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 1.5,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": [
+        1
+      ],
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": {
+        "n": 1
+      },
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": -1,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 1000000001,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "seller_done": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3,
+      "seller_done": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "buyer_tasks": 3,
+      "seller_tasks": 3,
+      "buyer_done": 3
+    },
+    "expected": "Unverified"
+  }
+]

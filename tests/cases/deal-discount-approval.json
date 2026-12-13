@@ -1,0 +1,569 @@
+[
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9000,
+      "authority_bp": 1000,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9000,
+      "authority_bp": 999,
+      "approved": true
+    },
+    "expected": "Excess discount approved"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9000,
+      "authority_bp": 999,
+      "approved": false
+    },
+    "expected": "Excess discount lacks approval"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 10001,
+      "authority_bp": 10000,
+      "approved": true
+    },
+    "expected": "Quote above list"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 100,
+      "quote_amount": 99,
+      "authority_bp": 50,
+      "approved": false
+    },
+    "expected": "Excess discount lacks approval"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 10000,
+      "authority_bp": 0,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 0,
+      "authority_bp": 10000,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 0,
+      "authority_bp": 9999,
+      "approved": false
+    },
+    "expected": "Excess discount lacks approval"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 3,
+      "quote_amount": 1,
+      "authority_bp": 6666,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 3,
+      "quote_amount": 1,
+      "authority_bp": 6665,
+      "approved": true
+    },
+    "expected": "Excess discount approved"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 0,
+      "approved": true
+    },
+    "expected": "Excess discount approved"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 1000000000,
+      "quote_amount": 1000000000,
+      "authority_bp": 0,
+      "approved": false
+    },
+    "expected": "Discount within authority"
+  },
+  {
+    "record": {
+      "deal_id": "\t\n",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "\u0000junk",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "{\"id\":1}",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": 1,
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": true,
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": "1",
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": "{\"n\":1}",
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": true,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 1.5,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": [
+        1
+      ],
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": {
+        "n": 1
+      },
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 0,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 1000000001,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": "1",
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": "{\"n\":1}",
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": true,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 1.5,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": [
+        1
+      ],
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": {
+        "n": 1
+      },
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": -1,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 1000000001,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "authority_bp": 1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": "1",
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": "{\"n\":1}",
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": true,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1.5,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": [
+        1
+      ],
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": {
+        "n": 1
+      },
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": -1,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 10001,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "approved": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1,
+      "approved": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "list_amount": 10000,
+      "quote_amount": 9999,
+      "authority_bp": 1
+    },
+    "expected": "Unverified"
+  }
+]
