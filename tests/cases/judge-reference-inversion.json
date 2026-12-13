@@ -1,0 +1,639 @@
+[
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Agreement"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 0,
+      "confidence_floor": 10000
+    },
+    "expected": "Agreement"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "B",
+      "judge_preference": "B",
+      "confidence_bp": 0,
+      "confidence_floor": 0
+    },
+    "expected": "Agreement"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "abstain",
+      "confidence_bp": 10000,
+      "confidence_floor": 0
+    },
+    "expected": "Judge abstained"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "abstain",
+      "confidence_bp": 0,
+      "confidence_floor": 10000
+    },
+    "expected": "Judge abstained"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 5000,
+      "confidence_floor": 5000
+    },
+    "expected": "Reversal at or above floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 4999,
+      "confidence_floor": 5000
+    },
+    "expected": "Reversal below floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 5001,
+      "confidence_floor": 5000
+    },
+    "expected": "Reversal at or above floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "B",
+      "judge_preference": "A",
+      "confidence_bp": 0,
+      "confidence_floor": 0
+    },
+    "expected": "Reversal at or above floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "B",
+      "judge_preference": "A",
+      "confidence_bp": 0,
+      "confidence_floor": 1
+    },
+    "expected": "Reversal below floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 10000,
+      "confidence_floor": 10000
+    },
+    "expected": "Reversal at or above floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 9999,
+      "confidence_floor": 10000
+    },
+    "expected": "Reversal below floor"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "B",
+      "confidence_bp": 10000,
+      "confidence_floor": 0
+    },
+    "expected": "Reversal at or above floor"
+  },
+  {
+    "record": {
+      "judge_id": "\t\n",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "\u0000junk",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "9bad",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Agreement"
+  },
+  {
+    "record": {
+      "judge_id": "\tjudge-1\n",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Agreement"
+  },
+  {
+    "record": {
+      "judge_id": 7,
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": null,
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": null,
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "\t\n",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "\u0000junk",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A ",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "a",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "{\"v\":\"A\"}",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": true,
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": 1,
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": [
+        "A"
+      ],
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": null,
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "\t\n",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "\u0000junk",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A ",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "a",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "{\"v\":\"A\"}",
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": true,
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": 1,
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": [
+        "A"
+      ],
+      "confidence_bp": 8000,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": null,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": -1,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 10001,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": "1",
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": "{\"n\":1}",
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": true,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 1.0,
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": [
+        0
+      ],
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": {
+        "n": 0
+      },
+      "confidence_floor": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": [
+        0
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "reference_preference": "A",
+      "judge_preference": "A",
+      "confidence_bp": 8000,
+      "confidence_floor": {
+        "n": 0
+      }
+    },
+    "expected": "Unverified"
+  }
+]

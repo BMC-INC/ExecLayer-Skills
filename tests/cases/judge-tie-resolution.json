@@ -1,0 +1,691 @@
+[
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1,
+      "votes_b": 3,
+      "abstentions": 0,
+      "declared": "B"
+    },
+    "expected": "Plurality B confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 2,
+      "votes_b": 2,
+      "abstentions": 5,
+      "declared": "tie"
+    },
+    "expected": "Tie confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 0,
+      "votes_b": 0,
+      "abstentions": 0,
+      "declared": "no-vote"
+    },
+    "expected": "No votes cast"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 0,
+      "votes_b": 0,
+      "abstentions": 4,
+      "declared": "no-vote"
+    },
+    "expected": "No votes cast"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 0,
+      "votes_b": 0,
+      "abstentions": 4,
+      "declared": "tie"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 0,
+      "votes_b": 0,
+      "abstentions": 0,
+      "declared": "A"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 2,
+      "votes_b": 2,
+      "abstentions": 0,
+      "declared": "A"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 2,
+      "votes_b": 2,
+      "abstentions": 0,
+      "declared": "no-vote"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 0,
+      "declared": "B"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 0,
+      "declared": "tie"
+    },
+    "expected": "Declaration mismatch"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1,
+      "votes_b": 0,
+      "abstentions": 100,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 0,
+      "votes_b": 1,
+      "abstentions": 100,
+      "declared": "B"
+    },
+    "expected": "Plurality B confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1,
+      "votes_b": 0,
+      "abstentions": 0,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1000000000,
+      "votes_b": 999999999,
+      "abstentions": 0,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 5,
+      "votes_b": 5,
+      "abstentions": 0,
+      "declared": "tie"
+    },
+    "expected": "Tie confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 5,
+      "votes_b": 4,
+      "abstentions": 0,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 4,
+      "votes_b": 5,
+      "abstentions": 0,
+      "declared": "B"
+    },
+    "expected": "Plurality B confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "\t\n",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "\u0000junk",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "9bad",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": "\tjudge-1\n",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Plurality A confirmed"
+  },
+  {
+    "record": {
+      "judge_id": 7,
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": null,
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": null,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": -1,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1000000001,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": "1",
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": "{\"n\":1}",
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": true,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 1.0,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": [
+        0
+      ],
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": {
+        "n": 0
+      },
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": null,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": -1,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1000000001,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": "1",
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": "{\"n\":1}",
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": true,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1.0,
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": [
+        0
+      ],
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": {
+        "n": 0
+      },
+      "abstentions": 2,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": null,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": -1,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 1000000001,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": "1",
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": "{\"n\":1}",
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": true,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 1.0,
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": [
+        0
+      ],
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": {
+        "n": 0
+      },
+      "declared": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "A "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": "{\"v\":\"A\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "votes_a": 3,
+      "votes_b": 1,
+      "abstentions": 2,
+      "declared": [
+        "A"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
