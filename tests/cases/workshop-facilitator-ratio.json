@@ -1,0 +1,297 @@
+[
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Facilitators cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 4,
+      "assistants": 10
+    },
+    "expected": "Facilitators do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 0
+    },
+    "expected": "Facilitators cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 9,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 0
+    },
+    "expected": "Facilitators cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 11,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 0
+    },
+    "expected": "Facilitators do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 1,
+      "facilitators": 0,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Facilitators do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 0,
+      "facilitators": 0,
+      "max_per_facilitator": 1,
+      "assistants": 0
+    },
+    "expected": "No learners to staff"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 1,
+      "facilitators": 1,
+      "max_per_facilitator": 1,
+      "assistants": 0
+    },
+    "expected": "Facilitators cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 2,
+      "facilitators": 1,
+      "max_per_facilitator": 1,
+      "assistants": 20
+    },
+    "expected": "Facilitators do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 0,
+      "assistants": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "   ",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5,
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 10,
+      "facilitators": 2,
+      "max_per_facilitator": "{\"n\":5}",
+      "assistants": 9
+    },
+    "expected": "Unverified"
+  }
+]
