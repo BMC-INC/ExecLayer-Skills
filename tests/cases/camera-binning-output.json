@@ -1,0 +1,492 @@
+[
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 5,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Fractional bin rejected"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 5,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 2
+    },
+    "expected": "Fractional bin rejected"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 2
+    },
+    "expected": "Binned size differs"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 1,
+      "height": 3
+    },
+    "expected": "Binned size differs"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 1,
+      "sensor_height": 1,
+      "bin_x": 1,
+      "bin_y": 1,
+      "width": 1,
+      "height": 1
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 8,
+      "sensor_height": 8,
+      "bin_x": 8,
+      "bin_y": 8,
+      "width": 1,
+      "height": 1
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 3,
+      "sensor_height": 3,
+      "bin_x": 4,
+      "bin_y": 1,
+      "width": 1,
+      "height": 3
+    },
+    "expected": "Fractional bin rejected"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 1000000,
+      "sensor_height": 1000000,
+      "bin_x": 1000000,
+      "bin_y": 1000000,
+      "width": 1,
+      "height": 1
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 1000001,
+      "sensor_height": 1,
+      "bin_x": 1,
+      "bin_y": 1,
+      "width": 1,
+      "height": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 0,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 0,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 0,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7\u0000junk",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/\u0000junk",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk/frame",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/fra me",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "/frame",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame/extra",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 7,
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"k\":1}",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "cam/frame-7"
+      ],
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "k": "cam/frame-7"
+      },
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": " \tcam/frame-7\n",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 3,
+      "note": "bench"
+    },
+    "expected": "Integer binning matches"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2,
+      "height": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "bin_y": 2,
+      "width": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "sensor_width": 4,
+      "sensor_height": 6,
+      "bin_x": 2,
+      "width": 2,
+      "height": 3
+    },
+    "expected": "Unverified"
+  }
+]

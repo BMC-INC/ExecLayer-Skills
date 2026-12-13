@@ -1,0 +1,408 @@
+[
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 5,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Frame duplicate"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 10,
+      "current": 12,
+      "modulus": 256
+    },
+    "expected": "Frame counter jumped"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 255,
+      "current": 0,
+      "modulus": 256
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 5,
+      "current": 4,
+      "modulus": 256
+    },
+    "expected": "Frame counter jumped"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 1,
+      "current": 0,
+      "modulus": 2
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 0,
+      "modulus": 2
+    },
+    "expected": "Frame duplicate"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 1,
+      "modulus": 2
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 2,
+      "modulus": 3
+    },
+    "expected": "Frame counter jumped"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 999999999,
+      "current": 0,
+      "modulus": 1000000000
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 1000000000,
+      "current": 0,
+      "modulus": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 0,
+      "modulus": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 1,
+      "modulus": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 0,
+      "modulus": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 0,
+      "current": 1,
+      "modulus": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": -1,
+      "current": 0,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 256,
+      "current": 0,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7\u0000junk",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/\u0000junk",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk/frame",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/fra me",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "/frame",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame/extra",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 7,
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"k\":1}",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "cam/frame-7"
+      ],
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "k": "cam/frame-7"
+      },
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": " \tcam/frame-7\n",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": 5,
+      "modulus": 256,
+      "note": "bench"
+    },
+    "expected": "Frame advanced by one"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": "5",
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": "{\"k\":1}",
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": 1.5,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": true,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": null,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": [
+        1
+      ],
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": {
+        "k": 1
+      },
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "modulus": 256
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "previous": 4,
+      "current": 5
+    },
+    "expected": "Unverified"
+  }
+]
