@@ -1,0 +1,503 @@
+[
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Retired label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "b",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Replacement label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "c",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unrelated label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "A",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unrelated label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "B",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unrelated label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": " a ",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Retired label assigned"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b",
+      "note": "memo"
+    },
+    "expected": "Retired label assigned"
+  },
+  {
+    "record": {
+      "code_id": "\t\n",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "\u0000junk",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1\u0000junk",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": " ",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": 1,
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": true,
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": null,
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": {
+        "v": 1
+      },
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": [
+        "v"
+      ],
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "\t\n",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "\u0000junk",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "sample-1\u0000junk",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": " ",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": 1,
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": true,
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": null,
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": {
+        "v": 1
+      },
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": [
+        "v"
+      ],
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "retired_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "\t\n",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "\u0000junk",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "sample-1\u0000junk",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": " ",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": 1,
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": true,
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": null,
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": {
+        "v": 1
+      },
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": [
+        "v"
+      ],
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "replacement_code": "b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": "sample-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a",
+      "replacement_code": [
+        "v"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_id": "sample-1",
+      "assigned_code": "a",
+      "retired_code": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
