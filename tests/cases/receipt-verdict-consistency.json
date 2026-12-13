@@ -1,0 +1,693 @@
+[
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 0,
+      "failed": 2,
+      "unrun": 3,
+      "verdict": "fail"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 2,
+      "failed": 0,
+      "unrun": 1,
+      "verdict": "incomplete"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 2,
+      "failed": 0,
+      "unrun": 1,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict disagrees with the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1,
+      "failed": 1,
+      "unrun": 1,
+      "verdict": "incomplete"
+    },
+    "expected": "Receipt verdict disagrees with the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1,
+      "failed": 1,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict disagrees with the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 0,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 0,
+      "failed": 1,
+      "unrun": 0,
+      "verdict": "fail"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "fail"
+    },
+    "expected": "Receipt verdict disagrees with the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1000000000,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "FAIL"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\t\n",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\u0000junk",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/\u0000r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1/extra",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "noslash",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": [
+        "ex",
+        "r1"
+      ],
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": 1,
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": true,
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": null,
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "\tex/r1\n",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": "{\"a\":1}",
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": -1,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1000000001,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": "1",
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 1.5,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": true,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": null,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": "\t\n",
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": "\u0000junk",
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": "{\"a\":1}",
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": -1,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 1000000001,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": "1",
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 1.5,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": true,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": null,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": "\t\n",
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": "\u0000junk",
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": "{\"a\":1}",
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": -1,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 1000000001,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": "1",
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 1.5,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": true,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": null,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": "\t\n",
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": "\u0000junk",
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": " pass "
+    },
+    "expected": "Receipt verdict matches the suite"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "not-a-value"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "PASS"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "passed": 4,
+      "failed": 0,
+      "unrun": 0,
+      "verdict": "pass"
+    },
+    "expected": "Unverified"
+  }
+]

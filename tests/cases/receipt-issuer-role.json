@@ -1,0 +1,481 @@
+[
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "author",
+      "declared_role": "builder",
+      "registered_role": "builder"
+    },
+    "expected": "Registered role is not the required role"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "author",
+      "registered_role": "reviewer"
+    },
+    "expected": "Declared role differs from the registered role"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "aa\u0000junk",
+      "registered_role": "aa\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "Reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\t\n",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\u0000junk",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/\u0000r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1/extra",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "noslash",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": [
+        "ex",
+        "r1"
+      ],
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": 1,
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": true,
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": null,
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "\tex/r1\n",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "{\"a\":1}",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "\t\n",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "\u0000junk",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer\u0000junk",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "bad/name",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": " reviewer ",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "not-a-value",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "REVIEWER",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "{\"a\":1}",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "\t\n",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "\u0000junk",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer\u0000junk",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "bad/name",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": " reviewer ",
+      "registered_role": "reviewer"
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "not-a-value",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "REVIEWER",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": " reviewer "
+    },
+    "expected": "Registered role meets the requirement"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "not-a-value"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "REVIEWER"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "required_role": "reviewer",
+      "declared_role": "reviewer"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "required_role": "reviewer",
+      "declared_role": "reviewer",
+      "registered_role": "reviewer"
+    },
+    "expected": "Unverified"
+  }
+]
