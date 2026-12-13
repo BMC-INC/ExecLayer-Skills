@@ -1,0 +1,121 @@
+[
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": true,
+      "contact_present": true
+    },
+    "expected": "Follow-up permitted"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": true,
+      "contact_present": false
+    },
+    "expected": "Missing contact"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": true,
+      "opted_in": true,
+      "contact_present": true
+    },
+    "expected": "Contradictory anonymity"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": true,
+      "opted_in": true,
+      "contact_present": false
+    },
+    "expected": "Contradictory anonymity"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": false,
+      "contact_present": true
+    },
+    "expected": "Follow-up not requested"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": true,
+      "opted_in": false,
+      "contact_present": false
+    },
+    "expected": "Follow-up not requested"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "\t\n",
+      "anonymous": false,
+      "opted_in": true,
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "\u0000junk",
+      "anonymous": false,
+      "opted_in": true,
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": "true",
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": 1,
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "opted_in": "{\"v\":true}",
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "anonymous": false,
+      "contact_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"response_id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

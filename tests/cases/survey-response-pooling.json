@@ -1,0 +1,269 @@
+[
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Pooled rate matches"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 100,
+      "responded_b": 0,
+      "pooled_bp": 99
+    },
+    "expected": "Invited group B unrepresented"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 100,
+      "responded_b": 0,
+      "pooled_bp": 5000
+    },
+    "expected": "Pooled rate differs"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 10,
+      "responded_a": 0,
+      "invited_b": 10,
+      "responded_b": 10,
+      "pooled_bp": 5000
+    },
+    "expected": "Invited group A unrepresented"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 5,
+      "responded_a": 0,
+      "invited_b": 5,
+      "responded_b": 0,
+      "pooled_bp": 0
+    },
+    "expected": "Both invited groups unrepresented"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 5,
+      "responded_a": 0,
+      "invited_b": 5,
+      "responded_b": 0,
+      "pooled_bp": 1
+    },
+    "expected": "Pooled rate differs"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 20000,
+      "responded_a": 1,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 0
+    },
+    "expected": "Pooled rate matches"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 20000,
+      "responded_a": 1,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 1
+    },
+    "expected": "Pooled rate differs"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 3,
+      "responded_a": 1,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 3333
+    },
+    "expected": "Pooled rate matches"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 3,
+      "responded_a": 1,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 3334
+    },
+    "expected": "Pooled rate differs"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 0,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 0
+    },
+    "expected": "Invited group A unrepresented"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 0,
+      "responded_a": 0,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 2,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 0,
+      "pooled_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1000000000,
+      "responded_a": 1000000000,
+      "invited_b": 0,
+      "responded_b": 0,
+      "pooled_bp": 10000
+    },
+    "expected": "Pooled rate matches"
+  },
+  {
+    "record": {
+      "response_id": "\t\n",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "\u0000junk",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": " sample",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": "{\"v\":1}",
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": true,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": 1.5,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "invited_b": "1",
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "invited_a": 1,
+      "responded_a": 1,
+      "responded_b": 1,
+      "pooled_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"response_id\":\"sample-1\",\"invited_b\":1}",
+    "expected": "Unverified"
+  }
+]
