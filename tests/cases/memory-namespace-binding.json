@@ -1,0 +1,646 @@
+[
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Memory bound to active user"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": true
+    },
+    "expected": "Memory bound to active user"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "bry",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": true
+    },
+    "expected": "Memory shared across users"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "bry",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Memory user differs"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "ops",
+      "shared_space": true
+    },
+    "expected": "Memory space differs"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "ops",
+      "shared_space": false
+    },
+    "expected": "Memory space differs"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "bry",
+      "stored_space": "lab",
+      "active_space": "ops",
+      "shared_space": true
+    },
+    "expected": "Memory space differs"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "Ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Memory user differs"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "Ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": true
+    },
+    "expected": "Memory shared across users"
+  },
+  {
+    "record": {
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "\t\n",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "\u0000junk",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "{\"a\":1}",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "bad id",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "a/b",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "\t\n",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "\u0000junk",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "{\"a\":1}",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "bad id",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "a/b",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "\t\n",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "\u0000junk",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "{\"a\":1}",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "bad id",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "a/b",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "\t\n",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "\u0000junk",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "{\"a\":1}",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "bad id",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "a/b",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "",
+      "active_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "\t\n",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "\u0000junk",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "{\"a\":1}",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "bad id",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "a/b",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "",
+      "shared_space": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-651",
+      "stored_user": "ada",
+      "active_user": "ada",
+      "stored_space": "lab",
+      "active_space": "lab",
+      "shared_space": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

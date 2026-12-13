@@ -1,0 +1,599 @@
+[
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": true
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 14,
+      "hold_active": false
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 15,
+      "hold_active": false
+    },
+    "expected": "Eligible for expiry"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 15,
+      "hold_active": true
+    },
+    "expected": "Expired but held"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 16,
+      "hold_active": false
+    },
+    "expected": "Eligible for expiry"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 16,
+      "hold_active": true
+    },
+    "expected": "Expired but held"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 0,
+      "as_of": 10,
+      "hold_active": false
+    },
+    "expected": "Eligible for expiry"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 0,
+      "as_of": 10,
+      "hold_active": true
+    },
+    "expected": "Expired but held"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 9,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 1,
+      "as_of": 10,
+      "hold_active": false
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 1,
+      "as_of": 11,
+      "hold_active": false
+    },
+    "expected": "Eligible for expiry"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 0,
+      "ttl_days": 1,
+      "as_of": 0,
+      "hold_active": false
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 1000000000,
+      "ttl_days": 1000000000,
+      "as_of": 1999999999,
+      "hold_active": false
+    },
+    "expected": "Memory active"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 1000000000,
+      "ttl_days": 1000000000,
+      "as_of": 2000000000,
+      "hold_active": true
+    },
+    "expected": "Expired but held"
+  },
+  {
+    "record": {
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "\t\n",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "\u0000junk",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "{\"a\":1}",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "bad id",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "a/b",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": "1",
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": "{\"a\":1}",
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": true,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 1.5,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": "\t\n",
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": "\u0000junk",
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": -1,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 1000000001,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": "1",
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": "{\"a\":1}",
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": true,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 1.5,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": "\t\n",
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": "\u0000junk",
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": -1,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 1000000001,
+      "as_of": 12,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": "1",
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": "{\"a\":1}",
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": true,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 1.5,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": "\t\n",
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": "\u0000junk",
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": -1,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 2000000001,
+      "hold_active": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_id": "mem-653",
+      "created_day": 10,
+      "ttl_days": 5,
+      "as_of": 12,
+      "hold_active": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
