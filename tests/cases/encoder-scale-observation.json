@@ -1,0 +1,673 @@
+[
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 251,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel mismatches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 1,
+      "pitch_um": 3,
+      "ticks_per_rev": 2
+    },
+    "expected": "Travel mismatches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": -2,
+      "travel_um": -50,
+      "pitch_um": 100,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": -2,
+      "travel_um": 50,
+      "pitch_um": 100,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel mismatches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 0,
+      "travel_um": 0,
+      "pitch_um": 100,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 0,
+      "travel_um": 1,
+      "pitch_um": 100,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel mismatches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 2,
+      "travel_um": 5,
+      "pitch_um": 5,
+      "ticks_per_rev": 2
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1000000000,
+      "travel_um": 1000000000000000000,
+      "pitch_um": 1000000000,
+      "ticks_per_rev": 1
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": -1000000000,
+      "travel_um": -1000000000000000000,
+      "pitch_um": 1000000000,
+      "ticks_per_rev": 1
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1000000000,
+      "travel_um": 1,
+      "pitch_um": 1,
+      "ticks_per_rev": 1000000000
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 0,
+      "pitch_um": 1,
+      "ticks_per_rev": 1
+    },
+    "expected": "Travel mismatches scale"
+  },
+  {
+    "record": {
+      "encoder_id": " encoder-1\t",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Travel matches scale"
+  },
+  {
+    "record": {
+      "encoder_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "\t\n",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "\u0000junk",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1\u0000junk",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "bad id",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": 1,
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": true,
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "{\"id\":\"sample-1\"}",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": "1",
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": "{\"n\":1}",
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": true,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1.5,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": null,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": [
+        1
+      ],
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": {
+        "n": 1
+      },
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": -1000000001,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1000000001,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": "250",
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": "{\"n\":1}",
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": true,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 1.5,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": null,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": [
+        250
+      ],
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": {
+        "n": 250
+      },
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": -1000000000000000001,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 1000000000000000001,
+      "pitch_um": 1000,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": "1000",
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": "{\"n\":1}",
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": true,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1.5,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": null,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": [
+        1000
+      ],
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": {
+        "n": 1000
+      },
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 0,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000000001,
+      "ticks_per_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": [
+        4
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": {
+        "n": 4
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "encoder_id": "encoder-1",
+      "ticks": 1,
+      "travel_um": 250,
+      "pitch_um": 1000,
+      "ticks_per_rev": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
