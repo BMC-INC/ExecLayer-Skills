@@ -1,0 +1,224 @@
+[
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Search periods meet"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 10,
+      "new_through": 12
+    },
+    "expected": "Search update rescans days"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 12,
+      "new_through": 14
+    },
+    "expected": "Search update misses days"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 12,
+      "new_through": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 1,
+      "new_from": 1,
+      "new_through": 1
+    },
+    "expected": "Search update rescans days"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 1,
+      "new_from": 2,
+      "new_through": 2
+    },
+    "expected": "Search periods meet"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 1,
+      "new_from": 3,
+      "new_through": 3
+    },
+    "expected": "Search update misses days"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 0,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 0,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 100000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 100000000,
+      "new_from": 100000000,
+      "new_through": 100000000
+    },
+    "expected": "Search update rescans days"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 11
+    },
+    "expected": "Search periods meet"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 99999998,
+      "new_from": 100000000,
+      "new_through": 100000000
+    },
+    "expected": "Search update misses days"
+  },
+  {
+    "record": {
+      "study_id": "\t\n",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\u0000junk",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Search periods meet"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Search periods meet"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": "{\"n\":1}",
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": "1",
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": 1.5,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_from": true,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_through": 10,
+      "new_from": 11,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "prior_through": 10,
+      "new_through": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

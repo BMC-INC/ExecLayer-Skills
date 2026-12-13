@@ -1,0 +1,371 @@
+[
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 1,
+      "minimum_bp": 5000
+    },
+    "expected": "Incremental relevance below floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 6666
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 6667
+    },
+    "expected": "Incremental relevance below floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 0,
+      "minimum_bp": 0
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 3,
+      "minimum_bp": 10000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 10000
+    },
+    "expected": "Incremental relevance below floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 8,
+      "new_relevant": 0,
+      "minimum_bp": 0
+    },
+    "expected": "No incremental hits"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 8,
+      "new_relevant": 1,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 9,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 4,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 0,
+      "second_hits": 0,
+      "overlap": 0,
+      "new_relevant": 0,
+      "minimum_bp": 0
+    },
+    "expected": "No incremental hits"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": -1,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 1000000000,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 1000000001,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 1000000001,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 4,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": -1,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 1000000000,
+      "second_hits": 1000000000,
+      "overlap": 0,
+      "new_relevant": 1000000000,
+      "minimum_bp": 10000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 1000000000,
+      "second_hits": 1000000000,
+      "overlap": 0,
+      "new_relevant": 999999999,
+      "minimum_bp": 10000
+    },
+    "expected": "Incremental relevance below floor"
+  },
+  {
+    "record": {
+      "study_id": "\t\n",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\u0000junk",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Incremental relevance meets floor"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": "{\"n\":1}",
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": "1",
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 1.5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": true,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_hits": 10,
+      "second_hits": 8,
+      "overlap": 5,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "first_hits": 10,
+      "second_hits": 8,
+      "new_relevant": 2,
+      "minimum_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
