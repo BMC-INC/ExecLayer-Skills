@@ -1,0 +1,356 @@
+[
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Buffer consumption matches work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 4999
+    },
+    "expected": "Buffer consumption ahead of work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 5001
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 3,
+      "used_buffer": 1,
+      "work_done_bp": 3333
+    },
+    "expected": "Buffer consumption ahead of work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 3,
+      "used_buffer": 1,
+      "work_done_bp": 3334
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 10,
+      "used_buffer": 10,
+      "work_done_bp": 10000
+    },
+    "expected": "Buffer exhausted"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 10,
+      "used_buffer": 10,
+      "work_done_bp": 0
+    },
+    "expected": "Buffer exhausted"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1,
+      "used_buffer": 1,
+      "work_done_bp": 0
+    },
+    "expected": "Buffer exhausted"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1,
+      "used_buffer": 0,
+      "work_done_bp": 0
+    },
+    "expected": "Buffer consumption matches work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1,
+      "used_buffer": 0,
+      "work_done_bp": 1
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 5,
+      "used_buffer": 6,
+      "work_done_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1000000000,
+      "used_buffer": 0,
+      "work_done_bp": 10000
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 0,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Buffer exhausted"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1000000000,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 1000000001,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": -1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 0,
+      "work_done_bp": 5000
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1000000000,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1000000001,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 0
+    },
+    "expected": "Buffer consumption ahead of work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 10000
+    },
+    "expected": "Buffer consumption behind work"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\t\n",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\u0000junk",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": "{\"original_buffer\":1}",
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": true,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": "{\"used_buffer\":1}",
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_buffer": 2,
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "used_buffer": 1,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "work_done_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "original_buffer": 2,
+      "used_buffer": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"project_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

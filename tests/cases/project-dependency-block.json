@@ -1,0 +1,316 @@
+[
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Prerequisite met"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": true
+    },
+    "expected": "Prerequisite met"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": false,
+      "exception_recorded": false
+    },
+    "expected": "Successor has not started"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": false,
+      "successor_started": false,
+      "exception_recorded": false
+    },
+    "expected": "Successor has not started"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": false,
+      "successor_started": true,
+      "exception_recorded": true
+    },
+    "expected": "Documented early start"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": false,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Started before prerequisite"
+  },
+  {
+    "record": {
+      "project_id": "\t\n",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\u0000junk",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": "\t\n",
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": "\u0000junk",
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": "true",
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": "false",
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": 1,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": 0,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": null,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": "\t\n",
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": "\u0000junk",
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": "true",
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": "false",
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": 1,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": 0,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": null,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": "{\"exception_recorded\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "predecessor_done": true,
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "successor_started": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "exception_recorded": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_done": true,
+      "successor_started": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"project_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

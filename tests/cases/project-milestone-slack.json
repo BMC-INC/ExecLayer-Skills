@@ -1,0 +1,329 @@
+[
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Positive slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 0,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Zero slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 0,
+      "predecessor_end": 0,
+      "remaining_days": 1
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 5,
+      "predecessor_end": 2,
+      "remaining_days": 3
+    },
+    "expected": "Zero slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 6,
+      "predecessor_end": 2,
+      "remaining_days": 3
+    },
+    "expected": "Positive slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 4,
+      "predecessor_end": 2,
+      "remaining_days": 3
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 12,
+      "predecessor_end": 10,
+      "remaining_days": 5
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1000000000,
+      "predecessor_end": 1000000000,
+      "remaining_days": 0
+    },
+    "expected": "Zero slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1000000000,
+      "predecessor_end": 1000000000,
+      "remaining_days": 1
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1000000000,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Positive slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 2,
+      "predecessor_end": 2,
+      "remaining_days": 0
+    },
+    "expected": "Zero slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 3,
+      "predecessor_end": 2,
+      "remaining_days": 0
+    },
+    "expected": "Positive slack"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 2,
+      "remaining_days": 0
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": -1,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1000000001,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": -1,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 1000000000,
+      "remaining_days": 0
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 1000000001,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 1000000000
+    },
+    "expected": "Negative float"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\t\n",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\u0000junk",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": "{\"target_day\":1}",
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": true,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": "{\"remaining_days\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_day": 1,
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "predecessor_end": 0,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "remaining_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "target_day": 1,
+      "predecessor_end": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"project_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
