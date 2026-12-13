@@ -1,0 +1,668 @@
+[
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 4,
+      "skipped": 0
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 1,
+      "followups": 4,
+      "skipped": 1
+    },
+    "expected": "Planned questions omitted"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 1,
+      "followups": 0,
+      "skipped": 1
+    },
+    "expected": "Planned questions omitted"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1,
+      "asked_planned": 1,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1,
+      "asked_planned": 0,
+      "followups": 0,
+      "skipped": 1
+    },
+    "expected": "Planned questions omitted"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 3,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1000000000,
+      "asked_planned": 1000000000,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1000000000,
+      "asked_planned": 999999999,
+      "followups": 0,
+      "skipped": 1
+    },
+    "expected": "Planned questions omitted"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1000000000,
+      "asked_planned": 1000000000,
+      "followups": 1000000000,
+      "skipped": 0
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0,
+      "note": "memo"
+    },
+    "expected": "All planned questions asked"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1\u0000junk",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": " ",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "v": 1
+      },
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "v"
+      ],
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 0,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1000000001,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": "1",
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 1.5,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": true,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": "{\"n\":1}",
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": null,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": [
+        1
+      ],
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": {
+        "n": 1
+      },
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": -1,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 1000000001,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": "1",
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 1.5,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": true,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": "{\"n\":1}",
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": null,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": [
+        1
+      ],
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": {
+        "n": 1
+      },
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "followups": 0,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": -1,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 1000000001,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": "1",
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 1.5,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": true,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": "{\"n\":1}",
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": null,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": [
+        1
+      ],
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": {
+        "n": 1
+      },
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "skipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0,
+      "skipped": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "planned": 2,
+      "asked_planned": 2,
+      "followups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

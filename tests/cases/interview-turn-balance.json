@@ -1,0 +1,668 @@
+[
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 2
+    },
+    "expected": "Silent time remains"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 2,
+      "overlap_s": 1,
+      "elapsed_s": 3
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 2,
+      "overlap_s": 1,
+      "elapsed_s": 4
+    },
+    "expected": "Silent time remains"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 2,
+      "overlap_s": 1,
+      "elapsed_s": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 5,
+      "overlap_s": 2,
+      "elapsed_s": 5
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 5,
+      "overlap_s": 1,
+      "elapsed_s": 6
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 2,
+      "participant_s": 5,
+      "overlap_s": 3,
+      "elapsed_s": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 1,
+      "overlap_s": 2,
+      "elapsed_s": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1000000000,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1000000000
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 999999999,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 999999999
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1,
+      "note": "memo"
+    },
+    "expected": "Speaking fills elapsed time"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1\u0000junk",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": " ",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "v": 1
+      },
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "v"
+      ],
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": -1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1000000001,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": "1",
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1.5,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": true,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": "{\"n\":1}",
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": null,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": [
+        1
+      ],
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": {
+        "n": 1
+      },
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": -1,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 1000000001,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": "1",
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 1.5,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": true,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": "{\"n\":1}",
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": null,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": [
+        1
+      ],
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": {
+        "n": 1
+      },
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "overlap_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": -1,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 1000000001,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": "1",
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 1.5,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": true,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": "{\"n\":1}",
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": null,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": [
+        1
+      ],
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": {
+        "n": 1
+      },
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "elapsed_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0,
+      "elapsed_s": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "interviewer_s": 1,
+      "participant_s": 0,
+      "overlap_s": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
