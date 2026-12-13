@@ -1,0 +1,597 @@
+[
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Operator handoff acknowledged"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "ada",
+      "prior_signed": false,
+      "next_signed": false
+    },
+    "expected": "Same operator continues"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "ada",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Same operator continues"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": false
+    },
+    "expected": "Operator handoff incomplete"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": false,
+      "next_signed": true
+    },
+    "expected": "Operator handoff incomplete"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": false,
+      "next_signed": false
+    },
+    "expected": "Operator handoff incomplete"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": " bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Operator handoff acknowledged"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": " ada ",
+      "next_operator": "ada",
+      "prior_signed": false,
+      "next_signed": true
+    },
+    "expected": "Same operator continues"
+  },
+  {
+    "record": {
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "id\u0000junk",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "a": 1
+      },
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "a"
+      ],
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1.5,
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "\t\n",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "\u0000junk",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "id\u0000junk",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": 1,
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": true,
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": null,
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": {
+        "a": 1
+      },
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": [
+        "a"
+      ],
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": 1.5,
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "\t\n",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "\u0000junk",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "id\u0000junk",
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": 1,
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": true,
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": null,
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": {
+        "a": 1
+      },
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": [
+        "a"
+      ],
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": 1.5,
+      "prior_signed": true,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": "true",
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": "false",
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": "{\"a\": true}",
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": 1,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": 0,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": null,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": 1.5,
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": {
+        "a": true
+      },
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": [
+        "true"
+      ],
+      "next_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": "{\"a\": true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "prior_operator": "ada",
+      "next_operator": "bea",
+      "prior_signed": true,
+      "next_signed": [
+        "true"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

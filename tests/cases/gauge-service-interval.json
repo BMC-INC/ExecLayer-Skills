@@ -1,0 +1,545 @@
+[
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 15,
+      "service_every": 5
+    },
+    "expected": "Service interval reached"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 9,
+      "service_every": 5
+    },
+    "expected": "Cycle counter reset"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 10,
+      "service_every": 5
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 10,
+      "service_every": 1
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 11,
+      "service_every": 1
+    },
+    "expected": "Service interval reached"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 0,
+      "current_cycles": 0,
+      "service_every": 1
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 0,
+      "current_cycles": 1000000000,
+      "service_every": 1000000000
+    },
+    "expected": "Service interval reached"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 0,
+      "current_cycles": 999999999,
+      "service_every": 1000000000
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 1000000000,
+      "current_cycles": 999999999,
+      "service_every": 1
+    },
+    "expected": "Cycle counter reset"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 1000000000,
+      "current_cycles": 1000000000,
+      "service_every": 1
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 0,
+      "current_cycles": 0,
+      "service_every": 1000000000
+    },
+    "expected": "Cycles remain before service"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 16,
+      "service_every": 5
+    },
+    "expected": "Service interval reached"
+  },
+  {
+    "record": {
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "id\u0000junk",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "a": 1
+      },
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "a"
+      ],
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1.5,
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": "1",
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": "{\"a\": 1}",
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": "01",
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 1.5,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": true,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": false,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": null,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": {
+        "a": 1
+      },
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": [
+        1
+      ],
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": -1,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 1000000001,
+      "current_cycles": 14,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": "1",
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": "{\"a\": 1}",
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": "01",
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 1.5,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": true,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": false,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": null,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": {
+        "a": 1
+      },
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": [
+        1
+      ],
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": -1,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 1000000001,
+      "service_every": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": "{\"a\": 1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": "01"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "cycles_at_service": 10,
+      "current_cycles": 14,
+      "service_every": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]
