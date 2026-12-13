@@ -1,0 +1,424 @@
+[
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Champion share within ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 0,
+      "top_member_actions": 0,
+      "ceiling_bp": 10000
+    },
+    "expected": "No activity"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 49,
+      "ceiling_bp": 5000
+    },
+    "expected": "Champion share within ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 51,
+      "ceiling_bp": 5000
+    },
+    "expected": "Champion share above ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 10,
+      "top_member_actions": 0,
+      "ceiling_bp": 0
+    },
+    "expected": "Champion share within ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 10,
+      "top_member_actions": 1,
+      "ceiling_bp": 0
+    },
+    "expected": "Champion share above ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 10,
+      "top_member_actions": 10,
+      "ceiling_bp": 10000
+    },
+    "expected": "Champion share within ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 10,
+      "top_member_actions": 10,
+      "ceiling_bp": 9999
+    },
+    "expected": "Champion share above ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 0,
+      "top_member_actions": 1,
+      "ceiling_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 10,
+      "top_member_actions": 11,
+      "ceiling_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 1000000000,
+      "top_member_actions": 1000000000,
+      "ceiling_bp": 10000
+    },
+    "expected": "Champion share within ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 1000000000,
+      "top_member_actions": 1,
+      "ceiling_bp": 0
+    },
+    "expected": "Champion share above ceiling"
+  },
+  {
+    "record": {
+      "workspace_id": "\t\n",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "\u0000junk",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "{\"id\":1}",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": 1,
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": true,
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": "1",
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": "{\"n\":1}",
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": true,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 1.5,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": [
+        1
+      ],
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": {
+        "n": 1
+      },
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": -1,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 1000000001,
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "top_member_actions": 50,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": "1",
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": "{\"n\":1}",
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": true,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 1.5,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": [
+        1
+      ],
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": {
+        "n": 1
+      },
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": -1,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 1000000001,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "ceiling_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50,
+      "ceiling_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "total_actions": 100,
+      "top_member_actions": 50
+    },
+    "expected": "Unverified"
+  }
+]
