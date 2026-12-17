@@ -1,0 +1,452 @@
+[
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 2
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 4
+    },
+    "expected": "Write blocked by reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 6
+    },
+    "expected": "Write blocked by reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 7
+    },
+    "expected": "Write exceeds physical capacity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 0,
+      "write_bytes": 6
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 0,
+      "write_bytes": 7
+    },
+    "expected": "Write exceeds physical capacity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 0,
+      "used": 0,
+      "reserved": 0,
+      "write_bytes": 0
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 0,
+      "used": 0,
+      "reserved": 0,
+      "write_bytes": 1
+    },
+    "expected": "Write exceeds physical capacity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 11,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 7,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 10,
+      "reserved": 0,
+      "write_bytes": 0
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 10,
+      "reserved": 0,
+      "write_bytes": 1
+    },
+    "expected": "Write exceeds physical capacity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 1000000000,
+      "used": 0,
+      "reserved": 0,
+      "write_bytes": 1000000000
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 1000000000,
+      "used": 1,
+      "reserved": 0,
+      "write_bytes": 1000000000
+    },
+    "expected": "Write exceeds physical capacity"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 1000000000,
+      "used": 0,
+      "reserved": 1,
+      "write_bytes": 1000000000
+    },
+    "expected": "Write blocked by reserve"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 1000000000,
+      "used": 0,
+      "reserved": 1,
+      "write_bytes": 999999999
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "\t\n",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "\u0000junk",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name\u0000junk",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "/name",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name/extra",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/bad name",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Write fits after reserve"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": 12,
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": true,
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "{\"id\":\"ab/name\"}",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "reserved": 3,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": 3,
+      "write_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/data",
+      "total": 10,
+      "used": 4,
+      "reserved": "{\"reserved\":3}",
+      "write_bytes": 3
+    },
+    "expected": "Unverified"
+  }
+]

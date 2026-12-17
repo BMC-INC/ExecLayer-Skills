@@ -1,0 +1,381 @@
+[
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 39
+    },
+    "expected": "Compaction shrinks below live data"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 100
+    },
+    "expected": "Compaction reclaims no space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 70
+    },
+    "expected": "Compaction reclaims part of the dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 101
+    },
+    "expected": "Compaction grew above the prior size"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 101,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 0,
+      "live_bytes": 0,
+      "after_bytes": 0
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 10,
+      "live_bytes": 10,
+      "after_bytes": 10
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 10,
+      "live_bytes": 10,
+      "after_bytes": 9
+    },
+    "expected": "Compaction shrinks below live data"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 10,
+      "live_bytes": 9,
+      "after_bytes": 10
+    },
+    "expected": "Compaction reclaims no space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 10,
+      "live_bytes": 9,
+      "after_bytes": 9
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 10,
+      "live_bytes": 8,
+      "after_bytes": 9
+    },
+    "expected": "Compaction reclaims part of the dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 1000000000,
+      "live_bytes": 0,
+      "after_bytes": 0
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 1000000000,
+      "live_bytes": 1000000000,
+      "after_bytes": 1000000000
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 999999999,
+      "live_bytes": 0,
+      "after_bytes": 1000000000
+    },
+    "expected": "Compaction grew above the prior size"
+  },
+  {
+    "record": {
+      "volume_id": "\t\n",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "\u0000junk",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name\u0000junk",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "/name",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/name/extra",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/bad name",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Compaction reclaims all dead space"
+  },
+  {
+    "record": {
+      "volume_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": 12,
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": true,
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "{\"id\":\"ab/name\"}",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "live_bytes": 40,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": 40,
+      "after_bytes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "volume_id": "vol/pack",
+      "before_bytes": 100,
+      "live_bytes": "{\"live\":40}",
+      "after_bytes": 40
+    },
+    "expected": "Unverified"
+  }
+]
