@@ -1,0 +1,250 @@
+[
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Full text matches required language"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "de",
+      "required_language": "en"
+    },
+    "expected": "Abstract matches required language"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": null,
+      "required_language": "en"
+    },
+    "expected": "Abstract matches required language"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "fr",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Required language absent from abstract"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "fr",
+      "text_language": "de",
+      "required_language": "en"
+    },
+    "expected": "Required language absent from abstract"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "fr",
+      "text_language": null,
+      "required_language": "en"
+    },
+    "expected": "Required language absent from abstract"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "EN",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "e",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "eng",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en ",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "EN"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en\u0000junk",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\t\n",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\u0000junk",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Full text matches required language"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Full text matches required language"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "\u0000junk",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "\t\n",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en\u0000junk",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "abstract_language": "en",
+      "text_language": "en",
+      "required_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "abstract_language": "en",
+      "text_language": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

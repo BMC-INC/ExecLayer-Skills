@@ -1,0 +1,327 @@
+[
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": null
+    },
+    "expected": "Online-only source inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2003
+    },
+    "expected": "Print year outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1997,
+      "print_year": 2000
+    },
+    "expected": "Online year outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1997,
+      "print_year": 2003
+    },
+    "expected": "Online and print years outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1990,
+      "print_year": null
+    },
+    "expected": "Online year outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1998,
+      "print_year": 2001
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1997,
+      "print_year": 2001
+    },
+    "expected": "Online year outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2002,
+      "print_year": 2001
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2003,
+      "print_year": 2001
+    },
+    "expected": "Online year outside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 1998
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2002
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 2002,
+      "end_year": 1998,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 0,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 10000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1,
+      "end_year": 1,
+      "online_year": 1,
+      "print_year": 1
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 9999,
+      "end_year": 9999,
+      "online_year": 9999,
+      "print_year": null
+    },
+    "expected": "Online-only source inside window"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 10000,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 0,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": "2001"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\t\n",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "\u0000junk",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Online and print years inside window"
+  },
+  {
+    "record": {
+      "study_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": "{\"n\":1}",
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": "1",
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 1.5,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": true,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "start_year": 1998,
+      "end_year": 2002,
+      "online_year": 2000,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "study_id": "sample-1",
+      "start_year": 1998,
+      "end_year": 2002,
+      "print_year": 2001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
