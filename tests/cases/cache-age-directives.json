@@ -1,0 +1,349 @@
+[
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response fresh"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 10,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response stale within extension"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 11,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response stale within extension"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 14,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response stale within extension"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 15,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response expired"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 16,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Response expired"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 0,
+      "fresh_s": 0,
+      "stale_s": 5
+    },
+    "expected": "Response stale within extension"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 4,
+      "fresh_s": 0,
+      "stale_s": 5
+    },
+    "expected": "Response stale within extension"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 5,
+      "fresh_s": 0,
+      "stale_s": 5
+    },
+    "expected": "Response expired"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 4,
+      "fresh_s": 5,
+      "stale_s": 0
+    },
+    "expected": "Response fresh"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 5,
+      "fresh_s": 5,
+      "stale_s": 0
+    },
+    "expected": "Response expired"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 0,
+      "fresh_s": 0,
+      "stale_s": 0
+    },
+    "expected": "Response expired"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": -1,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 1000000001,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\t\n",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\u0000junk",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "noslash",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "a/b/c",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": 4,
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "{\"id\":\"edge/x\"}",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": "9",
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": "{\"v\":1}",
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": true,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 1.5,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": null,
+      "fresh_s": 10,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": "10",
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": "{\"v\":1}",
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": true,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 1.5,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": null,
+      "stale_s": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/age",
+      "age_s": 9,
+      "fresh_s": 10,
+      "stale_s": null
+    },
+    "expected": "Unverified"
+  }
+]

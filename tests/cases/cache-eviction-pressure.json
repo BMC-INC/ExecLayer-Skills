@@ -1,0 +1,457 @@
+[
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 1,
+      "capacity": 6
+    },
+    "expected": "Final occupancy exceeds capacity"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 3,
+      "capacity": 6
+    },
+    "expected": "Evicted more than necessary"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 2,
+      "added": 0,
+      "evicted": 0,
+      "capacity": 2
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 2,
+      "added": 0,
+      "evicted": 1,
+      "capacity": 2
+    },
+    "expected": "Evicted more than necessary"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 6,
+      "added": 0,
+      "evicted": 0,
+      "capacity": 6
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 6,
+      "added": 1,
+      "evicted": 0,
+      "capacity": 6
+    },
+    "expected": "Final occupancy exceeds capacity"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 6,
+      "added": 1,
+      "evicted": 1,
+      "capacity": 6
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 6,
+      "added": 1,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Evicted more than necessary"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 0,
+      "added": 0,
+      "evicted": 0,
+      "capacity": 0
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 1,
+      "added": 0,
+      "evicted": 0,
+      "capacity": 0
+    },
+    "expected": "Final occupancy exceeds capacity"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 1,
+      "added": 0,
+      "evicted": 1,
+      "capacity": 0
+    },
+    "expected": "Minimum necessary evictions"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 1,
+      "added": 0,
+      "evicted": 2,
+      "capacity": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": -1,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\t\n",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "\u0000junk",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "noslash",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "a/b/c",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": 4,
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "{\"id\":\"edge/x\"}",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": "5",
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": "{\"v\":1}",
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": true,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 1.5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": null,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": "3",
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": "{\"v\":1}",
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": true,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 1.5,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": null,
+      "evicted": 2,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": "2",
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": "{\"v\":1}",
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": true,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 1.5,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": null,
+      "capacity": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": "6"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cache_id": "edge/size",
+      "entries_before": 5,
+      "added": 3,
+      "evicted": 2,
+      "capacity": null
+    },
+    "expected": "Unverified"
+  }
+]
