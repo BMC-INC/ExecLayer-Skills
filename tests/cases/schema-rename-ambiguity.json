@@ -1,0 +1,416 @@
+[
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Confirmed renames with unmatched changes"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 2,
+      "added": 2,
+      "confirmed_pairs": 2
+    },
+    "expected": "Confirmed renames only"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 2,
+      "added": 2,
+      "confirmed_pairs": 0
+    },
+    "expected": "Unmatched changes only"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 0,
+      "added": 0,
+      "confirmed_pairs": 0
+    },
+    "expected": "No schema name changes"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1,
+      "added": 0,
+      "confirmed_pairs": 0
+    },
+    "expected": "Unmatched changes only"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 0,
+      "added": 1,
+      "confirmed_pairs": 0
+    },
+    "expected": "Unmatched changes only"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Confirmed renames with unmatched changes"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1000000000,
+      "added": 1000000000,
+      "confirmed_pairs": 1000000000
+    },
+    "expected": "Confirmed renames only"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1,
+      "added": 1,
+      "confirmed_pairs": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 0,
+      "added": 1,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "\t\n",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "\u0000junk",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1\u0000junk",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "{\"id\":\"x\"}",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": " ",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": 1,
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": true,
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": null,
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": -1,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1000000001,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": "3",
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": "{\"v\":1}",
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": true,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 1.5,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": null,
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": {
+        "n": 1
+      },
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": [
+        1
+      ],
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "added": 2,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": -1,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 1000000001,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": "2",
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": "{\"v\":1}",
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": true,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 1.5,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": null,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "confirmed_pairs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2,
+      "confirmed_pairs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "removed": 3,
+      "added": 2
+    },
+    "expected": "Unverified"
+  }
+]

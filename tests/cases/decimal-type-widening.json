@@ -1,0 +1,571 @@
+[
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Integer capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 8,
+      "new_scale": 3
+    },
+    "expected": "Both capacities preserved"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 5,
+      "new_scale": 2
+    },
+    "expected": "Both capacities preserved"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 5,
+      "new_scale": 1
+    },
+    "expected": "Fractional capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 3,
+      "new_scale": 1
+    },
+    "expected": "Both capacities lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 4,
+      "new_scale": 2
+    },
+    "expected": "Integer capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 1,
+      "old_scale": 0,
+      "new_precision": 1,
+      "new_scale": 0
+    },
+    "expected": "Both capacities preserved"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 38,
+      "old_scale": 0,
+      "new_precision": 38,
+      "new_scale": 0
+    },
+    "expected": "Both capacities preserved"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 38,
+      "old_scale": 38,
+      "new_precision": 38,
+      "new_scale": 37
+    },
+    "expected": "Fractional capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 1,
+      "old_scale": 1,
+      "new_precision": 1,
+      "new_scale": 0
+    },
+    "expected": "Fractional capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 38,
+      "old_scale": 0,
+      "new_precision": 38,
+      "new_scale": 1
+    },
+    "expected": "Integer capacity lost"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 6,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "\t\n",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "\u0000junk",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1\u0000junk",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "{\"id\":\"x\"}",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": " ",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": 1,
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": true,
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": null,
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 0,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 39,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": "5",
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": "{\"v\":1}",
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": true,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 1.5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": null,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": {
+        "n": 1
+      },
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": [
+        1
+      ],
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": -1,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 39,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": "2",
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": "{\"v\":1}",
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": true,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 1.5,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": null,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "new_precision": 6,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 0,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 39,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": "6",
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": "{\"v\":1}",
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": true,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 1.5,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": null,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_scale": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 39
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6,
+      "new_scale": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "table_id": "tbl-1",
+      "old_precision": 5,
+      "old_scale": 2,
+      "new_precision": 6
+    },
+    "expected": "Unverified"
+  }
+]
