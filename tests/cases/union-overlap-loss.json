@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Equal sets"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 3,
+      "distinct_b": 5,
+      "distinct_union": 8
+    },
+    "expected": "Disjoint sets"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 0,
+      "distinct_b": 0,
+      "distinct_union": 0
+    },
+    "expected": "Both sets empty"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 3,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "First contained in second"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 3,
+      "distinct_union": 5
+    },
+    "expected": "Second contained in first"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 9
+    },
+    "expected": "Partial overlap"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 10
+    },
+    "expected": "Disjoint sets"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 6
+    },
+    "expected": "Partial overlap"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 0,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "First contained in second"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 0,
+      "distinct_union": 5
+    },
+    "expected": "Second contained in first"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 1000000000,
+      "distinct_b": 1000000000,
+      "distinct_union": 2000000000
+    },
+    "expected": "Disjoint sets"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 1000000000,
+      "distinct_b": 1000000000,
+      "distinct_union": 1999999999
+    },
+    "expected": "Partial overlap"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 4,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "First contained in second"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane\u0000junk",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "/lane",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane/extra",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 12,
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"scope\":\"ops\"}",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": "12",
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": "{\"n\":1}",
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 1.5,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": true,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": -1,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 1000000001,
+      "distinct_b": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": "12",
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": "{\"n\":1}",
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 1.5,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": true,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": -1,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 1000000001,
+      "distinct_union": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "distinct_a": 5,
+      "distinct_b": 5,
+      "distinct_union": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

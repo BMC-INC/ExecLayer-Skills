@@ -1,0 +1,379 @@
+[
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "First survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 2,
+      "keep_policy": "first"
+    },
+    "expected": "First survivor missed"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 4,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 3,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor missed"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 5,
+      "keep_policy": "last"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "First survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1,
+      "kept_rank": 1,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 2,
+      "kept_rank": 1,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor missed"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 2,
+      "kept_rank": 2,
+      "keep_policy": "first"
+    },
+    "expected": "First survivor missed"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1000000000,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "First survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1000000000,
+      "kept_rank": 1000000000,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor kept"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1000000000,
+      "kept_rank": 999999999,
+      "keep_policy": "last"
+    },
+    "expected": "Last survivor missed"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane\u0000junk",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "/lane",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane/extra",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 12,
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"scope\":\"ops\"}",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": "12",
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": "{\"n\":1}",
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1.5,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": true,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 0,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 1000000001,
+      "kept_rank": 1,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": "12",
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": "{\"n\":1}",
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1.5,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": true,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 0,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1000000001,
+      "keep_policy": "first"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "FIRST"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "first "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "group_size": 4,
+      "kept_rank": 1,
+      "keep_policy": "{\"v\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

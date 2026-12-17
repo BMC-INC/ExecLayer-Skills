@@ -1,0 +1,539 @@
+[
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Full grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 3,
+      "source_rows": 3
+    },
+    "expected": "Sparse grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 5
+    },
+    "expected": "Full grid, multiple rows per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 3,
+      "source_rows": 4
+    },
+    "expected": "Sparse grid, multiple rows per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 5,
+      "source_rows": 5
+    },
+    "expected": "Excess filled cells"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 0,
+      "column_keys": 4,
+      "filled": 0,
+      "source_rows": 0
+    },
+    "expected": "Empty pivot"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 0,
+      "column_keys": 4,
+      "filled": 1,
+      "source_rows": 1
+    },
+    "expected": "Excess filled cells"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 0,
+      "column_keys": 4,
+      "filled": 0,
+      "source_rows": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1,
+      "column_keys": 1,
+      "filled": 1,
+      "source_rows": 1
+    },
+    "expected": "Full grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1,
+      "column_keys": 1,
+      "filled": 1,
+      "source_rows": 2
+    },
+    "expected": "Full grid, multiple rows per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 0,
+      "source_rows": 0
+    },
+    "expected": "Sparse grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1000000,
+      "column_keys": 1000000,
+      "filled": 1000000000000,
+      "source_rows": 1000000000000
+    },
+    "expected": "Full grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1000000,
+      "column_keys": 1000000,
+      "filled": 1000000000001,
+      "source_rows": 1000000000001
+    },
+    "expected": "Excess filled cells"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1,
+      "column_keys": 1000000,
+      "filled": 999999,
+      "source_rows": 999999
+    },
+    "expected": "Sparse grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1,
+      "column_keys": 1000000,
+      "filled": 1000000,
+      "source_rows": 1000000
+    },
+    "expected": "Full grid, one row per cell"
+  },
+  {
+    "record": {
+      "run_id": "\t\n",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane\u0000junk",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "\u0000junk",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "/lane",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/lane/extra",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": 12,
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "{\"scope\":\"ops\"}",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": "12",
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": "{\"n\":1}",
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1.5,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": true,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": -1,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 1000001,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": "12",
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": "{\"n\":1}",
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 1.5,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": true,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": -1,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 1000001,
+      "filled": 4,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": "12",
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": "{\"n\":1}",
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 1.5,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": true,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": -1,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 1000000000002,
+      "source_rows": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "run_id": "ops/run",
+      "row_keys": 2,
+      "column_keys": 2,
+      "filled": 4,
+      "source_rows": 1000000000002
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
