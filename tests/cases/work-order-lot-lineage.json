@@ -1,0 +1,437 @@
+[
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Lot lineage matches"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-b",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Inspection lot mismatch"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-c"
+    },
+    "expected": "Retained lot mismatch"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-b",
+      "retained_lot": "lot-b"
+    },
+    "expected": "Inspection and retained lots mismatch"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-b",
+      "retained_lot": "lot-c"
+    },
+    "expected": "Inspection and retained lots mismatch"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": " lot-a ",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Lot lineage matches"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a "
+    },
+    "expected": "Lot lineage matches"
+  },
+  {
+    "record": {
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "id\u0000junk",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "a": 1
+      },
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "a"
+      ],
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1.5,
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "\t\n",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "\u0000junk",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "id\u0000junk",
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": 1,
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": true,
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": null,
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": {
+        "a": 1
+      },
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": [
+        "a"
+      ],
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": 1.5,
+      "inspection_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "\t\n",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "\u0000junk",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "id\u0000junk",
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": 1,
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": true,
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": null,
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": {
+        "a": 1
+      },
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": [
+        "a"
+      ],
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": 1.5,
+      "retained_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": "id\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": [
+        "a"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "bench-3",
+      "order_lot": "lot-a",
+      "inspection_lot": "lot-a",
+      "retained_lot": 1.5
+    },
+    "expected": "Unverified"
+  }
+]
