@@ -1,0 +1,962 @@
+[
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 9,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 45
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 9,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 27
+    },
+    "expected": "Price total differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 11,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 33
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 48
+    },
+    "expected": "Only excess units were discounted"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 11,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 51
+    },
+    "expected": "Only excess units were discounted"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 50
+    },
+    "expected": "Price total differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 4,
+      "break_at": 1,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 12
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 0,
+      "break_at": 5,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 0
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 0,
+      "break_at": 5,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 3
+    },
+    "expected": "Price total differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 1000000000,
+      "break_at": 1000000000,
+      "base_rate": 1,
+      "bulk_rate": 1000000000,
+      "total": 1000000000000000000
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 999999999,
+      "break_at": 1000000000,
+      "base_rate": 1,
+      "bulk_rate": 9,
+      "total": 999999999
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 999999999,
+      "break_at": 1000000000,
+      "base_rate": 1,
+      "bulk_rate": 9,
+      "total": 8999999991
+    },
+    "expected": "Price total differs"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "All-units price matches"
+  },
+  {
+    "record": {
+      "vendor_id": "\t\n",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "\u0000junk",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "x\u0000junk",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": " leading",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "trail ",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "{\"part\":1}",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": 1,
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": true,
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": null,
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": "10",
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": "{\"part\":1}",
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": "[{\"a\":1}]",
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10.0,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": true,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": false,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": [
+        10
+      ],
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": {
+        "n": 10
+      },
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": -1,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 1000000001,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": null,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": "10",
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": "{\"part\":1}",
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": "[{\"a\":1}]",
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10.0,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": true,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": false,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": [
+        10
+      ],
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": {
+        "n": 10
+      },
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 0,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 1000000001,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": null,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": "5",
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": "{\"part\":1}",
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": "[{\"a\":1}]",
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5.0,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": true,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": false,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": [
+        5
+      ],
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": {
+        "n": 5
+      },
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": -1,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 1000000001,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": null,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "bulk_rate": 3,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": "3",
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": "{\"part\":1}",
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": "[{\"a\":1}]",
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3.0,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": true,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": false,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": [
+        3
+      ],
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": {
+        "n": 3
+      },
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": -1,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 1000000001,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": null,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "total": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": "30"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 30.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": [
+        30
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": {
+        "n": 30
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3,
+      "total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-018",
+      "units": 10,
+      "break_at": 10,
+      "base_rate": 5,
+      "bulk_rate": 3
+    },
+    "expected": "Unverified"
+  }
+]

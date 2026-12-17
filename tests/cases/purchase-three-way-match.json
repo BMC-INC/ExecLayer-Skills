@@ -1,0 +1,568 @@
+[
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Invoice matches received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 5,
+      "invoiced": 5
+    },
+    "expected": "Invoice matches received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 6,
+      "invoiced": 6
+    },
+    "expected": "Received quantity exceeds the order"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 6,
+      "invoiced": 5
+    },
+    "expected": "Received quantity exceeds the order"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 5,
+      "invoiced": 6
+    },
+    "expected": "Invoice exceeds received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 5
+    },
+    "expected": "Invoice exceeds received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 5,
+      "invoiced": 4
+    },
+    "expected": "Invoice is below received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 0,
+      "received": 0,
+      "invoiced": 0
+    },
+    "expected": "Invoice matches received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 0,
+      "received": 1,
+      "invoiced": 1
+    },
+    "expected": "Received quantity exceeds the order"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 1000000000,
+      "received": 1000000000,
+      "invoiced": 1000000000
+    },
+    "expected": "Invoice matches received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 999999999,
+      "received": 1000000000,
+      "invoiced": 1000000000
+    },
+    "expected": "Received quantity exceeds the order"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 5,
+      "invoiced": 0
+    },
+    "expected": "Invoice is below received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 8,
+      "received": 0,
+      "invoiced": 1
+    },
+    "expected": "Invoice exceeds received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Invoice matches received quantity"
+  },
+  {
+    "record": {
+      "vendor_id": "\t\n",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "\u0000junk",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "x\u0000junk",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": " leading",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "trail ",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "{\"part\":1}",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": 1,
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": true,
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": null,
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": "5",
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": "{\"part\":1}",
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": "[{\"a\":1}]",
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5.0,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": true,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": false,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": [
+        5
+      ],
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": {
+        "n": 5
+      },
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": -1,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 1000000001,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": null,
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "received": 4,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": "4",
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": "{\"part\":1}",
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": "[{\"a\":1}]",
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4.0,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": true,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": false,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": [
+        4
+      ],
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": {
+        "n": 4
+      },
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": -1,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 1000000001,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": null,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "invoiced": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 4.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": [
+        4
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": {
+        "n": 4
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4,
+      "invoiced": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-014",
+      "ordered": 5,
+      "received": 4
+    },
+    "expected": "Unverified"
+  }
+]

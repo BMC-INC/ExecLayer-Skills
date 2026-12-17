@@ -1,0 +1,773 @@
+[
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 11
+    },
+    "expected": "Order quantity differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 10,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 10
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 10,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Order quantity differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 9,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 10
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 20,
+      "ordered": 20
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 21,
+      "ordered": 30
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 21,
+      "ordered": 20
+    },
+    "expected": "Order quantity differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 5,
+      "pack": 10,
+      "minimum": 25,
+      "ordered": 10
+    },
+    "expected": "Order quantity differs"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 5,
+      "pack": 10,
+      "minimum": 25,
+      "ordered": 30
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1,
+      "pack": 1,
+      "minimum": 0,
+      "ordered": 1
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1,
+      "pack": 1000000000,
+      "minimum": 0,
+      "ordered": 1000000000
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1000000000,
+      "pack": 1000000000,
+      "minimum": 0,
+      "ordered": 1000000000
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1000000000,
+      "pack": 999999999,
+      "minimum": 0,
+      "ordered": 1999999998
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1000000000,
+      "pack": 999999999,
+      "minimum": 0,
+      "ordered": 2000000000
+    },
+    "expected": "Order quantity differs"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Order quantity matches"
+  },
+  {
+    "record": {
+      "vendor_id": "\t\n",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "\u0000junk",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "x\u0000junk",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": " leading",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "trail ",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "{\"part\":1}",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": 1,
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": true,
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": null,
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": "11",
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": "{\"part\":1}",
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": "[{\"a\":1}]",
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11.0,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": true,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": false,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": [
+        11
+      ],
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": {
+        "n": 11
+      },
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 0,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 1000000001,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": null,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": "10",
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": "{\"part\":1}",
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": "[{\"a\":1}]",
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10.0,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": true,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": false,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": [
+        10
+      ],
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": {
+        "n": 10
+      },
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 0,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 1000000001,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": null,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "minimum": 0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": "0",
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": "{\"part\":1}",
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": "[{\"a\":1}]",
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0.0,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": true,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": false,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": [
+        0
+      ],
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": {
+        "n": 0
+      },
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": -1,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 1000000001,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": null,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "ordered": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": "20"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 20.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": [
+        20
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": {
+        "n": 20
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0,
+      "ordered": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-017",
+      "needed": 11,
+      "pack": 10,
+      "minimum": 0
+    },
+    "expected": "Unverified"
+  }
+]

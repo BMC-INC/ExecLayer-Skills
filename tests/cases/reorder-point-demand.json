@@ -1,0 +1,763 @@
+[
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 13
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 15
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 12
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 0,
+      "stock": 12
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 0,
+      "lead_days": 10,
+      "safety_units": 4,
+      "stock": 4
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 0,
+      "lead_days": 10,
+      "safety_units": 4,
+      "stock": 3
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 10,
+      "lead_days": 0,
+      "safety_units": 4,
+      "stock": 4
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 0,
+      "lead_days": 0,
+      "safety_units": 0,
+      "stock": 0
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1000000000,
+      "lead_days": 1,
+      "safety_units": 0,
+      "stock": 1000000000
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1000000000,
+      "lead_days": 1,
+      "safety_units": 0,
+      "stock": 999999999
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1000000000,
+      "lead_days": 2,
+      "safety_units": 0,
+      "stock": 1000000000
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1,
+      "lead_days": 1000000000,
+      "safety_units": 0,
+      "stock": 1000000000
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1,
+      "lead_days": 1000000000,
+      "safety_units": 1,
+      "stock": 1000000000
+    },
+    "expected": "Stock is short of lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Stock covers lead demand"
+  },
+  {
+    "record": {
+      "vendor_id": "\t\n",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "\u0000junk",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "x\u0000junk",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": " leading",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "trail ",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "{\"part\":1}",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": 1,
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": true,
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": null,
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": "3",
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": "{\"part\":1}",
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": "[{\"a\":1}]",
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3.0,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": true,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": false,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": [
+        3
+      ],
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": {
+        "n": 3
+      },
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": -1,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 1000000001,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": null,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": "4",
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": "{\"part\":1}",
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": "[{\"a\":1}]",
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4.0,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": true,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": false,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": [
+        4
+      ],
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": {
+        "n": 4
+      },
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": -1,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 1000000001,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": null,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "safety_units": 2,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": "2",
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": "{\"part\":1}",
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": "[{\"a\":1}]",
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2.0,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": true,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": false,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": [
+        2
+      ],
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": {
+        "n": 2
+      },
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": -1,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 1000000001,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": null,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "stock": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": "14"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 14.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": [
+        14
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": {
+        "n": 14
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2,
+      "stock": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-016",
+      "daily_units": 3,
+      "lead_days": 4,
+      "safety_units": 2
+    },
+    "expected": "Unverified"
+  }
+]

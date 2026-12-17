@@ -1,0 +1,577 @@
+[
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Delivered on the quoted day"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 9,
+      "grace_days": 2
+    },
+    "expected": "Early delivery"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 11,
+      "grace_days": 2
+    },
+    "expected": "Delay within grace"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 12,
+      "grace_days": 2
+    },
+    "expected": "Delay within grace"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 13,
+      "grace_days": 2
+    },
+    "expected": "Missed commitment"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 11,
+      "grace_days": 0
+    },
+    "expected": "Missed commitment"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 0
+    },
+    "expected": "Delivered on the quoted day"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 0,
+      "actual_days": 0,
+      "grace_days": 0
+    },
+    "expected": "Delivered on the quoted day"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 0,
+      "actual_days": 1,
+      "grace_days": 0
+    },
+    "expected": "Missed commitment"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 0,
+      "actual_days": 1,
+      "grace_days": 1
+    },
+    "expected": "Delay within grace"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 5,
+      "actual_days": 0,
+      "grace_days": 3
+    },
+    "expected": "Early delivery"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 1000000000,
+      "actual_days": 1000000000,
+      "grace_days": 0
+    },
+    "expected": "Delivered on the quoted day"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 999999999,
+      "actual_days": 1000000000,
+      "grace_days": 0
+    },
+    "expected": "Missed commitment"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 999999999,
+      "actual_days": 1000000000,
+      "grace_days": 1
+    },
+    "expected": "Delay within grace"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Delivered on the quoted day"
+  },
+  {
+    "record": {
+      "vendor_id": "\t\n",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "\u0000junk",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "x\u0000junk",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": " leading",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "trail ",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "{\"part\":1}",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": 1,
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": true,
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": null,
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": "10",
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": "{\"part\":1}",
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": "[{\"a\":1}]",
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10.0,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": true,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": false,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": [
+        10
+      ],
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": {
+        "n": 10
+      },
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": -1,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 1000000001,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": null,
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "actual_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": "10",
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": "{\"part\":1}",
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": "[{\"a\":1}]",
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10.0,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": true,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": false,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": [
+        10
+      ],
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": {
+        "n": 10
+      },
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": -1,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 1000000001,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": null,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 2.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": {
+        "n": 2
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10,
+      "grace_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_id": "vendor-015",
+      "quoted_days": 10,
+      "actual_days": 10
+    },
+    "expected": "Unverified"
+  }
+]
