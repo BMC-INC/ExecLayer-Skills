@@ -1,0 +1,285 @@
+[
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Annotators agree"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": null
+    },
+    "expected": "Annotators agree"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "dog",
+      "adjudicated_label": null
+    },
+    "expected": "Adjudication pending"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "dog",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Dispute resolved"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "dog",
+      "adjudicated_label": "dog"
+    },
+    "expected": "Dispute resolved"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "dog"
+    },
+    "expected": "Novel adjudication"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "dog",
+      "adjudicated_label": "bird"
+    },
+    "expected": "Novel adjudication"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " ",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "1bad id",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"a\":1}",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "\t\n",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "\u0000junk",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "YES",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": 1,
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "{\"a\":1}",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "\t\n",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "\u0000junk",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "cat",
+      "label_b": "cat",
+      "adjudicated_label": "DOG"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "label_a": "",
+      "label_b": "cat",
+      "adjudicated_label": "cat"
+    },
+    "expected": "Unverified"
+  }
+]

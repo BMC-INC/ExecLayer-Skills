@@ -1,0 +1,241 @@
+[
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "No shared groups"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 1
+    },
+    "expected": "Shared groups present"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 3
+    },
+    "expected": "Shared groups present"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 0,
+      "test_groups": 0,
+      "shared_groups": 0
+    },
+    "expected": "No shared groups"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 0,
+      "test_groups": 5,
+      "shared_groups": 0
+    },
+    "expected": "No shared groups"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 1,
+      "test_groups": 1,
+      "shared_groups": 1
+    },
+    "expected": "Shared groups present"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": -1,
+      "test_groups": 0,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 1000000001,
+      "test_groups": 0,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " ",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "1bad id",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"a\":1}",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3,
+      "shared_groups": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "experiment-1",
+      "train_groups": 4,
+      "test_groups": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
