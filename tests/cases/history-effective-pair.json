@@ -1,0 +1,395 @@
+[
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Contiguous effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": " snap-1\t",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Contiguous effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 21
+    },
+    "expected": "Gap between effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 19
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": null,
+      "next_from": 100
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": null,
+      "next_from": 10
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": null,
+      "next_from": 0
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 0,
+      "prior_until": 1,
+      "next_from": 1
+    },
+    "expected": "Contiguous effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 0,
+      "prior_until": 1,
+      "next_from": 0
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 4102444799,
+      "prior_until": 4102444800,
+      "next_from": 4102444800
+    },
+    "expected": "Contiguous effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 4102444799,
+      "prior_until": 4102444800,
+      "next_from": 4102444799
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 5
+    },
+    "expected": "Overlapping effective versions"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 20,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 21,
+      "prior_until": 20,
+      "next_from": 22
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": -1,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 4102444801,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "\t\n",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "id\u0000junk",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": " ",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": 1,
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": true,
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": null,
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": {
+        "k": 1
+      },
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": "{\"k\":1}",
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": "1",
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 1.5,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": true,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": null,
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_until": 20,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20,
+      "next_from": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": "{\"k\":1}",
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": "1",
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": true,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "prior_from": 10,
+      "prior_until": 1.5,
+      "next_from": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

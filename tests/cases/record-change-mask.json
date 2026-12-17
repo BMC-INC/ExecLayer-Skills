@@ -1,0 +1,516 @@
+[
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": " snap-1\t",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 3,
+      "after_b": 2,
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 3,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 3,
+      "after_b": 2,
+      "mask": 2
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 3,
+      "after_b": 2,
+      "mask": 3
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 9,
+      "mask": 2
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 9,
+      "after_b": 8,
+      "mask": 3
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": null,
+      "before_b": null,
+      "after_a": null,
+      "after_b": null,
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": null,
+      "before_b": null,
+      "after_a": null,
+      "after_b": null,
+      "mask": 3
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": null,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": null,
+      "before_b": null,
+      "after_a": null,
+      "after_b": 1,
+      "mask": 2
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "a",
+      "before_b": "b",
+      "after_a": "a",
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "a",
+      "before_b": "b",
+      "after_a": "A",
+      "after_b": "b",
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": "b",
+      "after_a": "1",
+      "after_b": "b",
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": "b",
+      "after_a": "1",
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "",
+      "before_b": "",
+      "after_a": "",
+      "after_b": "",
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "",
+      "before_b": "b",
+      "after_a": null,
+      "after_b": "b",
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "\t\n",
+      "before_b": "b",
+      "after_a": "\t\n",
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "\t\n",
+      "before_b": "b",
+      "after_a": "",
+      "after_b": "b",
+      "mask": 1
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "{\"a\":1}",
+      "before_b": "b",
+      "after_a": "{\"a\":2}",
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Change mask disagrees"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1000000000000,
+      "before_b": -1000000000000,
+      "after_a": 1000000000000,
+      "after_b": -1000000000000,
+      "mask": 0
+    },
+    "expected": "Change mask matches"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1000000000001,
+      "before_b": 0,
+      "after_a": 0,
+      "after_b": 0,
+      "mask": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": -1000000000001,
+      "before_b": 0,
+      "after_a": 0,
+      "after_b": 0,
+      "mask": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": "a\u0000junk",
+      "before_b": "b",
+      "after_a": "a\u0000junk",
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": {
+        "a": 1
+      },
+      "before_b": "b",
+      "after_a": {
+        "a": 1
+      },
+      "after_b": "b",
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "\t\n",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "id\u0000junk",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": " ",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": 1,
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": true,
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": null,
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": {
+        "k": 1
+      },
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2,
+      "mask": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "before_a": 1,
+      "before_b": 2,
+      "after_a": 1,
+      "after_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

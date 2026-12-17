@@ -1,0 +1,377 @@
+[
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Visible after newer upsert"
+  },
+  {
+    "record": {
+      "snapshot_id": " snap-1\t",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Visible after newer upsert"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": false
+    },
+    "expected": "Visibility disagrees with newer version"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 4,
+      "delete_version": 5,
+      "visible": false
+    },
+    "expected": "Hidden after newer delete"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 4,
+      "delete_version": 5,
+      "visible": true
+    },
+    "expected": "Visibility disagrees with newer version"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 5,
+      "visible": true
+    },
+    "expected": "Equal versions conflict"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 5,
+      "visible": false
+    },
+    "expected": "Equal versions conflict"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 0,
+      "delete_version": 0,
+      "visible": true
+    },
+    "expected": "Equal versions conflict"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 1,
+      "delete_version": 0,
+      "visible": true
+    },
+    "expected": "Visible after newer upsert"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 0,
+      "delete_version": 1,
+      "visible": false
+    },
+    "expected": "Hidden after newer delete"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 1000000000,
+      "delete_version": 999999999,
+      "visible": true
+    },
+    "expected": "Visible after newer upsert"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 1000000000,
+      "delete_version": 1000000000,
+      "visible": false
+    },
+    "expected": "Equal versions conflict"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 1000000001,
+      "delete_version": 1,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": -1,
+      "delete_version": 0,
+      "visible": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 2,
+      "delete_version": -1,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "\t\n",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "id\u0000junk",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": " ",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": 1,
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": true,
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": null,
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": {
+        "k": 1
+      },
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": "{\"k\":1}",
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": "1",
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 1.5,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": true,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": null,
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "delete_version": 4,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": "{\"k\":1}",
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": "1",
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 1.5,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": null,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4,
+      "visible": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "snapshot_id": "snap-1",
+      "upsert_version": 5,
+      "delete_version": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
