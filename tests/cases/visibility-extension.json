@@ -1,0 +1,427 @@
+[
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Extension added to original deadline"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 999,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Extension added to original deadline"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 1000,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Extension after expiry"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 1001,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Extension after expiry"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1029
+    },
+    "expected": "Extension total differs"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1031
+    },
+    "expected": "Extension total differs"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1000
+    },
+    "expected": "Extension total differs"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 1000,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Extension after expiry"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 0,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": -1,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 5102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": "30",
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "noslash",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "a/b/c",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 4,
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"id\":\"edge/x\"}",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": "1000",
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": "{\"v\":1}",
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": true,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1.5,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": null,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": "970",
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": "{\"v\":1}",
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": true,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 1.5,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": null,
+      "extension_s": 30,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": "30",
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": "{\"v\":1}",
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": true,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 1.5,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": null,
+      "new_until": 1030
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": "1030"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/visible",
+      "original_until": 1000,
+      "extend_at": 970,
+      "extension_s": 30,
+      "new_until": null
+    },
+    "expected": "Unverified"
+  }
+]

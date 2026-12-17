@@ -1,0 +1,515 @@
+[
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Permanent failure routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 5,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Permanent failure routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 6,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Permanent failure routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "retry"
+    },
+    "expected": "Permanent failure sent to retry"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 4,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "retry"
+    },
+    "expected": "Transient failure retries"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 4,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Transient failure routed early"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 5,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Transient limit routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 5,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "retry"
+    },
+    "expected": "Transient failure retried past limit"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 6,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Transient limit routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 6,
+      "failure_kind": "transient",
+      "limit": 5,
+      "destination": "retry"
+    },
+    "expected": "Transient failure retried past limit"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "transient",
+      "limit": 1,
+      "destination": "review"
+    },
+    "expected": "Transient limit routed to review"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 0,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 0,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "\t\n",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent\u0000junk",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "discard"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "{\"v\":\"permanent\"}",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "{\"v\":\"review\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": "1",
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "noslash",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "a/b/c",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 4,
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"id\":\"edge/x\"}",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "\t\n",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent\u0000junk",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "{\"v\":\"permanent\"}",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": null,
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "{\"v\":\"review\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": "1",
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": "{\"v\":1}",
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": true,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1.5,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": null,
+      "failure_kind": "permanent",
+      "limit": 5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": "5",
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": "{\"v\":1}",
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": true,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": 1.5,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "queue/poison",
+      "deliveries": 1,
+      "failure_kind": "permanent",
+      "limit": null,
+      "destination": "review"
+    },
+    "expected": "Unverified"
+  }
+]
