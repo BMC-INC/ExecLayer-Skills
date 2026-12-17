@@ -1,0 +1,898 @@
+[
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 1,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 1,
+      "replies": 0,
+      "floor_bp": 5001
+    },
+    "expected": "Save share below floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 1,
+      "replies": 0,
+      "floor_bp": 4999
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "No recorded interactions"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 10000
+    },
+    "expected": "No recorded interactions"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 1,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 1,
+      "replies": 0,
+      "floor_bp": 1
+    },
+    "expected": "Save share below floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 10000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 9999
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1000000000,
+      "likes": 1000000000,
+      "replies": 1000000000,
+      "floor_bp": 10000
+    },
+    "expected": "Save share below floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1000000000,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 10000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 1000000000,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": -1,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": -1,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 0,
+      "likes": 0,
+      "replies": -1,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1000000001,
+      "likes": 0,
+      "replies": 0,
+      "floor_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 1,
+      "replies": 1,
+      "floor_bp": 3333
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1,
+      "likes": 1,
+      "replies": 1,
+      "floor_bp": 3334
+    },
+    "expected": "Save share below floor"
+  },
+  {
+    "record": {
+      "audience_id": "\t\n",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "\u0000junk",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "/name",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "a/b/c",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/\u0000x",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "sche d/ok",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "scope/\tname",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": 1,
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": null,
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": true,
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "ok",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "{\"scope\":\"a/b\"}",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": {
+        "a": "b/c"
+      },
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": [
+        "a/b"
+      ],
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": "1",
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": "{\"a\":1}",
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": {
+        "a": 1
+      },
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": [
+        1
+      ],
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": true,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": false,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": null,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 1.0,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": "\t\n",
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": "\u0000junk",
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": "1",
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": "{\"a\":1}",
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": {
+        "a": 1
+      },
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": [
+        1
+      ],
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": true,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": false,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": null,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 1.0,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": "\t\n",
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": "\u0000junk",
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": "1",
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": "{\"a\":1}",
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": {
+        "a": 1
+      },
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": [
+        1
+      ],
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": true,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": false,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": null,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 1.0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": "\t\n",
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": "\u0000junk",
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "audience_id": " \taud/saves\n",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "aud/saves",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000,
+      "note": "ignored"
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Save share meets floor"
+  },
+  {
+    "record": {
+      "audience_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "saves": 2,
+      "likes": 2,
+      "replies": 0,
+      "floor_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
