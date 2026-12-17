@@ -1,0 +1,631 @@
+[
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Consecutive take"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 4
+    },
+    "expected": "Retake number reused"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 6
+    },
+    "expected": "Take number gap"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12B",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "New scene reset"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12a",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "New scene reset"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 5,
+      "take_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1,
+      "take_b": 2
+    },
+    "expected": "Consecutive take"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1,
+      "take_b": 1
+    },
+    "expected": "Retake number reused"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1,
+      "take_b": 3
+    },
+    "expected": "Take number gap"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 2,
+      "take_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 999999999,
+      "take_b": 1000000000
+    },
+    "expected": "Consecutive take"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1000000000,
+      "take_b": 1000000000
+    },
+    "expected": "Retake number reused"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 999999998,
+      "take_b": 1000000000
+    },
+    "expected": "Take number gap"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1000000000,
+      "take_b": 999999999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 0,
+      "take_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1,
+      "take_b": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": " 12A\n",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Consecutive take"
+  },
+  {
+    "record": {
+      "take_id": " \ttake-14\n",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Consecutive take"
+  },
+  {
+    "record": {
+      "take_id": "\t\n",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "\u0000junk",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "\u00a0",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14\u0000junk",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": 7,
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": true,
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": null,
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": {
+        "k": 1
+      },
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": [
+        "a"
+      ],
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "\t\n",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "\u0000junk",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "\u00a0",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A\u0000junk",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": 7,
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": true,
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": null,
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": {
+        "k": 1
+      },
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": [
+        "a"
+      ],
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "\t\n",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "\u0000junk",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "\u00a0",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A\u0000junk",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": 7,
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": true,
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": null,
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": {
+        "k": 1
+      },
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": [
+        "a"
+      ],
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "take_a": 4,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": "4",
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": "{\"k\":1}",
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 1.5,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": true,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": null,
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": {
+        "k": 1
+      },
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": [
+        4
+      ],
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": "\t\n",
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": "\u0000junk",
+      "take_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4,
+      "take_b": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "take_id": "take-14",
+      "scene_a": "12A",
+      "scene_b": "12A",
+      "take_a": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"take_id\": \"take-14\", \"scene_a\": \"12A\", \"scene_b\": \"12A\", \"take_a\": 4, \"take_b\": 5}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
