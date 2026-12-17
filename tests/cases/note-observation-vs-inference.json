@@ -1,0 +1,241 @@
+[
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Recorded observation"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": false,
+      "inference_marked": true,
+      "claim_kind": "inference"
+    },
+    "expected": "Labeled interpretation"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": false,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unsupported direct claim"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": true,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": false,
+      "inference_marked": false,
+      "claim_kind": "inference"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": false,
+      "inference_marked": true,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "Observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "\t\n",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "\u0000junk",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Recorded observation"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Recorded observation"
+  },
+  {
+    "record": {
+      "note_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": 1,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": "true",
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": "false",
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "direct_observation": true,
+      "inference_marked": false,
+      "claim_kind": "observation"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "note_id": "sample-1",
+      "direct_observation": true,
+      "inference_marked": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
