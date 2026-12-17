@@ -1,0 +1,237 @@
+[
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Distinct backup covers departure"
+  },
+  {
+    "record": {
+      "dataset_id": " data-1\t",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Distinct backup covers departure"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-b",
+      "backup": ""
+    },
+    "expected": "Primary remains after departure"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-b",
+      "backup": "owner-a"
+    },
+    "expected": "Primary remains after departure"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-a"
+    },
+    "expected": "Ownership uncovered"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": ""
+    },
+    "expected": "Ownership uncovered"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "\t\n"
+    },
+    "expected": "Ownership uncovered"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": " owner-a ",
+      "primary": "owner-a",
+      "backup": ""
+    },
+    "expected": "Ownership uncovered"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": " owner-b\t",
+      "backup": ""
+    },
+    "expected": "Primary remains after departure"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "\t\n",
+      "primary": "owner-b",
+      "backup": "owner-c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "\t\n",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "\t\n",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "id\u0000junk",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": " ",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": 1,
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": true,
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": null,
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": {
+        "k": 1
+      },
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "owner-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": "x\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a",
+      "backup": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "departing_owner": "owner-a",
+      "primary": "owner-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

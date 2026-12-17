@@ -1,0 +1,368 @@
+[
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Declared hops match the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": " data-1\t",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Declared hops match the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 2
+    },
+    "expected": "Declared hops differ from the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 4
+    },
+    "expected": "Declared hops differ from the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 5,
+      "child_level": 4,
+      "declared_hops": 1
+    },
+    "expected": "Child level is not downstream"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 5,
+      "child_level": 5,
+      "declared_hops": 0
+    },
+    "expected": "Child level is not downstream"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 0,
+      "child_level": 1,
+      "declared_hops": 1
+    },
+    "expected": "Declared hops match the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 0,
+      "child_level": 0,
+      "declared_hops": 0
+    },
+    "expected": "Child level is not downstream"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 999999999,
+      "child_level": 1000000000,
+      "declared_hops": 1
+    },
+    "expected": "Declared hops match the level difference"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1000000000,
+      "child_level": 1000000000,
+      "declared_hops": 1
+    },
+    "expected": "Child level is not downstream"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": -1,
+      "child_level": 1,
+      "declared_hops": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 0,
+      "child_level": 1000000001,
+      "declared_hops": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 0,
+      "child_level": 1,
+      "declared_hops": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 0,
+      "child_level": 1,
+      "declared_hops": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "\t\n",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "id\u0000junk",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": " ",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": 1,
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": true,
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": null,
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": {
+        "k": 1
+      },
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": "{\"k\":1}",
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": "1",
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1.5,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": true,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": null,
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "child_level": 4,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": "{\"k\":1}",
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": "1",
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 1.5,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": true,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": null,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "declared_hops": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4,
+      "declared_hops": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "parent_level": 1,
+      "child_level": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

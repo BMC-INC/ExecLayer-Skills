@@ -1,0 +1,377 @@
+[
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": " data-1\t",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 5,
+      "stale_docs": 0
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 5,
+      "stale_docs": 1
+    },
+    "expected": "Documentation is short of active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 0
+    },
+    "expected": "Documentation exceeds active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 4,
+      "documented": 5,
+      "stale_docs": 1
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 0,
+      "documented": 0,
+      "stale_docs": 0
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 0,
+      "documented": 1,
+      "stale_docs": 1
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 0,
+      "documented": 1,
+      "stale_docs": 0
+    },
+    "expected": "Documentation exceeds active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 1,
+      "documented": 1,
+      "stale_docs": 1
+    },
+    "expected": "Documentation is short of active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 5,
+      "stale_docs": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 1000000000,
+      "documented": 1000000000,
+      "stale_docs": 0
+    },
+    "expected": "Documentation covers active fields"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": -1,
+      "documented": 0,
+      "stale_docs": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 0,
+      "documented": 1000000001,
+      "stale_docs": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 0,
+      "documented": 0,
+      "stale_docs": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "\t\n",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "id\u0000junk",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": " ",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": 1,
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": true,
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": null,
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": {
+        "k": 1
+      },
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": "{\"k\":1}",
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": "1",
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 1.5,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": true,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": null,
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "documented": 6,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": "{\"k\":1}",
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": "1",
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 1.5,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": true,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": null,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "stale_docs": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6,
+      "stale_docs": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "dataset_id": "data-1",
+      "active_fields": 5,
+      "documented": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
