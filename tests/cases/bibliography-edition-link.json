@@ -1,0 +1,218 @@
+[
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Direct edition consulted"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-2",
+      "translation_of": "ed-1"
+    },
+    "expected": "Translation of the cited edition"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-2",
+      "translation_of": null
+    },
+    "expected": "Unrelated edition"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": "ed-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-2",
+      "translation_of": "ed-9"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": "ed-1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\t\n",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\u0000junk",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Direct edition consulted"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Direct edition consulted"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": {
+        "n": 1
+      },
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": [
+        "1"
+      ],
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": 1,
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": 1.5,
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "consulted_edition": true,
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "\u0000junk",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "\t\n",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1\u0000junk",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cited_edition": "ed-1",
+      "consulted_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "cited_edition": "ed-1",
+      "translation_of": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

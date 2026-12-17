@@ -1,0 +1,271 @@
+[
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Citation uses the corrected revision"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": true
+    },
+    "expected": "Source is retracted"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r1",
+      "retracted": false
+    },
+    "expected": "Citation uses the original revision"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r9",
+      "retracted": false
+    },
+    "expected": "Citation revision matches neither recorded revision"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r1",
+      "cited_rev": "r1",
+      "retracted": false
+    },
+    "expected": "Citation uses the corrected revision"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r1",
+      "retracted": true
+    },
+    "expected": "Source is retracted"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "R2",
+      "retracted": false
+    },
+    "expected": "Citation revision matches neither recorded revision"
+  },
+  {
+    "record": {
+      "source_id": "\t\n",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\u0000junk",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Citation uses the corrected revision"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Citation uses the corrected revision"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": {
+        "n": 1
+      },
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": [
+        "1"
+      ],
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": 1,
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": 1.5,
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": true,
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "\u0000junk",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "\t\n",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2\u0000junk",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "cited_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "original_rev": "r1",
+      "corrected_rev": "r2",
+      "retracted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

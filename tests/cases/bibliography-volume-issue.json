@@ -1,0 +1,290 @@
+[
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Issue recorded for issue-based volume"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": null,
+      "continuous": false
+    },
+    "expected": "Issue missing for issue-based volume"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": null,
+      "continuous": true
+    },
+    "expected": "Issue absent under continuous publication"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": true
+    },
+    "expected": "Issue recorded under continuous publication"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "\t\n",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4\u0000junk",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\t\n",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "\u0000junk",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Issue recorded for issue-based volume"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Issue recorded for issue-based volume"
+  },
+  {
+    "record": {
+      "source_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": {
+        "n": 1
+      },
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": [
+        "1"
+      ],
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": 1,
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": 1.5,
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": true,
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "\u0000junk",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "\t\n",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4\u0000junk",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "journal": "Example Letters",
+      "volume": "12",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_id": "sample-1",
+      "journal": "Example Letters",
+      "issue": "4",
+      "continuous": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
