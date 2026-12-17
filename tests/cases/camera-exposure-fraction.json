@@ -1,0 +1,426 @@
+[
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8001,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure above ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 7999,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 10000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure above ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 10000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 10000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 10001,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 10000
+    },
+    "expected": "Exposure exceeds frame"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 9999,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 10000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 0,
+      "frame_interval_us": 1,
+      "ceiling_bp": 0
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 1,
+      "ceiling_bp": 0
+    },
+    "expected": "Exposure above ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 2,
+      "frame_interval_us": 1,
+      "ceiling_bp": 10000
+    },
+    "expected": "Exposure exceeds frame"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 3,
+      "ceiling_bp": 3334
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 3,
+      "ceiling_bp": 3333
+    },
+    "expected": "Exposure above ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 3,
+      "ceiling_bp": 3332
+    },
+    "expected": "Exposure above ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1000000000,
+      "frame_interval_us": 1000000000,
+      "ceiling_bp": 10000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1000000001,
+      "frame_interval_us": 1,
+      "ceiling_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 0,
+      "ceiling_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 1,
+      "ceiling_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 1,
+      "frame_interval_us": 1,
+      "ceiling_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": -1,
+      "frame_interval_us": 1,
+      "ceiling_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7\u0000junk",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/\u0000junk",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk/frame",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/fra me",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "/frame",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame/extra",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 7,
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"k\":1}",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "cam/frame-7"
+      ],
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "k": "cam/frame-7"
+      },
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": " \tcam/frame-7\n",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000,
+      "note": "bench"
+    },
+    "expected": "Exposure within ceiling"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": "8000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000,
+      "ceiling_bp": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "exposure_us": 8000,
+      "frame_interval_us": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "cam/frame-7",
+      "frame_interval_us": 10000,
+      "ceiling_bp": 8000
+    },
+    "expected": "Unverified"
+  }
+]
