@@ -1,0 +1,436 @@
+[
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Byte match"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": false,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Structural match"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": false,
+      "fields_equal": false,
+      "decision_equal": true
+    },
+    "expected": "Decision-only match"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": false,
+      "fields_equal": false,
+      "decision_equal": false
+    },
+    "expected": "Changed outcome"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": false,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": false,
+      "decision_equal": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": false,
+      "fields_equal": true,
+      "decision_equal": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "9bad",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Byte match"
+  },
+  {
+    "record": {
+      "trace_id": "\ttrace-1\n",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Byte match"
+  },
+  {
+    "record": {
+      "trace_id": 7,
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": null,
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": null,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": "true",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": "false",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": "\t\n",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": "\u0000junk",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": "{\"flag\":true}",
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": 0,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": 1,
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": [
+        true
+      ],
+      "fields_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": null,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": "true",
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": "false",
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": "\t\n",
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": "\u0000junk",
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": "{\"flag\":true}",
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": 0,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": 1,
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": [
+        true
+      ],
+      "decision_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": "{\"flag\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "trace-1",
+      "bytes_equal": true,
+      "fields_equal": true,
+      "decision_equal": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
