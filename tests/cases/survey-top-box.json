@@ -1,0 +1,255 @@
+[
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 30,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box changes the threshold result"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 30,
+      "two_highest": 40,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 15,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box leaves threshold missed"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 20,
+      "two_highest": 20,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 19,
+      "two_highest": 19,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box leaves threshold missed"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 20,
+      "two_highest": 25,
+      "threshold_bp": 2000
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 1,
+      "top": 1,
+      "two_highest": 1,
+      "threshold_bp": 10000
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 1,
+      "top": 0,
+      "two_highest": 0,
+      "threshold_bp": 1
+    },
+    "expected": "Second box leaves threshold missed"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 1,
+      "top": 0,
+      "two_highest": 1,
+      "threshold_bp": 10000
+    },
+    "expected": "Second box changes the threshold result"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 5,
+      "top": 0,
+      "two_highest": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 0,
+      "top": 0,
+      "two_highest": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 20,
+      "top": 10,
+      "two_highest": 9,
+      "threshold_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 20,
+      "top": 10,
+      "two_highest": 21,
+      "threshold_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": -1,
+      "two_highest": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 20,
+      "two_highest": 20,
+      "threshold_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 20,
+      "two_highest": 20,
+      "threshold_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 1000000000,
+      "top": 1000000000,
+      "two_highest": 1000000000,
+      "threshold_bp": 10000
+    },
+    "expected": "Second box leaves threshold met"
+  },
+  {
+    "record": {
+      "response_id": "\t\n",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 30,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "\u0000junk",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 30,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": " sample",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 30,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": "{\"v\":1}",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": true,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": 1.5,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "two_highest": "1",
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "response_id": "sample-1",
+      "ratings": 100,
+      "top": 10,
+      "threshold_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"response_id\":\"sample-1\",\"two_highest\":1}",
+    "expected": "Unverified"
+  }
+]
