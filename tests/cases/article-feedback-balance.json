@@ -1,0 +1,556 @@
+[
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 4
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 5
+    },
+    "expected": "Insufficient feedback"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 2,
+      "unhelpful": 2,
+      "minimum_votes": 5
+    },
+    "expected": "Insufficient feedback"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 2,
+      "unhelpful": 2,
+      "minimum_votes": 4
+    },
+    "expected": "Tied feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 0,
+      "unhelpful": 0,
+      "minimum_votes": 0
+    },
+    "expected": "Tied feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 0,
+      "unhelpful": 0,
+      "minimum_votes": 1
+    },
+    "expected": "Insufficient feedback"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1,
+      "unhelpful": 3,
+      "minimum_votes": 4
+    },
+    "expected": "Negative feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1,
+      "unhelpful": 0,
+      "minimum_votes": 1
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 0,
+      "unhelpful": 1,
+      "minimum_votes": 1
+    },
+    "expected": "Negative feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1000000000,
+      "unhelpful": 1000000000,
+      "minimum_votes": 2000000000
+    },
+    "expected": "Tied feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1000000000,
+      "unhelpful": 999999999,
+      "minimum_votes": 1999999999
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 999999999,
+      "unhelpful": 999999999,
+      "minimum_votes": 2000000000
+    },
+    "expected": "Insufficient feedback"
+  },
+  {
+    "record": {
+      "record_id": "  art-2  ",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Positive feedback balance"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2\u0000junk",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "{\"id\":\"x\"}",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "bad id",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 7,
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "x"
+      ],
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "id": "x"
+      },
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": -1,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1000000001,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": "1",
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": "{\"n\":1}",
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 1.5,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": true,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": null,
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": [
+        1
+      ],
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": {
+        "n": 1
+      },
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "unhelpful": 1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": -1,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1000000001,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": "1",
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": "{\"n\":1}",
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1.5,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": true,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": null,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": [
+        1
+      ],
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": {
+        "n": 1
+      },
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "minimum_votes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1,
+      "minimum_votes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-2",
+      "helpful": 3,
+      "unhelpful": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"record_id\": \"art-2\", \"helpful\": 3, \"unhelpful\": 1, \"minimum_votes\": 2}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

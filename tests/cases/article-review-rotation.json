@@ -1,0 +1,554 @@
+[
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Independent reviewer assigned"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ada",
+      "independent_required": true
+    },
+    "expected": "Repeat reviewer blocked"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ada",
+      "independent_required": false
+    },
+    "expected": "Repeat reviewer allowed"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": false
+    },
+    "expected": "Different reviewer assigned"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "Ada",
+      "current_reviewer": "ada",
+      "independent_required": true
+    },
+    "expected": "Independent reviewer assigned"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_reviewer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "independent_required": true
+    },
+    "expected": "Repeat reviewer blocked"
+  },
+  {
+    "record": {
+      "record_id": "  art-5  ",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Independent reviewer assigned"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Independent reviewer assigned"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5\u0000junk",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "{\"id\":\"x\"}",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "bad id",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 7,
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "x"
+      ],
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "id": "x"
+      },
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "\t\n",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "\u0000junk",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada\u0000junk",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "{\"id\":\"x\"}",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "bad id",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": 7,
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": true,
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": null,
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": [
+        "x"
+      ],
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": {
+        "id": "x"
+      },
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "current_reviewer": "ben",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "\t\n",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "\u0000junk",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben\u0000junk",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "{\"id\":\"x\"}",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "bad id",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": 7,
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": true,
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": null,
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": [
+        "x"
+      ],
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": {
+        "id": "x"
+      },
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "independent_required": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "yes\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben",
+      "independent_required": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-5",
+      "last_reviewer": "ada",
+      "current_reviewer": "ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"record_id\": \"art-5\", \"last_reviewer\": \"ada\", \"current_reviewer\": \"ben\", \"independent_required\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

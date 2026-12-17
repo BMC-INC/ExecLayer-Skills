@@ -1,0 +1,554 @@
+[
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Translation is current"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": true
+    },
+    "expected": "Current translation awaits review"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 3,
+      "review_pending": true
+    },
+    "expected": "Stale translation awaits review"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 3,
+      "review_pending": false
+    },
+    "expected": "Stale translation is not under review"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 5,
+      "review_pending": false
+    },
+    "expected": "Translation revision is ahead of the source"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 5,
+      "review_pending": true
+    },
+    "expected": "Translation revision is ahead of the source"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 0,
+      "localized_source_rev": 0,
+      "review_pending": false
+    },
+    "expected": "Translation is current"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 0,
+      "localized_source_rev": 1,
+      "review_pending": false
+    },
+    "expected": "Translation revision is ahead of the source"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 1,
+      "localized_source_rev": 0,
+      "review_pending": true
+    },
+    "expected": "Stale translation awaits review"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 1000000000,
+      "localized_source_rev": 1000000000,
+      "review_pending": false
+    },
+    "expected": "Translation is current"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 1000000000,
+      "localized_source_rev": 999999999,
+      "review_pending": false
+    },
+    "expected": "Stale translation is not under review"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 999999999,
+      "localized_source_rev": 1000000000,
+      "review_pending": true
+    },
+    "expected": "Translation revision is ahead of the source"
+  },
+  {
+    "record": {
+      "record_id": "  art-4  ",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Translation is current"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Translation is current"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4\u0000junk",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "{\"id\":\"x\"}",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "bad id",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 7,
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "x"
+      ],
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "id": "x"
+      },
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": -1,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 1000000001,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": "1",
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": "{\"n\":1}",
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 1.5,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": true,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": null,
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": [
+        1
+      ],
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": {
+        "n": 1
+      },
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "localized_source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": -1,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 1000000001,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": "1",
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": "{\"n\":1}",
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 1.5,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": true,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": null,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": [
+        1
+      ],
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": {
+        "n": 1
+      },
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "review_pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "yes\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4,
+      "review_pending": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "art-4",
+      "source_rev": 4,
+      "localized_source_rev": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"record_id\": \"art-4\", \"source_rev\": 4, \"localized_source_rev\": 4, \"review_pending\": false}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
