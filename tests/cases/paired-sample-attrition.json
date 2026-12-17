@@ -1,0 +1,256 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Neither-measure count is 0"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 2
+    },
+    "expected": "Neither-measure count is 1"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 4,
+      "baseline_only": 0,
+      "followup_only": 0,
+      "paired": 0
+    },
+    "expected": "Neither-measure count is 4"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 0,
+      "baseline_only": 0,
+      "followup_only": 0,
+      "paired": 0
+    },
+    "expected": "Neither-measure count is 0"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 1,
+      "baseline_only": 0,
+      "followup_only": 0,
+      "paired": 1
+    },
+    "expected": "Neither-measure count is 0"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": -1,
+      "baseline_only": 0,
+      "followup_only": 0,
+      "paired": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 1,
+      "baseline_only": -1,
+      "followup_only": 0,
+      "paired": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 1000000001,
+      "baseline_only": 0,
+      "followup_only": 0,
+      "paired": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": " ",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "1bad id",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"a\":1}",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1,
+      "paired": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "enrolled": 5,
+      "baseline_only": 1,
+      "followup_only": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
