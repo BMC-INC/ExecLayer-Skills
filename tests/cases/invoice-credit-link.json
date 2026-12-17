@@ -1,0 +1,659 @@
+[
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Partial invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-8",
+      "credit_amount": 100,
+      "original_amount": 100
+    },
+    "expected": "Credit references a different invoice"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 100,
+      "original_amount": 100
+    },
+    "expected": "Full invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 0,
+      "original_amount": 100
+    },
+    "expected": "Zero invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 101,
+      "original_amount": 100
+    },
+    "expected": "Credit exceeds original amount"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 99,
+      "original_amount": 100
+    },
+    "expected": "Partial invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 1,
+      "original_amount": 100
+    },
+    "expected": "Partial invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-8",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Credit references a different invoice"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "\u0000inv",
+      "credited_invoice": "\u0000inv",
+      "credit_amount": 5,
+      "original_amount": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 1000000000,
+      "original_amount": 1000000000
+    },
+    "expected": "Full invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 0,
+      "original_amount": 0
+    },
+    "expected": "Zero invoice credit"
+  },
+  {
+    "record": {
+      "invoice_id": "\t\n",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "\u0000junk",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1\u0000junk",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": " ",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": 1,
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": true,
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": null,
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": {
+        "id": "x"
+      },
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": [
+        "x"
+      ],
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "{\"id\":\"x\"}",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Partial invoice credit"
+  },
+  {
+    "record": {
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "\t\n",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "\u0000junk",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9\u0000junk",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": " ",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": 1,
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": true,
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": null,
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": {
+        "id": "x"
+      },
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": [
+        "x"
+      ],
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "{\"id\":\"x\"}",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Credit references a different invoice"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "\t\n",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "\u0000junk",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9\u0000junk",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": " ",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": 1,
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": true,
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": null,
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": {
+        "id": "x"
+      },
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": [
+        "x"
+      ],
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "{\"id\":\"x\"}",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Credit references a different invoice"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": "{\"n\":1}",
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": "1",
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 1.0,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": true,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": null,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": -1,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 1000000001,
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "original_amount": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40,
+      "original_amount": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "original": "inv-9",
+      "credited_invoice": "inv-9",
+      "credit_amount": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

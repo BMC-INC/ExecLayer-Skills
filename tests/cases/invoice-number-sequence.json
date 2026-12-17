@@ -1,0 +1,445 @@
+[
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Invoice sequence matches voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 11,
+      "void_count": 0
+    },
+    "expected": "Invoice sequence matches voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 12,
+      "void_count": 0
+    },
+    "expected": "Invoice sequence does not match voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 12,
+      "void_count": 2
+    },
+    "expected": "Invoice sequence does not match voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 10,
+      "void_count": 0
+    },
+    "expected": "Invoice number repeated"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 9,
+      "void_count": 0
+    },
+    "expected": "Invoice number decreased"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 0,
+      "current": 1,
+      "void_count": 0
+    },
+    "expected": "Invoice sequence matches voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 0,
+      "current": 0,
+      "void_count": 0
+    },
+    "expected": "Invoice number repeated"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 1000000000,
+      "current": 1000000000,
+      "void_count": 0
+    },
+    "expected": "Invoice number repeated"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 999999998,
+      "current": 1000000000,
+      "void_count": 1
+    },
+    "expected": "Invoice sequence matches voids"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 1,
+      "current": 0,
+      "void_count": 0
+    },
+    "expected": "Invoice number decreased"
+  },
+  {
+    "record": {
+      "invoice_id": "\t\n",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "\u0000junk",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1\u0000junk",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": " ",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": 1,
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": true,
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": null,
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": {
+        "id": "x"
+      },
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": [
+        "x"
+      ],
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "{\"id\":\"x\"}",
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Invoice sequence matches voids"
+  },
+  {
+    "record": {
+      "previous": 10,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": "{\"n\":1}",
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": "1",
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 1.0,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": true,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": null,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": -1,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 1000000001,
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "current": 13,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": "{\"n\":1}",
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": "1",
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 1.0,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": true,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": null,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": -1,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 1000000001,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "void_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13,
+      "void_count": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "previous": 10,
+      "current": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

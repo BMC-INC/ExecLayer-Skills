@@ -1,0 +1,561 @@
+[
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 3
+    },
+    "expected": "Installment tail differs"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 4,
+      "last": 2
+    },
+    "expected": "Installment tail differs"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 9,
+      "installments": 3,
+      "regular": 3,
+      "last": 3
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 5,
+      "installments": 1,
+      "regular": 5,
+      "last": 5
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 0,
+      "installments": 4,
+      "regular": 0,
+      "last": 0
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 1,
+      "installments": 1000000,
+      "regular": 0,
+      "last": 1
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 5,
+      "installments": 2,
+      "regular": 2,
+      "last": 3
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 5,
+      "installments": 2,
+      "regular": 2,
+      "last": 2
+    },
+    "expected": "Installment tail differs"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 1000000000,
+      "installments": 1,
+      "regular": 1000000000,
+      "last": 1000000000
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "invoice_id": "\t\n",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "\u0000junk",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1\u0000junk",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": " ",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": 1,
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": true,
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": null,
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": {
+        "id": "x"
+      },
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": [
+        "x"
+      ],
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "{\"id\":\"x\"}",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Installment tail matches"
+  },
+  {
+    "record": {
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": "{\"n\":1}",
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": "1",
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 1.0,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": true,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": null,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": -1,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 1000000001,
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "installments": 3,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": "{\"n\":1}",
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": "1",
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 1.0,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": true,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": null,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 0,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 1000001,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "regular": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": "{\"n\":1}",
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": "1",
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 1.0,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": true,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": null,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": -1,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 1000000001,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "last": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3,
+      "last": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "total": 10,
+      "installments": 3,
+      "regular": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

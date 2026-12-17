@@ -1,0 +1,561 @@
+[
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 40
+    },
+    "expected": "Line extension differs"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 2,
+      "unit_price": 10,
+      "allowance": 21,
+      "extended": 0
+    },
+    "expected": "Line allowance exceeds extension"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 2,
+      "unit_price": 10,
+      "allowance": 20,
+      "extended": 0
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 2,
+      "unit_price": 10,
+      "allowance": 19,
+      "extended": 1
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 0,
+      "unit_price": 10,
+      "allowance": 0,
+      "extended": 0
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 0,
+      "unit_price": 10,
+      "allowance": 1,
+      "extended": 0
+    },
+    "expected": "Line allowance exceeds extension"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 1000000,
+      "unit_price": 1000000,
+      "allowance": 0,
+      "extended": 1000000000000
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 1,
+      "unit_price": 1,
+      "allowance": 0,
+      "extended": 1
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 1,
+      "unit_price": 0,
+      "allowance": 0,
+      "extended": 0
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "invoice_id": "\t\n",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "\u0000junk",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1\u0000junk",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": " ",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": 1,
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": true,
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": null,
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": {
+        "id": "x"
+      },
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": [
+        "x"
+      ],
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "{\"id\":\"x\"}",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Line extension matches"
+  },
+  {
+    "record": {
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": "{\"n\":1}",
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": "1",
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 1.0,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": true,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": null,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": -1,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 1000001,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": "{\"n\":1}",
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": "1",
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 1.0,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": true,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": null,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": -1,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 1000001,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "allowance": 5,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": "{\"n\":1}",
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": "1",
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 1.0,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": true,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": null,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": -1,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 1000000000001,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "extended": 35
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5,
+      "extended": 1000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "invoice_id": "inv-1",
+      "quantity": 4,
+      "unit_price": 10,
+      "allowance": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
