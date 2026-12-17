@@ -1,0 +1,587 @@
+[
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Observation usable"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": true,
+      "stale": true,
+      "invalid": true,
+      "reading_present": false
+    },
+    "expected": "Observation disconnected"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": false
+    },
+    "expected": "Observation reading missing"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": true,
+      "invalid": true,
+      "reading_present": false
+    },
+    "expected": "Observation reading missing"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": true,
+      "invalid": true,
+      "reading_present": true
+    },
+    "expected": "Observation invalid"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": true,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Observation stale"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": true,
+      "reading_present": true
+    },
+    "expected": "Observation invalid"
+  },
+  {
+    "record": {
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "id\u0000junk",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1,
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "a": 1
+      },
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "a"
+      ],
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1.5,
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": "true",
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": "false",
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": "{\"a\": true}",
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": 1,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": 0,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": null,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": 1.5,
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": {
+        "a": true
+      },
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": [
+        "true"
+      ],
+      "stale": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": "true",
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": "false",
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": "{\"a\": true}",
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": 1,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": 0,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": null,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": 1.5,
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": {
+        "a": true
+      },
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": [
+        "true"
+      ],
+      "invalid": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": "true",
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": "false",
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": "{\"a\": true}",
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": 1,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": 0,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": null,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": 1.5,
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": {
+        "a": true
+      },
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": [
+        "true"
+      ],
+      "reading_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": "{\"a\": true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "disconnected": false,
+      "stale": false,
+      "invalid": false,
+      "reading_present": [
+        "true"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]

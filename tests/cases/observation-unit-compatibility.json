@@ -1,0 +1,767 @@
+[
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "ms",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mg",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "cm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit dimension rejected"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "m",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit dimension rejected"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "MM",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit dimension rejected"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "min",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit dimension rejected"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 999
+    },
+    "expected": "Unit scale differs"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1001
+    },
+    "expected": "Unit scale differs"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 2,
+      "scale_den": 2000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1000000,
+      "scale_den": 1000000000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1000000,
+      "scale_den": 999999999
+    },
+    "expected": "Unit scale differs"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1000001,
+      "scale_den": 1000000000
+    },
+    "expected": "Unit scale differs"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 0,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": -1,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 1000000000,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": -1000000000,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": " mm ",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unit scale matches"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "cm",
+      "scale_num": 1,
+      "scale_den": 100
+    },
+    "expected": "Unit dimension rejected"
+  },
+  {
+    "record": {
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "id\u0000junk",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1,
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "a": 1
+      },
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "a"
+      ],
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1.5,
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": "1",
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": "{\"a\": 1}",
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": "01",
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 1.5,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": true,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": false,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": null,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": {
+        "a": 1
+      },
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": [
+        1
+      ],
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": -1000000001,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 1000000001,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "\t\n",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "\u0000junk",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "id\u0000junk",
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": 1,
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": true,
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": null,
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": {
+        "a": 1
+      },
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": [
+        "a"
+      ],
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": 1.5,
+      "scale_num": 1,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": "1",
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": "{\"a\": 1}",
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": "01",
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1.5,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": true,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": false,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": null,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": {
+        "a": 1
+      },
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": [
+        1
+      ],
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 0,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1000000001,
+      "scale_den": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": "{\"a\": 1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": "01"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "quantity": 25,
+      "unit": "mm",
+      "scale_num": 1,
+      "scale_den": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]

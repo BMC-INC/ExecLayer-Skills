@@ -1,0 +1,687 @@
+[
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Sequence advanced"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 4
+    },
+    "expected": "Duplicate sequence"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 3
+    },
+    "expected": "In-session sequence rollback"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-b",
+      "prior_sequence": 4,
+      "current_sequence": 4
+    },
+    "expected": "Session restart"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-b",
+      "prior_sequence": 4,
+      "current_sequence": 3
+    },
+    "expected": "Session restart"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-b",
+      "prior_sequence": 5,
+      "current_sequence": 0
+    },
+    "expected": "Session restart"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 0,
+      "current_sequence": 0
+    },
+    "expected": "Duplicate sequence"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 0,
+      "current_sequence": 1
+    },
+    "expected": "Sequence advanced"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 1,
+      "current_sequence": 0
+    },
+    "expected": "In-session sequence rollback"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 1000000000,
+      "current_sequence": 1000000000
+    },
+    "expected": "Duplicate sequence"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 999999999,
+      "current_sequence": 1000000000
+    },
+    "expected": "Sequence advanced"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 1000000000,
+      "current_sequence": 999999999
+    },
+    "expected": "In-session sequence rollback"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": " run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Sequence advanced"
+  },
+  {
+    "record": {
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "id\u0000junk",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1,
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": true,
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": null,
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": {
+        "a": 1
+      },
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": [
+        "a"
+      ],
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": 1.5,
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "\t\n",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "\u0000junk",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "id\u0000junk",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": 1,
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": true,
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": null,
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": {
+        "a": 1
+      },
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": [
+        "a"
+      ],
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": 1.5,
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "\t\n",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "\u0000junk",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "id\u0000junk",
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": 1,
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": true,
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": null,
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": {
+        "a": 1
+      },
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": [
+        "a"
+      ],
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": 1.5,
+      "prior_sequence": 4,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": "1",
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": "{\"a\": 1}",
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": "01",
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 1.5,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": true,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": false,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": null,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": {
+        "a": 1
+      },
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": [
+        1
+      ],
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": -1,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 1000000001,
+      "current_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": "{\"a\": 1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": "01"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "obs-12",
+      "prior_session": "run-a",
+      "current_session": "run-a",
+      "prior_sequence": 4,
+      "current_sequence": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]
