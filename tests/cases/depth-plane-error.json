@@ -1,0 +1,422 @@
+[
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 89,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema beyond tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 111,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema beyond tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 91,
+      "far_mm": 109,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 100,
+      "far_mm": 100,
+      "reference_mm": 100,
+      "tolerance_mm": 0
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 101,
+      "far_mm": 101,
+      "reference_mm": 100,
+      "tolerance_mm": 0
+    },
+    "expected": "Depth extrema beyond tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 110,
+      "far_mm": 90,
+      "reference_mm": 100,
+      "tolerance_mm": 20
+    },
+    "expected": "Depth bounds reversed"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": -5,
+      "far_mm": 5,
+      "reference_mm": 0,
+      "tolerance_mm": 5
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": -6,
+      "far_mm": 5,
+      "reference_mm": 0,
+      "tolerance_mm": 5
+    },
+    "expected": "Depth extrema beyond tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": -1,
+      "far_mm": -5,
+      "reference_mm": 0,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth bounds reversed"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": -1000000000,
+      "far_mm": 1000000000,
+      "reference_mm": 0,
+      "tolerance_mm": 1000000000
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": -1000000000,
+      "far_mm": 1000000000,
+      "reference_mm": 0,
+      "tolerance_mm": 999999999
+    },
+    "expected": "Depth extrema beyond tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 1000000001,
+      "far_mm": 0,
+      "reference_mm": 0,
+      "tolerance_mm": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 0,
+      "far_mm": 0,
+      "reference_mm": 0,
+      "tolerance_mm": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\t\n",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\u0000junk",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2\u0000junk",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/\u0000junk",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\u0000junk/frame",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/fra me",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "/frame",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/frame/extra",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": 7,
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "{\"k\":1}",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": [
+        "cam/frame-7"
+      ],
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": {
+        "k": "cam/frame-7"
+      },
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": " \tscan/bay-2\n",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10,
+      "note": "bench"
+    },
+    "expected": "Depth extrema within tolerance"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "near_mm": 90,
+      "far_mm": 110,
+      "reference_mm": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "far_mm": 110,
+      "reference_mm": 100,
+      "tolerance_mm": 10
+    },
+    "expected": "Unverified"
+  }
+]

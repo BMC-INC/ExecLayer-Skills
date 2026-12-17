@@ -1,0 +1,472 @@
+[
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 0,
+      "object_far": 10
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 10,
+      "object_far": 10
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 0,
+      "object_far": 0
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 5,
+      "object_far": 15
+    },
+    "expected": "Depth coverage partial"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": -1,
+      "object_far": 10
+    },
+    "expected": "Depth coverage partial"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 10,
+      "object_far": 12
+    },
+    "expected": "Depth coverage partial"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": -2,
+      "object_far": 0
+    },
+    "expected": "Depth coverage partial"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 11,
+      "object_far": 20
+    },
+    "expected": "Depth coverage absent"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 11,
+      "object_far": 11
+    },
+    "expected": "Depth coverage absent"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": -5,
+      "object_far": -1
+    },
+    "expected": "Depth coverage absent"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 10,
+      "sensor_max": 0,
+      "object_near": 0,
+      "object_far": 10
+    },
+    "expected": "Depth span reversed"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 8,
+      "object_far": 3
+    },
+    "expected": "Depth span reversed"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 5,
+      "sensor_max": 5,
+      "object_near": 5,
+      "object_far": 5
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": -10,
+      "sensor_max": -1,
+      "object_near": -10,
+      "object_far": -1
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": -10,
+      "sensor_max": -1,
+      "object_near": -11,
+      "object_far": -10
+    },
+    "expected": "Depth coverage partial"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": -10,
+      "sensor_max": -1,
+      "object_near": -20,
+      "object_far": -11
+    },
+    "expected": "Depth coverage absent"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": -1000000000,
+      "sensor_max": 1000000000,
+      "object_near": -1000000000,
+      "object_far": 1000000000
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 1000000001,
+      "sensor_max": 10,
+      "object_near": 0,
+      "object_far": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\t\n",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\u0000junk",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2\u0000junk",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/\u0000junk",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "\u0000junk/frame",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/fra me",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "/frame",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "cam/frame/extra",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": 7,
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "{\"k\":1}",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": [
+        "cam/frame-7"
+      ],
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": {
+        "k": "cam/frame-7"
+      },
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": " \tscan/bay-2\n",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 8,
+      "note": "bench"
+    },
+    "expected": "Object fully covered"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2,
+      "object_far": {
+        "k": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "sensor_max": 10,
+      "object_near": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scan_id": "scan/bay-2",
+      "sensor_min": 0,
+      "object_near": 2,
+      "object_far": 8
+    },
+    "expected": "Unverified"
+  }
+]
