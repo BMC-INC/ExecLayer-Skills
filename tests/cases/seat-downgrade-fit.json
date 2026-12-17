@@ -1,0 +1,568 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 3,
+      "invited": 0,
+      "new_limit": 3
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 3,
+      "invited": 1,
+      "new_limit": 3
+    },
+    "expected": "Invitations alone exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 0,
+      "new_limit": 3
+    },
+    "expected": "Active seats exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 9,
+      "new_limit": 3
+    },
+    "expected": "Active seats exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 0,
+      "invited": 0,
+      "new_limit": 0
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 0,
+      "invited": 1,
+      "new_limit": 0
+    },
+    "expected": "Invitations alone exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 1,
+      "invited": 0,
+      "new_limit": 0
+    },
+    "expected": "Active seats exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 2,
+      "invited": 1,
+      "new_limit": 3
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 2,
+      "invited": 2,
+      "new_limit": 3
+    },
+    "expected": "Invitations alone exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 1000000000,
+      "invited": 0,
+      "new_limit": 1000000000
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 1000000000,
+      "invited": 1,
+      "new_limit": 1000000000
+    },
+    "expected": "Invitations alone exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 1000000000,
+      "invited": 0,
+      "new_limit": 999999999
+    },
+    "expected": "Active seats exceed the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Seats fit the new limit"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "x\u0000junk",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": " leading",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "trail ",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "{\"part\":1}",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": 1,
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": true,
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": "4",
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": "{\"part\":1}",
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": "[{\"a\":1}]",
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4.0,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": true,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": false,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": [
+        4
+      ],
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": {
+        "n": 4
+      },
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": -1,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 1000000001,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": null,
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "invited": 2,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": "2",
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": "{\"part\":1}",
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": "[{\"a\":1}]",
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2.0,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": true,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": false,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": [
+        2
+      ],
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": {
+        "n": 2
+      },
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": -1,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 1000000001,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": null,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "new_limit": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": "6"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": "{\"part\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": "[{\"a\":1}]"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 6.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": [
+        6
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": {
+        "n": 6
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2,
+      "new_limit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-015",
+      "active": 4,
+      "invited": 2
+    },
+    "expected": "Unverified"
+  }
+]

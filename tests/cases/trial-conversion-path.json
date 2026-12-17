@@ -1,0 +1,559 @@
+[
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted on trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 9,
+      "cancelled_before_end": false
+    },
+    "expected": "Charge before trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 11,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted after trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": null,
+      "cancelled_before_end": false
+    },
+    "expected": "No charge recorded"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": null,
+      "cancelled_before_end": true
+    },
+    "expected": "Cancelled with no charge"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": true
+    },
+    "expected": "Charge recorded after early cancellation"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 9,
+      "cancelled_before_end": true
+    },
+    "expected": "Charge recorded after early cancellation"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 11,
+      "cancelled_before_end": true
+    },
+    "expected": "Charge recorded after early cancellation"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 0,
+      "first_charge": 0,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted on trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 0,
+      "first_charge": 1,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted after trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 1000000000,
+      "first_charge": 1000000000,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted on trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 1000000000,
+      "first_charge": 999999999,
+      "cancelled_before_end": false
+    },
+    "expected": "Charge before trial end"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 0,
+      "first_charge": null,
+      "cancelled_before_end": false
+    },
+    "expected": "No charge recorded"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Converted on trial end"
+  },
+  {
+    "record": {
+      "plan_id": "\t\n",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "\u0000junk",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "x\u0000junk",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": " leading",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "trail ",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "{\"part\":1}",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": 1,
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": true,
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": null,
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": "10",
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": "{\"part\":1}",
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": "[{\"a\":1}]",
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10.0,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": true,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": false,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": [
+        10
+      ],
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": {
+        "n": 10
+      },
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": -1,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 1000000001,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": null,
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "first_charge": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": "10",
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": "{\"part\":1}",
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": "[{\"a\":1}]",
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10.0,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": true,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": false,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": [
+        10
+      ],
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": {
+        "n": 10
+      },
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": -1,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 1000000001,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": "null",
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "cancelled_before_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": "\u0000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10,
+      "cancelled_before_end": {
+        "ok": false
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "plan_id": "plan-018",
+      "trial_end": 10,
+      "first_charge": 10
+    },
+    "expected": "Unverified"
+  }
+]
