@@ -1,0 +1,597 @@
+[
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Mimic target present"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "missing-joint",
+      "reference_exists": false,
+      "mimic_returns": false
+    },
+    "expected": "Mimic target missing"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "wrist",
+      "reference_exists": true,
+      "mimic_returns": true
+    },
+    "expected": "Mimic self-reference"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": true
+    },
+    "expected": "Mimic cycle"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "wrist",
+      "reference_exists": false,
+      "mimic_returns": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "wrist",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": false,
+      "mimic_returns": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow ",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Mimic target present"
+  },
+  {
+    "record": {
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "\t\n",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "\u0000junk",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "id\u0000junk",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": 1,
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": true,
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": null,
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": {
+        "a": 1
+      },
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": [
+        "a"
+      ],
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": 1.5,
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "\t\n",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "\u0000junk",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "id\u0000junk",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": 1,
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": true,
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": null,
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": {
+        "a": 1
+      },
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": [
+        "a"
+      ],
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": 1.5,
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "\t\n",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "\u0000junk",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "id\u0000junk",
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": 1,
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": true,
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": null,
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": {
+        "a": 1
+      },
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": [
+        "a"
+      ],
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": 1.5,
+      "reference_exists": true,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": "true",
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": "false",
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": "{\"a\": true}",
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": 1,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": 0,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": null,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": 1.5,
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": {
+        "a": true
+      },
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": [
+        "true"
+      ],
+      "mimic_returns": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": "{\"a\": true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "model_id": "arm-4",
+      "joint": "wrist",
+      "mimics": "elbow",
+      "reference_exists": true,
+      "mimic_returns": [
+        "true"
+      ]
+    },
+    "expected": "Unverified"
+  }
+]
