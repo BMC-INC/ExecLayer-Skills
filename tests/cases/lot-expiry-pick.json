@@ -1,0 +1,542 @@
+[
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 15,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 14,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life below minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 21,
+      "minimum_days": 0
+    },
+    "expected": "Lot already expired"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 20,
+      "minimum_days": 0
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 20,
+      "minimum_days": 1
+    },
+    "expected": "Shelf life below minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 21,
+      "minimum_days": 100
+    },
+    "expected": "Lot already expired"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 12,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life below minimum"
+  },
+  {
+    "record": {
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\t\n",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000junk",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": " ",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": 1,
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": null,
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": true,
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "\u0000",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "  hold-335\n",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": "1",
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": "{\"a\":1}",
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": true,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": false,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 1.5,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": null,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": [
+        1
+      ],
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": {
+        "a": 1
+      },
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": -1,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 1000000001,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 0,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Lot already expired"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 1000000000,
+      "ship_day": 10,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": "1",
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": "{\"a\":1}",
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": true,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": false,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 1.5,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": null,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": [
+        1
+      ],
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": {
+        "a": 1
+      },
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": -1,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 1000000001,
+      "minimum_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 0,
+      "minimum_days": 5
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 1000000000,
+      "minimum_days": 5
+    },
+    "expected": "Lot already expired"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 0
+    },
+    "expected": "Shelf life meets minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 1000000000
+    },
+    "expected": "Shelf life below minimum"
+  },
+  {
+    "record": {
+      "hold_id": "hold-335",
+      "expiry_day": 20,
+      "ship_day": 10,
+      "minimum_days": 5,
+      "note": "ignored"
+    },
+    "expected": "Shelf life meets minimum"
+  }
+]
