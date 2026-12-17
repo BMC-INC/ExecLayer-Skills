@@ -1,0 +1,496 @@
+[
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 2
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 1
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 2,
+      "rating_b": 8,
+      "allowed_gap": 3
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 8,
+      "rating_b": 2,
+      "allowed_gap": 3
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 8,
+      "rating_b": 2,
+      "allowed_gap": 6
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 8,
+      "rating_b": 2,
+      "allowed_gap": 5
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 0,
+      "rating_b": 0,
+      "allowed_gap": 0
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 0,
+      "rating_b": 1,
+      "allowed_gap": 0
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 0,
+      "rating_b": 10,
+      "allowed_gap": 10
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 0,
+      "rating_b": 10,
+      "allowed_gap": 9
+    },
+    "expected": "Gap exceeds threshold"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 10,
+      "rating_b": 0,
+      "allowed_gap": 10
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 4,
+      "rating_b": 4,
+      "allowed_gap": 0
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 4,
+      "rating_b": 4,
+      "allowed_gap": 10
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "\t\n",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "\u0000junk",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "9bad",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": "\tjudge-1\n",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Within allowed gap"
+  },
+  {
+    "record": {
+      "judge_id": 7,
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": null,
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": null,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": -1,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 11,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": "1",
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": "{\"n\":1}",
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": true,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 1.0,
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": [
+        0
+      ],
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": {
+        "n": 0
+      },
+      "rating_b": 5,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": null,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": -1,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 11,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": "1",
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": "{\"n\":1}",
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": true,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 1.0,
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": [
+        0
+      ],
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": {
+        "n": 0
+      },
+      "allowed_gap": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": [
+        0
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "judge_id": "judge-1",
+      "rating_a": 3,
+      "rating_b": 5,
+      "allowed_gap": {
+        "n": 0
+      }
+    },
+    "expected": "Unverified"
+  }
+]
