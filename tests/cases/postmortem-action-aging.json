@@ -1,0 +1,303 @@
+[
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Closed action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 20,
+      "today": 20
+    },
+    "expected": "Closed action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 21,
+      "today": 21
+    },
+    "expected": "Closed action past deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 21,
+      "today": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": null,
+      "today": 20
+    },
+    "expected": "Open action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": null,
+      "today": 19
+    },
+    "expected": "Open action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": null,
+      "today": 21
+    },
+    "expected": "Open action past deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 9,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 9,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": "15",
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 0,
+      "due_day": 0,
+      "completed_day": null,
+      "today": 0
+    },
+    "expected": "Open action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 0,
+      "due_day": 0,
+      "completed_day": null,
+      "today": 1
+    },
+    "expected": "Open action past deadline"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": -1,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 1000000,
+      "due_day": 1000000,
+      "completed_day": 1000000,
+      "today": 1000000
+    },
+    "expected": "Closed action within deadline"
+  },
+  {
+    "record": {
+      "incident_id": "\t\n",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\u0000junk",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": " ",
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": 7,
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": "{\"v\":1}",
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": {
+        "v": 1
+      },
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": "1",
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": true,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": 1.5,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "created_day": null,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "created_day": 10,
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "act-1",
+      "due_day": 20,
+      "completed_day": 15,
+      "today": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Acknowledgement was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 11,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Acknowledgement was first and missed deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": null,
+      "escalated_at": 10,
+      "deadline_at": 10
+    },
+    "expected": "Escalation was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": null,
+      "escalated_at": 11,
+      "deadline_at": 10
+    },
+    "expected": "Escalation was first and missed deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": 10,
+      "deadline_at": 10
+    },
+    "expected": "Tied response met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 11,
+      "escalated_at": 11,
+      "deadline_at": 10
+    },
+    "expected": "Tied response missed deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": 12,
+      "deadline_at": 10
+    },
+    "expected": "Acknowledgement was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 12,
+      "escalated_at": 10,
+      "deadline_at": 11
+    },
+    "expected": "Escalation was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 12,
+      "escalated_at": 10,
+      "deadline_at": 9
+    },
+    "expected": "Escalation was first and missed deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 20,
+      "escalated_at": 10,
+      "deadline_at": 30
+    },
+    "expected": "Escalation was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": null,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "No response recorded"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "deadline_at": 10
+    },
+    "expected": "No response recorded"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 0,
+      "escalated_at": null,
+      "deadline_at": 0
+    },
+    "expected": "Acknowledgement was first and met deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 1,
+      "escalated_at": null,
+      "deadline_at": 0
+    },
+    "expected": "Acknowledgement was first and missed deadline"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": "10",
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": "10",
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 4102444801,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\t\n",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\u0000junk",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": " ",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": 7,
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "acknowledged_at": 10,
+      "escalated_at": null,
+      "deadline_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "esc-1",
+      "acknowledged_at": 10,
+      "escalated_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

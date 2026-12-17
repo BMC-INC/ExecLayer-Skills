@@ -1,0 +1,288 @@
+[
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Repeat after fix"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": false
+    },
+    "expected": "Continuing incident pattern"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-slow",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unrelated incident pair"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "search",
+      "fix_between": false
+    },
+    "expected": "Unrelated incident pair"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "Disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": false
+    },
+    "expected": "Unrelated incident pair"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full\u0000junk",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "\t\n",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": " disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": false
+    },
+    "expected": "Continuing incident pattern"
+  },
+  {
+    "record": {
+      "incident_id": "\t\n",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "\u0000junk",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": " ",
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": 7,
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "{\"v\":1}",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": {
+        "v": 1
+      },
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": true,
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": 1.5,
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": null,
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "cause_b": "bad token",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cause_a": "disk-full",
+      "cause_b": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incident_id": "sig-1",
+      "cause_a": "disk-full",
+      "service_a": "billing",
+      "service_b": "billing",
+      "fix_between": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
