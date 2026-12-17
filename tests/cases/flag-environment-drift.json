@@ -1,0 +1,230 @@
+[
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Staging value reached production"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "on",
+      "observed_stage": "on"
+    },
+    "expected": "Environments match intent"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "on"
+    },
+    "expected": "Production differs while staging matches"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "on",
+      "observed_stage": "off"
+    },
+    "expected": "Staging differs while production matches"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "other"
+    },
+    "expected": "Production and staging differ from each other and from intent"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "on",
+      "observed_stage": "On"
+    },
+    "expected": "Staging differs while production matches"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off\u0000junk",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": " on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "OFF"
+    },
+    "expected": "Production and staging differ from each other and from intent"
+  },
+  {
+    "record": {
+      "flag_id": "\t\n",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "\u0000junk",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": " ",
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": 7,
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "{\"v\":1}",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": {
+        "v": 1
+      },
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": true,
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": 1.5,
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": null,
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "intended_prod": "bad token",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "intended_prod": "on",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "drift-1",
+      "observed_prod": "off",
+      "observed_stage": "off"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

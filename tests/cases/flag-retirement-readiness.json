@@ -1,0 +1,256 @@
+[
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Retired with code references only"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 4,
+      "config_refs": 4,
+      "retired": false
+    },
+    "expected": "Flag not retired"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 0,
+      "config_refs": 0,
+      "retired": false
+    },
+    "expected": "Flag not retired"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 0,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Retired with no references"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 1,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Retired with code references only"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 0,
+      "config_refs": 1,
+      "retired": true
+    },
+    "expected": "Retired with configuration references only"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 1,
+      "config_refs": 1,
+      "retired": true
+    },
+    "expected": "Retired with code and configuration references"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 1000000000,
+      "config_refs": 1000000000,
+      "retired": true
+    },
+    "expected": "Retired with code and configuration references"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": -1,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": -1,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 1000000001,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "\t\n",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "\u0000junk",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": " ",
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": 7,
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": "{\"v\":1}",
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": {
+        "v": 1
+      },
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": "1",
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": true,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": 1.5,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "code_refs": null,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "code_refs": 2,
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "flag_id": "retire-1",
+      "config_refs": 0,
+      "retired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
