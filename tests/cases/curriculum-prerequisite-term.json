@@ -1,0 +1,461 @@
+[
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": true
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 4,
+      "course_term": 4,
+      "concurrent_allowed": true
+    },
+    "expected": "Same-term prerequisite permitted"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 4,
+      "course_term": 4,
+      "concurrent_allowed": false
+    },
+    "expected": "Same-term prerequisite blocked"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 5,
+      "course_term": 4,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is later"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 5,
+      "course_term": 4,
+      "concurrent_allowed": true
+    },
+    "expected": "Prerequisite term is later"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 0,
+      "course_term": 0,
+      "concurrent_allowed": true
+    },
+    "expected": "Same-term prerequisite permitted"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 0,
+      "course_term": 0,
+      "concurrent_allowed": false
+    },
+    "expected": "Same-term prerequisite blocked"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 0,
+      "course_term": 1,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 1,
+      "course_term": 0,
+      "concurrent_allowed": true
+    },
+    "expected": "Prerequisite term is later"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 1000000000,
+      "course_term": 1000000000,
+      "concurrent_allowed": true
+    },
+    "expected": "Same-term prerequisite permitted"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 999999999,
+      "course_term": 1000000000,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 1000000000,
+      "course_term": 999999999,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is later"
+  },
+  {
+    "record": {
+      "course_id": "north campus",
+      "required_term": 3,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Same-term prerequisite blocked"
+  },
+  {
+    "record": {
+      "course_id": "\t\n",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "\u0000junk",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "   ",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": 7,
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": {
+        "id": "c-1"
+      },
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": [
+        "c-1"
+      ],
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "c",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "course_id": "\tc-101\n",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Prerequisite term is earlier"
+  },
+  {
+    "record": {
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": null,
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": null,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": null,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": -1,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 1000000001,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": "1",
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": "{\"n\":1}",
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 1.0,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": true,
+      "course_term": 3,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": -1,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 1000000001,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": "1",
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": "{\"n\":1}",
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 1.0,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": true,
+      "concurrent_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "course_id": "c-101",
+      "required_term": 2,
+      "course_term": 3,
+      "concurrent_allowed": 0
+    },
+    "expected": "Unverified"
+  }
+]
