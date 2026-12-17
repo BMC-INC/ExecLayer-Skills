@@ -1,0 +1,397 @@
+[
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 9,
+      "period": 4
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 2,
+      "period": 4
+    },
+    "expected": "Phase drift"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 4,
+      "period": 4
+    },
+    "expected": "Phase drift"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 6,
+      "period": 4
+    },
+    "expected": "Phase drift"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 1,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 0,
+      "index_b": 1,
+      "period": 1
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 0,
+      "index_b": 4,
+      "period": 4
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 0,
+      "index_b": 3,
+      "period": 4
+    },
+    "expected": "Phase drift"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 5,
+      "index_b": 1,
+      "period": 4
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1000000000000000,
+      "index_b": 0,
+      "period": 1000000000000000
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 0,
+      "index_b": 1000000000000000,
+      "period": 1000000000000000
+    },
+    "expected": "Same phase"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 0,
+      "index_b": 1,
+      "period": 1000000000000000
+    },
+    "expected": "Phase drift"
+  },
+  {
+    "record": {
+      "series_id": "\t\n",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane\u0000junk",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "\u0000junk",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "/lane",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane/extra",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": 12,
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "{\"scope\":\"ops\"}",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "index_a": 1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": "12",
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": "{\"n\":1}",
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1.5,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": true,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": -1,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1000000000000001,
+      "index_b": 5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": "12",
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": "{\"n\":1}",
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 1.5,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": true,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": -1,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 1000000000000001,
+      "period": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "index_a": 1,
+      "index_b": 5,
+      "period": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

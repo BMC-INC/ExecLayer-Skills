@@ -1,0 +1,388 @@
+[
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Regular step"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1000,
+      "step_ms": 10
+    },
+    "expected": "Duplicate timestamp"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1020,
+      "step_ms": 10
+    },
+    "expected": "Missing samples"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1009,
+      "step_ms": 10
+    },
+    "expected": "Off-grid interval"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1011,
+      "step_ms": 10
+    },
+    "expected": "Off-grid interval"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 999,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1001,
+      "step_ms": 1
+    },
+    "expected": "Regular step"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1002,
+      "step_ms": 1
+    },
+    "expected": "Missing samples"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 0,
+      "next_ms": 0,
+      "step_ms": 10
+    },
+    "expected": "Duplicate timestamp"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 0,
+      "next_ms": 30,
+      "step_ms": 10
+    },
+    "expected": "Missing samples"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 0,
+      "next_ms": 1000000000000000000,
+      "step_ms": 1000000000000000000
+    },
+    "expected": "Regular step"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 0,
+      "next_ms": 1000000000000000000,
+      "step_ms": 500000000000000000
+    },
+    "expected": "Missing samples"
+  },
+  {
+    "record": {
+      "series_id": "\t\n",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane\u0000junk",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "\u0000junk",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "/lane",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane/extra",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": 12,
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "{\"scope\":\"ops\"}",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": "12",
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": "{\"n\":1}",
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1.5,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": true,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": -1,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000000000000000001,
+      "next_ms": 1010,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": "12",
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": "{\"n\":1}",
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1.5,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": true,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": -1,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1000000000000000001,
+      "step_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "prior_ms": 1000,
+      "next_ms": 1010,
+      "step_ms": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

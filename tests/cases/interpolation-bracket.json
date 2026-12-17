@@ -1,0 +1,397 @@
+[
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Endpoint"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 2,
+      "right_time": 2
+    },
+    "expected": "Endpoint"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 1,
+      "right_time": 2
+    },
+    "expected": "Interpolation"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": -1,
+      "right_time": 2
+    },
+    "expected": "Extrapolation"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 3,
+      "right_time": 2
+    },
+    "expected": "Extrapolation"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 5,
+      "target_time": 5,
+      "right_time": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 6,
+      "target_time": 6,
+      "right_time": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 1
+    },
+    "expected": "Endpoint"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 1,
+      "right_time": 1
+    },
+    "expected": "Endpoint"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": -5,
+      "target_time": -3,
+      "right_time": -1
+    },
+    "expected": "Interpolation"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": -5,
+      "target_time": -5,
+      "right_time": -1
+    },
+    "expected": "Endpoint"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": -5,
+      "target_time": -6,
+      "right_time": -1
+    },
+    "expected": "Extrapolation"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": -1000000000000000,
+      "target_time": 0,
+      "right_time": 1000000000000000
+    },
+    "expected": "Interpolation"
+  },
+  {
+    "record": {
+      "series_id": "\t\n",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane\u0000junk",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "\u0000junk",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "/lane",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/lane/extra",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": 12,
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "{\"scope\":\"ops\"}",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": "12",
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": "{\"n\":1}",
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 1.5,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": true,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": -1000000000000001,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 1000000000000001,
+      "target_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": "12",
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": "{\"n\":1}",
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 1.5,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": true,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": -1000000000000001,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 1000000000000001,
+      "right_time": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": -1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_id": "ops/series",
+      "left_time": 0,
+      "target_time": 0,
+      "right_time": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
