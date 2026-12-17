@@ -1,0 +1,445 @@
+[
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Tracking stage advanced"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 3,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Tracking stage repeated"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 4,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Tracking stage regressed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 4,
+      "return_started": true
+    },
+    "expected": "Reverse logistics declared"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 4,
+      "next_stage": 2,
+      "return_started": true
+    },
+    "expected": "Reverse logistics declared"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 1,
+      "next_stage": 2,
+      "return_started": false
+    },
+    "expected": "Tracking stage advanced"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 1,
+      "next_stage": 1,
+      "return_started": false
+    },
+    "expected": "Tracking stage repeated"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 5,
+      "next_stage": 5,
+      "return_started": false
+    },
+    "expected": "Tracking stage repeated"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 5,
+      "next_stage": 4,
+      "return_started": false
+    },
+    "expected": "Tracking stage regressed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 1,
+      "next_stage": 5,
+      "return_started": false
+    },
+    "expected": "Tracking stage advanced"
+  },
+  {
+    "record": {
+      "tracking_id": "\t\n",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "\u0000junk",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1\u0000junk",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": " ",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": 1,
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": true,
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": null,
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": {
+        "id": "x"
+      },
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": [
+        "x"
+      ],
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "{\"id\":\"x\"}",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Tracking stage advanced"
+  },
+  {
+    "record": {
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": "{\"n\":1}",
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": "1",
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 1.0,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": true,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": null,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 0,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 6,
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "next_stage": 3,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": "{\"n\":1}",
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": "1",
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 1.0,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": true,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": null,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 0,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 6,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "return_started": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3,
+      "return_started": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "prior_stage": 2,
+      "next_stage": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

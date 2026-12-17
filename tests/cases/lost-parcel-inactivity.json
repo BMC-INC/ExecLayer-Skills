@@ -1,0 +1,581 @@
+[
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Parcel delivered"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 12,
+      "claim_after_days": 3,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait open"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 13,
+      "claim_after_days": 3,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait elapsed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 14,
+      "claim_after_days": 3,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait elapsed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 10,
+      "claim_after_days": 0,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait elapsed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 9,
+      "claim_after_days": 0,
+      "delivered": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 10,
+      "today": 9,
+      "claim_after_days": 0,
+      "delivered": true
+    },
+    "expected": "Parcel delivered"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 0,
+      "today": 0,
+      "claim_after_days": 1,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait open"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 0,
+      "today": 1000000,
+      "claim_after_days": 1000000,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait elapsed"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 0,
+      "today": 1000000,
+      "claim_after_days": 1000000,
+      "delivered": true
+    },
+    "expected": "Parcel delivered"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1000000,
+      "today": 1000000,
+      "claim_after_days": 1,
+      "delivered": false
+    },
+    "expected": "Inactivity claim wait open"
+  },
+  {
+    "record": {
+      "tracking_id": "\t\n",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "\u0000junk",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1\u0000junk",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": " ",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": 1,
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": true,
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": null,
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": {
+        "id": "x"
+      },
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": [
+        "x"
+      ],
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "{\"id\":\"x\"}",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Parcel delivered"
+  },
+  {
+    "record": {
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": "{\"n\":1}",
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": "1",
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1.0,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": true,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": null,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": -1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1000001,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": "{\"n\":1}",
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": "1",
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 1.0,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": true,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": null,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": -1,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 1000001,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "claim_after_days": 3,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": "{\"n\":1}",
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": "1",
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 1.0,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": true,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": null,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": -1,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 1000001,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "delivered": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3,
+      "delivered": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tracking_id": "track-1",
+      "last_scan_day": 1,
+      "today": 10,
+      "claim_after_days": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
