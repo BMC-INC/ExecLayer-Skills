@@ -1,0 +1,528 @@
+[
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Channel granted"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": true
+    },
+    "expected": "Consent withdrawn"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "blog",
+      "withdrawn": false
+    },
+    "expected": "Channel not granted"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "blog",
+      "withdrawn": true
+    },
+    "expected": "Channel not granted"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": null,
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Consent scope missing"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": null,
+      "target_channel": "newsletter",
+      "withdrawn": true
+    },
+    "expected": "Consent scope missing"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "Newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Channel not granted"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "null",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Channel not granted"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "target_channel": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "withdrawn": false
+    },
+    "expected": "Channel granted"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Channel granted"
+  },
+  {
+    "record": {
+      "story_id": "a",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Channel granted"
+  },
+  {
+    "record": {
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": null,
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\t\n",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\u0000junk",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1\u0000junk",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "{\"story_id\":\"story-1\"}",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": 1,
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": true,
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "Brief-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": " brief-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "brief-1 ",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "\t\n",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "\u0000junk",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter\u0000junk",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": " newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter ",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "{\"a\":\"b\"}",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": 1,
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": true,
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "",
+      "target_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": null,
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "\t\n",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "\u0000junk",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter\u0000junk",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": " newsletter",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter ",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "{\"a\":\"b\"}",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": 1,
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": true,
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "",
+      "withdrawn": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "{\"enabled\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "consent_channel": "newsletter",
+      "target_channel": "newsletter",
+      "withdrawn": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

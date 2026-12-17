@@ -1,0 +1,546 @@
+[
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 0,
+      "discovery_day": 0,
+      "draft_day": 0
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 1000000,
+      "discovery_day": 1000000,
+      "draft_day": 1000000
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 4,
+      "discovery_day": 5,
+      "draft_day": 6
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 4
+    },
+    "expected": "Event after draft"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 4,
+      "draft_day": 5
+    },
+    "expected": "Discovery before event"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 4,
+      "discovery_day": 5,
+      "draft_day": 4
+    },
+    "expected": "Draft before discovery"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 10,
+      "discovery_day": 5,
+      "draft_day": 8
+    },
+    "expected": "Event after draft"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": -1,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "5",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "story_id": "a",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Chronology holds"
+  },
+  {
+    "record": {
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": null,
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\t\n",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "\u0000junk",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1\u0000junk",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "{\"story_id\":\"story-1\"}",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": 1,
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": true,
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "Brief-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": " brief-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "brief-1 ",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": null,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 1000001,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 1.0,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": true,
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "1",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "{\"value\":1}",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "\t\n",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "\u0000junk",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "1\u0000junk",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": "null",
+      "discovery_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": null,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": -1,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 1000001,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 1.0,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": true,
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "1",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "{\"value\":1}",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "\t\n",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "\u0000junk",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "1\u0000junk",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": "null",
+      "draft_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "story_id": "story-1",
+      "event_day": 5,
+      "discovery_day": 5,
+      "draft_day": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
