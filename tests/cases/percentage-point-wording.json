@@ -1,0 +1,573 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 2
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 10000,
+      "stated_points": 100
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 10000,
+      "stated_points": 99
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 10000,
+      "after_bp": 0,
+      "stated_points": -100
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 10000,
+      "after_bp": 0,
+      "stated_points": -99
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 100,
+      "stated_points": 1
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 99,
+      "stated_points": 1
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 50,
+      "stated_points": 1
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 0,
+      "after_bp": 50,
+      "stated_points": 0
+    },
+    "expected": "Percentage-point claim differs"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 500,
+      "after_bp": 300,
+      "stated_points": -2
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 500,
+      "after_bp": 500,
+      "stated_points": 0
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": -101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": -1,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 10001,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "draft_id": "a",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Percentage-point claim matches"
+  },
+  {
+    "record": {
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "{\"draft_id\":\"draft-1\"}",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "Brief-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " brief-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "brief-1 ",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": null,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 10001,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 1.0,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": true,
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "1",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "{\"value\":1}",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "\t\n",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "\u0000junk",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "1\u0000junk",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": "null",
+      "after_bp": 500,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": null,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": -1,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 1.0,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": true,
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "1",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "{\"value\":1}",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "\t\n",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "\u0000junk",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "1\u0000junk",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": "null",
+      "stated_points": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "before_bp": 200,
+      "after_bp": 500,
+      "stated_points": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,375 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure before promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 4,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure coincides with promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 5,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure after promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": null,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure absent"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 0
+    },
+    "expected": "Disclosure coincides with promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 1
+    },
+    "expected": "Disclosure before promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 1000000,
+      "first_promo_offset": 1000000
+    },
+    "expected": "Disclosure coincides with promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 1000000,
+      "first_promo_offset": 999999
+    },
+    "expected": "Disclosure after promotion"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "null",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": -1,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure before promotion"
+  },
+  {
+    "record": {
+      "draft_id": "a",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Disclosure before promotion"
+  },
+  {
+    "record": {
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "{\"draft_id\":\"draft-1\"}",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "Brief-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " brief-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "brief-1 ",
+      "disclosure_offset": 0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 1000001,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 1.0,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": true,
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "1",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "{\"value\":1}",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "\t\n",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "\u0000junk",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": "1\u0000junk",
+      "first_promo_offset": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "disclosure_offset": 0,
+      "first_promo_offset": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

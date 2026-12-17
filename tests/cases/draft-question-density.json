@@ -1,0 +1,573 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 4999
+    },
+    "expected": "Question share above ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5001
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 3,
+      "limit_bp": 3333
+    },
+    "expected": "Question share above ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 3,
+      "limit_bp": 3334
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 0,
+      "sentences": 1,
+      "limit_bp": 0
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 1,
+      "limit_bp": 0
+    },
+    "expected": "Question share above ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 1,
+      "limit_bp": 10000
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 1,
+      "limit_bp": 9999
+    },
+    "expected": "Question share above ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1000000,
+      "sentences": 1000000,
+      "limit_bp": 10000
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 2,
+      "sentences": 1,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 0,
+      "sentences": 0,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": -1,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1000001,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "draft_id": "a",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Question share within ceiling"
+  },
+  {
+    "record": {
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "{\"draft_id\":\"draft-1\"}",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "Brief-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " brief-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "brief-1 ",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": null,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": -1,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1.0,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": true,
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "1",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "{\"value\":1}",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "\t\n",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "\u0000junk",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "1\u0000junk",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": "null",
+      "sentences": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": null,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 1000001,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 1.0,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": true,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "1",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "{\"value\":1}",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "\t\n",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "\u0000junk",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "1\u0000junk",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": "null",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "questions": 1,
+      "sentences": 2,
+      "limit_bp": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
