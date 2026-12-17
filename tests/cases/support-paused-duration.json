@@ -1,0 +1,225 @@
+[
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 90
+    },
+    "expected": "Counted duration verified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 10,
+      "excluded_minutes": 4,
+      "counted_minutes": 90
+    },
+    "expected": "Counted duration does not match"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 10,
+      "excluded_minutes": 20,
+      "counted_minutes": 80
+    },
+    "expected": "Exclusion exceeds customer wait"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 10,
+      "excluded_minutes": 10,
+      "counted_minutes": 90
+    },
+    "expected": "Counted duration verified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 10,
+      "excluded_minutes": 9,
+      "counted_minutes": 91
+    },
+    "expected": "Counted duration verified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 10,
+      "excluded_minutes": 11,
+      "counted_minutes": 89
+    },
+    "expected": "Exclusion exceeds customer wait"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 0,
+      "excluded_minutes": 0,
+      "counted_minutes": 100
+    },
+    "expected": "Counted duration verified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 0,
+      "excluded_minutes": 1,
+      "counted_minutes": 99
+    },
+    "expected": "Exclusion exceeds customer wait"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 50,
+      "customer_wait": 60,
+      "excluded_minutes": 0,
+      "counted_minutes": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 89
+    },
+    "expected": "Counted duration does not match"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 91
+    },
+    "expected": "Counted duration does not match"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 1000000000,
+      "customer_wait": 0,
+      "excluded_minutes": 0,
+      "counted_minutes": 1000000000
+    },
+    "expected": "Counted duration verified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 1000000001,
+      "customer_wait": 0,
+      "excluded_minutes": 0,
+      "counted_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": -1,
+      "customer_wait": 0,
+      "excluded_minutes": 0,
+      "counted_minutes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\t\n",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\u0000junk",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": " sample",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 10,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": "{\"v\":1}",
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": true,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": 1.5,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "excluded_minutes": "1",
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "total_minutes": 100,
+      "customer_wait": 40,
+      "counted_minutes": 90
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"case_id\":\"sample-1\",\"excluded_minutes\":1}",
+    "expected": "Unverified"
+  }
+]

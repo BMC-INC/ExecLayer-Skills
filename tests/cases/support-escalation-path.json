@@ -1,0 +1,205 @@
+[
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Escalated to a higher level"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 1,
+      "highest_level": 3,
+      "transfers": 4
+    },
+    "expected": "Returned after higher escalation"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 2,
+      "highest_level": 3,
+      "transfers": 3
+    },
+    "expected": "Returned after higher escalation"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 1,
+      "highest_level": 1,
+      "transfers": 0
+    },
+    "expected": "No level movement"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 3,
+      "current_level": 1,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "De-escalated from the start"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 3
+    },
+    "expected": "Escalated to a higher level"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 2,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 1,
+      "highest_level": 1,
+      "transfers": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 0,
+      "current_level": 1,
+      "highest_level": 1,
+      "transfers": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 1,
+      "highest_level": 1,
+      "transfers": 0
+    },
+    "expected": "No level movement"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 100,
+      "current_level": 100,
+      "highest_level": 100,
+      "transfers": 0
+    },
+    "expected": "No level movement"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 101,
+      "current_level": 101,
+      "highest_level": 101,
+      "transfers": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 3,
+      "current_level": 2,
+      "highest_level": 2,
+      "transfers": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 2,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": "1",
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "initial_level": "{\"initial_level\":1}",
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\t\n",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\u0000junk",
+      "initial_level": 1,
+      "current_level": 3,
+      "highest_level": 3,
+      "transfers": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"case_id\":\"sample-1\",\"transfers\":2}",
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,185 @@
+[
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Human reply within due time"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 200,
+      "due_at": 200
+    },
+    "expected": "Human reply within due time"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 201,
+      "due_at": 200
+    },
+    "expected": "Human reply late"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": null,
+      "due_at": 200
+    },
+    "expected": "Awaiting human reply"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 250,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Human reply within due time"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 250,
+      "due_at": 200
+    },
+    "expected": "Human reply late"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": null,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Human reply within due time"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 100,
+      "human_reply_at": 100,
+      "due_at": 100
+    },
+    "expected": "Human reply within due time"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 100,
+      "human_reply_at": 101,
+      "due_at": 100
+    },
+    "expected": "Human reply late"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 99,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 99,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 150,
+      "due_at": 99
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": "150",
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 100,
+      "auto_reply_at": "{\"auto_reply_at\":110}",
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\t\n",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "\u0000junk",
+      "opened_at": 100,
+      "auto_reply_at": 110,
+      "human_reply_at": 150,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "case_id": "sample-1",
+      "opened_at": 4102444801,
+      "auto_reply_at": null,
+      "human_reply_at": null,
+      "due_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"case_id\":\"sample-1\",\"human_reply_at\":150}",
+    "expected": "Unverified"
+  }
+]
