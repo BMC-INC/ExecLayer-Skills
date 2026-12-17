@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Delay stays inside period"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 10,
+      "period_end": 20
+    },
+    "expected": "Close date unchanged"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 9,
+      "period_end": 20
+    },
+    "expected": "Close date moved earlier"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 19,
+      "period_end": 20
+    },
+    "expected": "Delay stays inside period"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 21,
+      "period_end": 20
+    },
+    "expected": "Delay crosses period end"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 21,
+      "revised_close": 22,
+      "period_end": 20
+    },
+    "expected": "Delay remains past period end"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 22,
+      "revised_close": 19,
+      "period_end": 20
+    },
+    "expected": "Close date moved earlier"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 20,
+      "revised_close": 21,
+      "period_end": 20
+    },
+    "expected": "Delay crosses period end"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 20,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Close date unchanged"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 0,
+      "revised_close": 1,
+      "period_end": 0
+    },
+    "expected": "Delay crosses period end"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 1000000000,
+      "revised_close": 1000000000,
+      "period_end": 1000000000
+    },
+    "expected": "Close date unchanged"
+  },
+  {
+    "record": {
+      "deal_id": "\t\n",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "\u0000junk",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "{\"id\":1}",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": 1,
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": true,
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": "1",
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": "{\"n\":1}",
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": true,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 1.5,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": [
+        1
+      ],
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": {
+        "n": 1
+      },
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": -1,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 1000000001,
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "revised_close": 20,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": "1",
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": "{\"n\":1}",
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": true,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 1.5,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": [
+        1
+      ],
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": {
+        "n": 1
+      },
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": -1,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 1000000001,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "period_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20,
+      "period_end": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deal_id": "deal-1",
+      "original_close": 10,
+      "revised_close": 20
+    },
+    "expected": "Unverified"
+  }
+]
