@@ -1,0 +1,746 @@
+[
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Pinned by attributed guest"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ada"
+    },
+    "expected": "Pinned by post author"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ada",
+      "pinned_author": "team/ada"
+    },
+    "expected": "Pinned by post author"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/cy"
+    },
+    "expected": "Pinned author is unrelated"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ada",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Pinned author is unrelated"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/a",
+      "reply_author": "team/b",
+      "pinned_author": "team/A"
+    },
+    "expected": "Pinned author is unrelated"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/\u0000ben",
+      "pinned_author": "team/ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": " team/ada ",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ada"
+    },
+    "expected": "Pinned by post author"
+  },
+  {
+    "record": {
+      "post_id": "\t\n",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\u0000junk",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "/name",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "a/b/c",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\u0000x",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "sche d/ok",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\tname",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": 1,
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": null,
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": true,
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "ok",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "{\"scope\":\"a/b\"}",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": {
+        "a": "b/c"
+      },
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": [
+        "a/b"
+      ],
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "\t\n",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "\u0000junk",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "scope/",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "/name",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "a/b/c",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "scope/\u0000x",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "sche d/ok",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "scope/\tname",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": 1,
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": null,
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": true,
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "ok",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "{\"scope\":\"a/b\"}",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": {
+        "a": "b/c"
+      },
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": [
+        "a/b"
+      ],
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "\t\n",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "\u0000junk",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "scope/",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "/name",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "a/b/c",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "scope/\u0000x",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "sche d/ok",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "scope/\tname",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": 1,
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": null,
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": true,
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "ok",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "{\"scope\":\"a/b\"}",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": {
+        "a": "b/c"
+      },
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": [
+        "a/b"
+      ],
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "scope/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "a/b/c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "scope/\u0000x"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "sche d/ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "scope/\tname"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "{\"scope\":\"a/b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": {
+        "a": "b/c"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": [
+        "a/b"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": " \tpost/pin\n",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Pinned by attributed guest"
+  },
+  {
+    "record": {
+      "post_id": "post/pin",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben",
+      "note": "ignored"
+    },
+    "expected": "Pinned by attributed guest"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Pinned by attributed guest"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Pinned by attributed guest"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "post_author": "team/ada",
+      "reply_author": "team/ben",
+      "pinned_author": "team/ben"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

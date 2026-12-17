@@ -1,0 +1,737 @@
+[
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/a"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/b",
+      "original_post": "board/b"
+    },
+    "expected": "Source fallback"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/c",
+      "original_post": "board/b"
+    },
+    "expected": "Unrelated destination"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/c",
+      "original_post": "board/a"
+    },
+    "expected": "Unrelated destination"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a/extra",
+      "original_post": "board/a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/\u0000a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": " board/a ",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "\t\n",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\u0000junk",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "/name",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "a/b/c",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\u0000x",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "sche d/ok",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\tname",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": 1,
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": null,
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": true,
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "ok",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "{\"scope\":\"a/b\"}",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": {
+        "a": "b/c"
+      },
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": [
+        "a/b"
+      ],
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "\t\n",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "\u0000junk",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "scope/",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "/name",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "a/b/c",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "scope/\u0000x",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "sche d/ok",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "scope/\tname",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": 1,
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": null,
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": true,
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "ok",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "{\"scope\":\"a/b\"}",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": {
+        "a": "b/c"
+      },
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": [
+        "a/b"
+      ],
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "\t\n",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "\u0000junk",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "scope/",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "/name",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "a/b/c",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "scope/\u0000x",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "sche d/ok",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "scope/\tname",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": 1,
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": null,
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": true,
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "ok",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "{\"scope\":\"a/b\"}",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": {
+        "a": "b/c"
+      },
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": [
+        "a/b"
+      ],
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "scope/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "a/b/c"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "scope/\u0000x"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "sche d/ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "scope/\tname"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "ok"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "{\"scope\":\"a/b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": {
+        "a": "b/c"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": [
+        "a/b"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": " \tpost/share\n",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "post/share",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b",
+      "note": "ignored"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Direct share target"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_post": "board/a",
+      "resolved_post": "board/a",
+      "original_post": "board/b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

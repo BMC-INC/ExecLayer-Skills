@@ -1,0 +1,878 @@
+[
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1,
+      "sent": 1,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1,
+      "sent": 0,
+      "failed": 1,
+      "pending": 0
+    },
+    "expected": "All targets failed"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 0,
+      "failed": 4,
+      "pending": 0
+    },
+    "expected": "All targets failed"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 2,
+      "sent": 1,
+      "failed": 1,
+      "pending": 0
+    },
+    "expected": "Mixed distribution result"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 1,
+      "failed": 3,
+      "pending": 0
+    },
+    "expected": "Mixed distribution result"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 3,
+      "failed": 0,
+      "pending": 1
+    },
+    "expected": "Distribution still pending"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 1,
+      "failed": 1,
+      "pending": 2
+    },
+    "expected": "Distribution still pending"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1,
+      "sent": 0,
+      "failed": 0,
+      "pending": 1
+    },
+    "expected": "Distribution still pending"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1000000000,
+      "sent": 1000000000,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1000000000,
+      "sent": 0,
+      "failed": 1000000000,
+      "pending": 0
+    },
+    "expected": "All targets failed"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1000000000,
+      "sent": 999999999,
+      "failed": 0,
+      "pending": 1
+    },
+    "expected": "Distribution still pending"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1000000000,
+      "sent": 999999999,
+      "failed": 1,
+      "pending": 0
+    },
+    "expected": "Mixed distribution result"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 2,
+      "sent": 2,
+      "failed": 1,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 0,
+      "sent": 0,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1,
+      "sent": -1,
+      "failed": 1,
+      "pending": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1000000001,
+      "sent": 1,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1,
+      "sent": 0,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 2,
+      "sent": 2,
+      "failed": 0,
+      "pending": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\t\n",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\u0000junk",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "/name",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "a/b/c",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\u0000x",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "sche d/ok",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\tname",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": 1,
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": null,
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": true,
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "ok",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "{\"scope\":\"a/b\"}",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": {
+        "a": "b/c"
+      },
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": [
+        "a/b"
+      ],
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": "1",
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": "{\"a\":1}",
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": {
+        "a": 1
+      },
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": [
+        1
+      ],
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": true,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": false,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": null,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 1.0,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": "\t\n",
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": "\u0000junk",
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": "1",
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": "{\"a\":1}",
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": {
+        "a": 1
+      },
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": [
+        1
+      ],
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": true,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": false,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": null,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 1.0,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": "\t\n",
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": "\u0000junk",
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": "1",
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": "{\"a\":1}",
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": {
+        "a": 1
+      },
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": [
+        1
+      ],
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": true,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": false,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": null,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 1.0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": "\t\n",
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": "\u0000junk",
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": " \tpost/fanout\n",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "post/fanout",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0,
+      "note": "ignored"
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "All targets sent"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "targets": 4,
+      "sent": 4,
+      "failed": 0,
+      "pending": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

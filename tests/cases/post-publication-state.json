@@ -1,0 +1,655 @@
+[
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Post unaccepted"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": true,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": true,
+      "removed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": true,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Post queued"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": true,
+      "published": false,
+      "removed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": true,
+      "published": true,
+      "removed": false
+    },
+    "expected": "Post live"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": true,
+      "published": true,
+      "removed": true
+    },
+    "expected": "Post removed"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": true,
+      "published": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\t\n",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "\u0000junk",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "/name",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "a/b/c",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\u0000x",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "sche d/ok",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "scope/\tname",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": 1,
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": null,
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": true,
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "ok",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "{\"scope\":\"a/b\"}",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": {
+        "a": "b/c"
+      },
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": [
+        "a/b"
+      ],
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "true",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "false",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "\t\n",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "\u0000junk",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": 1,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": 0,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": null,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "true\n",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": "{\"a\":true}",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": {
+        "a": true
+      },
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": [
+        true
+      ],
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": 1.0,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "true",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "false",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "\t\n",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "\u0000junk",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": 1,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": 0,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": null,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "true\n",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": "{\"a\":true}",
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": {
+        "a": true
+      },
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": [
+        true
+      ],
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": 1.0,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "true\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": "{\"a\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "post_id": " \tpost/live\n",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Post unaccepted"
+  },
+  {
+    "record": {
+      "post_id": "post/live",
+      "accepted": false,
+      "published": false,
+      "removed": false,
+      "note": "ignored"
+    },
+    "expected": "Post unaccepted"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Post unaccepted"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Post unaccepted"
+  },
+  {
+    "record": {
+      "post_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "accepted": false,
+      "published": false,
+      "removed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
