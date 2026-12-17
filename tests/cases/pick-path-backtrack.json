@@ -1,0 +1,551 @@
+[
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 1,
+      "end_aisle": 4
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 4,
+      "end_aisle": 4
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 5,
+      "end_aisle": 4
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 0,
+      "end_aisle": 4
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 3,
+      "via_aisle": 8,
+      "end_aisle": 3
+    },
+    "expected": "Path returns to origin"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 3,
+      "via_aisle": 3,
+      "end_aisle": 3
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 0,
+      "via_aisle": 0,
+      "end_aisle": 0
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 2,
+      "via_aisle": 2,
+      "end_aisle": 5
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 2,
+      "via_aisle": 6,
+      "end_aisle": 5
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\t\n",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000junk",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": " ",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": 1,
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": null,
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": true,
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "  pick-345\n",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": "1",
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": "{\"a\":1}",
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": true,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": false,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1.5,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": null,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": [
+        1
+      ],
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": {
+        "a": 1
+      },
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": -1,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1000000001,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 0,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1000000000,
+      "via_aisle": 2,
+      "end_aisle": 4
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": "1",
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": "{\"a\":1}",
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": true,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": false,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 1.5,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": null,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": [
+        1
+      ],
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": {
+        "a": 1
+      },
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": -1,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 1000000001,
+      "end_aisle": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 1000000000,
+      "end_aisle": 4
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 0
+    },
+    "expected": "Path backtracks"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 1000000000
+    },
+    "expected": "Path has no backtrack"
+  },
+  {
+    "record": {
+      "pick_id": "pick-345",
+      "start_aisle": 1,
+      "via_aisle": 2,
+      "end_aisle": 4,
+      "note": "ignored"
+    },
+    "expected": "Path has no backtrack"
+  }
+]

@@ -1,0 +1,431 @@
+[
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Exact item picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-b",
+      "allowed_substitute": "sku-b"
+    },
+    "expected": "Authorized substitute picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-c",
+      "allowed_substitute": "sku-b"
+    },
+    "expected": "Unlisted substitution"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": "sku-b"
+    },
+    "expected": "Exact item picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-b",
+      "allowed_substitute": null
+    },
+    "expected": "Unlisted substitution"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-b\u0000junk",
+      "allowed_substitute": "sku-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-b",
+      "allowed_substitute": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\t\n",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000junk",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": " ",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": 1,
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": null,
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": true,
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "  pick-341\n",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Exact item picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "\t\n",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "\u0000junk",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": " ",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": 1,
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": null,
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": true,
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "\u0000",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "  sku-a\n",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null
+    },
+    "expected": "Exact item picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "\t\n",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "\u0000junk",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": " ",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": 1,
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": null,
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": true,
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "\u0000",
+      "allowed_substitute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "  sku-a\n",
+      "allowed_substitute": null
+    },
+    "expected": "Exact item picked"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": " "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-341",
+      "ordered_sku": "sku-a",
+      "picked_sku": "sku-a",
+      "allowed_substitute": null,
+      "note": "ignored"
+    },
+    "expected": "Exact item picked"
+  }
+]

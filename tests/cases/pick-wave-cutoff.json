@@ -1,0 +1,560 @@
+[
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 200,
+      "cutoff_minute": 200,
+      "packed_minute": 200
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 201,
+      "cutoff_minute": 200,
+      "packed_minute": 201
+    },
+    "expected": "Released after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 150,
+      "packed_minute": 151
+    },
+    "expected": "Packed after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1439,
+      "cutoff_minute": 1439,
+      "packed_minute": 1439
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1439,
+      "cutoff_minute": 1438,
+      "packed_minute": 1439
+    },
+    "expected": "Released after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 0,
+      "cutoff_minute": 0,
+      "packed_minute": 0
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 0,
+      "cutoff_minute": 0,
+      "packed_minute": 1
+    },
+    "expected": "Packed after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1440,
+      "cutoff_minute": 0,
+      "packed_minute": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\t\n",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000junk",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": " ",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": 1,
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": null,
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": true,
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "  pick-343\n",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": "1",
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": "{\"a\":1}",
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": true,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": false,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1.5,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": null,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": [
+        1
+      ],
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": {
+        "a": 1
+      },
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": -1,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1440,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 0,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 1439,
+      "cutoff_minute": 200,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": "1",
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": "{\"a\":1}",
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": true,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": false,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 1.5,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": null,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": [
+        1
+      ],
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": {
+        "a": 1
+      },
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": -1,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 1440,
+      "packed_minute": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 0,
+      "packed_minute": 150
+    },
+    "expected": "Released after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 1439,
+      "packed_minute": 150
+    },
+    "expected": "Packed by cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 1440
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 1439
+    },
+    "expected": "Packed after cutoff"
+  },
+  {
+    "record": {
+      "pick_id": "pick-343",
+      "released_minute": 100,
+      "cutoff_minute": 200,
+      "packed_minute": 150,
+      "note": "ignored"
+    },
+    "expected": "Packed by cutoff"
+  }
+]

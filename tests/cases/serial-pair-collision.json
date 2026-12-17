@@ -1,0 +1,646 @@
+[
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-a",
+      "line_a": 4,
+      "line_b": 4
+    },
+    "expected": "Repeated scan of one line"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-a",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Serial used on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-1",
+      "serial_b": "sn-2",
+      "line_a": 7,
+      "line_b": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b\u0000junk",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\t\n",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000junk",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": " ",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": 1,
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": null,
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": true,
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "\u0000",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "  pick-344\n",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "\t\n",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "\u0000junk",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": " ",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": 1,
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": null,
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": true,
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "\u0000",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "  sn-a\n",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "\t\n",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "\u0000junk",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": " ",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": 1,
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": null,
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": true,
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "\u0000",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "  sn-b\n",
+      "line_a": 1,
+      "line_b": 2
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": "1",
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": "{\"a\":1}",
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": true,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": false,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1.5,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": null,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": [
+        1
+      ],
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": {
+        "a": 1
+      },
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 0,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1000000001,
+      "line_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1000000000,
+      "line_b": 2
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 1000000000
+    },
+    "expected": "Distinct serials on two lines"
+  },
+  {
+    "record": {
+      "pick_id": "pick-344",
+      "serial_a": "sn-a",
+      "serial_b": "sn-b",
+      "line_a": 1,
+      "line_b": 2,
+      "note": "ignored"
+    },
+    "expected": "Distinct serials on two lines"
+  }
+]
