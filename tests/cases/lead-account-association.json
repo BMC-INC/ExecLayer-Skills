@@ -1,0 +1,358 @@
+[
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Exact account domain"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "alias.example",
+      "account_domain": "north.example",
+      "verified_alias": true
+    },
+    "expected": "Approved domain alias"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "alias.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unlinked domain"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": true
+    },
+    "expected": "Exact account domain"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "North.example",
+      "account_domain": "north.example",
+      "verified_alias": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north..example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.exampl3",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unlinked domain"
+  },
+  {
+    "record": {
+      "lead_id": "\t\n",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "\u0000junk",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "{\"id\":1}",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": 1,
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": true,
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "\t\n",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "\u0000junk",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "North.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "{\"d\":1}",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example.",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "-north.example",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": 1,
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "account_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "\t\n",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "\u0000junk",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "North.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north..example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "{\"d\":1}",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example.",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "-north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": 1,
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "verified_alias": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example",
+      "verified_alias": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "contact_domain": "north.example",
+      "account_domain": "north.example"
+    },
+    "expected": "Unverified"
+  }
+]

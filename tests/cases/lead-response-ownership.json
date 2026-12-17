@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Owner responded"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-b",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Assigned backup responded"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-c",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unassigned responder"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "Rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unassigned responder"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": " rep-a ",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Owner responded"
+  },
+  {
+    "record": {
+      "lead_id": "\t\n",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "\u0000junk",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "{\"id\":1}",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": 1,
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": true,
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "\t\n",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "\u0000junk",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "{\"id\":1}",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": 1,
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": true,
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "responding_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "\t\n",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "\u0000junk",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "{\"id\":1}",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": 1,
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": true,
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "backup_rep": "rep-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": "{\"id\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a",
+      "backup_rep": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "assigned_rep": "rep-a",
+      "responding_rep": "rep-a"
+    },
+    "expected": "Unverified"
+  }
+]

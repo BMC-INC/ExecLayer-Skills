@@ -1,0 +1,573 @@
+[
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 80,
+      "intent": 40,
+      "penalty": 10,
+      "reported": 100
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 80,
+      "intent": 40,
+      "penalty": 10,
+      "reported": 110
+    },
+    "expected": "Clamped score differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 0,
+      "intent": 0,
+      "penalty": 1,
+      "reported": 0
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 0,
+      "intent": 0,
+      "penalty": 1,
+      "reported": -1
+    },
+    "expected": "Clamped score differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 100,
+      "intent": 0,
+      "penalty": 0,
+      "reported": 100
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 100,
+      "intent": 1,
+      "penalty": 0,
+      "reported": 100
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 100,
+      "intent": 1,
+      "penalty": 0,
+      "reported": 101
+    },
+    "expected": "Clamped score differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 0,
+      "intent": 0,
+      "penalty": 0,
+      "reported": 0
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 0,
+      "intent": 0,
+      "penalty": 0,
+      "reported": 1
+    },
+    "expected": "Clamped score differs"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 10,
+      "intent": 10,
+      "penalty": 30,
+      "reported": 0
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 50,
+      "intent": 50,
+      "penalty": 0,
+      "reported": 100
+    },
+    "expected": "Clamped score matches"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 50,
+      "intent": 50,
+      "penalty": 0,
+      "reported": 99
+    },
+    "expected": "Clamped score differs"
+  },
+  {
+    "record": {
+      "lead_id": "\t\n",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "\u0000junk",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "{\"id\":1}",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": 1,
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": true,
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": "1",
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": "{\"n\":1}",
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": true,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 1.5,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": [
+        1
+      ],
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": {
+        "n": 1
+      },
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": -1,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 101,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "intent": 30,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": "1",
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": "{\"n\":1}",
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": true,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 1.5,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": [
+        1
+      ],
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": {
+        "n": 1
+      },
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": -1,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 101,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "penalty": 5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": "1",
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": "{\"n\":1}",
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": true,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 1.5,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": [
+        1
+      ],
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": {
+        "n": 1
+      },
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": -1,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 101,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "reported": 45
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5,
+      "reported": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lead_id": "lead-1",
+      "fit": 20,
+      "intent": 30,
+      "penalty": 5
+    },
+    "expected": "Unverified"
+  }
+]
