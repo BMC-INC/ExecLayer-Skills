@@ -1,0 +1,462 @@
+[
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 1,
+      "blocked": 1
+    },
+    "expected": "Fewer jobs are running than capacity"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 3,
+      "blocked": 1
+    },
+    "expected": "Running count exceeds the worker pool"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 5,
+      "blocked": 1
+    },
+    "expected": "Running count exceeds runnable jobs"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 0,
+      "blocked": 5
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 1,
+      "blocked": 5
+    },
+    "expected": "Running count exceeds runnable jobs"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 0,
+      "jobs": 3,
+      "running": 0,
+      "blocked": 0
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 0,
+      "jobs": 3,
+      "running": 1,
+      "blocked": 0
+    },
+    "expected": "Running count exceeds the worker pool"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 4,
+      "jobs": 10,
+      "running": 4,
+      "blocked": 8
+    },
+    "expected": "Running count exceeds runnable jobs"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 4,
+      "jobs": 10,
+      "running": 2,
+      "blocked": 8
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 4,
+      "jobs": 10,
+      "running": 1,
+      "blocked": 8
+    },
+    "expected": "Fewer jobs are running than capacity"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 3,
+      "jobs": 0,
+      "running": 0,
+      "blocked": 0
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 3,
+      "jobs": 0,
+      "running": 0,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 1000000000,
+      "jobs": 1000000000,
+      "running": 1000000000,
+      "blocked": 0
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 999999999,
+      "jobs": 1000000000,
+      "running": 1000000000,
+      "blocked": 0
+    },
+    "expected": "Running count exceeds the worker pool"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 1,
+      "jobs": 1000000000,
+      "running": 0,
+      "blocked": 1000000000
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 5,
+      "jobs": 2,
+      "running": 1,
+      "blocked": 0
+    },
+    "expected": "Fewer jobs are running than capacity"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 5,
+      "jobs": 2,
+      "running": 2,
+      "blocked": 0
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "\t\n",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "\u0000junk",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name\u0000junk",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "/name",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name/extra",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/bad name",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Running count matches available work"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": 12,
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": true,
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "{\"id\":\"ab/name\"}",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "jobs": 5,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "running": 2,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": "8",
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": "{\"n\":8}",
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": true,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 1.5,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": null,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": [
+        8
+      ],
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": -1,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 1000000001,
+      "blocked": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "workers": 2,
+      "jobs": 5,
+      "running": 2,
+      "blocked": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

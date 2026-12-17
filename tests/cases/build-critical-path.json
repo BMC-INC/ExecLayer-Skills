@@ -1,0 +1,518 @@
+[
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 10
+    },
+    "expected": "Reported duration sums the parallel stages"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 8
+    },
+    "expected": "Reported duration disagrees with the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 0,
+      "package_ms": 0,
+      "reported_ms": 0
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 0,
+      "package_ms": 0,
+      "reported_ms": 1
+    },
+    "expected": "Reported duration disagrees with the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 1,
+      "package_ms": 1,
+      "reported_ms": 1
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 1,
+      "package_ms": 1,
+      "reported_ms": 2
+    },
+    "expected": "Reported duration sums the parallel stages"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 5,
+      "package_ms": 5,
+      "reported_ms": 5
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 5,
+      "package_ms": 5,
+      "reported_ms": 10
+    },
+    "expected": "Reported duration sums the parallel stages"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 5,
+      "package_ms": 4,
+      "reported_ms": 5
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 5,
+      "package_ms": 4,
+      "reported_ms": 4
+    },
+    "expected": "Reported duration disagrees with the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 0,
+      "compile_ms": 0,
+      "test_ms": 5,
+      "package_ms": 4,
+      "reported_ms": 9
+    },
+    "expected": "Reported duration sums the parallel stages"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 1,
+      "test_ms": 5,
+      "package_ms": 0,
+      "reported_ms": 7
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 1,
+      "test_ms": 5,
+      "package_ms": 0,
+      "reported_ms": 8
+    },
+    "expected": "Reported duration disagrees with the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1000000000,
+      "compile_ms": 0,
+      "test_ms": 0,
+      "package_ms": 0,
+      "reported_ms": 1000000000
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1000000000,
+      "compile_ms": 0,
+      "test_ms": 0,
+      "package_ms": 0,
+      "reported_ms": 999999999
+    },
+    "expected": "Reported duration disagrees with the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 10,
+      "compile_ms": 20,
+      "test_ms": 30,
+      "package_ms": 30,
+      "reported_ms": 90
+    },
+    "expected": "Reported duration sums the parallel stages"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 10,
+      "compile_ms": 20,
+      "test_ms": 30,
+      "package_ms": 30,
+      "reported_ms": 60
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "\t\n",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "\u0000junk",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name\u0000junk",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "/name",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/name/extra",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/bad name",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Reported duration matches the critical path"
+  },
+  {
+    "record": {
+      "pipeline_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": 12,
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": true,
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "{\"id\":\"ab/name\"}",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": 4,
+      "package_ms": 3,
+      "reported_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pipeline_id": "pipe/app",
+      "prepare_ms": 1,
+      "compile_ms": 2,
+      "test_ms": "{\"ms\":4}",
+      "package_ms": 3,
+      "reported_ms": 7
+    },
+    "expected": "Unverified"
+  }
+]
