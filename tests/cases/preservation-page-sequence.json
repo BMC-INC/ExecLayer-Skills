@@ -1,0 +1,688 @@
+[
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 2
+    },
+    "expected": "Digital images short of page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 4
+    },
+    "expected": "Digital images exceed page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1,
+      "foldouts": 0,
+      "extra_scans": 0,
+      "digital_images": 1
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 2
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1,
+      "foldouts": 2,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 5,
+      "foldouts": 1,
+      "extra_scans": 2,
+      "digital_images": 6
+    },
+    "expected": "Digital images short of page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 0,
+      "extra_scans": 1,
+      "digital_images": 3
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 0,
+      "extra_scans": 1,
+      "digital_images": 2
+    },
+    "expected": "Digital images short of page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 0,
+      "extra_scans": 1,
+      "digital_images": 4
+    },
+    "expected": "Digital images exceed page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1000000000,
+      "foldouts": 0,
+      "extra_scans": 0,
+      "digital_images": 1000000000
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 999999999,
+      "foldouts": 0,
+      "extra_scans": 0,
+      "digital_images": 999999999
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1000000000,
+      "foldouts": 1000000000,
+      "extra_scans": 0,
+      "digital_images": 1000000000
+    },
+    "expected": "Digital images short of page sequence"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3,
+      "note": "memo"
+    },
+    "expected": "Digital images match page sequence"
+  },
+  {
+    "record": {
+      "item_id": "\t\n",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "\u0000junk",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1\u0000junk",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": " ",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": 1,
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": true,
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": null,
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": {
+        "v": 1
+      },
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": [
+        "v"
+      ],
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 0,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1000000001,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": "1",
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 1.5,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": true,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": "{\"n\":1}",
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": null,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": [
+        1
+      ],
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": {
+        "n": 1
+      },
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": -1,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1000000001,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": "1",
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1.5,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": true,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": "{\"n\":1}",
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": null,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": [
+        1
+      ],
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": {
+        "n": 1
+      },
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "extra_scans": 0,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": -1,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 1000000001,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": "1",
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 1.5,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": true,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": "{\"n\":1}",
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": null,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": [
+        1
+      ],
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": {
+        "n": 1
+      },
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "digital_images": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0,
+      "digital_images": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "physical_pages": 2,
+      "foldouts": 1,
+      "extra_scans": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

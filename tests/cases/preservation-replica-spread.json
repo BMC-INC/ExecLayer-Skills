@@ -1,0 +1,668 @@
+[
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 3,
+      "independent_regions": 3,
+      "minimum_regions": 2
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 1,
+      "minimum_regions": 2
+    },
+    "expected": "Region spread below minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 2,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 2,
+      "sites": 3,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 2,
+      "sites": 2,
+      "independent_regions": 3,
+      "minimum_regions": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1,
+      "sites": 1,
+      "independent_regions": 1,
+      "minimum_regions": 1
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1,
+      "sites": 1,
+      "independent_regions": 1,
+      "minimum_regions": 2
+    },
+    "expected": "Region spread below minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1000000000,
+      "sites": 1000000000,
+      "independent_regions": 1000000000,
+      "minimum_regions": 1000000000
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1000000000,
+      "sites": 1000000000,
+      "independent_regions": 999999999,
+      "minimum_regions": 1000000000
+    },
+    "expected": "Region spread below minimum"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 999999999,
+      "sites": 1000000000,
+      "independent_regions": 1,
+      "minimum_regions": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2,
+      "note": "memo"
+    },
+    "expected": "Region spread meets minimum"
+  },
+  {
+    "record": {
+      "item_id": "\t\n",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "\u0000junk",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1\u0000junk",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": " ",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": 1,
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": true,
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": null,
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": {
+        "v": 1
+      },
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": [
+        "v"
+      ],
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 0,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1000000001,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": "1",
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 1.5,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": true,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": "{\"n\":1}",
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": null,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": [
+        1
+      ],
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": {
+        "n": 1
+      },
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 0,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 1000000001,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": "1",
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 1.5,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": true,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": "{\"n\":1}",
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": null,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": [
+        1
+      ],
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": {
+        "n": 1
+      },
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "independent_regions": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 0,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 1000000001,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": "1",
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 1.5,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": true,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": "{\"n\":1}",
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": null,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": [
+        1
+      ],
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": {
+        "n": 1
+      },
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "minimum_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2,
+      "minimum_regions": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "item_id": "sample-1",
+      "copies": 3,
+      "sites": 2,
+      "independent_regions": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
