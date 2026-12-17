@@ -1,0 +1,413 @@
+[
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 5,
+      "deadline_days": 5
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 4,
+      "deadline_days": 5
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 6,
+      "deadline_days": 5
+    },
+    "expected": "Shared work exceeds deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 1,
+      "deadline_days": 0
+    },
+    "expected": "Shared work exceeds deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1,
+      "path_b_days": 0,
+      "shared_days": 5,
+      "deadline_days": 5
+    },
+    "expected": "Path A must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 1,
+      "shared_days": 5,
+      "deadline_days": 5
+    },
+    "expected": "Path B must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1,
+      "path_b_days": 1,
+      "shared_days": 5,
+      "deadline_days": 5
+    },
+    "expected": "Both paths must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 3,
+      "path_b_days": 0,
+      "shared_days": 5,
+      "deadline_days": 6
+    },
+    "expected": "Path A must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 3,
+      "path_b_days": 3,
+      "shared_days": 2,
+      "deadline_days": 5
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 0
+    },
+    "expected": "Path A must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 1,
+      "shared_days": 0,
+      "deadline_days": 0
+    },
+    "expected": "Path B must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1,
+      "path_b_days": 1,
+      "shared_days": 0,
+      "deadline_days": 0
+    },
+    "expected": "Both paths must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 0
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": -1,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1000000000,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Path A must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 1000000001,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": -1,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 1000000000,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Path B must shorten"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 1000000001,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": -1,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 1000000000,
+      "deadline_days": 1
+    },
+    "expected": "Shared work exceeds deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 1000000001,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1000000000
+    },
+    "expected": "Both paths meet deadline"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\t\n",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "\u0000junk",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": "{\"path_a_days\":1}",
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": true,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_b_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "shared_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "deadline_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "project_id": "p-1",
+      "path_a_days": 0,
+      "path_b_days": 0,
+      "shared_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"project_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
