@@ -1,0 +1,768 @@
+[
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": false
+    },
+    "expected": "Grouping differs from the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "reset",
+      "grouped": true
+    },
+    "expected": "Grouping differs from the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "reset",
+      "grouped": false
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "web",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": false
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "web",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping differs from the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "API",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping differs from the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+      "service_b": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+      "code_a": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "code_b": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+      "service_b": "sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+      "code_a": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "code_b": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "grouped": true
+    },
+    "expected": "Grouping differs from the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "\ta1\n",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "\tapi\n",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "\tapi\n",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "\ttimeout\n",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "\ttimeout\n",
+      "grouped": true
+    },
+    "expected": "Grouping matches the fingerprint"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\t\n",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\u0000junk",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1\u0000junk",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "has space",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": 1,
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": true,
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "{\"ok\":1}",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": [
+        "c1"
+      ],
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "\t\n",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "\u0000junk",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "ok\u0000junk",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "{\"ok\":1}",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": 1,
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": true,
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "has space",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "\t\n",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "\u0000junk",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "ok\u0000junk",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "{\"ok\":1}",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": 1,
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": true,
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "has space",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "\t\n",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "\u0000junk",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "ok\u0000junk",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "{\"ok\":1}",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": 1,
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": true,
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "has space",
+      "code_b": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "\t\n",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "\u0000junk",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "ok\u0000junk",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "{\"ok\":1}",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": 1,
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": true,
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "has space",
+      "grouped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "service_a": "api",
+      "service_b": "api",
+      "code_a": "timeout",
+      "code_b": "timeout",
+      "grouped": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

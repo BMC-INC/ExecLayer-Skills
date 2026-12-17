@@ -1,0 +1,637 @@
+[
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": false
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1,
+      "breach": true,
+      "required_run": 3,
+      "fired": false
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 3,
+      "breach": false,
+      "required_run": 3,
+      "fired": false
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 3,
+      "breach": false,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 0,
+      "breach": true,
+      "required_run": 1,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 0,
+      "breach": false,
+      "required_run": 1,
+      "fired": false
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 0,
+      "breach": true,
+      "required_run": 1,
+      "fired": false
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 0,
+      "breach": true,
+      "required_run": 2,
+      "fired": false
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 5,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 5,
+      "breach": true,
+      "required_run": 3,
+      "fired": false
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1000000000,
+      "breach": true,
+      "required_run": 1,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 999999999,
+      "breach": true,
+      "required_run": 1000000000,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 999999999,
+      "breach": true,
+      "required_run": 1000000000,
+      "fired": false
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1000000000,
+      "breach": false,
+      "required_run": 1,
+      "fired": false
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": false,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing differs from the streak"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "\ta1\n",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Firing matches the streak"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\t\n",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\u0000junk",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1\u0000junk",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "has space",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": 1,
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": true,
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "{\"ok\":1}",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": [
+        "c1"
+      ],
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": -1,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1000000001,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": "1",
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": "{\"ok\":1}",
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": true,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 1.5,
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": [
+        1
+      ],
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": {
+        "n": 1
+      },
+      "breach": true,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": "true",
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": "false",
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": 1,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": 0,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": null,
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": "{\"ok\":1}",
+      "required_run": 3,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 0,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 1000000001,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": "1",
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": "{\"ok\":1}",
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": true,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 1.5,
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": [
+        1
+      ],
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": {
+        "n": 1
+      },
+      "fired": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "prior_run": 2,
+      "breach": true,
+      "required_run": 3,
+      "fired": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

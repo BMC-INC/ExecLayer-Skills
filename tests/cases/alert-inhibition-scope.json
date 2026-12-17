@@ -1,0 +1,509 @@
+[
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": false
+    },
+    "expected": "Suppression differs from the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": false,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression differs from the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": false,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": false
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": false,
+      "same_component": true,
+      "suppressed": false
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": false,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression differs from the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": false,
+      "suppressed": false
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": false,
+      "suppressed": true
+    },
+    "expected": "Suppression differs from the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": false,
+      "same_cluster": false,
+      "same_component": false,
+      "suppressed": false
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "\ta1\n",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Suppression matches the parent scope"
+  },
+  {
+    "record": {
+      "signal_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\t\n",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "\u0000junk",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1\u0000junk",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "has space",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": 1,
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": true,
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "{\"ok\":1}",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": [
+        "c1"
+      ],
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": "true",
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": "false",
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": 1,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": 0,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": null,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": "{\"ok\":1}",
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": "true",
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": "false",
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": 1,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": 0,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": null,
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": "{\"ok\":1}",
+      "same_component": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": "true",
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": "false",
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": 1,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": 0,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": null,
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": "{\"ok\":1}",
+      "suppressed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "signal_id": "a1",
+      "parent_active": true,
+      "same_cluster": true,
+      "same_component": true,
+      "suppressed": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]
