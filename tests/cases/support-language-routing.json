@@ -1,0 +1,149 @@
+[
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "en",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Primary language match"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "fr",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Secondary language match"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "de",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Language coverage gap"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "en",
+      "agent_primary": "en",
+      "agent_secondary": "en"
+    },
+    "expected": "Primary language match"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "en",
+      "agent_primary": "en",
+      "agent_secondary": null
+    },
+    "expected": "Primary language match"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "de",
+      "agent_primary": "en",
+      "agent_secondary": null
+    },
+    "expected": "Language coverage gap"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "de",
+      "agent_primary": "en"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "EN",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "\t\n",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "en\u0000",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "e",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "eng",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "de",
+      "agent_primary": "en",
+      "agent_secondary": "fr\u0000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "preferred": "de",
+      "agent_primary": "en",
+      "agent_secondary": "{\"agent_secondary\":\"fr\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\t\n",
+      "preferred": "en",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\u0000junk",
+      "preferred": "en",
+      "agent_primary": "en",
+      "agent_secondary": "fr"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"ticket_id\":\"sample-1\",\"preferred\":\"en\"}",
+    "expected": "Unverified"
+  }
+]

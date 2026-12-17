@@ -1,0 +1,221 @@
+[
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 60
+    },
+    "expected": "Reopen within window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1000,
+      "reopen_window": 60
+    },
+    "expected": "Append at closure"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1001,
+      "reopen_window": 60
+    },
+    "expected": "Reopen within window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1061,
+      "reopen_window": 60
+    },
+    "expected": "New case after window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1000,
+      "reopen_window": 0
+    },
+    "expected": "Append at closure"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1001,
+      "reopen_window": 0
+    },
+    "expected": "New case after window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1001,
+      "reopen_window": 1
+    },
+    "expected": "Reopen within window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1002,
+      "reopen_window": 1
+    },
+    "expected": "New case after window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 999,
+      "reopen_window": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 0,
+      "inbound_at": 1000000000,
+      "reopen_window": 1000000000
+    },
+    "expected": "Reopen within window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 0,
+      "inbound_at": 1000000001,
+      "reopen_window": 1000000000
+    },
+    "expected": "New case after window"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 4102444800,
+      "inbound_at": 4102444800,
+      "reopen_window": 0
+    },
+    "expected": "Append at closure"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 4102444801,
+      "inbound_at": 4102444801,
+      "reopen_window": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": -1,
+      "inbound_at": 1000,
+      "reopen_window": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\t\n",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\u0000junk",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": " sample",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060,
+      "reopen_window": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "closed_at": 1000,
+      "inbound_at": 1060
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"ticket_id\":\"sample-1\",\"reopen_window\":1}",
+    "expected": "Unverified"
+  }
+]

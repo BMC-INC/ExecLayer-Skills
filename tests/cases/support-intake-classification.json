@@ -1,0 +1,176 @@
+[
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 4,
+      "workaround": false
+    },
+    "expected": "Total blockage"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 1,
+      "workaround": false
+    },
+    "expected": "Partial impact"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 3,
+      "workaround": false
+    },
+    "expected": "Partial impact"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 4,
+      "workaround": true
+    },
+    "expected": "Workaround declared"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 0,
+      "workaround": false
+    },
+    "expected": "No blockage"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 0,
+      "blocked_users": 0,
+      "workaround": false
+    },
+    "expected": "No users affected"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 0,
+      "blocked_users": 0,
+      "workaround": true
+    },
+    "expected": "Workaround declared"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 1,
+      "blocked_users": 1,
+      "workaround": false
+    },
+    "expected": "Total blockage"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 1,
+      "blocked_users": 0,
+      "workaround": false
+    },
+    "expected": "No blockage"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 2,
+      "blocked_users": 1,
+      "workaround": false
+    },
+    "expected": "Partial impact"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 5,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": -1,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 1000000000,
+      "blocked_users": 1000000000,
+      "workaround": false
+    },
+    "expected": "Total blockage"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 1000000001,
+      "blocked_users": 0,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 4,
+      "workaround": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": "{\"affected_users\":4}",
+      "blocked_users": 4,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "sample-1",
+      "affected_users": 4,
+      "blocked_users": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\t\n",
+      "affected_users": 4,
+      "blocked_users": 4,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "ticket_id": "\u0000junk",
+      "affected_users": 4,
+      "blocked_users": 4,
+      "workaround": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"ticket_id\":\"sample-1\",\"workaround\":false}",
+    "expected": "Unverified"
+  }
+]
