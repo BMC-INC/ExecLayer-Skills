@@ -1,0 +1,530 @@
+[
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 51,
+      "range_mv": 50,
+      "overrange": true
+    },
+    "expected": "Reading over range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -51,
+      "range_mv": 50,
+      "overrange": true
+    },
+    "expected": "Reading over range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 49,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 51,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Overrange flag mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -100,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Overrange flag mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": true
+    },
+    "expected": "Overrange flag mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -50,
+      "range_mv": 50,
+      "overrange": true
+    },
+    "expected": "Overrange flag mismatch"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 0,
+      "range_mv": 0,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 1,
+      "range_mv": 0,
+      "overrange": true
+    },
+    "expected": "Reading over range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 1000000000,
+      "range_mv": 1000000000,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -1000000000,
+      "range_mv": 1000000000,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -1,
+      "range_mv": 0,
+      "overrange": true
+    },
+    "expected": "Reading over range"
+  },
+  {
+    "record": {
+      "meter_id": " meter-1\t",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Reading inside range"
+  },
+  {
+    "record": {
+      "meter_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\t\n",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "\u0000junk",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1\u0000junk",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "bad id",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": 1,
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": true,
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "{\"id\":\"sample-1\"}",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": "50",
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": "{\"n\":1}",
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": true,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 1.5,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": null,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": [
+        50
+      ],
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": {
+        "n": 50
+      },
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": -1000000001,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 1000000001,
+      "range_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": "50",
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": "{\"n\":1}",
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": true,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 1.5,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": null,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": [
+        50
+      ],
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": {
+        "n": 50
+      },
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": -1,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 1000000001,
+      "overrange": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50,
+      "overrange": "{\"flag\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meter_id": "meter-1",
+      "measured_mv": 50,
+      "range_mv": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
