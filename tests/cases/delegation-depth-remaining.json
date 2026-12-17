@@ -1,0 +1,331 @@
+[
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 1,
+      "child_remaining": 0
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": 0
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 64,
+      "child_remaining": 63
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 64,
+      "child_remaining": 0
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 1,
+      "child_remaining": 1
+    },
+    "expected": "Child consumes no delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": 2
+    },
+    "expected": "Child consumes no delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 64,
+      "child_remaining": 64
+    },
+    "expected": "Child consumes no delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 0,
+      "child_remaining": 0
+    },
+    "expected": "Delegation forbidden"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 0,
+      "child_remaining": 1
+    },
+    "expected": "Delegation forbidden"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 0,
+      "child_remaining": 64
+    },
+    "expected": "Delegation forbidden"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 1,
+      "child_remaining": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": -1,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 65,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": 65
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 0,
+      "child_remaining": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\t\n",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\u0000junk",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1\u0000junk",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "has space",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "-bad",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_remaining": 2,
+      "child_remaining": 1
+    },
+    "expected": "Child consumes delegation depth"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": "1",
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": true,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 1.0,
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": "{\"n\":1}",
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": [],
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": {},
+      "child_remaining": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_remaining": 2,
+      "child_remaining": {}
+    },
+    "expected": "Unverified"
+  }
+]

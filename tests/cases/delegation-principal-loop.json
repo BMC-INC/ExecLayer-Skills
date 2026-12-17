@@ -1,0 +1,451 @@
+[
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/ada",
+      "subdelegate": "team/bea"
+    },
+    "expected": "Direct self-delegation"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/bea"
+    },
+    "expected": "Direct self-delegation"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/ada"
+    },
+    "expected": "Delegation returns to owner"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/ada",
+      "subdelegate": "team/ada"
+    },
+    "expected": "Self-delegation and return to owner"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/Ada",
+      "delegate": "team/ada",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\t\n",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\u0000junk",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1\u0000junk",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "has space",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "-bad",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "\t\n",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "\u0000junk",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada\u0000junk",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada/extra",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/a da",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "\tteam/ada\n",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "\t\n",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "\u0000junk",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea\u0000junk",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "/ada",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/ada/extra",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/a da",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "",
+      "subdelegate": "team/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "\tteam/bea\n",
+      "subdelegate": "team/cy"
+    },
+    "expected": "No delegation loop"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/cy\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "/ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/ada/extra"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "team/a da"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "owner": "team/ada",
+      "delegate": "team/bea",
+      "subdelegate": "\tteam/cy\n"
+    },
+    "expected": "No delegation loop"
+  }
+]

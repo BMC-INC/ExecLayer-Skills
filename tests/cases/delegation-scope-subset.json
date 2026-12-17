@@ -1,0 +1,459 @@
+[
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Child scope within parent"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": false,
+      "child_write": false
+    },
+    "expected": "Child scope within parent"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": false,
+      "parent_write": false,
+      "child_read": false,
+      "child_write": false
+    },
+    "expected": "Child scope within parent"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": true
+    },
+    "expected": "Child scope within parent"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": false,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Child expands read"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": false,
+      "child_read": false,
+      "child_write": true
+    },
+    "expected": "Child expands write"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": false,
+      "parent_write": false,
+      "child_read": true,
+      "child_write": true
+    },
+    "expected": "Child expands read and write"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": false,
+      "parent_write": false,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Child expands read"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\t\n",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "\u0000junk",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1\u0000junk",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "has space",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "-bad",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Child scope within parent"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": "true",
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": "false",
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": 1,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": 0,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": "{\"ok\":true}",
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": null,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": "true",
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": "false",
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": 1,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": 0,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": "{\"ok\":true}",
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": null,
+      "child_read": true,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": "true",
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": "false",
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": 1,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": 0,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": "{\"ok\":true}",
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": null,
+      "child_write": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "grant_id": "g1",
+      "parent_read": true,
+      "parent_write": true,
+      "child_read": true,
+      "child_write": null
+    },
+    "expected": "Unverified"
+  }
+]
