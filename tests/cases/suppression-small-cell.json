@@ -1,0 +1,377 @@
+[
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Small cell is suppressed"
+  },
+  {
+    "record": {
+      "release_id": " rel-1\t",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Small cell is suppressed"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 5,
+      "minimum_display": 5,
+      "displayed": true
+    },
+    "expected": "Cell is displayed at the threshold"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 4,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Small cell is suppressed"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 6,
+      "minimum_display": 5,
+      "displayed": true
+    },
+    "expected": "Cell is displayed at the threshold"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 5,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Display disagrees with the suppression rule"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 4,
+      "minimum_display": 5,
+      "displayed": true
+    },
+    "expected": "Display disagrees with the suppression rule"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 0,
+      "minimum_display": 1,
+      "displayed": false
+    },
+    "expected": "Small cell is suppressed"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 0,
+      "minimum_display": 1,
+      "displayed": true
+    },
+    "expected": "Display disagrees with the suppression rule"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 0,
+      "minimum_display": 0,
+      "displayed": true
+    },
+    "expected": "Cell is displayed at the threshold"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 0,
+      "minimum_display": 0,
+      "displayed": false
+    },
+    "expected": "Display disagrees with the suppression rule"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 1000000000,
+      "minimum_display": 1000000000,
+      "displayed": true
+    },
+    "expected": "Cell is displayed at the threshold"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": -1,
+      "minimum_display": 1,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 0,
+      "minimum_display": -1,
+      "displayed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 1000000001,
+      "minimum_display": 0,
+      "displayed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "id\u0000junk",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": " ",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 1,
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": null,
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "k": 1
+      },
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": "{\"k\":1}",
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": "1",
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 1.5,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": true,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": null,
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "minimum_display": 5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": "{\"k\":1}",
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": "1",
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 1.5,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": true,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": null,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "displayed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5,
+      "displayed": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "observed_count": 3,
+      "minimum_display": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,413 @@
+[
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Rollup moves to a coarser grain"
+  },
+  {
+    "record": {
+      "release_id": " rel-1\t",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Rollup moves to a coarser grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "year",
+      "operation": "rollup"
+    },
+    "expected": "Rollup moves to a coarser grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "month",
+      "target_grain": "year",
+      "operation": "rollup"
+    },
+    "expected": "Rollup moves to a coarser grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "month",
+      "target_grain": "day",
+      "operation": "expansion"
+    },
+    "expected": "Expansion moves to a finer grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "year",
+      "target_grain": "day",
+      "operation": "expansion"
+    },
+    "expected": "Expansion moves to a finer grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "year",
+      "target_grain": "month",
+      "operation": "expansion"
+    },
+    "expected": "Expansion moves to a finer grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "day",
+      "operation": "identity"
+    },
+    "expected": "Identity keeps the same grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "month",
+      "target_grain": "month",
+      "operation": "identity"
+    },
+    "expected": "Identity keeps the same grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "year",
+      "target_grain": "year",
+      "operation": "identity"
+    },
+    "expected": "Identity keeps the same grain"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "expansion"
+    },
+    "expected": "Grain operation disagrees with the direction"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "year",
+      "target_grain": "day",
+      "operation": "rollup"
+    },
+    "expected": "Grain operation disagrees with the direction"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "day",
+      "operation": "rollup"
+    },
+    "expected": "Grain operation disagrees with the direction"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "month",
+      "target_grain": "month",
+      "operation": "expansion"
+    },
+    "expected": "Grain operation disagrees with the direction"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "week",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "Day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "id\u0000junk",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": " ",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 1,
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": null,
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "k": 1
+      },
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "\t\n",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "enum\u0000junk",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": " enum",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "{\"k\":1}",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": 1,
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": null,
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "target_grain": "month",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "\t\n",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "enum\u0000junk",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": " enum",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "{\"k\":1}",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": 1,
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": null,
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "operation": "rollup"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "enum\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": " enum"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month",
+      "operation": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel-1",
+      "source_grain": "day",
+      "target_grain": "month"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
