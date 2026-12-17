@@ -1,0 +1,563 @@
+[
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "search",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool name collides across servers"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "search",
+      "server_a": "srv-a",
+      "server_b": "srv-a"
+    },
+    "expected": "Tool name repeats on one server"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "Search",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-a"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "aa\u0000junk",
+      "name_b": "aa\u0000junk",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\t\n",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\u0000junk",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/\u0000r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1/extra",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "noslash",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": [
+        "ex",
+        "r1"
+      ],
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": 1,
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": true,
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": null,
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "\tex/r1\n",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "{\"a\":1}",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "\t\n",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "\u0000junk",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search\u0000junk",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "bad/name",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": " search ",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "{\"a\":1}",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "\t\n",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "\u0000junk",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup\u0000junk",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "bad/name",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": " lookup ",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "{\"a\":1}",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "\t\n",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "\u0000junk",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a\u0000junk",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "bad/name",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": " srv-a ",
+      "server_b": "srv-b"
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": " srv-b "
+    },
+    "expected": "Tool names do not collide"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "name_a": "search",
+      "name_b": "lookup",
+      "server_a": "srv-a",
+      "server_b": "srv-b"
+    },
+    "expected": "Unverified"
+  }
+]

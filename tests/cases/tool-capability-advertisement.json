@@ -1,0 +1,508 @@
+[
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Listed capability is invocable"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": false,
+      "invocable": true
+    },
+    "expected": "Invocable tool is hidden from discovery"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": false,
+      "discoverable": false,
+      "invocable": true
+    },
+    "expected": "Invocable tool is hidden from discovery"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": false
+    },
+    "expected": "Listed capability is not invocable"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": false,
+      "invocable": false
+    },
+    "expected": "Listed capability is not invocable"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": false,
+      "discoverable": false,
+      "invocable": false
+    },
+    "expected": "Capability is not listed"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": false,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": false,
+      "discoverable": true,
+      "invocable": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\t\n",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "\u0000junk",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/\u0000r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1/extra",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "noslash",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": [
+        "ex",
+        "r1"
+      ],
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": 1,
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": true,
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": null,
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Listed capability is invocable"
+  },
+  {
+    "record": {
+      "tool_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Listed capability is invocable"
+  },
+  {
+    "record": {
+      "tool_id": "\tex/r1\n",
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Listed capability is invocable"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "{\"a\":1}",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "true",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "false",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": 1,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": 0,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": null,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "\t\n",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "\u0000junk",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": "{\"ok\":true}",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "{\"a\":1}",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "true",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "false",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": 1,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": 0,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": null,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "\t\n",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "\u0000junk",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": "{\"ok\":true}",
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true,
+      "invocable": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "tool_id": "ex/r1",
+      "declared": true,
+      "discoverable": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "declared": true,
+      "discoverable": true,
+      "invocable": true
+    },
+    "expected": "Unverified"
+  }
+]
