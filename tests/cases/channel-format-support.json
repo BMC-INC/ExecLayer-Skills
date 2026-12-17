@@ -1,0 +1,366 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "text",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Format is not supported"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "video",
+      "allowed_first": "video",
+      "allowed_second": null
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": null,
+      "allowed_second": "image"
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "text",
+      "allowed_first": "image",
+      "allowed_second": null
+    },
+    "expected": "Format is not supported"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "image"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": null,
+      "allowed_second": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "audio",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "IMAGE",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": "image"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "  batch-a\n",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video",
+      "note": "ignore-me"
+    },
+    "expected": "Format is supported"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a\u0000junk",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "bad id",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1.5,
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "n": 1
+      },
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"n\":1}",
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_kind": "image",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "\t\n",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "\u0000junk",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "image\u0000junk",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "bad id",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": 1,
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": 1.5,
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": true,
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": [
+        "x"
+      ],
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": {
+        "n": 1
+      },
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": "{\"n\":1}",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "asset_kind": null,
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "allowed_first": "image",
+      "allowed_second": "video"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

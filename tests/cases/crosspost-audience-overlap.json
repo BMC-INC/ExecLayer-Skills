@@ -1,0 +1,834 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 3333
+    },
+    "expected": "Overlap above the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 3334
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 0,
+      "first_size": 4,
+      "second_size": 4,
+      "limit_bp": 0
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 1,
+      "second_size": 1,
+      "limit_bp": 0
+    },
+    "expected": "Overlap above the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 1,
+      "second_size": 1,
+      "limit_bp": 10000
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 1,
+      "second_size": 1,
+      "limit_bp": 9999
+    },
+    "expected": "Overlap above the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 3,
+      "first_size": 2,
+      "second_size": 5,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 0,
+      "first_size": 0,
+      "second_size": 0,
+      "limit_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 0,
+      "first_size": 0,
+      "second_size": 5,
+      "limit_bp": 0
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 2,
+      "first_size": 2,
+      "second_size": 0,
+      "limit_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 5,
+      "first_size": 5,
+      "second_size": 5,
+      "limit_bp": 10000
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "  batch-a\n",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000,
+      "note": "ignore-me"
+    },
+    "expected": "Overlap within the limit"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a\u0000junk",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "bad id",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1.5,
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "n": 1
+      },
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"n\":1}",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": -1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1000000001,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": "1",
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1.5,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": true,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": false,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": null,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": [
+        1
+      ],
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": {
+        "n": 1
+      },
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": "{\"n\":1}",
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": "\t\n",
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": "\u0000junk",
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": -1,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 1000000001,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": "2",
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 1.5,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": true,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": false,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": null,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": [
+        1
+      ],
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": {
+        "n": 1
+      },
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": "{\"n\":1}",
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": "\t\n",
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": "\u0000junk",
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "second_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": -1,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 1000000001,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": "2",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 1.5,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": true,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": false,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": null,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": [
+        1
+      ],
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": {
+        "n": 1
+      },
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": "{\"n\":1}",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": "\t\n",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": "\u0000junk",
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "limit_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": "5000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2,
+      "limit_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "shared": 1,
+      "first_size": 2,
+      "second_size": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

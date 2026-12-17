@@ -1,0 +1,652 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 99,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published before the original"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 100,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 109,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 110,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 111,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 100,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 99,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published before the original"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 101,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 1430,
+      "copy_minute": 1439,
+      "hold_minutes": 20
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 0,
+      "copy_minute": 0,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 0,
+      "copy_minute": 0,
+      "hold_minutes": 1
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 1439,
+      "copy_minute": 1439,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published after the hold"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 1439,
+      "copy_minute": 1438,
+      "hold_minutes": 0
+    },
+    "expected": "Copy published before the original"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 1440,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "  batch-a\n",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10,
+      "note": "ignore-me"
+    },
+    "expected": "Copy published during the hold"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a\u0000junk",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "bad id",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1.5,
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": [
+        "x"
+      ],
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": {
+        "n": 1
+      },
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"n\":1}",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": -1,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 1440,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": "100",
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 1.5,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": true,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": false,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": null,
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": [
+        1
+      ],
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": {
+        "n": 1
+      },
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": "{\"n\":1}",
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": "\t\n",
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": "\u0000junk",
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "copy_minute": 105,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": -1,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": "105",
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 1.5,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": true,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": false,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": null,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": [
+        1
+      ],
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": {
+        "n": 1
+      },
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": "{\"n\":1}",
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": "\t\n",
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": "\u0000junk",
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "hold_minutes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 1440
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105,
+      "hold_minutes": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-a",
+      "origin_minute": 100,
+      "copy_minute": 105
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
