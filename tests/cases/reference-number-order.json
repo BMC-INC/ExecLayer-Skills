@@ -1,0 +1,286 @@
+[
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "First appearance uses the next number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 5,
+      "first_appearance": true
+    },
+    "expected": "First appearance uses the next number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 4,
+      "first_appearance": true
+    },
+    "expected": "First appearance number is out of sequence"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 6,
+      "first_appearance": true
+    },
+    "expected": "First appearance number is out of sequence"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 4,
+      "first_appearance": false
+    },
+    "expected": "Repeat uses a prior number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 1,
+      "first_appearance": false
+    },
+    "expected": "Repeat uses a prior number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 4,
+      "current_number": 5,
+      "first_appearance": false
+    },
+    "expected": "Repeat number is not a prior number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 2,
+      "first_appearance": true
+    },
+    "expected": "First appearance number is out of sequence"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 0,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 1000000000,
+      "current_number": 1000000001,
+      "first_appearance": true
+    },
+    "expected": "First appearance uses the next number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1000000002,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": -1,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 1000000001,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 1,
+      "current_number": 1,
+      "first_appearance": false
+    },
+    "expected": "Repeat uses a prior number"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 1,
+      "current_number": 2,
+      "first_appearance": false
+    },
+    "expected": "Repeat number is not a prior number"
+  },
+  {
+    "record": {
+      "reference_id": "\t\n",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\u0000junk",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "First appearance uses the next number"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "First appearance uses the next number"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": "{\"n\":1}",
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": "1",
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1.5,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": true,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "current_number": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_highest": 0,
+      "current_number": 1,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "previous_highest": 0,
+      "first_appearance": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

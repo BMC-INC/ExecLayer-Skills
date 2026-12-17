@@ -1,0 +1,206 @@
+[
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 19,
+      "submitted_day": 25
+    },
+    "expected": "Access precedes publication"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 22,
+      "submitted_day": 21
+    },
+    "expected": "Submission precedes access"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 21,
+      "submitted_day": 21
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 19
+    },
+    "expected": "Submission precedes access"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 1,
+      "accessed_day": 1,
+      "submitted_day": 1
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 0,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 100000000,
+      "accessed_day": 100000000,
+      "submitted_day": 100000000
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 100000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 19,
+      "submitted_day": 20
+    },
+    "expected": "Access precedes publication"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 21,
+      "submitted_day": 22
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "\t\n",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "\u0000junk",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Publication, access and submission are in order"
+  },
+  {
+    "record": {
+      "reference_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": "{\"n\":1}",
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": "1",
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": 1.5,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "accessed_day": true,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "published_day": 20,
+      "accessed_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "reference_id": "sample-1",
+      "published_day": 20,
+      "submitted_day": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
