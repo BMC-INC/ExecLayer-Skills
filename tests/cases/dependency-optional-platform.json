@@ -1,0 +1,520 @@
+[
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Optional foreign dependency omitted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "linux",
+      "optional": false,
+      "installed": true
+    },
+    "expected": "Dependency is installed"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "linux",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Dependency omission is not permitted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": false,
+      "installed": false
+    },
+    "expected": "Dependency omission is not permitted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "linux",
+      "optional": false,
+      "installed": false
+    },
+    "expected": "Dependency omission is not permitted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": true
+    },
+    "expected": "Dependency is installed"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": " linux ",
+      "dependency_os": " darwin ",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Optional foreign dependency omitted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "Linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "linux-gnu",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\u0000junk",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name\u0000junk",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "/name",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name/extra",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/bad name",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Optional foreign dependency omitted"
+  },
+  {
+    "record": {
+      "release_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Optional foreign dependency omitted"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 12,
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "{\"id\":\"ab/name\"}",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": "true",
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": "false",
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": "{\"on\":true}",
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": 1,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": 0,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": null,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": [
+        true
+      ],
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "\t\n",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "\u0000junk",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux\u0000junk",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": 1,
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": true,
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": null,
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "{\"v\":\"linux\"}",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "\t\n",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "\u0000junk",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin\u0000junk",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": 1,
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": true,
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": null,
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "{\"v\":\"darwin\"}",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "optional": true,
+      "installed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "target_os": "linux",
+      "dependency_os": "darwin",
+      "optional": true,
+      "installed": "{\"installed\":false}"
+    },
+    "expected": "Unverified"
+  }
+]

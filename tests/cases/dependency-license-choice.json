@@ -1,0 +1,399 @@
+[
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": false
+    },
+    "expected": "License expression rejected"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": false,
+      "allowed_b": true
+    },
+    "expected": "License expression rejected"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": false,
+      "allowed_b": false
+    },
+    "expected": "License expression rejected"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "or",
+      "allowed_a": false,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "or",
+      "allowed_a": true,
+      "allowed_b": false
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "or",
+      "allowed_a": false,
+      "allowed_b": false
+    },
+    "expected": "License expression rejected"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "or",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": " and ",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "AND",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "xor",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\t\n",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "\u0000junk",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name\u0000junk",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "/name",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/name/extra",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/bad name",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "License expression accepted"
+  },
+  {
+    "record": {
+      "release_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": 12,
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": true,
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "{\"id\":\"ab/name\"}",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": "true",
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": "false",
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": "{\"on\":true}",
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": 1,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": 0,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": null,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": [
+        true
+      ],
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "\t\n",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "\u0000junk",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and\u0000junk",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": 1,
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": true,
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": null,
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "{\"v\":\"and\"}",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "allowed_a": true,
+      "allowed_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "release_id": "rel/app",
+      "mode": "and",
+      "allowed_a": true,
+      "allowed_b": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  }
+]
