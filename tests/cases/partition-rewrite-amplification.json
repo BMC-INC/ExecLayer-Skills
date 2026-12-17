@@ -1,0 +1,379 @@
+[
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 5,
+      "limit": 3
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 7,
+      "limit": 3
+    },
+    "expected": "Amplification above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 0,
+      "rewritten_bytes": 0,
+      "limit": 1
+    },
+    "expected": "No rewrite"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 0,
+      "rewritten_bytes": 4,
+      "limit": 3
+    },
+    "expected": "Rewrite without changes"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 4,
+      "rewritten_bytes": 4,
+      "limit": 1
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 4,
+      "rewritten_bytes": 5,
+      "limit": 1
+    },
+    "expected": "Amplification above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 1,
+      "rewritten_bytes": 1000000,
+      "limit": 1000000
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 1,
+      "rewritten_bytes": 1000001,
+      "limit": 1000000
+    },
+    "expected": "Amplification above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 1000000000,
+      "rewritten_bytes": 1000000000,
+      "limit": 1
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 8,
+      "rewritten_bytes": 3,
+      "limit": 1
+    },
+    "expected": "Amplification within limit"
+  },
+  {
+    "record": {
+      "partition_id": "\t\n",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane\u0000junk",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "\u0000junk",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane/extra",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": 12,
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "{\"scope\":\"ops\"}",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": "12",
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": "{\"n\":1}",
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 1.5,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": true,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": -1,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 1000000001,
+      "rewritten_bytes": 6,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": "12",
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": "{\"n\":1}",
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 1.5,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": true,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": -1,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 1000000001,
+      "limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "changed_bytes": 2,
+      "rewritten_bytes": 6,
+      "limit": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

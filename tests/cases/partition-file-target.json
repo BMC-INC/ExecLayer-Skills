@@ -1,0 +1,388 @@
+[
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 9,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 11,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Fewer files than target requires"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 11,
+      "target_bytes": 10,
+      "files": 2
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 11,
+      "target_bytes": 10,
+      "files": 3
+    },
+    "expected": "More files than target requires"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 0,
+      "target_bytes": 10,
+      "files": 0
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 0,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "More files than target requires"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1,
+      "target_bytes": 10,
+      "files": 0
+    },
+    "expected": "Fewer files than target requires"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1,
+      "target_bytes": 1,
+      "files": 1
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1000000000000000,
+      "target_bytes": 1000000000000000,
+      "files": 1
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1000000000000000,
+      "target_bytes": 1,
+      "files": 1000000000000000
+    },
+    "expected": "File count matches target"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1000000000000000,
+      "target_bytes": 1,
+      "files": 999999999999999
+    },
+    "expected": "Fewer files than target requires"
+  },
+  {
+    "record": {
+      "partition_id": "\t\n",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane\u0000junk",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "\u0000junk",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane/extra",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": 12,
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "{\"scope\":\"ops\"}",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": "12",
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": "{\"n\":1}",
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1.5,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": true,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": -1,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 1000000000000001,
+      "target_bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": "12",
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": "{\"n\":1}",
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 1.5,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": true,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 0,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 1000000000000001,
+      "files": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "bytes": 10,
+      "target_bytes": 10,
+      "files": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

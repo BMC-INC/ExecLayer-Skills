@@ -1,0 +1,397 @@
+[
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 5,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 7,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Skew above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 0,
+      "smallest": 0,
+      "ratio_limit": 1
+    },
+    "expected": "Both partitions empty"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1,
+      "smallest": 0,
+      "ratio_limit": 1000000
+    },
+    "expected": "Empty partition present"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 4,
+      "smallest": 4,
+      "ratio_limit": 1
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 5,
+      "smallest": 4,
+      "ratio_limit": 1
+    },
+    "expected": "Skew above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 3,
+      "smallest": 4,
+      "ratio_limit": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1000000,
+      "smallest": 1,
+      "ratio_limit": 1000000
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1000001,
+      "smallest": 1,
+      "ratio_limit": 1000000
+    },
+    "expected": "Skew above limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1000000000,
+      "smallest": 1000000000,
+      "ratio_limit": 1
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1000000000,
+      "smallest": 1000,
+      "ratio_limit": 1000000
+    },
+    "expected": "Skew within limit"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 999000001,
+      "smallest": 999,
+      "ratio_limit": 1000000
+    },
+    "expected": "Skew above limit"
+  },
+  {
+    "record": {
+      "partition_id": "\t\n",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane\u0000junk",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "\u0000junk",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane/extra",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": 12,
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "{\"scope\":\"ops\"}",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": "12",
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": "{\"n\":1}",
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1.5,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": true,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": -1,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 1000000001,
+      "smallest": 2,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": "12",
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": "{\"n\":1}",
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 1.5,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": true,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": -1,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 1000000001,
+      "ratio_limit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partition_id": "ops/lane",
+      "largest": 6,
+      "smallest": 2,
+      "ratio_limit": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
