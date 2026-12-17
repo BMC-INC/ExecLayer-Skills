@@ -1,0 +1,406 @@
+[
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Effect follows cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1,
+      "effect_sequence": 2,
+      "same_stream": true
+    },
+    "expected": "Effect follows cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1,
+      "effect_sequence": 1000000000,
+      "same_stream": true
+    },
+    "expected": "Effect follows cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 999999999,
+      "effect_sequence": 1000000000,
+      "same_stream": true
+    },
+    "expected": "Effect follows cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 5,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Effect ties cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1,
+      "effect_sequence": 1,
+      "same_stream": true
+    },
+    "expected": "Effect ties cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 5,
+      "effect_sequence": 4,
+      "same_stream": true
+    },
+    "expected": "Effect precedes cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1000000000,
+      "effect_sequence": 1,
+      "same_stream": true
+    },
+    "expected": "Effect precedes cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 9,
+      "same_stream": false
+    },
+    "expected": "Cross-stream pair"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 5,
+      "effect_sequence": 4,
+      "same_stream": false
+    },
+    "expected": "Cross-stream pair"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 5,
+      "effect_sequence": 5,
+      "same_stream": false
+    },
+    "expected": "Cross-stream pair"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 0,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 1000000001,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1000000001,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\t\n",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "\u0000junk",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1\u0000junk",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "has space",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "-bad",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Effect follows cause"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": "1",
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": true,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 1.0,
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": "{\"n\":1}",
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": [],
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": {},
+      "effect_sequence": 5,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": "1",
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": true,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 1.0,
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": "{\"n\":1}",
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": [],
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": {},
+      "same_stream": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "record_id": "rec-1",
+      "cause_sequence": 4,
+      "effect_sequence": 5,
+      "same_stream": null
+    },
+    "expected": "Unverified"
+  }
+]
