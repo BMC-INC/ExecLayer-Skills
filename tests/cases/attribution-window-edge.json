@@ -1,0 +1,710 @@
+[
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 100,
+      "window_seconds": 10
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 111,
+      "window_seconds": 10
+    },
+    "expected": "Action after attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 99,
+      "window_seconds": 10
+    },
+    "expected": "Action before click"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 5,
+      "action_second": 5,
+      "window_seconds": 0
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 5,
+      "action_second": 6,
+      "window_seconds": 0
+    },
+    "expected": "Action after attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 5,
+      "action_second": 4,
+      "window_seconds": 0
+    },
+    "expected": "Action before click"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": 0,
+      "window_seconds": 0
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": 1,
+      "window_seconds": 0
+    },
+    "expected": "Action after attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 4102444800,
+      "action_second": 4102444800,
+      "window_seconds": 0
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 4102444800,
+      "action_second": 4102444800,
+      "window_seconds": 4102444800
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 4102444799,
+      "action_second": 4102444800,
+      "window_seconds": 0
+    },
+    "expected": "Action after attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 4102444799,
+      "action_second": 4102444800,
+      "window_seconds": 1
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": -1,
+      "action_second": 0,
+      "window_seconds": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": -1,
+      "window_seconds": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": 0,
+      "window_seconds": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 4102444801,
+      "action_second": 0,
+      "window_seconds": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": 4102444801,
+      "window_seconds": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 0,
+      "action_second": 0,
+      "window_seconds": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 10,
+      "action_second": 20,
+      "window_seconds": 9
+    },
+    "expected": "Action after attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 10,
+      "action_second": 19,
+      "window_seconds": 9
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "/name",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "a/b/c",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/\u0000x",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "sche d/ok",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/\tname",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": null,
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "ok",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"scope\":\"a/b\"}",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": {
+        "a": "b/c"
+      },
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": [
+        "a/b"
+      ],
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": "1",
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": "{\"a\":1}",
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": {
+        "a": 1
+      },
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": [
+        1
+      ],
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": true,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": false,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": null,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 1.0,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": "\t\n",
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": "\u0000junk",
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": "1",
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": "{\"a\":1}",
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": {
+        "a": 1
+      },
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": [
+        1
+      ],
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": true,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": false,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": null,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 1.0,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": "\t\n",
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": "\u0000junk",
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " \texp/attr\n",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/attr",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10,
+      "note": "ignored"
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Action inside attribution window"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "click_second": 100,
+      "action_second": 110,
+      "window_seconds": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

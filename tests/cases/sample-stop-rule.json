@@ -1,0 +1,718 @@
+[
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 0,
+      "planned": 1,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 0,
+      "planned": 1,
+      "stopped": false
+    },
+    "expected": "Collection still open"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 10,
+      "planned": 10,
+      "stopped": true
+    },
+    "expected": "Target reached"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 10,
+      "planned": 10,
+      "stopped": false
+    },
+    "expected": "Target reached"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 11,
+      "planned": 10,
+      "stopped": false
+    },
+    "expected": "Collection beyond plan"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 11,
+      "planned": 10,
+      "stopped": true
+    },
+    "expected": "Collection beyond plan"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 99,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 100,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Target reached"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 101,
+      "planned": 100,
+      "stopped": false
+    },
+    "expected": "Collection beyond plan"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 999999999,
+      "planned": 1000000000,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1000000000,
+      "planned": 1000000000,
+      "stopped": false
+    },
+    "expected": "Target reached"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1000000000,
+      "planned": 999999999,
+      "stopped": false
+    },
+    "expected": "Collection beyond plan"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 0,
+      "planned": 1000000000,
+      "stopped": false
+    },
+    "expected": "Collection still open"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": -1,
+      "planned": 1,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 0,
+      "planned": 0,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 0,
+      "planned": 1000000001,
+      "stopped": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1000000001,
+      "planned": 1,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1,
+      "planned": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1,
+      "planned": 1,
+      "stopped": true
+    },
+    "expected": "Target reached"
+  },
+  {
+    "record": {
+      "experiment_id": "\t\n",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "\u0000junk",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "/name",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "a/b/c",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/\u0000x",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "sche d/ok",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "scope/\tname",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": 1,
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": null,
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": true,
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "ok",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "{\"scope\":\"a/b\"}",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": {
+        "a": "b/c"
+      },
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": [
+        "a/b"
+      ],
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": "1",
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": "{\"a\":1}",
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": {
+        "a": 1
+      },
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": [
+        1
+      ],
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": true,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": false,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": null,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 1.0,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": "\t\n",
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": "\u0000junk",
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": "1",
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": "{\"a\":1}",
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": {
+        "a": 1
+      },
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": [
+        1
+      ],
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": true,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": false,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": null,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 1.0,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": "\t\n",
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": "\u0000junk",
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "true\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": "{\"a\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": {
+        "a": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "experiment_id": " \texp/stop\n",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "exp/stop",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true,
+      "note": "ignored"
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Early stop"
+  },
+  {
+    "record": {
+      "experiment_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": 40,
+      "planned": 100,
+      "stopped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
