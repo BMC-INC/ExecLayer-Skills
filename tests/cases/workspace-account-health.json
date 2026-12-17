@@ -1,0 +1,376 @@
+[
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Open blocker"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": true,
+      "open_blocker": false,
+      "renewal_due": true
+    },
+    "expected": "Renewal with declining use"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": true,
+      "open_blocker": false,
+      "renewal_due": false
+    },
+    "expected": "Isolated health signal"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": false,
+      "renewal_due": true
+    },
+    "expected": "Isolated health signal"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": false,
+      "renewal_due": false
+    },
+    "expected": "No health flag"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": true,
+      "open_blocker": true,
+      "renewal_due": true
+    },
+    "expected": "Open blocker"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": true
+    },
+    "expected": "Open blocker"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": true,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Open blocker"
+  },
+  {
+    "record": {
+      "workspace_id": "\t\n",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "\u0000junk",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "{\"id\":1}",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": 1,
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": true,
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": "true",
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": "{\"ok\":true}",
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": "\t\n",
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": "\u0000junk",
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": 1,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": 0,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": null,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": 1.0,
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "open_blocker": true,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": "true",
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": "{\"ok\":true}",
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": "\t\n",
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": "\u0000junk",
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": 1,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": 0,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": null,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": 1.0,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "renewal_due": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true,
+      "renewal_due": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "usage_decline": false,
+      "open_blocker": true
+    },
+    "expected": "Unverified"
+  }
+]

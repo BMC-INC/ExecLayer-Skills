@@ -1,0 +1,424 @@
+[
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Active membership unchanged"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 5,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Only newly active members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 5,
+      "both": 4
+    },
+    "expected": "Only lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 5,
+      "prior_active": 6,
+      "both": 4
+    },
+    "expected": "Newly active and lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 0,
+      "prior_active": 0,
+      "both": 0
+    },
+    "expected": "Active membership unchanged"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1,
+      "prior_active": 0,
+      "both": 0
+    },
+    "expected": "Only newly active members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 0,
+      "prior_active": 1,
+      "both": 0
+    },
+    "expected": "Only lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1,
+      "prior_active": 1,
+      "both": 0
+    },
+    "expected": "Newly active and lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 3
+    },
+    "expected": "Newly active and lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1000000000,
+      "prior_active": 1000000000,
+      "both": 1000000000
+    },
+    "expected": "Active membership unchanged"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1000000000,
+      "prior_active": 1000000000,
+      "both": 999999999
+    },
+    "expected": "Newly active and lapsed members"
+  },
+  {
+    "record": {
+      "workspace_id": "\t\n",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "\u0000junk",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "{\"id\":1}",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": 1,
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": true,
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": "1",
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": "{\"n\":1}",
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": true,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1.5,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": [
+        1
+      ],
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": {
+        "n": 1
+      },
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": -1,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 1000000001,
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "prior_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": "1",
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": "{\"n\":1}",
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": true,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 1.5,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": [
+        1
+      ],
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": {
+        "n": 1
+      },
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": -1,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 1000000001,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "both": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4,
+      "both": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "current_active": 4,
+      "prior_active": 4
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Feature use meets target"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 2,
+      "target_count": 3
+    },
+    "expected": "Feature use shortfall"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 4,
+      "target_count": 3
+    },
+    "expected": "Feature use meets target"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 2,
+      "used_features": 2,
+      "target_count": 3
+    },
+    "expected": "Target exceeds enablement"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 2,
+      "used_features": 2,
+      "target_count": 2
+    },
+    "expected": "Feature use meets target"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 2,
+      "used_features": 1,
+      "target_count": 2
+    },
+    "expected": "Feature use shortfall"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 0,
+      "used_features": 0,
+      "target_count": 0
+    },
+    "expected": "Feature use meets target"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 0,
+      "used_features": 0,
+      "target_count": 1
+    },
+    "expected": "Target exceeds enablement"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 1,
+      "used_features": 2,
+      "target_count": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 1000000000,
+      "used_features": 1000000000,
+      "target_count": 1000000000
+    },
+    "expected": "Feature use meets target"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 1000000000,
+      "used_features": 999999999,
+      "target_count": 1000000000
+    },
+    "expected": "Feature use shortfall"
+  },
+  {
+    "record": {
+      "workspace_id": "\t\n",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "\u0000junk",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "{\"id\":1}",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": 1,
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": true,
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": "1",
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": "{\"n\":1}",
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": true,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 1.5,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": [
+        1
+      ],
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": {
+        "n": 1
+      },
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": -1,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 1000000001,
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "used_features": 3,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": "1",
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": "{\"n\":1}",
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": true,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 1.5,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": [
+        1
+      ],
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": {
+        "n": 1
+      },
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": -1,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 1000000001,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "target_count": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3,
+      "target_count": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "workspace_id": "ws-1",
+      "enabled_features": 5,
+      "used_features": 3
+    },
+    "expected": "Unverified"
+  }
+]
