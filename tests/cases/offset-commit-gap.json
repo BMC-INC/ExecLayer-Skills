@@ -1,0 +1,452 @@
+[
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Replay range"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 16,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Commit follows processed offset"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 17,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Skipped offsets"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 15,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Replay range"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 10,
+      "processed_last": 9,
+      "partition_start": 10
+    },
+    "expected": "No offset processed"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 0,
+      "processed_last": -1,
+      "partition_start": 0
+    },
+    "expected": "No offset processed"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 4,
+      "processed_last": -1,
+      "partition_start": 0
+    },
+    "expected": "Skipped offsets"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 1,
+      "processed_last": 0,
+      "partition_start": 0
+    },
+    "expected": "Commit follows processed offset"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 0,
+      "processed_last": 0,
+      "partition_start": 0
+    },
+    "expected": "Replay range"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 1000000000001,
+      "processed_last": 1000000000000,
+      "partition_start": 0
+    },
+    "expected": "Commit follows processed offset"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 1000000000000,
+      "processed_last": 1000000000000,
+      "partition_start": 0
+    },
+    "expected": "Replay range"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 9,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 8,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 11,
+      "processed_last": 9,
+      "partition_start": 10
+    },
+    "expected": "Skipped offsets"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1\u0000junk",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"x\"}",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": " ",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 1,
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": true,
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": null,
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": -1,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 1000000000002,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": "12",
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": "{\"v\":1}",
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": true,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 1.5,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": null,
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": {
+        "n": 1
+      },
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": [
+        1
+      ],
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "processed_last": 15,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": -2,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 1000000000001,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": "15",
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": "{\"v\":1}",
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": true,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 1.5,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": null,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "partition_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 1000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15,
+      "partition_start": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "committed_next": 12,
+      "processed_last": 15
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,571 @@
+[
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Cursor advanced by key"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 6,
+      "next_key": 1
+    },
+    "expected": "Cursor advanced by time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 4
+    },
+    "expected": "Cursor repeated"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 4,
+      "next_key": 9
+    },
+    "expected": "Cursor moved backward"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 3
+    },
+    "expected": "Cursor moved backward"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 0,
+      "previous_key": 0,
+      "next_time": 0,
+      "next_key": 0
+    },
+    "expected": "Cursor repeated"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 0,
+      "previous_key": 0,
+      "next_time": 1,
+      "next_key": 0
+    },
+    "expected": "Cursor advanced by time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 1,
+      "previous_key": -5,
+      "next_time": 1,
+      "next_key": -4
+    },
+    "expected": "Cursor advanced by key"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 1,
+      "previous_key": -5,
+      "next_time": 1,
+      "next_key": -6
+    },
+    "expected": "Cursor moved backward"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": -1000000000,
+      "next_time": 5,
+      "next_key": -999999999
+    },
+    "expected": "Cursor advanced by key"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 1000000000000000,
+      "previous_key": 1000000000,
+      "next_time": 1000000000000000,
+      "next_key": 1000000000
+    },
+    "expected": "Cursor repeated"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 999999999999999,
+      "previous_key": 4,
+      "next_time": 1000000000000000,
+      "next_key": 0
+    },
+    "expected": "Cursor advanced by time"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 1000000000,
+      "next_time": 5,
+      "next_key": 1000000000
+    },
+    "expected": "Cursor repeated"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1\u0000junk",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"x\"}",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": " ",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 1,
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": true,
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": null,
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": -1,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 1000000000000001,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": "5",
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": "{\"v\":1}",
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": true,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 1.5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": null,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": {
+        "n": 1
+      },
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": [
+        1
+      ],
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": -1000000001,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 1000000001,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": "4",
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": "{\"v\":1}",
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": true,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 1.5,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": null,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "next_time": 5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": -1,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 1000000000000001,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": "5",
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": "{\"v\":1}",
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": true,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 1.5,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": null,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_key": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": "7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5,
+      "next_key": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "previous_time": 5,
+      "previous_key": 4,
+      "next_time": 5
+    },
+    "expected": "Unverified"
+  }
+]

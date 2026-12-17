@@ -1,0 +1,416 @@
+[
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Event lag within allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 101,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Event lag exceeds allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 99,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Event lag within allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 10,
+      "watermark": 11,
+      "allowed_lag": 100
+    },
+    "expected": "Watermark ahead of events"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 10,
+      "watermark": 10,
+      "allowed_lag": 0
+    },
+    "expected": "Event lag within allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 11,
+      "watermark": 10,
+      "allowed_lag": 0
+    },
+    "expected": "Event lag exceeds allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 1000000000000000,
+      "watermark": 0,
+      "allowed_lag": 1000000000000000
+    },
+    "expected": "Event lag within allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 1000000000000000,
+      "watermark": 0,
+      "allowed_lag": 999999999999999
+    },
+    "expected": "Event lag exceeds allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 0,
+      "watermark": 0,
+      "allowed_lag": 0
+    },
+    "expected": "Event lag within allowance"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 0,
+      "watermark": 1,
+      "allowed_lag": 0
+    },
+    "expected": "Watermark ahead of events"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1\u0000junk",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"x\"}",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": " ",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 1,
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": true,
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": null,
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": -1,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 1000000000000001,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": "100",
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": "{\"v\":1}",
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": true,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 1.5,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": null,
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": {
+        "n": 1
+      },
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": [
+        1
+      ],
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "watermark": 90,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": -1,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 1000000000000001,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": "90",
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": "{\"v\":1}",
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": true,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 1.5,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": null,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "allowed_lag": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90,
+      "allowed_lag": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "stream-1",
+      "max_event": 100,
+      "watermark": 90
+    },
+    "expected": "Unverified"
+  }
+]
