@@ -1,0 +1,668 @@
+[
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "One alias per participant"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 3,
+      "aliases": 2,
+      "collisions": 1,
+      "unmapped": 0
+    },
+    "expected": "Shared aliases cover participants"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 1,
+      "collisions": 0,
+      "unmapped": 1
+    },
+    "expected": "Participants unmapped"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 4,
+      "aliases": 2,
+      "collisions": 1,
+      "unmapped": 1
+    },
+    "expected": "Unmapped participants with shared aliases"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1,
+      "aliases": 1,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "One alias per participant"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1,
+      "aliases": 0,
+      "collisions": 0,
+      "unmapped": 1
+    },
+    "expected": "Participants unmapped"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 0,
+      "collisions": 2,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 3,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1000000000,
+      "aliases": 1000000000,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "One alias per participant"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1000000000,
+      "aliases": 999999999,
+      "collisions": 1,
+      "unmapped": 0
+    },
+    "expected": "Shared aliases cover participants"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1000000000,
+      "aliases": 999999999,
+      "collisions": 0,
+      "unmapped": 1
+    },
+    "expected": "Participants unmapped"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0,
+      "note": "memo"
+    },
+    "expected": "One alias per participant"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1\u0000junk",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": " ",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "v": 1
+      },
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "v"
+      ],
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 0,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1000000001,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": "1",
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 1.5,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": true,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": "{\"n\":1}",
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": null,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": [
+        1
+      ],
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": {
+        "n": 1
+      },
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": -1,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 1000000001,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": "1",
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 1.5,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": true,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": "{\"n\":1}",
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": null,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": [
+        1
+      ],
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": {
+        "n": 1
+      },
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "collisions": 0,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": -1,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 1000000001,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": "1",
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 1.5,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": true,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": "{\"n\":1}",
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": null,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": [
+        1
+      ],
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": {
+        "n": 1
+      },
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "unmapped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0,
+      "unmapped": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "participants": 2,
+      "aliases": 2,
+      "collisions": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]

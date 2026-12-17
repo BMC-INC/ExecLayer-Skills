@@ -1,0 +1,698 @@
+[
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 9,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Capture before consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": 12,
+      "end_at": 13
+    },
+    "expected": "Capture extends beyond withdrawal"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 9,
+      "withdrawn_at": 12,
+      "end_at": 13
+    },
+    "expected": "Capture before consent and beyond withdrawal"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": 12,
+      "end_at": 12
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": 12,
+      "end_at": 11
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 11,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 12,
+      "withdrawn_at": null,
+      "end_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 0,
+      "start_at": 0,
+      "withdrawn_at": null,
+      "end_at": 1
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 4102444799,
+      "start_at": 4102444799,
+      "withdrawn_at": null,
+      "end_at": 4102444800
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 0,
+      "start_at": 0,
+      "withdrawn_at": 4102444800,
+      "end_at": 4102444800
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 0,
+      "start_at": 0,
+      "withdrawn_at": 4102444799,
+      "end_at": 4102444800
+    },
+    "expected": "Capture extends beyond withdrawal"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 0,
+      "start_at": 0,
+      "withdrawn_at": 0,
+      "end_at": 1
+    },
+    "expected": "Capture extends beyond withdrawal"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 9,
+      "withdrawn_at": 12,
+      "end_at": 12
+    },
+    "expected": "Capture before consent"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12,
+      "note": "memo"
+    },
+    "expected": "Capture within consent"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1\u0000junk",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": " ",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "v": 1
+      },
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "v"
+      ],
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": -1,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 4102444801,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": "1",
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 1.5,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": true,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": "{\"n\":1}",
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": null,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": [
+        1
+      ],
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": {
+        "n": 1
+      },
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": -1,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 4102444801,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": "1",
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 1.5,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": true,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": "{\"n\":1}",
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": null,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": [
+        1
+      ],
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": {
+        "n": 1
+      },
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "withdrawn_at": null,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": -1,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": 4102444801,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": "1",
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": 1.5,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": true,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": "{\"n\":1}",
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": [
+        1
+      ],
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": {
+        "n": 1
+      },
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "end_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null,
+      "end_at": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "sample-1",
+      "consent_at": 10,
+      "start_at": 10,
+      "withdrawn_at": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
