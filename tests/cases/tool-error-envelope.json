@@ -1,0 +1,490 @@
+[
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Tool returned output"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": false
+    },
+    "expected": "Tool succeeded without output"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": true,
+      "output_present": true
+    },
+    "expected": "Tool reported a failure"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": true,
+      "output_present": false
+    },
+    "expected": "Tool reported a failure"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": false,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Transport failed"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": false,
+      "tool_error": true,
+      "output_present": false
+    },
+    "expected": "Transport failed"
+  },
+  {
+    "record": {
+      "call_id": "\t\n",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\u0000junk",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/\u0000r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1/extra",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "noslash",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": [
+        "ex",
+        "r1"
+      ],
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": 1,
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": true,
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": null,
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Tool returned output"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Tool returned output"
+  },
+  {
+    "record": {
+      "call_id": "\tex/r1\n",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Tool returned output"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "{\"a\":1}",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "true",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "false",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": 1,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": 0,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": null,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "\t\n",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "\u0000junk",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": "{\"ok\":true}",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "{\"a\":1}",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "true",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "false",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": 1,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": 0,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": null,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "\t\n",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "\u0000junk",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": "{\"ok\":true}",
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "transport_ok": true,
+      "tool_error": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "transport_ok": true,
+      "tool_error": false,
+      "output_present": true
+    },
+    "expected": "Unverified"
+  }
+]

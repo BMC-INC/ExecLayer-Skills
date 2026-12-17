@@ -1,0 +1,563 @@
+[
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "lookup"
+    },
+    "expected": "Call key matches a different tool"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-2",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call key does not match"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-2",
+      "tool_requested": "search",
+      "tool_reported": "lookup"
+    },
+    "expected": "Call key does not match"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "Search"
+    },
+    "expected": "Call key matches a different tool"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "aa\u0000junk",
+      "response_key": "aa\u0000junk",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\t\n",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\u0000junk",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/\u0000r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1/extra",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "noslash",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": [
+        "ex",
+        "r1"
+      ],
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": 1,
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": true,
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": null,
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "\tex/r1\n",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "{\"a\":1}",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "\t\n",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "\u0000junk",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1\u0000junk",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "bad/name",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": " call-1 ",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "{\"a\":1}",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "\t\n",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "\u0000junk",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1\u0000junk",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "bad/name",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": " call-1 ",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "{\"a\":1}",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "\t\n",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "\u0000junk",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search\u0000junk",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "bad/name",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": " search ",
+      "tool_reported": "search"
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": " search "
+    },
+    "expected": "Call result matches the request"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_key": "call-1",
+      "response_key": "call-1",
+      "tool_requested": "search",
+      "tool_reported": "search"
+    },
+    "expected": "Unverified"
+  }
+]

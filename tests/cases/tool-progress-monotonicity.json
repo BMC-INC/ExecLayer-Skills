@@ -1,0 +1,703 @@
+[
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 4,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 6,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 3,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress decreased"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 11
+    },
+    "expected": "Progress total changed"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 9
+    },
+    "expected": "Progress total changed"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 3,
+      "last_total": 10,
+      "total": 11
+    },
+    "expected": "Progress decreased and the total changed"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 5,
+      "done": 5,
+      "last_total": 4,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 11,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 0,
+      "done": 0,
+      "last_total": 0,
+      "total": 0
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 1000000000,
+      "done": 1000000000,
+      "last_total": 1000000000,
+      "total": 1000000000
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 1000000000,
+      "done": 999999999,
+      "last_total": 1000000000,
+      "total": 1000000000
+    },
+    "expected": "Progress decreased"
+  },
+  {
+    "record": {
+      "call_id": "\t\n",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "\u0000junk",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/\u0000r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1/extra",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "noslash",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": [
+        "ex",
+        "r1"
+      ],
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": 1,
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": true,
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": null,
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "\tex/r1\n",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Progress is monotonic"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": "{\"a\":1}",
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": -1,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 1000000001,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": "1",
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 1.5,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": true,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": null,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": "\t\n",
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": "\u0000junk",
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": "{\"a\":1}",
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": -1,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 1000000001,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": "1",
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 1.5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": true,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": null,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": "\t\n",
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": "\u0000junk",
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": "{\"a\":1}",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": -1,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 1000000001,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": "1",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 1.5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": true,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": null,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": "\t\n",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": "\u0000junk",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "call_id": "ex/r1",
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "last_done": 4,
+      "done": 5,
+      "last_total": 10,
+      "total": 10
+    },
+    "expected": "Unverified"
+  }
+]
