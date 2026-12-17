@@ -1,0 +1,379 @@
+[
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": null
+    },
+    "expected": "Single audience"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "Cooks"
+    },
+    "expected": "Repeated audience labels"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "cooks",
+      "secondary": "Cooks"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "a",
+      "secondary": "b"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "secondary": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "secondary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Repeated audience labels"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "null"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks ",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "brief_id": "a",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Two distinct segments"
+  },
+  {
+    "record": {
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": null,
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\t\n",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\u0000junk",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1\u0000junk",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "{\"brief_id\":\"brief-1\"}",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": 1,
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": true,
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "Brief-1",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": " brief-1",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1 ",
+      "primary": "Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": null,
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "\t\n",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "\u0000junk",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks\u0000junk",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": " Cooks",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "{\"a\":\"b\"}",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": 1,
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": true,
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "",
+      "secondary": "Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "Gardeners\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": " Gardeners"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "Gardeners "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "{\"a\":\"b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "primary": "Cooks",
+      "secondary": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  }
+]

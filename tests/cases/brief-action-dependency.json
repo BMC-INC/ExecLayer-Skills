@@ -1,0 +1,510 @@
+[
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Informational goal"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "inform",
+      "booking_enabled": true,
+      "checkout_enabled": true
+    },
+    "expected": "Informational goal"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": false
+    },
+    "expected": "Booking capability present"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": false,
+      "checkout_enabled": true
+    },
+    "expected": "Booking capability absent"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "buy",
+      "booking_enabled": false,
+      "checkout_enabled": true
+    },
+    "expected": "Checkout capability present"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "buy",
+      "booking_enabled": true,
+      "checkout_enabled": false
+    },
+    "expected": "Checkout capability absent"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "true",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "buy",
+      "booking_enabled": false,
+      "checkout_enabled": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Informational goal"
+  },
+  {
+    "record": {
+      "brief_id": "a",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Informational goal"
+  },
+  {
+    "record": {
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": null,
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\t\n",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "\u0000junk",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1\u0000junk",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "{\"brief_id\":\"brief-1\"}",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": 1,
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": true,
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "Brief-1",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": " brief-1",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1 ",
+      "goal": "inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": null,
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "\t\n",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "\u0000junk",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "inform\u0000junk",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": " inform",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "INFORM",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "{\"mode\":\"none\"}",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": 1,
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": true,
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "null",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "",
+      "booking_enabled": false,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": null,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "false",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": 1,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": 0,
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "\t\n",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "\u0000junk",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "true\u0000junk",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "{\"enabled\":true}",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": "null",
+      "checkout_enabled": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "{\"enabled\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "brief_id": "brief-1",
+      "goal": "book",
+      "booking_enabled": true,
+      "checkout_enabled": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
