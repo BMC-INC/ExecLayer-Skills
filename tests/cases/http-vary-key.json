@@ -1,0 +1,405 @@
+[
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Distinct values share a cache key"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page-br"
+    },
+    "expected": "Distinct values use distinct keys"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "gzip",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Equal values share a cache key"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "gzip",
+      "cache_key_a": "page",
+      "cache_key_b": "other"
+    },
+    "expected": "Equal values use distinct keys"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "Gzip",
+      "header_b": "gzip",
+      "cache_key_a": "page",
+      "cache_key_b": "page-b"
+    },
+    "expected": "Distinct values use distinct keys"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "en-US",
+      "header_b": "fr-FR",
+      "cache_key_a": "k",
+      "cache_key_b": "k"
+    },
+    "expected": "Distinct values share a cache key"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br!",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "\t\n",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br\u0000junk",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "\t\n",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page\u0000junk",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "{\"v\":\"gzip\"}",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "noslash",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/b/c",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 4,
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"edge/x\"}",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "\t\n",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "\u0000junk",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "{\"v\":\"x\"}",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": null,
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "\t\n",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "\u0000junk",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "{\"v\":\"x\"}",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": null,
+      "cache_key_a": "page",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "\t\n",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "\u0000junk",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "{\"v\":\"x\"}",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": null,
+      "cache_key_b": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": "{\"v\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/vary",
+      "header_a": "gzip",
+      "header_b": "br",
+      "cache_key_a": "page",
+      "cache_key_b": null
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 2000,
+      "weight_b": 8000,
+      "selected": "b"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 1,
+      "weight_b": 0,
+      "selected": "a"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 0,
+      "weight_b": 1,
+      "selected": "b"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 0,
+      "weight_b": 0,
+      "selected": "neither"
+    },
+    "expected": "Zero weights select neither"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 0,
+      "weight_b": 0,
+      "selected": "a"
+    },
+    "expected": "Selection disagrees with weights"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 0,
+      "weight_b": 0,
+      "selected": "either"
+    },
+    "expected": "Selection disagrees with weights"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 5000,
+      "weight_b": 5000,
+      "selected": "either"
+    },
+    "expected": "Positive tie accepts either"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 5000,
+      "weight_b": 5000,
+      "selected": "a"
+    },
+    "expected": "Positive tie accepts either"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 5000,
+      "weight_b": 5000,
+      "selected": "b"
+    },
+    "expected": "Positive tie accepts either"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 5000,
+      "weight_b": 5000,
+      "selected": "neither"
+    },
+    "expected": "Selection disagrees with weights"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 10000,
+      "weight_b": 10000,
+      "selected": "either"
+    },
+    "expected": "Positive tie accepts either"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 10000,
+      "weight_b": 9999,
+      "selected": "a"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 9999,
+      "weight_b": 10000,
+      "selected": "b"
+    },
+    "expected": "Higher weight selected"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "b"
+    },
+    "expected": "Selection disagrees with weights"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": -1,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 10001,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "A"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": " a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "noslash",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/b/c",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 4,
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"edge/x\"}",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "a\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": "{\"v\":\"a\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 2000,
+      "selected": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": "8000",
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": "{\"v\":1}",
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": true,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 1.5,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": null,
+      "weight_b": 2000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": "2000",
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": "{\"v\":1}",
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": true,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": 1.5,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/lang",
+      "weight_a": 8000,
+      "weight_b": null,
+      "selected": "a"
+    },
+    "expected": "Unverified"
+  }
+]

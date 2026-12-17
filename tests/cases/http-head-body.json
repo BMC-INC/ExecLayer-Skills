@@ -1,0 +1,447 @@
+[
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unexpected payload"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 0
+    },
+    "expected": "No payload received"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 1
+    },
+    "expected": "Unexpected payload"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 204,
+      "received_bytes": 0
+    },
+    "expected": "No payload received"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 204,
+      "received_bytes": 1
+    },
+    "expected": "Unexpected payload"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 304,
+      "received_bytes": 0
+    },
+    "expected": "No payload received"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 304,
+      "received_bytes": 1
+    },
+    "expected": "Unexpected payload"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 200,
+      "received_bytes": 0
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 203,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 205,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 303,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 305,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "POST",
+      "status": 204,
+      "received_bytes": 8
+    },
+    "expected": "Unexpected payload"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 204,
+      "received_bytes": 0
+    },
+    "expected": "No payload received"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "Head",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HE AD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "\t\n",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD\u0000junk",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "{\"v\":\"HEAD\"}",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 99,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 100,
+      "received_bytes": 0
+    },
+    "expected": "No payload received"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 100,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "GET",
+      "status": 599,
+      "received_bytes": 1
+    },
+    "expected": "Payload permitted"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 600,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": "204",
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "noslash",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/b/c",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 4,
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"edge/x\"}",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": "200",
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": "{\"v\":1}",
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": true,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 1.5,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": null,
+      "received_bytes": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/head",
+      "method": "HEAD",
+      "status": 200,
+      "received_bytes": null
+    },
+    "expected": "Unverified"
+  }
+]

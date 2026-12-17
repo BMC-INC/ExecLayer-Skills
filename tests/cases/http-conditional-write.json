@@ -1,0 +1,341 @@
+[
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Conditional write succeeded"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 200
+    },
+    "expected": "Conditional write succeeded"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-b\"",
+      "current_tag": "\"rev-a\"",
+      "status": 412
+    },
+    "expected": "Precondition failed"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "W/\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Weak tag rejected"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "W/\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Weak tag rejected"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "W/\"rev-a\"",
+      "current_tag": "W/\"rev-a\"",
+      "status": 200
+    },
+    "expected": "Weak tag rejected"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-b\"",
+      "current_tag": "\"rev-a\"",
+      "status": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 412
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 203
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 205
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 199
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 201
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 411
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 413
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "W/\"\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "rev-a",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"junk",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"ab\"c\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\t\n",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\u0000junk",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "{\"tag\":\"rev-a\"}",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\t\n",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\u0000junk",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "{\"tag\":\"rev-a\"}",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": "204"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "edge/write",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "noslash",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "a/b/c",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 4,
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"edge/x\"}",
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "given_tag": "\"rev-a\"",
+      "current_tag": "\"rev-a\"",
+      "status": 204
+    },
+    "expected": "Unverified"
+  }
+]
