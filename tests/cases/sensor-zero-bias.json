@@ -1,0 +1,673 @@
+[
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 6,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Residual above reference"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 8,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Residual below reference"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 8
+    },
+    "expected": "Correction does not match"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 6
+    },
+    "expected": "Correction does not match"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 10,
+      "bias": 4,
+      "corrected": 10
+    },
+    "expected": "Correction does not match"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 5,
+      "reference": 5,
+      "bias": 0,
+      "corrected": 5
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 1000000000,
+      "reference": 1000000000,
+      "bias": 0,
+      "corrected": 1000000000
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": -1000000000,
+      "reference": -1000000000,
+      "bias": 0,
+      "corrected": -1000000000
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 1000000000,
+      "reference": 0,
+      "bias": 1000000000,
+      "corrected": 0
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 0,
+      "reference": 1000000000,
+      "bias": -1000000000,
+      "corrected": 1000000000
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 1000000000,
+      "reference": 1000000000,
+      "bias": -1000000000,
+      "corrected": 1000000000
+    },
+    "expected": "Correction does not match"
+  },
+  {
+    "record": {
+      "sample_id": " sample-1\t",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Residual is zero"
+  },
+  {
+    "record": {
+      "sample_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\t\n",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "\u0000junk",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1\u0000junk",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "bad id",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": 1,
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": true,
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "{\"id\":\"sample-1\"}",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": "10",
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": "{\"n\":1}",
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": true,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 1.5,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": null,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": [
+        10
+      ],
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": {
+        "n": 10
+      },
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": -1000000001,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 1000000001,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": "7",
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": "{\"n\":1}",
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": true,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 1.5,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": null,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": [
+        7
+      ],
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": {
+        "n": 7
+      },
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": -1000000001,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 1000000001,
+      "bias": 3,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": "3",
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": "{\"n\":1}",
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": true,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 1.5,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": null,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": [
+        3
+      ],
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": {
+        "n": 3
+      },
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": -1000000001,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 1000000001,
+      "corrected": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": "7"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": [
+        7
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": {
+        "n": 7
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": -1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_id": "sample-1",
+      "raw": 10,
+      "reference": 7,
+      "bias": 3,
+      "corrected": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
