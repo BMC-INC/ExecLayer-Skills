@@ -1,0 +1,427 @@
+[
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Waiting beside spare capacity"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 4,
+      "idle": 0,
+      "maximum": 4,
+      "waiters": 1
+    },
+    "expected": "Pool saturated"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 4,
+      "idle": 0,
+      "maximum": 4,
+      "waiters": 0
+    },
+    "expected": "Pool saturated"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 3,
+      "idle": 0,
+      "maximum": 4,
+      "waiters": 1
+    },
+    "expected": "Waiting beside spare capacity"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 3,
+      "idle": 0,
+      "maximum": 4,
+      "waiters": 0
+    },
+    "expected": "Spare capacity available"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 0
+    },
+    "expected": "Spare capacity available"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 0,
+      "idle": 0,
+      "maximum": 5,
+      "waiters": 0
+    },
+    "expected": "Spare capacity available"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 0,
+      "idle": 0,
+      "maximum": 0,
+      "waiters": 0
+    },
+    "expected": "Pool saturated"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 0,
+      "idle": 0,
+      "maximum": 0,
+      "waiters": 1
+    },
+    "expected": "Pool saturated"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 4,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": -1,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 1000000001,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\t\n",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "\u0000junk",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "noslash",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "a/b/c",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": 4,
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "{\"id\":\"edge/x\"}",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": "2",
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": "{\"v\":1}",
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": true,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 1.5,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": null,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": "1",
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": "{\"v\":1}",
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": true,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1.5,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": null,
+      "maximum": 4,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": "4",
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": "{\"v\":1}",
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": true,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 1.5,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": null,
+      "waiters": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "connection_id": "edge/pool",
+      "active": 2,
+      "idle": 1,
+      "maximum": 4,
+      "waiters": null
+    },
+    "expected": "Unverified"
+  }
+]
