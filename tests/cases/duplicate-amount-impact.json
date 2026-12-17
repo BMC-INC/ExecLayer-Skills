@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": " feed-1\t",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 9
+    },
+    "expected": "Clean total does not match extra-copy removal"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 11
+    },
+    "expected": "Clean total does not match extra-copy removal"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 0
+    },
+    "expected": "Clean total does not match extra-copy removal"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 0,
+      "clean_total": 30
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 0,
+      "clean_total": 20
+    },
+    "expected": "Clean total does not match extra-copy removal"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 1,
+      "clean_total": 20
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 10,
+      "duplicate_value": -4,
+      "extra_copies": 2,
+      "clean_total": 18
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": -10000000000000,
+      "duplicate_value": 1000000000,
+      "extra_copies": 10000,
+      "clean_total": -20000000000000
+    },
+    "expected": "Clean total removes extra copies"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": -10000000000001,
+      "duplicate_value": 0,
+      "extra_copies": 0,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 10000000000001,
+      "duplicate_value": 0,
+      "extra_copies": 0,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": 0,
+      "extra_copies": 0,
+      "clean_total": -20000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": 1000000001,
+      "extra_copies": 0,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": 0,
+      "extra_copies": -1,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": 0,
+      "extra_copies": 10001,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": 0,
+      "extra_copies": 0,
+      "clean_total": 20000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 0,
+      "duplicate_value": -1000000001,
+      "extra_copies": 0,
+      "clean_total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "\t\n",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "id\u0000junk",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": " ",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": 1,
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": true,
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": null,
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": {
+        "k": 1
+      },
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": "{\"k\":1}",
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": "1",
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 1.5,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": true,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": null,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": "{\"k\":1}",
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": "1",
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 1.5,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": true,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": null,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "extra_copies": 2,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": "{\"k\":1}",
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": "1",
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 1.5,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": true,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": null,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "clean_total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2,
+      "clean_total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feed_id": "feed-1",
+      "raw_total": 30,
+      "duplicate_value": 10,
+      "extra_copies": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
