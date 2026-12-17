@@ -1,0 +1,458 @@
+[
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Currency unchanged through charge"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "EUR",
+      "charge_currency": "EUR"
+    },
+    "expected": "Currency first changes at quote"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "EUR"
+    },
+    "expected": "Currency first changes at charge"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "EUR",
+      "charge_currency": "GBP"
+    },
+    "expected": "Currency first changes at quote"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "EUR",
+      "quote_currency": "EUR",
+      "charge_currency": "EUR"
+    },
+    "expected": "Currency unchanged through charge"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD\u0000junk",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "usd",
+      "quote_currency": "usd",
+      "charge_currency": "usd"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "US",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USDD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\t\n",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000junk",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": " ",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": 1,
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": null,
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": true,
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "  ord-328\n",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Currency unchanged through charge"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "usd",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USDD",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD\u0000junk",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "\t\n",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "US ",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": 1,
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": null,
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "{\"c\":\"USD\"}",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "US\u0000D",
+      "quote_currency": "USD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "usd",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "US",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USDD",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "\t\n",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "US ",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": 1,
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": null,
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "{\"c\":\"USD\"}",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "US\u0000D",
+      "charge_currency": "USD"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "usd"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "US"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "US "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "{\"c\":\"USD\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "US\u0000D"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-328",
+      "cart_currency": "USD",
+      "quote_currency": "USD",
+      "charge_currency": "USD",
+      "note": "ignored"
+    },
+    "expected": "Currency unchanged through charge"
+  }
+]

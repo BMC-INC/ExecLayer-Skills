@@ -1,0 +1,620 @@
+[
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "ship-1",
+      "use_billing": false
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": false
+    },
+    "expected": "Chosen address differs from the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "ship-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address differs from the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "addr-1",
+      "shipping": "addr-1",
+      "chosen": "addr-1",
+      "use_billing": false
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "addr-1",
+      "shipping": "addr-1",
+      "chosen": "addr-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "addr-1",
+      "shipping": "addr-1",
+      "chosen": "addr-2",
+      "use_billing": true
+    },
+    "expected": "Chosen address differs from the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "ship-1\u0000junk",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\t\n",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000junk",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": " ",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": 1,
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": null,
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": true,
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "\u0000",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "  ord-329\n",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "\t\n",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "\u0000junk",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": " ",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": 1,
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": null,
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": true,
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "\u0000",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "  bill-1\n",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "\t\n",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "\u0000junk",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": " ",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": 1,
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": null,
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": true,
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "\u0000",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "  ship-1\n",
+      "chosen": "bill-1",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "\t\n",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "\u0000junk",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": " ",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": 1,
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": null,
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": true,
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "\u0000",
+      "use_billing": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "  bill-1\n",
+      "use_billing": true
+    },
+    "expected": "Chosen address follows the flag"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_id": "ord-329",
+      "billing": "bill-1",
+      "shipping": "ship-1",
+      "chosen": "bill-1",
+      "use_billing": true,
+      "note": "ignored"
+    },
+    "expected": "Chosen address follows the flag"
+  }
+]
