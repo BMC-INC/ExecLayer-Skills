@@ -1,0 +1,478 @@
+[
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 90,
+      "deadline": 200
+    },
+    "expected": "Ownership overlap"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 100,
+      "deadline": 100
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 100,
+      "deadline": 99
+    },
+    "expected": "Handoff missed deadline"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 150,
+      "deadline": 150
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 151,
+      "deadline": 150
+    },
+    "expected": "Handoff missed deadline"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 99,
+      "deadline": 50
+    },
+    "expected": "Ownership overlap"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 0,
+      "next_accept": 0,
+      "deadline": 0
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 1000000000,
+      "next_accept": 1000000000,
+      "deadline": 1000000000
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 1000000000,
+      "next_accept": 999999999,
+      "deadline": 1000000000
+    },
+    "expected": "Ownership overlap"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 5,
+      "next_accept": 6,
+      "deadline": 5
+    },
+    "expected": "Handoff missed deadline"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 0,
+      "next_accept": 1,
+      "deadline": 1
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "\t\n",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "\u0000junk",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "9bad",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": "\thand-1\n",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Handoff within lag"
+  },
+  {
+    "record": {
+      "handover_id": 7,
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": null,
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": null,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": -1,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 1000000001,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": "1",
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": "{\"n\":1}",
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": true,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 1.0,
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": [
+        0
+      ],
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": {
+        "n": 0
+      },
+      "next_accept": 130,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": null,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": -1,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 1000000001,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": "1",
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": "{\"n\":1}",
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": true,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 1.0,
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": [
+        0
+      ],
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": {
+        "n": 0
+      },
+      "deadline": 150
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": [
+        0
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "prior_release": 100,
+      "next_accept": 130,
+      "deadline": {
+        "n": 0
+      }
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,403 @@
+[
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Instructions agree"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "send"
+    },
+    "expected": "Chosen instruction mismatches agreement"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "send",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Owner instruction chosen"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "send",
+      "chosen_instruction": "send"
+    },
+    "expected": "Inherited instruction chosen"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "send",
+      "chosen_instruction": "drop"
+    },
+    "expected": "Unlisted instruction chosen"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "Hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "Hold"
+    },
+    "expected": "Owner instruction chosen"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "Hold"
+    },
+    "expected": "Chosen instruction mismatches agreement"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": " hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Instructions agree"
+  },
+  {
+    "record": {
+      "handover_id": "\t\n",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "\u0000junk",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "9bad",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Instructions agree"
+  },
+  {
+    "record": {
+      "handover_id": "\thand-1\n",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Instructions agree"
+  },
+  {
+    "record": {
+      "handover_id": 7,
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": null,
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": null,
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "\t\n",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "\u0000junk",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "9bad",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": true,
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "{\"id\":\"step-a\"}",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": 4,
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": null,
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "\t\n",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "\u0000junk",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "9bad",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": true,
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "{\"id\":\"step-a\"}",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": 4,
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "chosen_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "9bad"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "{\"id\":\"step-a\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "handover_id": "hand-1",
+      "owner_instruction": "hold",
+      "inherited_instruction": "hold",
+      "chosen_instruction": "eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  }
+]
