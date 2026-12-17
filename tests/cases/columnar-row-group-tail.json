@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": " export-1\t",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 0
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 4
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 1,
+      "last_rows": 5
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 11,
+      "group_capacity": 5,
+      "groups": 3,
+      "last_rows": 1
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 11,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 1
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 4,
+      "group_capacity": 5,
+      "groups": 1,
+      "last_rows": 4
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 5,
+      "group_capacity": 5,
+      "groups": 1,
+      "last_rows": 5
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 6,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 1
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 4,
+      "group_capacity": 5,
+      "groups": 1,
+      "last_rows": 5
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 0,
+      "group_capacity": 5,
+      "groups": 0,
+      "last_rows": 0
+    },
+    "expected": "No row groups"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 0,
+      "group_capacity": 5,
+      "groups": 1,
+      "last_rows": 0
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 0,
+      "group_capacity": 5,
+      "groups": 0,
+      "last_rows": 5
+    },
+    "expected": "Row group tail disagrees"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 1000000000,
+      "group_capacity": 1000000000,
+      "groups": 1,
+      "last_rows": 1000000000
+    },
+    "expected": "Row group tail matches"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 1000000001,
+      "group_capacity": 1,
+      "groups": 1,
+      "last_rows": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 1,
+      "group_capacity": 0,
+      "groups": 1,
+      "last_rows": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 1,
+      "group_capacity": 1,
+      "groups": -1,
+      "last_rows": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": -1,
+      "group_capacity": 1,
+      "groups": 0,
+      "last_rows": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "id\u0000junk",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": " ",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "k": 1
+      },
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": "{\"k\":1}",
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": "1",
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 1.5,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": true,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": null,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": "{\"k\":1}",
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": "1",
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 1.5,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": true,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": null,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "groups": 2,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": "{\"k\":1}",
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": "1",
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 1.5,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": true,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": null,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "last_rows": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2,
+      "last_rows": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "export-1",
+      "rows": 10,
+      "group_capacity": 5,
+      "groups": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
