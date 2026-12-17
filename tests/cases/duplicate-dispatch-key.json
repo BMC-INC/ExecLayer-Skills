@@ -1,0 +1,958 @@
+[
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": " mail/one ",
+      "first_body": " hello ",
+      "retry_body": "hello"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello!"
+    },
+    "expected": "Key reuse with changed content"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/two",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Independent dispatch"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/two",
+      "first_body": "hello",
+      "retry_body": "other"
+    },
+    "expected": "Independent dispatch"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "retry_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "retry_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "retry_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one/extra",
+      "retry_key": "mail/two",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/two",
+      "first_body": "\t\n",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/two",
+      "first_body": "hello",
+      "retry_body": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/\u0000one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello world",
+      "retry_body": "hello  world"
+    },
+    "expected": "Key reuse with changed content"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "a/b",
+      "retry_key": "a/b",
+      "first_body": "x",
+      "retry_body": "x"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "a/b",
+      "retry_key": "a/c",
+      "first_body": "x",
+      "retry_body": "x"
+    },
+    "expected": "Independent dispatch"
+  },
+  {
+    "record": {
+      "send_id": "\t\n",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "\u0000junk",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "/name",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "a/b/c",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/\u0000x",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sche d/ok",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/\tname",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": 1,
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": null,
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": true,
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "ok",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "{\"scope\":\"a/b\"}",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": {
+        "a": "b/c"
+      },
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": [
+        "a/b"
+      ],
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "\t\n",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "\u0000junk",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "scope/",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "/name",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "a/b/c",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "scope/\u0000x",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "sche d/ok",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "scope/\tname",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": 1,
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": null,
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": true,
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "ok",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "{\"scope\":\"a/b\"}",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": {
+        "a": "b/c"
+      },
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": [
+        "a/b"
+      ],
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "\t\n",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "\u0000junk",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "scope/",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "/name",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "a/b/c",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "scope/\u0000x",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "sche d/ok",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "scope/\tname",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": 1,
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": null,
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": true,
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "ok",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "{\"scope\":\"a/b\"}",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": {
+        "a": "b/c"
+      },
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": [
+        "a/b"
+      ],
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "\t\n",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "\u0000junk",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "   ",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": null,
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": 1,
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": true,
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": {
+        "a": 1
+      },
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": [
+        "hi"
+      ],
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "   "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": [
+        "hi"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": " \tsched/retry\n",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "sched/retry",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello",
+      "note": "ignored"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Safe retry"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_key": "mail/one",
+      "retry_key": "mail/one",
+      "first_body": "hello",
+      "retry_body": "hello"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

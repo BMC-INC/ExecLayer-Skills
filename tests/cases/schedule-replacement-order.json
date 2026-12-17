@@ -1,0 +1,736 @@
+[
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": null,
+      "live_revision": 4
+    },
+    "expected": "Booked revision is live"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": null,
+      "live_revision": 5
+    },
+    "expected": "Superseding booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 5,
+      "cancelled_revision": null,
+      "live_revision": 4
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 6
+    },
+    "expected": "Superseding booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 6,
+      "live_revision": 5
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 6,
+      "live_revision": 4
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 6,
+      "live_revision": 3
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": null,
+      "live_revision": 1
+    },
+    "expected": "Booked revision is live"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": 2,
+      "live_revision": 2
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1000000000,
+      "cancelled_revision": null,
+      "live_revision": 1000000000
+    },
+    "expected": "Booked revision is live"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 999999999,
+      "cancelled_revision": null,
+      "live_revision": 1000000000
+    },
+    "expected": "Superseding booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1000000000,
+      "cancelled_revision": null,
+      "live_revision": 999999999
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 999999999,
+      "cancelled_revision": 1000000000,
+      "live_revision": 1000000000
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": 1000000000,
+      "live_revision": 1000000000
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 999999999,
+      "cancelled_revision": 1000000000,
+      "live_revision": 999999999
+    },
+    "expected": "Stale live revision"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": 1,
+      "live_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 2,
+      "cancelled_revision": 1,
+      "live_revision": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": 0,
+      "live_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 0,
+      "cancelled_revision": null,
+      "live_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": null,
+      "live_revision": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1000000001,
+      "cancelled_revision": null,
+      "live_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": null,
+      "live_revision": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1,
+      "cancelled_revision": 1000000001,
+      "live_revision": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "live_revision": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "\t\n",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "\u0000junk",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "/name",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "a/b/c",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/\u0000x",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sche d/ok",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "scope/\tname",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": 1,
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": null,
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": true,
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "ok",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "{\"scope\":\"a/b\"}",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": {
+        "a": "b/c"
+      },
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": [
+        "a/b"
+      ],
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": "1",
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": "{\"a\":1}",
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": {
+        "a": 1
+      },
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": [
+        1
+      ],
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": true,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": false,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": null,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 1.0,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": "\t\n",
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": "\u0000junk",
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": "1",
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": "{\"a\":1}",
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": {
+        "a": 1
+      },
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": [
+        1
+      ],
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": true,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": false,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 1.0,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": "\t\n",
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": "\u0000junk",
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "send_id": " \tsched/book\n",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "sched/book",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5,
+      "note": "ignored"
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Cancelled booking"
+  },
+  {
+    "record": {
+      "send_id": "s/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "booked_revision": 4,
+      "cancelled_revision": 5,
+      "live_revision": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
