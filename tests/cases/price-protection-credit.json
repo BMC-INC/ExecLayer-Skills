@@ -1,0 +1,613 @@
+[
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Price-drop credit matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 15
+    },
+    "expected": "Price-drop credit differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 31
+    },
+    "expected": "Price-drop credit differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 40,
+      "units": 2,
+      "credit": 0
+    },
+    "expected": "Price unchanged"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 41,
+      "units": 2,
+      "credit": 0
+    },
+    "expected": "Price rose"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 40,
+      "units": 2,
+      "credit": 4
+    },
+    "expected": "Credit without a price drop"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 41,
+      "units": 2,
+      "credit": 4
+    },
+    "expected": "Credit without a price drop"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 10,
+      "new_price": 9,
+      "units": 1,
+      "credit": 1
+    },
+    "expected": "Price-drop credit matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 10,
+      "new_price": 9,
+      "units": 1,
+      "credit": 0
+    },
+    "expected": "Price-drop credit differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 10,
+      "new_price": 11,
+      "units": 1,
+      "credit": 0
+    },
+    "expected": "Price rose"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 10,
+      "new_price": 10,
+      "units": 1,
+      "credit": 0
+    },
+    "expected": "Price unchanged"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 2,
+      "new_price": 1,
+      "units": 1000000000,
+      "credit": 1000000000
+    },
+    "expected": "Price-drop credit matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 3,
+      "new_price": 1,
+      "units": 1000000000,
+      "credit": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "\t\n",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "id\u0000junk",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "{\"id\":\"a\"}",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "9bad",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": null,
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": -1,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 1000000001,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": "1",
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": "{\"n\":1}",
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": {
+        "n": 1
+      },
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": [
+        1
+      ],
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 1.5,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": true,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": null,
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "new_price": 25,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": -1,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 1000000001,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": "1",
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": "{\"n\":1}",
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": {
+        "n": 1
+      },
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": [
+        1
+      ],
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 1.5,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": true,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": null,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "units": 2,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 0,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 1000000001,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": "1",
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": "{\"n\":1}",
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": {
+        "n": 1
+      },
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": [
+        1
+      ],
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 1.5,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": true,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": null,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "credit": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2,
+      "credit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "paid": 40,
+      "new_price": 25,
+      "units": 2
+    },
+    "expected": "Unverified"
+  }
+]

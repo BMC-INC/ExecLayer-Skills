@@ -1,0 +1,469 @@
+[
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 499
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 501
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 2000,
+      "per_kg": 1
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 2000,
+      "per_kg": 0
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 2001,
+      "per_kg": 0
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 2001,
+      "per_kg": 1
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 1999,
+      "per_kg": 1
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 1999,
+      "per_kg": 0
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 6,
+      "per_kg": 167
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1,
+      "grams": 6,
+      "per_kg": 166
+    },
+    "expected": "Unit price differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 0,
+      "grams": 1000,
+      "per_kg": 0
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1000000,
+      "grams": 1,
+      "per_kg": 1000000000
+    },
+    "expected": "Unit price matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1000001,
+      "grams": 1,
+      "per_kg": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "\t\n",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "id\u0000junk",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "{\"id\":\"a\"}",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "9bad",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": null,
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price": 250,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": -1,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1000000001,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": "1",
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": "{\"n\":1}",
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": {
+        "n": 1
+      },
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": [
+        1
+      ],
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 1.5,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": true,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": null,
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "grams": 500,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 0,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 1000000001,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": "1",
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": "{\"n\":1}",
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": {
+        "n": 1
+      },
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": [
+        1
+      ],
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 1.5,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": true,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": null,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "per_kg": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500,
+      "per_kg": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "price": 250,
+      "grams": 500
+    },
+    "expected": "Unverified"
+  }
+]

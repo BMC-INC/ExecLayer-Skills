@@ -1,0 +1,469 @@
+[
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 999
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1001
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 110,
+      "advertised_bp": 0
+    },
+    "expected": "Markup recorded"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 100,
+      "advertised_bp": 0
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 100,
+      "advertised_bp": 1
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 0,
+      "advertised_bp": 10000
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 0,
+      "advertised_bp": 9999
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 3,
+      "sale": 1,
+      "advertised_bp": 6666
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 3,
+      "sale": 1,
+      "advertised_bp": 6667
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 101,
+      "advertised_bp": 500
+    },
+    "expected": "Markup recorded"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 1,
+      "sale": 0,
+      "advertised_bp": 10000
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 3,
+      "sale": 2,
+      "advertised_bp": 3333
+    },
+    "expected": "Discount matches"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 3,
+      "sale": 2,
+      "advertised_bp": 3334
+    },
+    "expected": "Discount differs"
+  },
+  {
+    "record": {
+      "price_id": "\t\n",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "id\u0000junk",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "{\"id\":\"a\"}",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "9bad",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": null,
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 0,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 1000000001,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": "1",
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": "{\"n\":1}",
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": {
+        "n": 1
+      },
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": [
+        1
+      ],
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 1.5,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": true,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": null,
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "sale": 90,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": -1,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 1000000001,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": "1",
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": "{\"n\":1}",
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": {
+        "n": 1
+      },
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": [
+        1
+      ],
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 1.5,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": true,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": null,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "advertised_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90,
+      "advertised_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "regular": 100,
+      "sale": 90
+    },
+    "expected": "Unverified"
+  }
+]

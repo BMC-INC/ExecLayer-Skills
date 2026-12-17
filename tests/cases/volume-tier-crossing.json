@@ -1,0 +1,442 @@
+[
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Crosses into tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 5,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Already in tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 6,
+      "added_units": 1,
+      "tier_start": 5
+    },
+    "expected": "Already in tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 1,
+      "tier_start": 6
+    },
+    "expected": "Stays below tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 1,
+      "tier_start": 5
+    },
+    "expected": "Crosses into tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 0,
+      "added_units": 1,
+      "tier_start": 1
+    },
+    "expected": "Crosses into tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 0,
+      "added_units": 1,
+      "tier_start": 2
+    },
+    "expected": "Stays below tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 0,
+      "added_units": 2,
+      "tier_start": 2
+    },
+    "expected": "Crosses into tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 999999999,
+      "added_units": 1,
+      "tier_start": 1000000000
+    },
+    "expected": "Crosses into tier"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 1000000000,
+      "added_units": 1,
+      "tier_start": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 5,
+      "added_units": 1,
+      "tier_start": 5
+    },
+    "expected": "Already in tier"
+  },
+  {
+    "record": {
+      "price_id": "\t\n",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "id\u0000junk",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "{\"id\":\"a\"}",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "9bad",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": null,
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": -1,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 1000000001,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": "1",
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": "{\"n\":1}",
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": {
+        "n": 1
+      },
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": [
+        1
+      ],
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 1.5,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": true,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": null,
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "added_units": 2,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 0,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 1000000001,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": "1",
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": "{\"n\":1}",
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": {
+        "n": 1
+      },
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": [
+        1
+      ],
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 1.5,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": true,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": null,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "tier_start": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2,
+      "tier_start": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_id": "price-1",
+      "current_units": 4,
+      "added_units": 2
+    },
+    "expected": "Unverified"
+  }
+]
