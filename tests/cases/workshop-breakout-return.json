@@ -1,0 +1,308 @@
+[
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 3,
+      "excused": 0
+    },
+    "expected": "Joined attendees remain unaccounted"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 4,
+      "returned": 3,
+      "excused": 1
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 4,
+      "returned": 2,
+      "excused": 2
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 4,
+      "returned": 2,
+      "excused": 1
+    },
+    "expected": "Joined attendees remain unaccounted"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 4,
+      "returned": 2,
+      "excused": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 4,
+      "returned": 5,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 0,
+      "joined": 0,
+      "returned": 0,
+      "excused": 0
+    },
+    "expected": "No one was assigned"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 5,
+      "joined": 0,
+      "returned": 0,
+      "excused": 0
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 1,
+      "joined": 1,
+      "returned": 0,
+      "excused": 1
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 1,
+      "joined": 1,
+      "returned": 0,
+      "excused": 0
+    },
+    "expected": "Joined attendees remain unaccounted"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 1,
+      "joined": 1,
+      "returned": 1,
+      "excused": 0
+    },
+    "expected": "Every joined attendee is accounted for"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "   ",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": "{\"n\":1}",
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": {
+        "n": 1
+      },
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": [
+        "1"
+      ],
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 1.5,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": true,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": "1",
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": -1,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 1000000001,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "assigned": 4,
+      "joined": 4,
+      "returned": 4,
+      "excused": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "assigned": 4,
+      "joined": 4,
+      "returned": 3,
+      "excused": "{\"n\":0}"
+    },
+    "expected": "Unverified"
+  }
+]

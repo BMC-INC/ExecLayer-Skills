@@ -1,0 +1,443 @@
+[
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Kits cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 2,
+      "solo_required": false
+    },
+    "expected": "Kits do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 6,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Kits cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 7,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Kits do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 4,
+      "kits": 4,
+      "learners_per_kit": 1,
+      "solo_required": true
+    },
+    "expected": "Kits cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 4,
+      "kits": 3,
+      "learners_per_kit": 1,
+      "solo_required": true
+    },
+    "expected": "Kits do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 4,
+      "kits": 2,
+      "learners_per_kit": 2,
+      "solo_required": true
+    },
+    "expected": "Kits do not cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 4,
+      "kits": 4,
+      "learners_per_kit": 2,
+      "solo_required": true
+    },
+    "expected": "Kits cover every learner"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 0,
+      "kits": 0,
+      "learners_per_kit": 1,
+      "solo_required": false
+    },
+    "expected": "No learners to equip"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 0,
+      "kits": 3,
+      "learners_per_kit": 2,
+      "solo_required": true
+    },
+    "expected": "No learners to equip"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 4,
+      "kits": 2,
+      "learners_per_kit": 0,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "   ",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": "{\"n\":1}",
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": {
+        "n": 1
+      },
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": [
+        "1"
+      ],
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 1.5,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": true,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": "1",
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": -1,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 1000000001,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\t\n",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "\u0000junk",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": 7,
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": true,
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "   ",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": "{\"n\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3,
+      "solo_required": {
+        "n": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "event_id": "event-4",
+      "learners": 5,
+      "kits": 2,
+      "learners_per_kit": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  }
+]
