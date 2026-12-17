@@ -1,0 +1,352 @@
+[
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Exact approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-b",
+      "material_change": true
+    },
+    "expected": "Material revision"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-b",
+      "material_change": false
+    },
+    "expected": "Editorial drift"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-b",
+      "requested_revision": "rev-b",
+      "material_change": false
+    },
+    "expected": "Exact approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "Rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Editorial drift"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1\u0000junk",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "\t\n",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "\u0000junk",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a\u0000junk",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "\t\n",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "\u0000junk",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a\u0000junk",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "has space",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "-bad",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "has space",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "-bad",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "has space",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "-bad",
+      "material_change": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": false
+    },
+    "expected": "Exact approval"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "approved_revision": "rev-a",
+      "requested_revision": "rev-a",
+      "material_change": null
+    },
+    "expected": "Unverified"
+  }
+]

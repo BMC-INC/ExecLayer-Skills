@@ -1,0 +1,406 @@
+[
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Stages strictly ordered"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 101,
+      "executor_at": 102
+    },
+    "expected": "Stages strictly ordered"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 0,
+      "reviewer_at": 1,
+      "executor_at": 2
+    },
+    "expected": "Stages strictly ordered"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 4102444798,
+      "reviewer_at": 4102444799,
+      "executor_at": 4102444800
+    },
+    "expected": "Stages strictly ordered"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 100,
+      "executor_at": 200
+    },
+    "expected": "Stage timestamp tie"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 200
+    },
+    "expected": "Stage timestamp tie"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 100
+    },
+    "expected": "Stage timestamp tie"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 100,
+      "executor_at": 100
+    },
+    "expected": "Stage timestamp tie"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 200,
+      "reviewer_at": 100,
+      "executor_at": 300
+    },
+    "expected": "Stages out of order"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 300,
+      "executor_at": 200
+    },
+    "expected": "Stages out of order"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 300,
+      "reviewer_at": 200,
+      "executor_at": 100
+    },
+    "expected": "Stages out of order"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": -1,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 4102444801,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1\u0000junk",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "has space",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "-bad",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Stages strictly ordered"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": "1",
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": true,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 1.0,
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": "{\"n\":1}",
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": [],
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": {},
+      "reviewer_at": 200,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": "1",
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": true,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 1.0,
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": "{\"n\":1}",
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": [],
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": {},
+      "executor_at": 300
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "rev-1",
+      "owner_at": 100,
+      "reviewer_at": 200,
+      "executor_at": {}
+    },
+    "expected": "Unverified"
+  }
+]
