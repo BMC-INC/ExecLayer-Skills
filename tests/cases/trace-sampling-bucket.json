@@ -1,0 +1,485 @@
+[
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 0,
+      "recorded": false
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 0,
+      "recorded": true
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": false
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 9999,
+      "rate_bp": 10000,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 9999,
+      "rate_bp": 9999,
+      "recorded": false
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 9999,
+      "rate_bp": 9999,
+      "recorded": true
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 9999,
+      "rate_bp": 10000,
+      "recorded": false
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 50,
+      "rate_bp": 50,
+      "recorded": true
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 50,
+      "rate_bp": 50,
+      "recorded": false
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 49,
+      "rate_bp": 50,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 49,
+      "rate_bp": 50,
+      "recorded": false
+    },
+    "expected": "Recording differs from the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 10000,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 9999,
+      "rate_bp": 0,
+      "recorded": false
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "\tt1\n",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Recording matches the sample rule"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1\u0000junk",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "has space",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"ok\":1}",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": [
+        "c1"
+      ],
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": -1,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 10000,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": "1",
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": "{\"ok\":1}",
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": true,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 1.5,
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": [
+        1
+      ],
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": {
+        "n": 1
+      },
+      "rate_bp": 1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": -1,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 10001,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": "1",
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": "{\"ok\":1}",
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": true,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1.5,
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": [
+        1
+      ],
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": {
+        "n": 1
+      },
+      "recorded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "bucket": 0,
+      "rate_bp": 1,
+      "recorded": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

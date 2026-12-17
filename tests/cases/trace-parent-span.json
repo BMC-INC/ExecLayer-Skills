@@ -1,0 +1,675 @@
+[
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 19
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 11,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 9,
+      "child_end": 15
+    },
+    "expected": "Child begins before the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 12,
+      "child_end": 21
+    },
+    "expected": "Child ends after the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 9,
+      "child_end": 21
+    },
+    "expected": "Child begins before the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 20,
+      "child_end": 22
+    },
+    "expected": "Child ends after the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 21
+    },
+    "expected": "Child ends after the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 11,
+      "child_start": 10,
+      "child_end": 11
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 10,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 9,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 0,
+      "parent_end": 1000000000,
+      "child_start": 0,
+      "child_end": 1000000000
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 0,
+      "parent_end": 10,
+      "child_start": 0,
+      "child_end": 11
+    },
+    "expected": "Child ends after the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 0,
+      "child_end": 5
+    },
+    "expected": "Child begins before the parent"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 19,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "\tt1\n",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Child stays inside the parent"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1\u0000junk",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "has space",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"ok\":1}",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": [
+        "c1"
+      ],
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": -1,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 1000000001,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": "1",
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": "{\"ok\":1}",
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": true,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 1.5,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": [
+        1
+      ],
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": {
+        "n": 1
+      },
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": -1,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 1000000001,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": "1",
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": "{\"ok\":1}",
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": true,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 1.5,
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": [
+        1
+      ],
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": {
+        "n": 1
+      },
+      "child_start": 10,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": -1,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 1000000001,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": "1",
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": "{\"ok\":1}",
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": true,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 1.5,
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": [
+        1
+      ],
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": {
+        "n": 1
+      },
+      "child_end": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "parent_start": 10,
+      "parent_end": 20,
+      "child_start": 10,
+      "child_end": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

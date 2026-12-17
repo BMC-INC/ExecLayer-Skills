@@ -1,0 +1,579 @@
+[
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aab",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aab",
+      "parent_present": false,
+      "new_root": true
+    },
+    "expected": "Deliberate new root"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": false,
+      "new_root": true
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aab",
+      "parent_present": true,
+      "new_root": true
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": false,
+      "new_root": false
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aab",
+      "parent_present": false,
+      "new_root": false
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "Aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Broken context"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "outgoing_trace": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "outgoing_trace": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+      "parent_present": false,
+      "new_root": true
+    },
+    "expected": "Deliberate new root"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "\tt1\n",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "\taaa\n",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "\taaa\n",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Linked continuation"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1\u0000junk",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "has space",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"ok\":1}",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": [
+        "c1"
+      ],
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "\t\n",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "\u0000junk",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "ok\u0000junk",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "{\"ok\":1}",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": 1,
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": true,
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "has space",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "\t\n",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "\u0000junk",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "ok\u0000junk",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "{\"ok\":1}",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": 1,
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": true,
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "has space",
+      "parent_present": true,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": "true",
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": "false",
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": 1,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": 0,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": null,
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": "{\"ok\":1}",
+      "new_root": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "incoming_trace": "aaa",
+      "outgoing_trace": "aaa",
+      "parent_present": true,
+      "new_root": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  }
+]

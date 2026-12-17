@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 100
+    },
+    "expected": "Exclusive time differs"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 59
+    },
+    "expected": "Exclusive time differs"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 61
+    },
+    "expected": "Exclusive time differs"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 0,
+      "self_us": 100
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 100,
+      "self_us": 0
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 101,
+      "self_us": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 0,
+      "children_union_us": 0,
+      "self_us": 0
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 0,
+      "children_union_us": 0,
+      "self_us": 1
+    },
+    "expected": "Exclusive time differs"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1000000000,
+      "children_union_us": 0,
+      "self_us": 1000000000
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1000000000,
+      "children_union_us": 1,
+      "self_us": 999999999
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1000000000,
+      "children_union_us": 1,
+      "self_us": 1000000000
+    },
+    "expected": "Exclusive time differs"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1000000000,
+      "children_union_us": 1000000000,
+      "self_us": 0
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 999999999,
+      "children_union_us": 1000000000,
+      "self_us": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "\tt1\n",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Exclusive time matches"
+  },
+  {
+    "record": {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\t\n",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "\u0000junk",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1\u0000junk",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "has space",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": 1,
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": true,
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "{\"ok\":1}",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": [
+        "c1"
+      ],
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": -1,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1000000001,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": "1",
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": "{\"ok\":1}",
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": true,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 1.5,
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": [
+        1
+      ],
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": {
+        "n": 1
+      },
+      "children_union_us": 40,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": -1,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 1000000001,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": "1",
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": "{\"ok\":1}",
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": true,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 1.5,
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": [
+        1
+      ],
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": {
+        "n": 1
+      },
+      "self_us": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "trace_id": "t1",
+      "inclusive_us": 100,
+      "children_union_us": 40,
+      "self_us": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
