@@ -1,0 +1,434 @@
+[
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Distinct orphan parents"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 1
+    },
+    "expected": "Repeated orphan parents"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 5,
+      "distinct_orphans": 0
+    },
+    "expected": "No orphan rows"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 0,
+      "matched_children": 0,
+      "distinct_orphans": 0
+    },
+    "expected": "No child keys"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 4,
+      "matched_children": 0,
+      "distinct_orphans": 4
+    },
+    "expected": "Distinct orphan parents"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 4,
+      "matched_children": 0,
+      "distinct_orphans": 2
+    },
+    "expected": "Repeated orphan parents"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 1,
+      "matched_children": 0,
+      "distinct_orphans": 1
+    },
+    "expected": "Distinct orphan parents"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 1000000000,
+      "matched_children": 1000000000,
+      "distinct_orphans": 0
+    },
+    "expected": "No orphan rows"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 6,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 5,
+      "distinct_orphans": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 0,
+      "matched_children": 0,
+      "distinct_orphans": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "\t\n",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "\u0000junk",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1\u0000junk",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "{\"id\":\"x\"}",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": " ",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": 1,
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": true,
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": null,
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": -1,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 1000000001,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": "5",
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": "{\"v\":1}",
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": true,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 1.5,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": null,
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": {
+        "n": 1
+      },
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": [
+        1
+      ],
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "matched_children": 2,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": -1,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 1000000001,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": "2",
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": "{\"v\":1}",
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": true,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 1.5,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": null,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "distinct_orphans": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": "3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2,
+      "distinct_orphans": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "key_id": "key-1",
+      "nonnull_children": 5,
+      "matched_children": 2
+    },
+    "expected": "Unverified"
+  }
+]
