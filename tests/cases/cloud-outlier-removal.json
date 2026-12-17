@@ -1,0 +1,462 @@
+[
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8001
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 7999
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 6,
+      "remaining": 4,
+      "min_retained_bp": 5000
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 0,
+      "remaining": 8,
+      "min_retained_bp": 5000
+    },
+    "expected": "Filter counts do not reconcile"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 0,
+      "removed": 0,
+      "remaining": 0,
+      "min_retained_bp": 0
+    },
+    "expected": "Empty cloud"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 5,
+      "removed": 5,
+      "remaining": 0,
+      "min_retained_bp": 0
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 5,
+      "removed": 5,
+      "remaining": 0,
+      "min_retained_bp": 1
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1,
+      "removed": 0,
+      "remaining": 1,
+      "min_retained_bp": 10000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1,
+      "removed": 1,
+      "remaining": 0,
+      "min_retained_bp": 10000
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 2,
+      "removed": 1,
+      "remaining": 1,
+      "min_retained_bp": 5000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 2,
+      "removed": 1,
+      "remaining": 1,
+      "min_retained_bp": 5001
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 3,
+      "removed": 2,
+      "remaining": 1,
+      "min_retained_bp": 3333
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 3,
+      "removed": 2,
+      "remaining": 1,
+      "min_retained_bp": 3334
+    },
+    "expected": "Retained share below minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1000000000,
+      "removed": 0,
+      "remaining": 1000000000,
+      "min_retained_bp": 10000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1000000001,
+      "removed": 0,
+      "remaining": 1,
+      "min_retained_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1,
+      "removed": 0,
+      "remaining": 1,
+      "min_retained_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 1,
+      "removed": 0,
+      "remaining": 1,
+      "min_retained_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "\t\n",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "\u0000junk",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3\u0000junk",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cam/\u0000junk",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "\u0000junk/frame",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cam/fra me",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cam/",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "/frame",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cam/frame/extra",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": 7,
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "{\"k\":1}",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": [
+        "cam/frame-7"
+      ],
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": {
+        "k": "cam/frame-7"
+      },
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": " \tcloud/bin-3\n",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "aa/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 8,
+      "min_retained_bp": 8000,
+      "note": "bench"
+    },
+    "expected": "Retained share meets minimum"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": "8",
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": "{\"k\":1}",
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": 1.5,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": true,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": null,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": [
+        1
+      ],
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "remaining": {
+        "k": 1
+      },
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "removed": 2,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cloud_id": "cloud/bin-3",
+      "prior_points": 10,
+      "remaining": 8,
+      "min_retained_bp": 8000
+    },
+    "expected": "Unverified"
+  }
+]
