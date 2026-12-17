@@ -1,0 +1,499 @@
+[
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/ada",
+      "reviewer": "org/ada"
+    },
+    "expected": "Author, builder and reviewer are the same identity"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/ada",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author and builder share an identity"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/ada"
+    },
+    "expected": "Author and reviewer share an identity"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/cy",
+      "reviewer": "org/cy"
+    },
+    "expected": "Builder and reviewer share an identity"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/Ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "aa\u0000junk",
+      "builder": "aa\u0000junk",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\t\n",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "\u0000junk",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/\u0000r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1/extra",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "noslash",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": [
+        "ex",
+        "r1"
+      ],
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": 1,
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": true,
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": null,
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "\tex/r1\n",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "{\"a\":1}",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "\t\n",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "\u0000junk",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada\u0000junk",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "ex/",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "/kept",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "ex/kept/extra",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "noslash",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": " org/ada ",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "{\"a\":1}",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "\t\n",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "\u0000junk",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau\u0000junk",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "ex/",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "/kept",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "ex/kept/extra",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "noslash",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": " org/beau ",
+      "reviewer": "org/cy"
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "ex/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "/kept"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "ex/kept/extra"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "noslash"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": " org/cy "
+    },
+    "expected": "Author, builder and reviewer are distinct"
+  },
+  {
+    "record": {
+      "export_id": "ex/r1",
+      "author": "org/ada",
+      "builder": "org/beau"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "author": "org/ada",
+      "builder": "org/beau",
+      "reviewer": "org/cy"
+    },
+    "expected": "Unverified"
+  }
+]
