@@ -1,0 +1,1027 @@
+[
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 15
+    },
+    "expected": "Billed cost does not match paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 0,
+      "free_retries": 2,
+      "attempts": 2,
+      "unit_cost": 5,
+      "total": 0
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 2,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 1,
+      "free_retries": 0,
+      "attempts": 1,
+      "unit_cost": 5,
+      "total": 5
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 1,
+      "free_retries": 0,
+      "attempts": 1,
+      "unit_cost": 5,
+      "total": 4
+    },
+    "expected": "Billed cost does not match paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 4,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 0,
+      "free_retries": 0,
+      "attempts": 0,
+      "unit_cost": 5,
+      "total": 0
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 3,
+      "free_retries": 1,
+      "attempts": 4,
+      "unit_cost": 0,
+      "total": 0
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "  job-a\n",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10,
+      "note": "ignore-me"
+    },
+    "expected": "Billed cost matches paid attempts"
+  },
+  {
+    "record": {
+      "job_id": "\t\n",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "\u0000junk",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a\u0000junk",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "bad id",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1,
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": 1.5,
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": true,
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": [
+        "x"
+      ],
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": {
+        "n": 1
+      },
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "{\"n\":1}",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": null,
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": -1,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 1000001,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": "2",
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 1.5,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": true,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": false,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": null,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": [
+        1
+      ],
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": {
+        "n": 1
+      },
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": "{\"n\":1}",
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": "\t\n",
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": "\u0000junk",
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": -1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1000001,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": "1",
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1.5,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": true,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": false,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": null,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": [
+        1
+      ],
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": {
+        "n": 1
+      },
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": "{\"n\":1}",
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": "\t\n",
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": "\u0000junk",
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": -1,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 2000001,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": "3",
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 1.5,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": true,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": false,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": null,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": [
+        1
+      ],
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": {
+        "n": 1
+      },
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": "{\"n\":1}",
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": "\t\n",
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": "\u0000junk",
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "unit_cost": 5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": -1,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 1000000001,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": "5",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 1.5,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": true,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": false,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": null,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": [
+        1
+      ],
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": {
+        "n": 1
+      },
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": "{\"n\":1}",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": "\t\n",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": "\u0000junk",
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "total": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 1000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5,
+      "total": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "job_id": "job-a",
+      "paid_attempts": 2,
+      "free_retries": 1,
+      "attempts": 3,
+      "unit_cost": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
