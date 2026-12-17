@@ -1,0 +1,286 @@
+[
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": 10001,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": 9999,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": 10002,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual exceeds bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 3,
+      "displayed_bp": 10002,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual exceeds bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 3,
+      "displayed_bp": 10001,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 1,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 1,
+      "displayed_bp": 10001,
+      "total_bp": 10000
+    },
+    "expected": "Rounding residual exceeds bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 0,
+      "displayed_bp": 0,
+      "total_bp": 0
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 0,
+      "displayed_bp": 1,
+      "total_bp": 0
+    },
+    "expected": "Rounding residual exceeds bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 10000,
+      "displayed_bp": 100000000,
+      "total_bp": 99995000
+    },
+    "expected": "Rounding residual within bound"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": -1,
+      "displayed_bp": 0,
+      "total_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 10001,
+      "displayed_bp": 0,
+      "total_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 1,
+      "displayed_bp": -1,
+      "total_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 1,
+      "displayed_bp": 100000001,
+      "total_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\t\n",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\u0000junk",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": " ",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "1bad id",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": 1,
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": true,
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "{\"a\":1}",
+      "categories": 2,
+      "displayed_bp": 10000,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": "1",
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": "{\"a\":1}",
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": 1.5,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": true,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "displayed_bp": null,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "categories": 2,
+      "total_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]

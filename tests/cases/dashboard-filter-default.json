@@ -1,0 +1,294 @@
+[
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Default range applied"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "7d",
+      "saved_override": true
+    },
+    "expected": "Saved override applied"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "7d",
+      "saved_override": false
+    },
+    "expected": "Unexplained range deviation"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": true
+    },
+    "expected": "Saved override matches requested range"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "7d",
+      "visible_range": "7d",
+      "saved_override": false
+    },
+    "expected": "Default range applied"
+  },
+  {
+    "record": {
+      "refresh_id": "\t\n",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "\u0000junk",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": " ",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "1bad id",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": 1,
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": true,
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "{\"a\":1}",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "\t\n",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "\u0000junk",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "YES",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": 1,
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "{\"a\":1}",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d",
+      "saved_override": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30d"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "\t\n",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "\u0000junk",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "30d",
+      "visible_range": "30D",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refresh_id": "refresh-1",
+      "requested_range": "",
+      "visible_range": "30d",
+      "saved_override": false
+    },
+    "expected": "Unverified"
+  }
+]
