@@ -1,0 +1,393 @@
+[
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Released item"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 9,
+      "release_day": 10,
+      "preorder_allowed": true
+    },
+    "expected": "Preorder"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 9,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Blocked early sale"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": true
+    },
+    "expected": "Released item"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 11,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Released item"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 8,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Blocked early sale"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 0,
+      "release_day": 0,
+      "preorder_allowed": false
+    },
+    "expected": "Released item"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 0,
+      "release_day": 1,
+      "preorder_allowed": true
+    },
+    "expected": "Preorder"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 0,
+      "release_day": 1,
+      "preorder_allowed": false
+    },
+    "expected": "Blocked early sale"
+  },
+  {
+    "record": {
+      "listing_id": "\t\n",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "id\u0000junk",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "{\"id\":\"a\"}",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "9bad",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": null,
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": -1,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 1000000001,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": "1",
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": "{\"n\":1}",
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": {
+        "n": 1
+      },
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": [
+        1
+      ],
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 1.5,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": true,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": null,
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "release_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": -1,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 1000000001,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": "1",
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": "{\"n\":1}",
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": {
+        "n": 1
+      },
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": [
+        1
+      ],
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 1.5,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": true,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": null,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "preorder_allowed": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10,
+      "preorder_allowed": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "order_day": 10,
+      "release_day": 10
+    },
+    "expected": "Unverified"
+  }
+]

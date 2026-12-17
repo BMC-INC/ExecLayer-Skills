@@ -1,0 +1,583 @@
+[
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Quantity and timing met"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 9,
+      "promise_day": 10
+    },
+    "expected": "Quantity and timing met"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 6,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Quantity and timing met"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 4,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Quantity short"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 11,
+      "promise_day": 10
+    },
+    "expected": "Arrival late"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 4,
+      "arrival_day": 11,
+      "promise_day": 10
+    },
+    "expected": "Quantity short and arrival late"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1,
+      "incoming_units": 0,
+      "arrival_day": 3,
+      "promise_day": 3
+    },
+    "expected": "Quantity short"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1,
+      "incoming_units": 1,
+      "arrival_day": 4,
+      "promise_day": 3
+    },
+    "expected": "Arrival late"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1,
+      "incoming_units": 1,
+      "arrival_day": 0,
+      "promise_day": 0
+    },
+    "expected": "Quantity and timing met"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1,
+      "incoming_units": 1,
+      "arrival_day": 1,
+      "promise_day": 0
+    },
+    "expected": "Arrival late"
+  },
+  {
+    "record": {
+      "listing_id": "\t\n",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "id\u0000junk",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "{\"id\":\"a\"}",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "9bad",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": null,
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 0,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1000000001,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": "1",
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": "{\"n\":1}",
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": {
+        "n": 1
+      },
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": [
+        1
+      ],
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 1.5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": true,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": null,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": -1,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 1000000001,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": "1",
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": "{\"n\":1}",
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": {
+        "n": 1
+      },
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": [
+        1
+      ],
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 1.5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": true,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": null,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "arrival_day": 10,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": -1,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 1000000001,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": "1",
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": "{\"n\":1}",
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": {
+        "n": 1
+      },
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": [
+        1
+      ],
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 1.5,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": true,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": null,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "promise_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10,
+      "promise_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "open_units": 5,
+      "incoming_units": 5,
+      "arrival_day": 10
+    },
+    "expected": "Unverified"
+  }
+]

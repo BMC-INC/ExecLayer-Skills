@@ -1,0 +1,593 @@
+[
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 6
+    },
+    "expected": "Listed stock differs"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 4
+    },
+    "expected": "Listed stock differs"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 8,
+      "damaged": 4,
+      "listed": 0
+    },
+    "expected": "Holds exceed stock"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 8,
+      "damaged": 2,
+      "listed": 0
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 8,
+      "damaged": 1,
+      "listed": 1
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 8,
+      "damaged": 3,
+      "listed": 0
+    },
+    "expected": "Holds exceed stock"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 0,
+      "reserved": 0,
+      "damaged": 0,
+      "listed": 0
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 0,
+      "damaged": 0,
+      "listed": 10
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 1,
+      "reserved": 1,
+      "damaged": 0,
+      "listed": 0
+    },
+    "expected": "Listed stock matches"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 1,
+      "reserved": 1,
+      "damaged": 1,
+      "listed": 0
+    },
+    "expected": "Holds exceed stock"
+  },
+  {
+    "record": {
+      "listing_id": "\t\n",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "id\u0000junk",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "{\"id\":\"a\"}",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "9bad",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": null,
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": -1,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 1000000001,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": "1",
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": "{\"n\":1}",
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": {
+        "n": 1
+      },
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": [
+        1
+      ],
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 1.5,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": true,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": null,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": -1,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 1000000001,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": "1",
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": "{\"n\":1}",
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": {
+        "n": 1
+      },
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": [
+        1
+      ],
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 1.5,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": true,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": null,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "damaged": 2,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": -1,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 1000000001,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": "1",
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": "{\"n\":1}",
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": {
+        "n": 1
+      },
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": [
+        1
+      ],
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 1.5,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": true,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": null,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "listed": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2,
+      "listed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "on_hand": 10,
+      "reserved": 3,
+      "damaged": 2
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "In pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1000,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "In pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 999,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "In pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1001,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Beyond pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": false
+    },
+    "expected": "Pickup disabled"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1001,
+      "radius_m": 1000,
+      "curbside_enabled": false
+    },
+    "expected": "Pickup disabled"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 0,
+      "radius_m": 0,
+      "curbside_enabled": true
+    },
+    "expected": "In pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1,
+      "radius_m": 0,
+      "curbside_enabled": true
+    },
+    "expected": "Beyond pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 0,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "In pickup range"
+  },
+  {
+    "record": {
+      "listing_id": "\t\n",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "id\u0000junk",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "{\"id\":\"a\"}",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "9bad",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": null,
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": -1,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1000000001,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": "1",
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": "{\"n\":1}",
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": {
+        "n": 1
+      },
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": [
+        1
+      ],
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 1.5,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": true,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": null,
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "radius_m": 1000,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": -1,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000000001,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": "1",
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": "{\"n\":1}",
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": {
+        "n": 1
+      },
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": [
+        1
+      ],
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1.5,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": true,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": null,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "curbside_enabled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000,
+      "curbside_enabled": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "distance_m": 500,
+      "radius_m": 1000
+    },
+    "expected": "Unverified"
+  }
+]

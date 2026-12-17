@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Assortment open"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": true
+    },
+    "expected": "Local hold blocks"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": false,
+      "sku_enabled": false,
+      "local_hold": true
+    },
+    "expected": "Local hold blocks"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": false,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Region blocks"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": false,
+      "sku_enabled": false,
+      "local_hold": false
+    },
+    "expected": "Region blocks"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": false,
+      "local_hold": false
+    },
+    "expected": "SKU blocks"
+  },
+  {
+    "record": {
+      "listing_id": "\t\n",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "id\u0000junk",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "{\"id\":\"a\"}",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "9bad",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": null,
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": "false",
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": "true",
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": 0,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": 1,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": null,
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": "{\"ok\":false}",
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "sku_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": "false",
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": "true",
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": 0,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": 1,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": null,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": "{\"ok\":false}",
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "local_hold": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true,
+      "local_hold": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "listing_id": "listing-1",
+      "region_enabled": true,
+      "sku_enabled": true
+    },
+    "expected": "Unverified"
+  }
+]
