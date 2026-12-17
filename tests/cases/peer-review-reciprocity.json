@@ -1,0 +1,147 @@
+[
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "The two authors review one another"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "cy",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "The two authors do not review one another"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "cy"
+    },
+    "expected": "The two authors do not review one another"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "ada",
+      "reviewer_b": "bea"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "ada",
+      "author_b": "bea",
+      "reviewer_b": "cy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "Ada",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "The two authors do not review one another"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": " ada ",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "The two authors review one another"
+  },
+  {
+    "record": {
+      "submission_id": "\t\n",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada\u0000junk",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea\u0000junk",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "\t\n",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": {
+        "id": "ada"
+      },
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9\u0000junk",
+      "author_a": "ada",
+      "reviewer_a": "bea",
+      "author_b": "bea",
+      "reviewer_b": "ada"
+    },
+    "expected": "Unverified"
+  }
+]

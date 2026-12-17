@@ -1,0 +1,279 @@
+[
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Applied revision follows feedback and is included by submission"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 3
+    },
+    "expected": "Applied revision follows feedback and is included by submission"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 2,
+      "submitted_round": 3
+    },
+    "expected": "Applied revision does not follow feedback"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 4,
+      "submitted_round": 3
+    },
+    "expected": "Applied revision is after submission"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 4,
+      "applied_round": 3,
+      "submitted_round": 2
+    },
+    "expected": "Applied revision does not follow feedback"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 1,
+      "applied_round": 2,
+      "submitted_round": 2
+    },
+    "expected": "Applied revision follows feedback and is included by submission"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 1,
+      "applied_round": 2,
+      "submitted_round": 1
+    },
+    "expected": "Applied revision is after submission"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 1,
+      "applied_round": 1,
+      "submitted_round": 1
+    },
+    "expected": "Applied revision does not follow feedback"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 0,
+      "applied_round": 1,
+      "submitted_round": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 2
+    },
+    "expected": "Applied revision is after submission"
+  },
+  {
+    "record": {
+      "submission_id": "\t\n",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "\u0000junk",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": 7,
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": true,
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "   ",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": "{\"n\":1}",
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": {
+        "n": 1
+      },
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": [
+        "1"
+      ],
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 1.5,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": true,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": "1",
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": -1,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "applied_round": 1000000001,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": 2,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9",
+      "feedback_round": "{\"n\":2}",
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "sub-9\u0000junk",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "submission_id": "\t\n",
+      "feedback_round": 2,
+      "applied_round": 3,
+      "submitted_round": 4
+    },
+    "expected": "Unverified"
+  }
+]
