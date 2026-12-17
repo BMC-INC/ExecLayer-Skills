@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 4000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 3999,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity below band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 6000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 6001,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity above band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 0,
+      "low_bp": 0,
+      "high_bp": 0
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 10000,
+      "low_bp": 10000,
+      "high_bp": 10000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 0,
+      "low_bp": 1,
+      "high_bp": 10000
+    },
+    "expected": "Humidity below band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 10000,
+      "low_bp": 0,
+      "high_bp": 9999
+    },
+    "expected": "Humidity above band"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 6000,
+      "high_bp": 4000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 10000,
+      "low_bp": 0,
+      "high_bp": 10000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": " sensor-1\t",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Humidity inside band"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\t\n",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\u0000junk",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1\u0000junk",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "bad id",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": 1,
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": true,
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "{\"id\":\"sample-1\"}",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": "5000",
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": "{\"n\":1}",
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": true,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 1.5,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": null,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": [
+        5000
+      ],
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": {
+        "n": 5000
+      },
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": -1,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 10001,
+      "low_bp": 4000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": "4000",
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": "{\"n\":1}",
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": true,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 1.5,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": null,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": [
+        4000
+      ],
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": {
+        "n": 4000
+      },
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": -1,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 10001,
+      "high_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": "6000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": [
+        6000
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": {
+        "n": 6000
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "relative_bp": 5000,
+      "low_bp": 4000,
+      "high_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

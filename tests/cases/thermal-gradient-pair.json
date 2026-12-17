@@ -1,0 +1,703 @@
+[
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 211,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Gradient above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 201,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 1
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 202,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 1
+    },
+    "expected": "Gradient above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 12,
+      "cold_c10": 10,
+      "distance_mm": 1500,
+      "max_delta_per_m": 1
+    },
+    "expected": "Gradient above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 200,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 0
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 9,
+      "cold_c10": 10,
+      "distance_mm": 1000,
+      "max_delta_per_m": 100
+    },
+    "expected": "Sensors reversed"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": -5,
+      "cold_c10": -10,
+      "distance_mm": 1000,
+      "max_delta_per_m": 5
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": -5,
+      "cold_c10": -10,
+      "distance_mm": 1000,
+      "max_delta_per_m": 4
+    },
+    "expected": "Gradient above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 1000000000,
+      "cold_c10": 1000000000,
+      "distance_mm": 1,
+      "max_delta_per_m": 0
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": -1000000000,
+      "cold_c10": -1000000000,
+      "distance_mm": 1000000000,
+      "max_delta_per_m": 1000000000
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 1000000000,
+      "cold_c10": -1000000000,
+      "distance_mm": 1000000000,
+      "max_delta_per_m": 1000000000
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 201,
+      "cold_c10": 200,
+      "distance_mm": 1,
+      "max_delta_per_m": 1000
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 201,
+      "cold_c10": 200,
+      "distance_mm": 1,
+      "max_delta_per_m": 999
+    },
+    "expected": "Gradient above limit"
+  },
+  {
+    "record": {
+      "sensor_id": " sensor-1\t",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Gradient within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\t\n",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\u0000junk",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1\u0000junk",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "bad id",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": 1,
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": true,
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "{\"id\":\"sample-1\"}",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": "210",
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": "{\"n\":1}",
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": true,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 1.5,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": null,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": [
+        210
+      ],
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": {
+        "n": 210
+      },
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": -1000000001,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 1000000001,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": "200",
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": "{\"n\":1}",
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": true,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 1.5,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": null,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": [
+        200
+      ],
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": {
+        "n": 200
+      },
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": -1000000001,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 1000000001,
+      "distance_mm": 1000,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": "1000",
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": "{\"n\":1}",
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": true,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1.5,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": null,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": [
+        1000
+      ],
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": {
+        "n": 1000
+      },
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 0,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000000001,
+      "max_delta_per_m": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": [
+        10
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": {
+        "n": 10
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "hot_c10": 210,
+      "cold_c10": 200,
+      "distance_mm": 1000,
+      "max_delta_per_m": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

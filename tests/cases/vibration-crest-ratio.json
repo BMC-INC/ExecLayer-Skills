@@ -1,0 +1,516 @@
+[
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 7,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Crest above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 5,
+      "rms_mg": 3,
+      "limit": 1
+    },
+    "expected": "Crest above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 5,
+      "rms_mg": 5,
+      "limit": 1
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 0,
+      "rms_mg": 0,
+      "limit": 1
+    },
+    "expected": "Zero signal"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 0,
+      "rms_mg": 0,
+      "limit": 1000000000
+    },
+    "expected": "Zero signal"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 0,
+      "rms_mg": 5,
+      "limit": 1
+    },
+    "expected": "Impossible RMS"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 5,
+      "rms_mg": 0,
+      "limit": 100
+    },
+    "expected": "Crest above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1,
+      "rms_mg": 1,
+      "limit": 0
+    },
+    "expected": "Crest above limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1000000000,
+      "rms_mg": 1000000000,
+      "limit": 1
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1000000000,
+      "rms_mg": 1,
+      "limit": 1000000000
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1000000000,
+      "rms_mg": 1,
+      "limit": 999999999
+    },
+    "expected": "Crest above limit"
+  },
+  {
+    "record": {
+      "sensor_id": " sensor-1\t",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Crest within limit"
+  },
+  {
+    "record": {
+      "sensor_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\t\n",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "\u0000junk",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1\u0000junk",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "bad id",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": 1,
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": true,
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "{\"id\":\"sample-1\"}",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": "6",
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": "{\"n\":1}",
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": true,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1.5,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": null,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": [
+        6
+      ],
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": {
+        "n": 6
+      },
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": -1,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 1000000001,
+      "rms_mg": 3,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": "3",
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": "{\"n\":1}",
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": true,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 1.5,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": null,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": [
+        3
+      ],
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": {
+        "n": 3
+      },
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": -1,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 1000000001,
+      "limit": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": [
+        2
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": {
+        "n": 2
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sensor_id": "sensor-1",
+      "peak_mg": 6,
+      "rms_mg": 3,
+      "limit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
