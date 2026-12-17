@@ -1,0 +1,205 @@
+[
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 4,
+      "incoming": 2
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 4,
+      "incoming": 1
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 4,
+      "incoming": 3
+    },
+    "expected": "Active load exceeds capacity"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 10,
+      "capacity": 0,
+      "incoming": 0
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 11,
+      "capacity": 5,
+      "incoming": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 0,
+      "capacity": 9,
+      "incoming": 0
+    },
+    "expected": "Active load exceeds capacity"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 0,
+      "waiting": 0,
+      "capacity": 0,
+      "incoming": 0
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 0,
+      "waiting": 0,
+      "capacity": 0,
+      "incoming": 1
+    },
+    "expected": "Active load exceeds capacity"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": -1,
+      "waiting": 0,
+      "capacity": 0,
+      "incoming": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 1000000000,
+      "waiting": 1000000000,
+      "capacity": 0,
+      "incoming": 0
+    },
+    "expected": "Active load fits after intake"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 1000000001,
+      "waiting": 0,
+      "capacity": 0,
+      "incoming": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\t\n",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "\u0000junk",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": " sample",
+      "assigned": 10,
+      "waiting": 8,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": "{\"v\":1}",
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": true,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": 1.5,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "waiting": "1",
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "queue_id": "sample-1",
+      "assigned": 10,
+      "capacity": 5,
+      "incoming": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"queue_id\":\"sample-1\",\"waiting\":1}",
+    "expected": "Unverified"
+  }
+]
