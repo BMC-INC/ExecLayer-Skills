@@ -1,0 +1,543 @@
+[
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 21,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 0,
+      "repeat_limit_mdeg": 0
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 1,
+      "repeat_limit_mdeg": 0
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 1,
+      "repeat_limit_mdeg": 1
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 359999,
+      "repeat_limit_mdeg": 1
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 359999,
+      "repeat_limit_mdeg": 0
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 359999,
+      "second_mdeg": 0,
+      "repeat_limit_mdeg": 1
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 180000,
+      "repeat_limit_mdeg": 180000
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 180000,
+      "repeat_limit_mdeg": 179999
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 180001,
+      "repeat_limit_mdeg": 179999
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 0,
+      "second_mdeg": 180001,
+      "repeat_limit_mdeg": 179998
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 359999,
+      "second_mdeg": 359999,
+      "repeat_limit_mdeg": 0
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 350000,
+      "second_mdeg": 10,
+      "repeat_limit_mdeg": 10010
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 350000,
+      "second_mdeg": 10,
+      "repeat_limit_mdeg": 10009
+    },
+    "expected": "Repeat outside limit"
+  },
+  {
+    "record": {
+      "joint_id": " joint-1\t",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Repeat within limit"
+  },
+  {
+    "record": {
+      "joint_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "\t\n",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "\u0000junk",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1\u0000junk",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "bad id",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": 1,
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": true,
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "{\"id\":\"sample-1\"}",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": "10",
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": "{\"n\":1}",
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": true,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 1.5,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": null,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": [
+        10
+      ],
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": {
+        "n": 10
+      },
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": -1,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 360000,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": "20",
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": "{\"n\":1}",
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": true,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 1.5,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": null,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": [
+        20
+      ],
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": {
+        "n": 20
+      },
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": -1,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 360000,
+      "repeat_limit_mdeg": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": [
+        10
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": {
+        "n": 10
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "joint_id": "joint-1",
+      "first_mdeg": 10,
+      "second_mdeg": 20,
+      "repeat_limit_mdeg": 180001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
