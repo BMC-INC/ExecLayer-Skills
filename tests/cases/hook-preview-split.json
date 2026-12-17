@@ -1,0 +1,555 @@
+[
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Hook fully visible"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 11,
+      "fold_offset": 10
+    },
+    "expected": "Hook split by fold"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 10,
+      "hook_end": 12,
+      "fold_offset": 10
+    },
+    "expected": "Hook hidden"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 9,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Hook fully visible"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 1,
+      "fold_offset": 0
+    },
+    "expected": "Hook hidden"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 1000000,
+      "fold_offset": 1000000
+    },
+    "expected": "Hook fully visible"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 999999,
+      "hook_end": 1000000,
+      "fold_offset": 999999
+    },
+    "expected": "Hook hidden"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 10,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 10,
+      "hook_end": 9,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": -1,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "11",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Hook fully visible"
+  },
+  {
+    "record": {
+      "draft_id": "a",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Hook fully visible"
+  },
+  {
+    "record": {
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": null,
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\t\n",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "\u0000junk",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1\u0000junk",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "{\"draft_id\":\"draft-1\"}",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": 1,
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": true,
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "Brief-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": " brief-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "brief-1 ",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": null,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 1000001,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 1.0,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": true,
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "1",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "{\"value\":1}",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "\t\n",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "\u0000junk",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "1\u0000junk",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": "null",
+      "hook_end": 10,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": null,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": -1,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 1000001,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 1.0,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": true,
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "1",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "{\"value\":1}",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "\t\n",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "\u0000junk",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "1\u0000junk",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": "null",
+      "fold_offset": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "{\"value\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "1\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "draft_id": "draft-1",
+      "hook_start": 0,
+      "hook_end": 10,
+      "fold_offset": "null"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
