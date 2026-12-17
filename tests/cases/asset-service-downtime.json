@@ -1,0 +1,565 @@
+[
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 8
+    },
+    "expected": "Loaner covers the downtime"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 7
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 0,
+      "scheduled_hours": 0,
+      "loaner_hours": 0
+    },
+    "expected": "Loaner covers the downtime"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 5,
+      "scheduled_hours": 5,
+      "loaner_hours": 5
+    },
+    "expected": "Loaner covers the downtime"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 5,
+      "scheduled_hours": 5,
+      "loaner_hours": 4
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 4,
+      "scheduled_hours": 5,
+      "loaner_hours": 4
+    },
+    "expected": "Loaner covers the downtime"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 4,
+      "scheduled_hours": 5,
+      "loaner_hours": 3
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 1000000000,
+      "scheduled_hours": 1000000000,
+      "loaner_hours": 999999999
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 1000000000,
+      "scheduled_hours": 1000000000,
+      "loaner_hours": 1000000000
+    },
+    "expected": "Loaner covers the downtime"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 5,
+      "scheduled_hours": 5,
+      "loaner_hours": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 6,
+      "scheduled_hours": 5,
+      "loaner_hours": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 5,
+      "scheduled_hours": 4,
+      "loaner_hours": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "  ast-5  ",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Uncovered downtime remains"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5\u0000junk",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"id\":\"x\"}",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 7,
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "id": "x"
+      },
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": -1,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 1000000001,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": "1",
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": "{\"n\":1}",
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 1.5,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": true,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": null,
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": [
+        1
+      ],
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": {
+        "n": 1
+      },
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "scheduled_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": -1,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 1000000001,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": "1",
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": "{\"n\":1}",
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 1.5,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": true,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": null,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": [
+        1
+      ],
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": {
+        "n": 1
+      },
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "loaner_hours": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8,
+      "loaner_hours": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-5",
+      "unavailable_hours": 8,
+      "scheduled_hours": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"ast-5\", \"unavailable_hours\": 8, \"scheduled_hours\": 8, \"loaner_hours\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,565 @@
+[
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 14
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 15
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 1,
+      "failure_day": 10
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 1,
+      "failure_day": 11
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 0,
+      "failure_day": 10
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 0,
+      "failure_day": 11
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 0,
+      "warranty_days": 0,
+      "failure_day": 0
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 0,
+      "warranty_days": 1,
+      "failure_day": 0
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 0,
+      "warranty_days": 1,
+      "failure_day": 1
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 1000000000,
+      "warranty_days": 0,
+      "failure_day": 1000000000
+    },
+    "expected": "Failure is after warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 1000000000,
+      "warranty_days": 1,
+      "failure_day": 1000000000
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 1,
+      "warranty_days": 5,
+      "failure_day": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "  ast-4  ",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Failure is inside warranty"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4\u0000junk",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"id\":\"x\"}",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 7,
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "id": "x"
+      },
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": -1,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 1000000001,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": "1",
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": "{\"n\":1}",
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 1.5,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": true,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": null,
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": [
+        1
+      ],
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": {
+        "n": 1
+      },
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "warranty_days": 5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": -1,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 1000000001,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": "1",
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": "{\"n\":1}",
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 1.5,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": true,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": null,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": [
+        1
+      ],
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": {
+        "n": 1
+      },
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "failure_day": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5,
+      "failure_day": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-4",
+      "purchase_day": 10,
+      "warranty_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"ast-4\", \"purchase_day\": 10, \"warranty_days\": 5, \"failure_day\": 10}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

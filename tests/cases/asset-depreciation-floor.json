@@ -1,0 +1,942 @@
+[
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 20,
+      "periods": 3,
+      "book_value": 40
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 20,
+      "periods": 2,
+      "book_value": 60
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 100,
+      "period_charge": 0,
+      "periods": 1,
+      "book_value": 100
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 0,
+      "salvage": 0,
+      "period_charge": 0,
+      "periods": 1,
+      "book_value": 0
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 1000000000,
+      "salvage": 0,
+      "period_charge": 0,
+      "periods": 1000000000,
+      "book_value": 1000000000
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 30,
+      "periods": 3,
+      "book_value": 40
+    },
+    "expected": "Book value held at salvage floor"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 21,
+      "periods": 3,
+      "book_value": 40
+    },
+    "expected": "Book value held at salvage floor"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 100,
+      "period_charge": 1,
+      "periods": 1,
+      "book_value": 100
+    },
+    "expected": "Book value held at salvage floor"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 10,
+      "period_charge": 1000000000,
+      "periods": 1000000000,
+      "book_value": 10
+    },
+    "expected": "Book value held at salvage floor"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 71
+    },
+    "expected": "Book value does not match the charge"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 69
+    },
+    "expected": "Book value does not match the charge"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 30,
+      "periods": 3,
+      "book_value": 10
+    },
+    "expected": "Book value does not match the charge"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 30,
+      "periods": 3,
+      "book_value": 39
+    },
+    "expected": "Book value does not match the charge"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 101,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 40,
+      "salvage": 41,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 0,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "  ast-2  ",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Straight-line book value"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2\u0000junk",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"id\":\"x\"}",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 7,
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "id": "x"
+      },
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": -1,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 1000000001,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": "1",
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": "{\"n\":1}",
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 1.5,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": true,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": null,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": [
+        1
+      ],
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": {
+        "n": 1
+      },
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": -1,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 1000000001,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": "1",
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": "{\"n\":1}",
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 1.5,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": true,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": null,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": [
+        1
+      ],
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": {
+        "n": 1
+      },
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": -1,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 1000000001,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": "1",
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": "{\"n\":1}",
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 1.5,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": true,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": null,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": [
+        1
+      ],
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": {
+        "n": 1
+      },
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "periods": 3,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 0,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 1000000001,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": "1",
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": "{\"n\":1}",
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 1.5,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": true,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": null,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": [
+        1
+      ],
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": {
+        "n": 1
+      },
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "book_value": 70
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3,
+      "book_value": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-2",
+      "acquisition": 100,
+      "salvage": 40,
+      "period_charge": 10,
+      "periods": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"ast-2\", \"acquisition\": 100, \"salvage\": 40, \"period_charge\": 10, \"periods\": 3, \"book_value\": 70}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,711 @@
+[
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Returned asset is available"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-b",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Returned asset is available"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "issued"
+    },
+    "expected": "Returned asset is not available"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": false,
+      "inventory_state": "issued"
+    },
+    "expected": "Issued to the recorded holder"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-b",
+      "returned": false,
+      "inventory_state": "issued"
+    },
+    "expected": "Holder does not match"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": false,
+      "inventory_state": "available"
+    },
+    "expected": "Open checkout is not issued"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": " available "
+    },
+    "expected": "Returned asset is available"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checked_out_by": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "returned": false,
+      "inventory_state": " issued "
+    },
+    "expected": "Issued to the recorded holder"
+  },
+  {
+    "record": {
+      "asset_id": "  ast-1  ",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Returned asset is available"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Returned asset is available"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1\u0000junk",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"id\":\"x\"}",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 7,
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "id": "x"
+      },
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "\t\n",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "\u0000junk",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a\u0000junk",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "{\"id\":\"x\"}",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "bad id",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": 7,
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": true,
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": null,
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": [
+        "x"
+      ],
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": {
+        "id": "x"
+      },
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "\t\n",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "\u0000junk",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a\u0000junk",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "{\"id\":\"x\"}",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "bad id",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": 7,
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": true,
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": null,
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": [
+        "x"
+      ],
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": {
+        "id": "x"
+      },
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "returned": true,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "true",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "false",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "\t\n",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "\u0000junk",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "yes\u0000junk",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": "{\"on\":true}",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": 0,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": 1,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": null,
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": [
+        true
+      ],
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "inventory_state": "available"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "available\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "AVAILABLE"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": "{\"k\":\"available\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true,
+      "inventory_state": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-1",
+      "assigned_to": "holder-a",
+      "checked_out_by": "holder-a",
+      "returned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"ast-1\", \"assigned_to\": \"holder-a\", \"checked_out_by\": \"holder-a\", \"returned\": true, \"inventory_state\": \"available\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

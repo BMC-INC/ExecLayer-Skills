@@ -1,0 +1,543 @@
+[
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Recorded move explains the location"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-a",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Observed location matches"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-a",
+      "transfer_destination": "site-c"
+    },
+    "expected": "Observed location matches"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-a",
+      "transfer_destination": null
+    },
+    "expected": "Observed location matches"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": null
+    },
+    "expected": "Unexplained location mismatch"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-c"
+    },
+    "expected": "Location differs from the recorded move"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-a"
+    },
+    "expected": "Location differs from the recorded move"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "{\"id\":\"site-b\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "bad site"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "  ast-3  ",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Recorded move explains the location"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Recorded move explains the location"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3\u0000junk",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"id\":\"x\"}",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 7,
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "id": "x"
+      },
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expected_site": "site-a",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "\t\n",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "\u0000junk",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a\u0000junk",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "{\"id\":\"x\"}",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "bad id",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": 7,
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": true,
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": null,
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": [
+        "x"
+      ],
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": {
+        "id": "x"
+      },
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "observed_site": "site-b",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "\t\n",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "\u0000junk",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "site-b\u0000junk",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "{\"id\":\"x\"}",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "bad id",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": 7,
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": true,
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": null,
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": [
+        "x"
+      ],
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "observed_site": {
+        "id": "x"
+      },
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "ast-3",
+      "expected_site": "site-a",
+      "transfer_destination": "site-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"asset_id\": \"ast-3\", \"expected_site\": \"site-a\", \"observed_site\": \"site-b\", \"transfer_destination\": \"site-b\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
