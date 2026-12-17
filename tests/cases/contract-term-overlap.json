@@ -1,0 +1,397 @@
+[
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Lapse within grace"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 10,
+      "grace_days": 2
+    },
+    "expected": "Terms overlap"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 11,
+      "grace_days": 0
+    },
+    "expected": "Terms meet"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 12,
+      "grace_days": 2
+    },
+    "expected": "Lapse within grace"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 14,
+      "grace_days": 2
+    },
+    "expected": "Lapse exceeds grace"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 12,
+      "grace_days": 0
+    },
+    "expected": "Lapse exceeds grace"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 9,
+      "grace_days": 5
+    },
+    "expected": "Terms overlap"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 0,
+      "next_start": 1,
+      "grace_days": 0
+    },
+    "expected": "Terms meet"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 1000000000,
+      "next_start": 1000000000,
+      "grace_days": 0
+    },
+    "expected": "Terms overlap"
+  },
+  {
+    "record": {
+      "contract_id": "\t\n",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "\u0000junk",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "{\"id\":1}",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": 1,
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": true,
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": "1",
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": "{\"n\":1}",
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": true,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 1.5,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": [
+        1
+      ],
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": {
+        "n": 1
+      },
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": -1,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 1000000001,
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "next_start": 13,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": "1",
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": "{\"n\":1}",
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": true,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 1.5,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": [
+        1
+      ],
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": {
+        "n": 1
+      },
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": -1,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 1000000001,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "grace_days": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13,
+      "grace_days": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "prior_end": 10,
+      "next_start": 13
+    },
+    "expected": "Unverified"
+  }
+]

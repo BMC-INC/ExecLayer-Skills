@@ -1,0 +1,406 @@
+[
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Notice on time"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": null
+    },
+    "expected": "Notice outstanding"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 6
+    },
+    "expected": "Notice on time"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 8
+    },
+    "expected": "Notice late"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 0,
+      "notice_sent_day": 10
+    },
+    "expected": "Notice on time"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 0,
+      "notice_sent_day": 11
+    },
+    "expected": "Notice late"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 5,
+      "notice_days": 6,
+      "notice_sent_day": 0
+    },
+    "expected": "Notice late"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 5,
+      "notice_days": 6,
+      "notice_sent_day": null
+    },
+    "expected": "Notice outstanding"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 0,
+      "notice_days": 0,
+      "notice_sent_day": 0
+    },
+    "expected": "Notice on time"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 1000000000,
+      "notice_days": 0,
+      "notice_sent_day": 1000000000
+    },
+    "expected": "Notice on time"
+  },
+  {
+    "record": {
+      "contract_id": "\t\n",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "\u0000junk",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "{\"id\":1}",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": 1,
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": true,
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": "1",
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": "{\"n\":1}",
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": true,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 1.5,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": [
+        1
+      ],
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": {
+        "n": 1
+      },
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": -1,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 1000000001,
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "notice_days": 3,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": "1",
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": "{\"n\":1}",
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": true,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 1.5,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": [
+        1
+      ],
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": {
+        "n": 1
+      },
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": -1,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 1000000001,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_sent_day": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "contract_id": "contract-1",
+      "end_day": 10,
+      "notice_days": 3,
+      "notice_sent_day": 1000000001
+    },
+    "expected": "Unverified"
+  }
+]
