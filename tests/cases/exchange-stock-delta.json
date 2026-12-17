@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 0
+    },
+    "expected": "Exchange size unavailable"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 1
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "m",
+      "replacement_stock": 0
+    },
+    "expected": "Same-size replacement"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "m",
+      "replacement_stock": 5
+    },
+    "expected": "Same-size replacement"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "M",
+      "requested_size": "m",
+      "replacement_stock": 5
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "m\u0000junk",
+      "replacement_stock": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 1000000000
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": " m ",
+      "requested_size": "m",
+      "replacement_stock": 0
+    },
+    "expected": "Same-size replacement"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1\u0000junk",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": " ",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": 1,
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": true,
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": null,
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": {
+        "id": "x"
+      },
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": [
+        "x"
+      ],
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "{\"id\":\"x\"}",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "\t\n",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "\u0000junk",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m\u0000junk",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": " ",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": 1,
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": true,
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": null,
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": {
+        "id": "x"
+      },
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": [
+        "x"
+      ],
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "{\"id\":\"x\"}",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "requested_size": "l",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "\t\n",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "\u0000junk",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l\u0000junk",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": " ",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": 1,
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": true,
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": null,
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": {
+        "id": "x"
+      },
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": [
+        "x"
+      ],
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "{\"id\":\"x\"}",
+      "replacement_stock": 2
+    },
+    "expected": "Exchange size available"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "replacement_stock": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l",
+      "replacement_stock": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "returned_size": "m",
+      "requested_size": "l"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
