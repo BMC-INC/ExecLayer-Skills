@@ -9,7 +9,7 @@ Published by ExecLayer. Tell whether a departure leaves a distinct primary or ba
 
 ## Use with an existing record
 
-`dataset_id` names the one record under check. It must be JSON text with no NUL character, and it must still contain a character after spaces, tabs, line breaks, and other Unicode whitespace at either end are removed. A whitespace-only id is missing evidence. The same text rule applies to `departing_owner`, `primary`, and `backup`. Compared owner text is case-sensitive. Interior spaces stay significant. Text longer than 1,000,000,000 characters is unreadable.
+`dataset_id` names the one record under check. It must be JSON text with no NUL character, and it must still contain a character after spaces, tabs, line breaks, and other Unicode whitespace at either end are removed. A whitespace-only id is missing evidence. The worksheet trims surrounding whitespace from each owner name before comparing names. Case and interior spaces matter. Text longer than 1,000,000,000 characters is unreadable.
 
 `departing_owner` and `primary` must still contain a character after surrounding whitespace is removed. `backup` must be present as JSON text. An empty string, or whitespace that trims to empty, means no backup. JSON null is not that empty backup. A NUL in any owner is unreadable.
 
