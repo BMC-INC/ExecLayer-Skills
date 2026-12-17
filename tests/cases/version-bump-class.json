@@ -1,0 +1,326 @@
+[
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Major bump"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 2,
+      "old_patch": 9,
+      "new_major": 1,
+      "new_minor": 3,
+      "new_patch": 0
+    },
+    "expected": "Minor bump"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 2,
+      "old_patch": 3,
+      "new_major": 1,
+      "new_minor": 2,
+      "new_patch": 4
+    },
+    "expected": "Patch bump"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 2,
+      "old_patch": 3,
+      "new_major": 1,
+      "new_minor": 2,
+      "new_patch": 3
+    },
+    "expected": "Version unchanged"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 2,
+      "old_patch": 3,
+      "new_major": 1,
+      "new_minor": 1,
+      "new_patch": 4
+    },
+    "expected": "Version downgrade"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 2,
+      "old_minor": 0,
+      "old_patch": 0,
+      "new_major": 1,
+      "new_minor": 9,
+      "new_patch": 9
+    },
+    "expected": "Version downgrade"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 0,
+      "old_minor": 0,
+      "old_patch": 0,
+      "new_major": 0,
+      "new_minor": 0,
+      "new_patch": 1
+    },
+    "expected": "Patch bump"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 0,
+      "old_minor": 0,
+      "old_patch": 0,
+      "new_major": 0,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Version unchanged"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 0,
+      "old_patch": 0,
+      "new_major": 1,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Version unchanged"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 0,
+      "old_minor": 0,
+      "old_patch": 1,
+      "new_major": 0,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Version downgrade"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1000000000,
+      "old_minor": 0,
+      "old_patch": 0,
+      "new_major": 1000000000,
+      "new_minor": 0,
+      "new_patch": 1
+    },
+    "expected": "Patch bump"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": -1,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 1000000001,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": "0",
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 7,
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0,
+      "new_patch": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "pkg-1",
+      "old_major": 1,
+      "old_minor": 5,
+      "old_patch": 3,
+      "new_major": 2,
+      "new_minor": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

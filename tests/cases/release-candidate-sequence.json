@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Next candidate in series"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 3,
+      "rc_a": 4,
+      "rc_b": 1
+    },
+    "expected": "First candidate of new series"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 1,
+      "rc_b": 2
+    },
+    "expected": "Next candidate in series"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 0,
+      "series_b": 1,
+      "rc_a": 9,
+      "rc_b": 1
+    },
+    "expected": "First candidate of new series"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 3,
+      "rc_a": 4,
+      "rc_b": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 4,
+      "rc_a": 4,
+      "rc_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 1,
+      "rc_a": 4,
+      "rc_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 4,
+      "series_b": 4,
+      "rc_a": 3,
+      "rc_b": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 0,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": -1,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 1000000000,
+      "rc_b": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 999999999,
+      "rc_b": 1000000000
+    },
+    "expected": "Next candidate in series"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 1000000000,
+      "series_b": 1000000000,
+      "rc_a": 1,
+      "rc_b": 2
+    },
+    "expected": "Next candidate in series"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 7,
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4,
+      "rc_b": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "rc-1",
+      "series_a": 2,
+      "series_b": 2,
+      "rc_a": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

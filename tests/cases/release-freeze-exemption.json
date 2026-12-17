@@ -1,0 +1,256 @@
+[
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Freeze exemption accepted"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": false,
+      "emergency": false,
+      "exception_ref": null
+    },
+    "expected": "Release outside freeze"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": false,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Release outside freeze"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": null
+    },
+    "expected": "Release blocked by freeze"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": false,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Release blocked by freeze"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": false,
+      "exception_ref": null
+    },
+    "expected": "Release blocked by freeze"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": " sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": 1,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": "true",
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": true,
+      "emergency": null,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": false,
+      "emergency": false,
+      "exception_ref": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\t\n",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "\u0000junk",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": " ",
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": 7,
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": "{\"v\":1}",
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": {
+        "v": 1
+      },
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": "true",
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": 1,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": 1.5,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "in_freeze": null,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "in_freeze": true,
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "package_id": "freeze-1",
+      "emergency": true,
+      "exception_ref": "sev-1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
