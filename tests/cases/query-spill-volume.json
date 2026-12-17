@@ -1,0 +1,277 @@
+[
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "In memory"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 1,
+      "passes": 1
+    },
+    "expected": "Single-pass spill"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 2,
+      "passes": 1
+    },
+    "expected": "Single-pass spill"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 2,
+      "passes": 2
+    },
+    "expected": "Repeated spill"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 3,
+      "passes": 2
+    },
+    "expected": "Repeated spill"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 0,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "In memory"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000000000000000,
+      "spilled_bytes": 1000000,
+      "passes": 1000000
+    },
+    "expected": "Repeated spill"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 5,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 1,
+      "passes": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": -1,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 0,
+      "spilled_bytes": 0,
+      "passes": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 0,
+      "spilled_bytes": 0,
+      "passes": 1000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000000000000001,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\t\n",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "\u0000junk",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": " ",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "1bad id",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": 1,
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": true,
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "{\"a\":1}",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0,
+      "passes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "query_id": "query-1",
+      "memory_bytes": 1000,
+      "spilled_bytes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"looks\":true}",
+    "expected": "Unverified"
+  }
+]
