@@ -1,0 +1,509 @@
+[
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Competition rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 3,
+      "mode": "competition"
+    },
+    "expected": "Competition rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 5,
+      "mode": "competition"
+    },
+    "expected": "Competition rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 2,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Competition rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1,
+      "rank": 2,
+      "mode": "dense"
+    },
+    "expected": "Dense rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1,
+      "rank": 4,
+      "mode": "dense"
+    },
+    "expected": "Dense rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1,
+      "rank": 1,
+      "mode": "dense"
+    },
+    "expected": "Dense rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1,
+      "rank": 3,
+      "mode": "dense"
+    },
+    "expected": "Dense rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 4,
+      "rank": 4,
+      "mode": "dense"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 0,
+      "greater_values": 0,
+      "rank": 1,
+      "mode": "competition"
+    },
+    "expected": "Competition rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 0,
+      "greater_values": 0,
+      "rank": 1,
+      "mode": "dense"
+    },
+    "expected": "Dense rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 0,
+      "greater_values": 0,
+      "rank": 2,
+      "mode": "dense"
+    },
+    "expected": "Dense rank differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 1000000000,
+      "greater_values": 1000000000,
+      "rank": 1000000001,
+      "mode": "competition"
+    },
+    "expected": "Competition rank matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 1000000000,
+      "greater_values": 999999999,
+      "rank": 1000000000,
+      "mode": "dense"
+    },
+    "expected": "Dense rank matches"
+  },
+  {
+    "record": {
+      "window_id": "\t\n",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane\u0000junk",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\u0000junk",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "/lane",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane/extra",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": 12,
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "{\"scope\":\"ops\"}",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": "12",
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": "{\"n\":1}",
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 1.5,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": true,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": -1,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 1000000001,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": "12",
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": "{\"n\":1}",
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1.5,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": true,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": -1,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 1000000001,
+      "rank": 4,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": "12",
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": "{\"n\":1}",
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 1.5,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": true,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 0,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 1000000002,
+      "mode": "competition"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "COMPETITION"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "competition "
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "greater_rows": 3,
+      "greater_values": 3,
+      "rank": 4,
+      "mode": "{\"v\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]

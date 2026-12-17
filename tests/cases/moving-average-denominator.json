@@ -1,0 +1,559 @@
+[
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 34
+    },
+    "expected": "Mean differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 32
+    },
+    "expected": "Mean differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": -1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": -33
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": -1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": -34
+    },
+    "expected": "Mean differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 0,
+      "window_rows": 3,
+      "nulls": 3,
+      "mean_scaled": null
+    },
+    "expected": "No mean"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 0,
+      "window_rows": 3,
+      "nulls": 3,
+      "mean_scaled": 0
+    },
+    "expected": "Mean claimed for all-null window"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 5,
+      "window_rows": 3,
+      "nulls": 3,
+      "mean_scaled": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 10,
+      "window_rows": 3,
+      "nulls": 2,
+      "mean_scaled": 1000
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": 50
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": -1,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": -50
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 5,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": 250
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 5,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": 249
+    },
+    "expected": "Mean differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 5,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": 251
+    },
+    "expected": "Mean differs"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 0,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": 0
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 5,
+      "window_rows": 2,
+      "nulls": 0,
+      "mean_scaled": null
+    },
+    "expected": "Mean omitted"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 10000000000000000,
+      "window_rows": 1,
+      "nulls": 0,
+      "mean_scaled": 1000000000000000000
+    },
+    "expected": "Mean matches"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 4,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\t\n",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane\u0000junk",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "\u0000junk",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "/lane",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/lane/extra",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": 12,
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "{\"scope\":\"ops\"}",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": "12",
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": "{\"n\":1}",
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1.5,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": true,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": -10000000000000001,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 10000000000000001,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": "12",
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": "{\"n\":1}",
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 1.5,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": true,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 0,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 1000000001,
+      "nulls": 0,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": "12",
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": "{\"n\":1}",
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 1.5,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": true,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": -1,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 1000000001,
+      "mean_scaled": 33
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": -1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "window_id": "ops/window",
+      "total": 1,
+      "window_rows": 3,
+      "nulls": 0,
+      "mean_scaled": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
