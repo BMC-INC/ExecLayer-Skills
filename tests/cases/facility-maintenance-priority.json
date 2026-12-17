@@ -1,0 +1,543 @@
+[
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unmitigated outage"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 0
+    },
+    "expected": "Unmitigated outage"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 1
+    },
+    "expected": "Unmitigated outage"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": true,
+      "users_affected": 0
+    },
+    "expected": "Outage covered by backup"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": true,
+      "users_affected": 1
+    },
+    "expected": "Degraded service on backup"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": true,
+      "users_affected": 1000000000
+    },
+    "expected": "Degraded service on backup"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": false,
+      "backup_available": false,
+      "users_affected": 0
+    },
+    "expected": "Redundancy loss"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": false,
+      "backup_available": false,
+      "users_affected": 5
+    },
+    "expected": "Redundancy loss"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": false,
+      "backup_available": true,
+      "users_affected": 0
+    },
+    "expected": "Routine condition"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": false,
+      "backup_available": true,
+      "users_affected": 1
+    },
+    "expected": "Affected users without a service outage"
+  },
+  {
+    "record": {
+      "location_id": "  loc-3  ",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unmitigated outage"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unmitigated outage"
+  },
+  {
+    "record": {
+      "location_id": "\t\n",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "\u0000junk",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3\u0000junk",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "{\"id\":\"x\"}",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "bad id",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": 7,
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": true,
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": null,
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": [
+        "x"
+      ],
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": {
+        "id": "x"
+      },
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "true",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "false",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "\t\n",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "\u0000junk",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "yes\u0000junk",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": "{\"on\":true}",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": 0,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": 1,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": null,
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": [
+        true
+      ],
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "backup_available": false,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "true",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "false",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "\t\n",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "\u0000junk",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "yes\u0000junk",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": "{\"on\":true}",
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": 0,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": 1,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": null,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": [
+        true
+      ],
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "users_affected": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false,
+      "users_affected": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-3",
+      "service_down": true,
+      "backup_available": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"location_id\": \"loc-3\", \"service_down\": true, \"backup_available\": false, \"users_affected\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

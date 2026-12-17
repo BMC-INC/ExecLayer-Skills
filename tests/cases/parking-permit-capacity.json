@@ -1,0 +1,717 @@
+[
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 4,
+      "visitor_reserve": 3
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 6,
+      "visitor_reserve": 3
+    },
+    "expected": "Permits exceed allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 10,
+      "active_permits": 0,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 10,
+      "active_permits": 1,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits exceed allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 3,
+      "active_permits": 0,
+      "visitor_reserve": 7
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 3,
+      "active_permits": 0,
+      "visitor_reserve": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 11,
+      "active_permits": 0,
+      "visitor_reserve": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 0,
+      "active_permits": 10,
+      "visitor_reserve": 4
+    },
+    "expected": "Permits exceed allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 6,
+      "active_permits": 5,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits exceed allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 0,
+      "blocked": 0,
+      "active_permits": 0,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 1000000000,
+      "blocked": 0,
+      "active_permits": 1000000000,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 1000000000,
+      "blocked": 1,
+      "active_permits": 1000000000,
+      "visitor_reserve": 0
+    },
+    "expected": "Permits exceed allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "  loc-5  ",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Permits within allocable spaces"
+  },
+  {
+    "record": {
+      "location_id": "\t\n",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "\u0000junk",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5\u0000junk",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "{\"id\":\"x\"}",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "bad id",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": 7,
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": true,
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": null,
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": [
+        "x"
+      ],
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": {
+        "id": "x"
+      },
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": -1,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 1000000001,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": "1",
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": "{\"n\":1}",
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 1.5,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": true,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": null,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": [
+        1
+      ],
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": {
+        "n": 1
+      },
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": -1,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 1000000001,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": "1",
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": "{\"n\":1}",
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 1.5,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": true,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": null,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": [
+        1
+      ],
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": {
+        "n": 1
+      },
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "active_permits": 5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": -1,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 1000000001,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": "1",
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": "{\"n\":1}",
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 1.5,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": true,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": null,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": [
+        1
+      ],
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": {
+        "n": 1
+      },
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "visitor_reserve": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5,
+      "visitor_reserve": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-5",
+      "spaces": 10,
+      "blocked": 2,
+      "active_permits": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"location_id\": \"loc-5\", \"spaces\": 10, \"blocked\": 2, \"active_permits\": 5, \"visitor_reserve\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

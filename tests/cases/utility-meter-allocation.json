@@ -1,0 +1,717 @@
+[
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 4
+    },
+    "expected": "Common use does not match the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 2
+    },
+    "expected": "Common use does not match the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 6,
+      "submeter_b": 4,
+      "common_units": 0
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 6,
+      "submeter_b": 4,
+      "common_units": 1
+    },
+    "expected": "Common use does not match the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 0,
+      "submeter_a": 0,
+      "submeter_b": 0,
+      "common_units": 0
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1,
+      "submeter_a": 0,
+      "submeter_b": 0,
+      "common_units": 1
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1,
+      "submeter_a": 0,
+      "submeter_b": 0,
+      "common_units": 0
+    },
+    "expected": "Common use does not match the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 6
+    },
+    "expected": "Common use does not match the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 7,
+      "submeter_b": 4,
+      "common_units": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 0,
+      "submeter_a": 1,
+      "submeter_b": 0,
+      "common_units": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1000000000,
+      "submeter_a": 1000000000,
+      "submeter_b": 0,
+      "common_units": 0
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1000000000,
+      "submeter_a": 1000000000,
+      "submeter_b": 1,
+      "common_units": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "  loc-4  ",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Common use matches the residual"
+  },
+  {
+    "record": {
+      "location_id": "\t\n",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "\u0000junk",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4\u0000junk",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "{\"id\":\"x\"}",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "bad id",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": 7,
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": true,
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": null,
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": [
+        "x"
+      ],
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": {
+        "id": "x"
+      },
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": -1,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1000000001,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": "1",
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": "{\"n\":1}",
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 1.5,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": true,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": null,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": [
+        1
+      ],
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": {
+        "n": 1
+      },
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": -1,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 1000000001,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": "1",
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": "{\"n\":1}",
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 1.5,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": true,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": null,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": [
+        1
+      ],
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": {
+        "n": 1
+      },
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_b": 3,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": -1,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 1000000001,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": "1",
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": "{\"n\":1}",
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 1.5,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": true,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": null,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": [
+        1
+      ],
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": {
+        "n": 1
+      },
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "common_units": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3,
+      "common_units": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "location_id": "loc-4",
+      "main_units": 10,
+      "submeter_a": 4,
+      "submeter_b": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"location_id\": \"loc-4\", \"main_units\": 10, \"submeter_a\": 4, \"submeter_b\": 3, \"common_units\": 3}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
