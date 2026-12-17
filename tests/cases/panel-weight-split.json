@@ -1,0 +1,844 @@
+[
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 4
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 6
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 5,
+      "left_pixels": 2
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 5,
+      "left_pixels": 3
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 2,
+      "width": 10,
+      "left_pixels": 3
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 2,
+      "width": 10,
+      "left_pixels": 4
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 1,
+      "left_pixels": 0
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 1,
+      "left_pixels": 1
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 0,
+      "right_weight": 5,
+      "width": 10,
+      "left_pixels": 0
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 0,
+      "right_weight": 5,
+      "width": 10,
+      "left_pixels": 1
+    },
+    "expected": "Left panel does not match the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 5,
+      "right_weight": 0,
+      "width": 10,
+      "left_pixels": 10
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 0,
+      "right_weight": 0,
+      "width": 10,
+      "left_pixels": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "  board-a\n",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5,
+      "note": "ignore-me"
+    },
+    "expected": "Left panel matches the floor split"
+  },
+  {
+    "record": {
+      "board_id": "\t\n",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "\u0000junk",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a\u0000junk",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "bad id",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1,
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": 1.5,
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": true,
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": [
+        "x"
+      ],
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": {
+        "n": 1
+      },
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "{\"n\":1}",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": null,
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": -1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1000001,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": "1",
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1.5,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": true,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": false,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": null,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": [
+        1
+      ],
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": {
+        "n": 1
+      },
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": "{\"n\":1}",
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": "\t\n",
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": "\u0000junk",
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": -1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1000001,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": "1",
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1.5,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": true,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": false,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": null,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": [
+        1
+      ],
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": {
+        "n": 1
+      },
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": "{\"n\":1}",
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": "\t\n",
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": "\u0000junk",
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "width": 10,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 0,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 1000000001,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": "10",
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 1.5,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": true,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": false,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": null,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": [
+        1
+      ],
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": {
+        "n": 1
+      },
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": "{\"n\":1}",
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": "\t\n",
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": "\u0000junk",
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "left_pixels": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": "5"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10,
+      "left_pixels": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "board_id": "board-a",
+      "left_weight": 1,
+      "right_weight": 1,
+      "width": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
