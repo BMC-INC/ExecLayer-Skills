@@ -1,0 +1,678 @@
+[
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 2,
+      "new_due": 10
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 3,
+      "new_due": 10
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 10
+    },
+    "expected": "Recall deadline differs"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 8
+    },
+    "expected": "Recall deadline differs"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 0,
+      "recall_day": 0,
+      "grace_days": 0,
+      "new_due": 0
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 5,
+      "recall_day": 4,
+      "grace_days": 0,
+      "new_due": 4
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 5,
+      "recall_day": 6,
+      "grace_days": 0,
+      "new_due": 5
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1000000000,
+      "recall_day": 1000000000,
+      "grace_days": 0,
+      "new_due": 1000000000
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1000000000,
+      "recall_day": 0,
+      "grace_days": 1000000000,
+      "new_due": 1000000000
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1000000000,
+      "recall_day": 0,
+      "grace_days": 999999999,
+      "new_due": 999999999
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1000000000,
+      "recall_day": 0,
+      "grace_days": 999999999,
+      "new_due": 1000000000
+    },
+    "expected": "Recall deadline differs"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9,
+      "note": "memo"
+    },
+    "expected": "Recall deadline matches earlier day"
+  },
+  {
+    "record": {
+      "collection_id": "\t\n",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "\u0000junk",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1\u0000junk",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": " ",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": 1,
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": true,
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": null,
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": {
+        "v": 1
+      },
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": [
+        "v"
+      ],
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": -1,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1000000001,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": "1",
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 1.5,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": true,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": "{\"n\":1}",
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": null,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": [
+        1
+      ],
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": {
+        "n": 1
+      },
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": -1,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 1000000001,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": "1",
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 1.5,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": true,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": "{\"n\":1}",
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": null,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": [
+        1
+      ],
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": {
+        "n": 1
+      },
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "grace_days": 1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": -1,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1000000001,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": "1",
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1.5,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": true,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": "{\"n\":1}",
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": null,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": [
+        1
+      ],
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": {
+        "n": 1
+      },
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "new_due": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1,
+      "new_due": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "collection_id": "sample-1",
+      "due_day": 10,
+      "recall_day": 8,
+      "grace_days": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
