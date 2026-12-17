@@ -1,0 +1,339 @@
+[
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Clean stream end"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": false,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Stream incomplete"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": false,
+      "bytes_after": 0,
+      "error_seen": true
+    },
+    "expected": "Explicit stream failure"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": true
+    },
+    "expected": "Explicit stream failure"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 1,
+      "error_seen": false
+    },
+    "expected": "Trailing data after terminal marker"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 1,
+      "error_seen": true
+    },
+    "expected": "Trailing data after terminal marker"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": false,
+      "bytes_after": 1,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": -1,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": 0,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "noslash",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "a/b/c",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 4,
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"edge/x\"}",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": "0",
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": "{\"v\":1}",
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": true,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 1.5,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": null,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": 1,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": "true",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": "\t\n",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": "false\u0000junk",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": "{\"v\":false}",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": null,
+      "bytes_after": 0,
+      "error_seen": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": "false\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": "{\"v\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/tail",
+      "end_seen": true,
+      "bytes_after": 0,
+      "error_seen": null
+    },
+    "expected": "Unverified"
+  }
+]

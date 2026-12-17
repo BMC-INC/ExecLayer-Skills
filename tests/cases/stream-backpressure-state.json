@@ -1,0 +1,476 @@
+[
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "High mark pauses stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 21,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "High mark pauses stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": true
+    },
+    "expected": "High mark keeps stream paused"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 19,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": true
+    },
+    "expected": "Paused state preserved"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 19,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Flowing state preserved"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 11,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": true
+    },
+    "expected": "Paused state preserved"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 10,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": true
+    },
+    "expected": "Low mark resumes stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 9,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": true
+    },
+    "expected": "Low mark resumes stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 10,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Low mark keeps stream flowing"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 0,
+      "high_mark": 1,
+      "low_mark": 0,
+      "paused_before": true
+    },
+    "expected": "Low mark resumes stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 10,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 10,
+      "high_mark": 11,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Low mark keeps stream flowing"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 11,
+      "high_mark": 11,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "High mark pauses stream"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": -1,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\t\n",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "\u0000junk",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "noslash",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "a/b/c",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": 4,
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "{\"id\":\"edge/x\"}",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": "20",
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": "{\"v\":1}",
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": true,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 1.5,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": null,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": "20",
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": "{\"v\":1}",
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": true,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 1.5,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": null,
+      "low_mark": 10,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": "10",
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": "{\"v\":1}",
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": true,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 1.5,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": null,
+      "paused_before": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": "false\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": "{\"v\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stream_id": "edge/pause",
+      "buffered": 20,
+      "high_mark": 20,
+      "low_mark": 10,
+      "paused_before": null
+    },
+    "expected": "Unverified"
+  }
+]
