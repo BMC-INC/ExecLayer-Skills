@@ -1,0 +1,623 @@
+[
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/other",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject differs"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/other",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "9.9.9"
+    },
+    "expected": "Receipt subject differs"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.4"
+    },
+    "expected": "Receipt version is stale"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.30"
+    },
+    "expected": "Receipt version is stale"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "Pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject differs"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "aa\u0000junk",
+      "package_version": "aa\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "aa\u0000junk",
+      "package_subject": "aa\u0000junk",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\t\n",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\u0000junk",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/\u0000r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1/extra",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "noslash",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": [
+        "ex",
+        "r1"
+      ],
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": 1,
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": true,
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": null,
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "\tex/r1\n",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "{\"a\":1}",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "\t\n",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "\u0000junk",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget\u0000junk",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "ex/",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "/kept",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "ex/kept/extra",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "noslash",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": " pkg/widget ",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "{\"a\":1}",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "\t\n",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "\u0000junk",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget\u0000junk",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "ex/",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "/kept",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "ex/kept/extra",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "noslash",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": " pkg/widget ",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "{\"a\":1}",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "\t\n",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "\u0000junk",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3\u0000junk",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "bad/name",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": " 1.2.3 ",
+      "package_version": "1.2.3"
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "bad/name"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": " 1.2.3 "
+    },
+    "expected": "Receipt subject and version match"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_subject": "pkg/widget",
+      "package_subject": "pkg/widget",
+      "receipt_version": "1.2.3",
+      "package_version": "1.2.3"
+    },
+    "expected": "Unverified"
+  }
+]

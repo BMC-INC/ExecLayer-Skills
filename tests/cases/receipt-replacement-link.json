@@ -1,0 +1,535 @@
+[
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": null
+    },
+    "expected": "Replacement link is absent"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/other"
+    },
+    "expected": "Successor names a different receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/old",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/same",
+      "new_receipt": "ex/same",
+      "supersedes": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "aa\u0000junk",
+      "new_receipt": "ex/new",
+      "supersedes": "aa\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old "
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "\t\n",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "\u0000junk",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/\u0000r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1/extra",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "noslash",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": [
+        "ex",
+        "r1"
+      ],
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": 1,
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": true,
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": null,
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "\tex/r1\n",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "{\"a\":1}",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "\t\n",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "\u0000junk",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old\u0000junk",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "/kept",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/kept/extra",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "noslash",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": " ex/old ",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "{\"a\":1}",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "\t\n",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "\u0000junk",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new\u0000junk",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "/kept",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/kept/extra",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "noslash",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": " ex/new ",
+      "supersedes": "ex/old"
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "/kept"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/kept/extra"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "noslash"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": " ex/old "
+    },
+    "expected": "Successor names the prior receipt"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "{\"id\":\"ex/old\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "receipt_id": "ex/r1",
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "old_receipt": "ex/old",
+      "new_receipt": "ex/new",
+      "supersedes": "ex/old"
+    },
+    "expected": "Unverified"
+  }
+]
