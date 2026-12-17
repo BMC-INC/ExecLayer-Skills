@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "One matching effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": null,
+      "observed_count": 0
+    },
+    "expected": "Effect absent"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "update",
+      "observed_count": 1
+    },
+    "expected": "Wrong effect kind"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "delete",
+      "observed_count": 1
+    },
+    "expected": "Wrong effect kind"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 2
+    },
+    "expected": "Duplicate effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1000000000
+    },
+    "expected": "Duplicate effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "update",
+      "observed_count": 2
+    },
+    "expected": "Duplicate wrong effect kind"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "delete",
+      "observed_count": 1000000000
+    },
+    "expected": "Duplicate wrong effect kind"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": null,
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "notify",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "CREATE",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\t\n",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\u0000junk",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1\u0000junk",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "\t\n",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "\u0000junk",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create\u0000junk",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "\t\n",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "\u0000junk",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create\u0000junk",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "has space",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "-bad",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "One matching effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "CREATE",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "{\"kind\":\"create\"}",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "\tcreate\n",
+      "observed_kind": "create",
+      "observed_count": 1
+    },
+    "expected": "One matching effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "{\"kind\":\"create\"}",
+      "observed_count": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "\tcreate\n",
+      "observed_count": 1
+    },
+    "expected": "One matching effect"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "proposed_kind": "create",
+      "observed_kind": "create",
+      "observed_count": {}
+    },
+    "expected": "Unverified"
+  }
+]

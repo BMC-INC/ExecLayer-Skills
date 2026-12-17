@@ -1,0 +1,424 @@
+[
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "One effect for one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "One effect for one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 2
+    },
+    "expected": "Repeated effects under one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1000000000,
+      "distinct_keys": 1,
+      "effects": 2
+    },
+    "expected": "Repeated effects under one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1,
+      "distinct_keys": 1,
+      "effects": 0
+    },
+    "expected": "No effect for one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 2,
+      "effects": 2
+    },
+    "expected": "Multiple logical operations"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 2,
+      "effects": 1
+    },
+    "expected": "Multiple logical operations"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 2,
+      "effects": 0
+    },
+    "expected": "Multiple logical operations"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1,
+      "distinct_keys": 2,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 0,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1000000001,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 0,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1000000001,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\t\n",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "\u0000junk",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1\u0000junk",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "has space",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "-bad",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "One effect for one key"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": "1",
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": true,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 1.0,
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": "{\"n\":1}",
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": [],
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": {},
+      "distinct_keys": 1,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": "1",
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": true,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1.0,
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": "{\"n\":1}",
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": [],
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": {},
+      "effects": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": []
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "action_id": "act-1",
+      "attempts": 2,
+      "distinct_keys": 1,
+      "effects": {}
+    },
+    "expected": "Unverified"
+  }
+]
