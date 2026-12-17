@@ -1,0 +1,412 @@
+[
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Address spans are adjacent"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 9,
+      "second_size": 10
+    },
+    "expected": "Address spans overlap"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 11,
+      "second_size": 10
+    },
+    "expected": "Address spans are separated"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 10,
+      "first_size": 10,
+      "second_base": 0,
+      "second_size": 15
+    },
+    "expected": "Address spans overlap"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 5,
+      "first_size": 1,
+      "second_base": 6,
+      "second_size": 1
+    },
+    "expected": "Address spans are adjacent"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 5,
+      "first_size": 1,
+      "second_base": 5,
+      "second_size": 1
+    },
+    "expected": "Address spans overlap"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 1,
+      "second_base": 2,
+      "second_size": 1
+    },
+    "expected": "Address spans are separated"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 0,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 1000000000,
+      "first_size": 1,
+      "second_base": 1000000000,
+      "second_size": 1
+    },
+    "expected": "Address spans overlap"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 1000000000,
+      "first_size": 1,
+      "second_base": 999999999,
+      "second_size": 1
+    },
+    "expected": "Address spans are adjacent"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 1000000000,
+      "first_size": 1,
+      "second_base": 999999998,
+      "second_size": 1
+    },
+    "expected": "Address spans are separated"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 1000000000,
+      "first_size": 1,
+      "second_base": 0,
+      "second_size": 1
+    },
+    "expected": "Address spans are separated"
+  },
+  {
+    "record": {
+      "build_id": "\t\n",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\u0000junk",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name\u0000junk",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "/name",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name/extra",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/bad name",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Address spans are adjacent"
+  },
+  {
+    "record": {
+      "build_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Address spans are adjacent"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": 12,
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": true,
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "{\"id\":\"ab/name\"}",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_size": 10,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": "8",
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": "{\"n\":8}",
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": true,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 1.5,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": null,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": [
+        8
+      ],
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": -1,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 1000000001,
+      "second_base": 10,
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "first_base": 0,
+      "first_size": 10,
+      "second_base": "{\"base\":10}",
+      "second_size": 10
+    },
+    "expected": "Unverified"
+  }
+]

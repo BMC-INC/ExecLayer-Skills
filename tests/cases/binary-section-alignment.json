@@ -1,0 +1,444 @@
+[
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 8
+    },
+    "expected": "Section padding is not minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 0,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 8,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 7,
+      "alignment": 8,
+      "padding": 1
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 7,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is not minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 7,
+      "alignment": 8,
+      "padding": 2
+    },
+    "expected": "Section padding is not minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 1,
+      "alignment": 8,
+      "padding": 7
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 9,
+      "alignment": 8,
+      "padding": 7
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 3,
+      "alignment": 1,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 3,
+      "alignment": 1,
+      "padding": 1
+    },
+    "expected": "Section padding is not minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 7,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 9,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 3,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 0,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 6,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 0,
+      "alignment": 1073741824,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 1073741825,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 1073741823,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 1000000000,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 999999999,
+      "alignment": 8,
+      "padding": 1
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 999999999,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is not minimal"
+  },
+  {
+    "record": {
+      "build_id": "\t\n",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "\u0000junk",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name\u0000junk",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "/name",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/name/extra",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/bad name",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Section padding is minimal"
+  },
+  {
+    "record": {
+      "build_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": 12,
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": true,
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "{\"id\":\"ab/name\"}",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offset": 16,
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "alignment": 8,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "padding": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": 8,
+      "padding": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "build_id": "build/app",
+      "offset": 16,
+      "alignment": "{\"n\":8}",
+      "padding": 0
+    },
+    "expected": "Unverified"
+  }
+]
