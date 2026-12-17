@@ -1,0 +1,507 @@
+[
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 10,
+      "reported_at": 25
+    },
+    "expected": "Reporting delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 10,
+      "reported_at": 20
+    },
+    "expected": "Detection and reporting delays match"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 5,
+      "detected_at": 5,
+      "reported_at": 5
+    },
+    "expected": "Detection and reporting delays match"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 5,
+      "detected_at": 6,
+      "reported_at": 6
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 5,
+      "detected_at": 5,
+      "reported_at": 6
+    },
+    "expected": "Reporting delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 5,
+      "detected_at": 4,
+      "reported_at": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 5,
+      "detected_at": 6,
+      "reported_at": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 10,
+      "detected_at": 10,
+      "reported_at": 9
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 1000000000,
+      "detected_at": 1000000000,
+      "reported_at": 1000000000
+    },
+    "expected": "Detection and reporting delays match"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 1000000000,
+      "reported_at": 1000000000
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 0,
+      "reported_at": 1000000000
+    },
+    "expected": "Reporting delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 999999999,
+      "detected_at": 1000000000,
+      "reported_at": 1000000000
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 1,
+      "reported_at": 3
+    },
+    "expected": "Reporting delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "\ts1\n",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Detection delay is longer"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\t\n",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\u0000junk",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1\u0000junk",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "has space",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": 1,
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": true,
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "{\"ok\":1}",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": [
+        "c1"
+      ],
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": -1,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 1000000001,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": "1",
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": "{\"ok\":1}",
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": true,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 1.5,
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": [
+        1
+      ],
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": {
+        "n": 1
+      },
+      "detected_at": 100,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": -1,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 1000000001,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": "1",
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": "{\"ok\":1}",
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": true,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 1.5,
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": [
+        1
+      ],
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": {
+        "n": 1
+      },
+      "reported_at": 101
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "started_at": 0,
+      "detected_at": 100,
+      "reported_at": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

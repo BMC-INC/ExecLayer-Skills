@@ -1,0 +1,561 @@
+[
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 2,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 3,
+      "required_votes": 3
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 2
+    },
+    "expected": "Quorum threshold is an unsafe minority"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1,
+      "unreachable": 0,
+      "required_votes": 1
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1,
+      "unreachable": 1,
+      "required_votes": 1
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 2,
+      "unreachable": 0,
+      "required_votes": 2
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 2,
+      "unreachable": 0,
+      "required_votes": 1
+    },
+    "expected": "Quorum threshold is an unsafe minority"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 2,
+      "unreachable": 1,
+      "required_votes": 2
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 4,
+      "unreachable": 1,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 4,
+      "unreachable": 2,
+      "required_votes": 3
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 4,
+      "unreachable": 0,
+      "required_votes": 2
+    },
+    "expected": "Quorum threshold is an unsafe minority"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 3,
+      "unreachable": 0,
+      "required_votes": 2
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 3,
+      "unreachable": 0,
+      "required_votes": 1
+    },
+    "expected": "Quorum threshold is an unsafe minority"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 5,
+      "required_votes": 3
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 6,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1000000000,
+      "unreachable": 0,
+      "required_votes": 500000001
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1000000000,
+      "unreachable": 0,
+      "required_votes": 500000000
+    },
+    "expected": "Quorum threshold is an unsafe minority"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1000000000,
+      "unreachable": 500000001,
+      "required_votes": 500000001
+    },
+    "expected": "Quorum is not attainable"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "\ts1\n",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Quorum is attainable"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\t\n",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\u0000junk",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1\u0000junk",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "has space",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": 1,
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": true,
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "{\"ok\":1}",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": [
+        "c1"
+      ],
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 0,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1000000001,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": "1",
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": "{\"ok\":1}",
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": true,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 1.5,
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": [
+        1
+      ],
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": {
+        "n": 1
+      },
+      "unreachable": 0,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": -1,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 1000000001,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": "1",
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": "{\"ok\":1}",
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": true,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 1.5,
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": [
+        1
+      ],
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": {
+        "n": 1
+      },
+      "required_votes": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "voters": 5,
+      "unreachable": 0,
+      "required_votes": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

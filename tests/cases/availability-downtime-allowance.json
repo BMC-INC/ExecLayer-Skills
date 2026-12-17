@@ -1,0 +1,685 @@
+[
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 2,
+      "target_bp": 10
+    },
+    "expected": "Downtime exceeds the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 0,
+      "target_bp": 0
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 0
+    },
+    "expected": "Downtime exceeds the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 500,
+      "downtime_s": 5,
+      "target_bp": 100
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 500,
+      "downtime_s": 6,
+      "target_bp": 100
+    },
+    "expected": "Downtime exceeds the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 500,
+      "downtime_s": 4,
+      "target_bp": 100
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 100,
+      "excluded_s": 100,
+      "downtime_s": 0,
+      "target_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 100,
+      "excluded_s": 101,
+      "downtime_s": 0,
+      "target_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 100,
+      "excluded_s": 0,
+      "downtime_s": 101,
+      "target_bp": 10000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 100,
+      "excluded_s": 0,
+      "downtime_s": 100,
+      "target_bp": 10000
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1,
+      "excluded_s": 0,
+      "downtime_s": 0,
+      "target_bp": 0
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10000
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 9999
+    },
+    "expected": "Downtime exceeds the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000000000,
+      "excluded_s": 0,
+      "downtime_s": 0,
+      "target_bp": 0
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000000000,
+      "excluded_s": 0,
+      "downtime_s": 1000000000,
+      "target_bp": 10000
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000000000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 0
+    },
+    "expected": "Downtime exceeds the allowance"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "\ts1\n",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Downtime is within the allowance"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\t\n",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\u0000junk",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1\u0000junk",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "has space",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": 1,
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": true,
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "{\"ok\":1}",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": [
+        "c1"
+      ],
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 0,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000000001,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": "1",
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": "{\"ok\":1}",
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": true,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1.5,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": [
+        1
+      ],
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": {
+        "n": 1
+      },
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": -1,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 1000000001,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": "1",
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": "{\"ok\":1}",
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": true,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 1.5,
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": [
+        1
+      ],
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": {
+        "n": 1
+      },
+      "downtime_s": 1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": -1,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1000000001,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": "1",
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": "{\"ok\":1}",
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": true,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1.5,
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": [
+        1
+      ],
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": {
+        "n": 1
+      },
+      "target_bp": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "period_s": 1000,
+      "excluded_s": 0,
+      "downtime_s": 1,
+      "target_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

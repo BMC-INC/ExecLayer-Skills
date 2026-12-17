@@ -1,0 +1,898 @@
+[
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 100
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 9
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 11
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 10,
+      "planned_until": 20,
+      "excluded": 0
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 10,
+      "planned_until": 20,
+      "excluded": 1
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 9,
+      "planned_until": 20,
+      "excluded": 1
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 9,
+      "planned_until": 20,
+      "excluded": 0
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 9,
+      "planned_until": 20,
+      "excluded": 2
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 10,
+      "outage_until": 50,
+      "planned_from": 0,
+      "planned_until": 30,
+      "excluded": 20
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 10,
+      "outage_until": 50,
+      "planned_from": 0,
+      "planned_until": 30,
+      "excluded": 30
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 40,
+      "planned_until": 60,
+      "excluded": 20
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 20,
+      "planned_until": 30,
+      "excluded": 0
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 20,
+      "planned_until": 30,
+      "excluded": 10
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 5,
+      "outage_until": 5,
+      "planned_from": 0,
+      "planned_until": 10,
+      "excluded": 0
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 5,
+      "outage_until": 5,
+      "planned_from": 0,
+      "planned_until": 10,
+      "excluded": 1
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 10,
+      "outage_until": 5,
+      "planned_from": 0,
+      "planned_until": 20,
+      "excluded": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 10,
+      "planned_from": 20,
+      "planned_until": 10,
+      "excluded": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 1000000000,
+      "planned_from": 0,
+      "planned_until": 1000000000,
+      "excluded": 1000000000
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 1000000000,
+      "planned_from": 0,
+      "planned_until": 1000000000,
+      "excluded": 999999999
+    },
+    "expected": "Excluded minutes differ from the overlap"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 1000000000,
+      "outage_until": 1000000000,
+      "planned_from": 1000000000,
+      "planned_until": 1000000000,
+      "excluded": 0
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "\ts1\n",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Excluded minutes match the overlap"
+  },
+  {
+    "record": {
+      "service_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\t\n",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "\u0000junk",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1\u0000junk",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "has space",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": 1,
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": true,
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "{\"ok\":1}",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": [
+        "c1"
+      ],
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": -1,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 1000000001,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": "1",
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": "{\"ok\":1}",
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": true,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 1.5,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": [
+        1
+      ],
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": {
+        "n": 1
+      },
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": -1,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 1000000001,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": "1",
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": "{\"ok\":1}",
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": true,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 1.5,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": [
+        1
+      ],
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": {
+        "n": 1
+      },
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": -1,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 1000000001,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": "1",
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": "{\"ok\":1}",
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": true,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 1.5,
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": [
+        1
+      ],
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": {
+        "n": 1
+      },
+      "planned_until": 200,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": -1,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 1000000001,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": "1",
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": "{\"ok\":1}",
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": true,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 1.5,
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": [
+        1
+      ],
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": {
+        "n": 1
+      },
+      "excluded": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "service_id": "s1",
+      "outage_from": 0,
+      "outage_until": 100,
+      "planned_from": 90,
+      "planned_until": 200,
+      "excluded": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
