@@ -1,0 +1,294 @@
+[
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Allocation fits before reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Allocation fits before reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 21
+    },
+    "expected": "Allocation fits after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 50
+    },
+    "expected": "Allocation fits after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 51
+    },
+    "expected": "Allocation exceeds limit after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 100,
+      "reclaimable_bytes": 0,
+      "limit_bytes": 100,
+      "next_allocation": 0
+    },
+    "expected": "Allocation fits before reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 100,
+      "reclaimable_bytes": 0,
+      "limit_bytes": 100,
+      "next_allocation": 1
+    },
+    "expected": "Allocation exceeds limit after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 150,
+      "reclaimable_bytes": 80,
+      "limit_bytes": 100,
+      "next_allocation": 10
+    },
+    "expected": "Allocation fits after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 150,
+      "reclaimable_bytes": 40,
+      "limit_bytes": 100,
+      "next_allocation": 10
+    },
+    "expected": "Allocation exceeds limit after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 0,
+      "reclaimable_bytes": 0,
+      "limit_bytes": 0,
+      "next_allocation": 0
+    },
+    "expected": "Allocation fits before reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 0,
+      "reclaimable_bytes": 0,
+      "limit_bytes": 0,
+      "next_allocation": 1
+    },
+    "expected": "Allocation exceeds limit after reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 81,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": -1,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 1000000001,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 0,
+      "reclaimable_bytes": 0,
+      "limit_bytes": 1000000000,
+      "next_allocation": 1000000000
+    },
+    "expected": "Allocation fits before reclaim"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "\t\n",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "\u0000junk",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": " ",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": 7,
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100,
+      "next_allocation": 20
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "mem-1",
+      "resident_bytes": 80,
+      "reclaimable_bytes": 30,
+      "limit_bytes": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

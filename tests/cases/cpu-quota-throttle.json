@@ -1,0 +1,275 @@
+[
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 3,
+      "throttled_periods": 1,
+      "threshold_bp": 3333
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 3,
+      "throttled_periods": 1,
+      "threshold_bp": 3334
+    },
+    "expected": "Throttled fraction below threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 3,
+      "throttled_periods": 1,
+      "threshold_bp": 3332
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1,
+      "throttled_periods": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1,
+      "throttled_periods": 0,
+      "threshold_bp": 1
+    },
+    "expected": "Throttled fraction below threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1,
+      "throttled_periods": 1,
+      "threshold_bp": 10000
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1,
+      "throttled_periods": 1,
+      "threshold_bp": 9999
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 4,
+      "threshold_bp": 400
+    },
+    "expected": "Throttled fraction reaches threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 3,
+      "threshold_bp": 400
+    },
+    "expected": "Throttled fraction below threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 0,
+      "throttled_periods": 0,
+      "threshold_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 101,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1000000000,
+      "throttled_periods": 0,
+      "threshold_bp": 1
+    },
+    "expected": "Throttled fraction below threshold"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 1000000001,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": -1,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "\t\n",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "\u0000junk",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": " ",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": 7,
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": {
+        "v": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "periods": 100,
+      "throttled_periods": 5,
+      "threshold_bp": 400
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "resource_id": "cpu-1",
+      "periods": 100,
+      "throttled_periods": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
