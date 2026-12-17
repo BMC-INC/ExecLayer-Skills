@@ -1,0 +1,571 @@
+[
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Quote matches weight charge"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 20,
+      "quoted": 20
+    },
+    "expected": "Quote matches freight minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 12,
+      "quoted": 12
+    },
+    "expected": "Quote matches equal weight and minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 10
+    },
+    "expected": "Quote differs from freight charge"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 0,
+      "rate": 0,
+      "minimum": 0,
+      "quoted": 0
+    },
+    "expected": "Quote matches equal weight and minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 0,
+      "rate": 50,
+      "minimum": 1,
+      "quoted": 1
+    },
+    "expected": "Quote matches freight minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 2,
+      "rate": 5,
+      "minimum": 9,
+      "quoted": 10
+    },
+    "expected": "Quote matches weight charge"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 2,
+      "rate": 5,
+      "minimum": 11,
+      "quoted": 11
+    },
+    "expected": "Quote matches freight minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 1000000000,
+      "rate": 1000000000,
+      "minimum": 0,
+      "quoted": 1000000000000000000
+    },
+    "expected": "Quote matches weight charge"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 0,
+      "rate": 0,
+      "minimum": 1000000000000000000,
+      "quoted": 1000000000000000000
+    },
+    "expected": "Quote matches freight minimum"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 1,
+      "rate": 1,
+      "minimum": 0,
+      "quoted": 1
+    },
+    "expected": "Quote matches weight charge"
+  },
+  {
+    "record": {
+      "shipment_id": "\t\n",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "\u0000junk",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1\u0000junk",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": " ",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": 1,
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": true,
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": null,
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": {
+        "id": "x"
+      },
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": [
+        "x"
+      ],
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "{\"id\":\"x\"}",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Quote matches weight charge"
+  },
+  {
+    "record": {
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": "{\"n\":1}",
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": "1",
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 1.0,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": true,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": null,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": -1,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 1000000001,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": "{\"n\":1}",
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": "1",
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 1.0,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": true,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": null,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": -1,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 1000000001,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "minimum": 10,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": "{\"n\":1}",
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": "1",
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 1.0,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": true,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": null,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": -1,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 1000000000000000001,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "quoted": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10,
+      "quoted": 1000000000000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "weight_kg": 3,
+      "rate": 4,
+      "minimum": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

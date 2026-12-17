@@ -1,0 +1,591 @@
+[
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 5
+    },
+    "expected": "Promised business days differ"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 7
+    },
+    "expected": "Promised business days differ"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 4,
+      "holidays": 0,
+      "promised_days": 9
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 5,
+      "holidays": 0,
+      "promised_days": 10
+    },
+    "expected": "Week counted twice"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 6,
+      "holidays": 0,
+      "promised_days": 11
+    },
+    "expected": "Week counted twice"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 0,
+      "extra_workdays": 0,
+      "holidays": 0,
+      "promised_days": 0
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 0,
+      "extra_workdays": 2,
+      "holidays": 2,
+      "promised_days": 0
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 0,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 1
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 0,
+      "extra_workdays": 2,
+      "holidays": 3,
+      "promised_days": 0
+    },
+    "expected": "Holidays exceed counted workdays"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1000000000,
+      "extra_workdays": 0,
+      "holidays": 0,
+      "promised_days": 5000000000
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1000000000,
+      "extra_workdays": 4,
+      "holidays": 0,
+      "promised_days": 5000000004
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1000000000,
+      "extra_workdays": 5,
+      "holidays": 0,
+      "promised_days": 6000000000
+    },
+    "expected": "Week counted twice"
+  },
+  {
+    "record": {
+      "shipment_id": "\t\n",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "\u0000junk",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1\u0000junk",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": " ",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": 1,
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": true,
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": null,
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": {
+        "id": "x"
+      },
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": [
+        "x"
+      ],
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "{\"id\":\"x\"}",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Promised business days match"
+  },
+  {
+    "record": {
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": "{\"n\":1}",
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": "1",
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1.0,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": true,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": null,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": -1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1000000001,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": "{\"n\":1}",
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": "1",
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 1.0,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": true,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": null,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": -1,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 1000000001,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "holidays": 1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": "{\"n\":1}",
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": "1",
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1.0,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": true,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": null,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": -1,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1000000001,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "promised_days": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1,
+      "promised_days": 6000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "full_weeks": 1,
+      "extra_workdays": 2,
+      "holidays": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

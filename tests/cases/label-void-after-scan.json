@@ -1,0 +1,335 @@
+[
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Void before first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 40,
+      "first_scan_at": 40
+    },
+    "expected": "Void at first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 41,
+      "first_scan_at": 40
+    },
+    "expected": "Void after first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": null
+    },
+    "expected": "Label voided before any scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 0,
+      "first_scan_at": 0
+    },
+    "expected": "Void at first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 0,
+      "first_scan_at": 1
+    },
+    "expected": "Void before first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 1,
+      "first_scan_at": 0
+    },
+    "expected": "Void after first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 4102444800,
+      "first_scan_at": 4102444800
+    },
+    "expected": "Void at first scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 4102444800,
+      "first_scan_at": null
+    },
+    "expected": "Label voided before any scan"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 0,
+      "first_scan_at": null
+    },
+    "expected": "Label voided before any scan"
+  },
+  {
+    "record": {
+      "shipment_id": "\t\n",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "\u0000junk",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1\u0000junk",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": " ",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": 1,
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": true,
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": null,
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": {
+        "id": "x"
+      },
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": [
+        "x"
+      ],
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "{\"id\":\"x\"}",
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Void before first scan"
+  },
+  {
+    "record": {
+      "voided_at": 30,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": "{\"n\":1}",
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": "1",
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 1.0,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": true,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": null,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": -1,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 4102444801,
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "first_scan_at": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": 4102444801
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30,
+      "first_scan_at": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "voided_at": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

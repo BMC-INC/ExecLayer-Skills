@@ -1,0 +1,561 @@
+[
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 1,
+      "unshipped": 1
+    },
+    "expected": "Residual units remain"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 1
+    },
+    "expected": "Split quantity does not balance"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 0,
+      "first": 0,
+      "second": 0,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1,
+      "first": 0,
+      "second": 0,
+      "unshipped": 1
+    },
+    "expected": "Residual units remain"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1,
+      "first": 1,
+      "second": 0,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1000000000,
+      "first": 1000000000,
+      "second": 0,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1000000000,
+      "first": 999999999,
+      "second": 0,
+      "unshipped": 1
+    },
+    "expected": "Residual units remain"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 3,
+      "second": 1,
+      "unshipped": 1
+    },
+    "expected": "Split quantity does not balance"
+  },
+  {
+    "record": {
+      "shipment_id": " ship-1 ",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "shipment_id": "\t\n",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "\u0000junk",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1\u0000junk",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": " ",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": 1,
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": true,
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": null,
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": {
+        "id": "x"
+      },
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": [
+        "x"
+      ],
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "{\"id\":\"x\"}",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Split balances with no residual"
+  },
+  {
+    "record": {
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": "{\"n\":1}",
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": "1",
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1.0,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": true,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": null,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": -1,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 1000000001,
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "first": 2,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": "{\"n\":1}",
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": "1",
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 1.0,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": true,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": null,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": -1,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 1000000001,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "second": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": "{\"n\":1}",
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": "1",
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 1.0,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": true,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": null,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": -1,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 1000000001,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "unshipped": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2,
+      "unshipped": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "shipment_id": "ship-1",
+      "ordered": 4,
+      "first": 2,
+      "second": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
