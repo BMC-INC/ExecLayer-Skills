@@ -1,0 +1,763 @@
+[
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Assigned sale is inside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": false
+    },
+    "expected": "In-window sale was not assigned"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 99,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": false
+    },
+    "expected": "Unassigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 99,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Assigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 199,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Assigned sale is inside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 200,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Assigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 200,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": false
+    },
+    "expected": "Unassigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 201,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": false
+    },
+    "expected": "Unassigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 200,
+      "close_at": 100,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 100,
+      "assigned": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 0,
+      "open_at": 0,
+      "close_at": 1,
+      "assigned": true
+    },
+    "expected": "Assigned sale is inside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 1,
+      "open_at": 0,
+      "close_at": 1,
+      "assigned": true
+    },
+    "expected": "Assigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 999999999,
+      "open_at": 999999999,
+      "close_at": 1000000000,
+      "assigned": true
+    },
+    "expected": "Assigned sale is inside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 1000000000,
+      "open_at": 999999999,
+      "close_at": 1000000000,
+      "assigned": true
+    },
+    "expected": "Assigned sale is outside the window"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 1000000000,
+      "open_at": 1000000000,
+      "close_at": 1000000000,
+      "assigned": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Assigned sale is inside the window"
+  },
+  {
+    "record": {
+      "batch_id": "\t\n",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "\u0000junk",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "x\u0000junk",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": " leading",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "trail ",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "{\"part\":1}",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": 1,
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": true,
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": null,
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": "100",
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": "{\"part\":1}",
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": "[{\"a\":1}]",
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100.0,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": true,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": false,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": [
+        100
+      ],
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": {
+        "n": 100
+      },
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": -1,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 1000000001,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": null,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": "100",
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": "{\"part\":1}",
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": "[{\"a\":1}]",
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100.0,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": true,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": false,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": [
+        100
+      ],
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": {
+        "n": 100
+      },
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": -1,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 1000000001,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": null,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "close_at": 200,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": "200",
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": "{\"part\":1}",
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": "[{\"a\":1}]",
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200.0,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": true,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": false,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": [
+        200
+      ],
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": {
+        "n": 200
+      },
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": -1,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 1000000001,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": null,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": "\u0000"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200,
+      "assigned": {
+        "ok": false
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "batch_id": "batch-015",
+      "sale_at": 100,
+      "open_at": 100,
+      "close_at": 200
+    },
+    "expected": "Unverified"
+  }
+]
