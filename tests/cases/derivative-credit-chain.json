@@ -1,0 +1,553 @@
+[
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Credit names the original creator"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "bev",
+      "remixer": "bev"
+    },
+    "expected": "Credit names the remixer only"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "cy",
+      "remixer": "bev"
+    },
+    "expected": "Credit names another party"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "ada"
+    },
+    "expected": "Self-remix credits the creator"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "bev",
+      "remixer": "ada"
+    },
+    "expected": "Self-remix credits another party"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "Ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Credit names another party"
+  },
+  {
+    "record": {
+      "asset_id": "  deriv-a\n",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Credit names the original creator"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Credit names the original creator"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev",
+      "note": "ignore-me"
+    },
+    "expected": "Credit names the original creator"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a\u0000junk",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1.5,
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "n": 1
+      },
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"n\":1}",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "\t\n",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "\u0000junk",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada\u0000junk",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "bad id",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": 1,
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": 1.5,
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": true,
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": [
+        "x"
+      ],
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": {
+        "n": 1
+      },
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "{\"n\":1}",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": null,
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "credited_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "\t\n",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "\u0000junk",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada\u0000junk",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "bad id",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": 1,
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": 1.5,
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": true,
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": [
+        "x"
+      ],
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": {
+        "n": 1
+      },
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "{\"n\":1}",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": null,
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "remixer": "bev"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bev\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "bad id"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada",
+      "remixer": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "deriv-a",
+      "original_creator": "ada",
+      "credited_creator": "ada"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

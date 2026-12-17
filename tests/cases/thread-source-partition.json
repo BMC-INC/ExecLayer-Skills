@@ -1,0 +1,625 @@
+[
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 5,
+      "source_end": 10
+    },
+    "expected": "Parts omit source units"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 3,
+      "source_end": 10
+    },
+    "expected": "Parts repeat source units"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 0,
+      "next_start": 0,
+      "source_end": 10
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 10,
+      "next_start": 10,
+      "source_end": 10
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 10,
+      "next_start": 9,
+      "source_end": 10
+    },
+    "expected": "Parts repeat source units"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 10,
+      "next_start": 11,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 11,
+      "next_start": 11,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 0,
+      "next_start": 1,
+      "source_end": 1
+    },
+    "expected": "Parts omit source units"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 0,
+      "next_start": 0,
+      "source_end": 1
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 0,
+      "next_start": 0,
+      "source_end": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "  part-a\n",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10,
+      "note": "ignore-me"
+    },
+    "expected": "Parts meet without a gap or a repeat"
+  },
+  {
+    "record": {
+      "asset_id": "\t\n",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "\u0000junk",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a\u0000junk",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "bad id",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1,
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": 1.5,
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": true,
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": [
+        "x"
+      ],
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": {
+        "n": 1
+      },
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "{\"n\":1}",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": null,
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": -1,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 1000000001,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": "4",
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 1.5,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": true,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": false,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": null,
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": [
+        1
+      ],
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": {
+        "n": 1
+      },
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": "{\"n\":1}",
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": "\t\n",
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": "\u0000junk",
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "next_start": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": -1,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 1000000001,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": "4",
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 1.5,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": true,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": false,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": null,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": [
+        1
+      ],
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": {
+        "n": 1
+      },
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": "{\"n\":1}",
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": "\t\n",
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": "\u0000junk",
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "source_end": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4,
+      "source_end": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "asset_id": "part-a",
+      "prior_end": 4,
+      "next_start": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
