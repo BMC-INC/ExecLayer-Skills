@@ -1,0 +1,540 @@
+[
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 0,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 120,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 121,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 61,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 0,
+      "offset_a": 1000000000,
+      "offset_b": -1000000000,
+      "start_min": 0,
+      "end_min": 1439
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 100,
+      "end_min": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 10,
+      "offset_a": -30,
+      "offset_b": -30,
+      "start_min": 1400,
+      "end_min": 1420
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 10,
+      "offset_a": -30,
+      "offset_b": -30,
+      "start_min": 1400,
+      "end_min": 1419
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 1430,
+      "offset_a": 20,
+      "offset_b": 20,
+      "start_min": 0,
+      "end_min": 30
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 1430,
+      "offset_a": 20,
+      "offset_b": 20,
+      "start_min": 0,
+      "end_min": 9
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 100,
+      "offset_a": 0,
+      "offset_b": 60,
+      "start_min": 90,
+      "end_min": 150
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 10,
+      "offset_a": -30,
+      "offset_b": -30,
+      "start_min": 1420,
+      "end_min": 1420
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 10,
+      "offset_a": -30,
+      "offset_b": -30,
+      "start_min": 1421,
+      "end_min": 1439
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": -1,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 1439,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 1440,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": -1000000001,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": -1000000000,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 1000000000,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 1000000001,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": -1000000001,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": -1000000000,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 1000000000,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 1000000001,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": -1,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 1439,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 1440,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 0
+    },
+    "expected": "A local start is outside shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 1439
+    },
+    "expected": "Both locals in shared hours"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 1440
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "\t\n",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "\u0000junk",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": "{\"utc_min\":1}",
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": true,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": "{\"offset_b\":1}",
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_b": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "start_min": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "end_min": 120
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "meeting_id": "m-1",
+      "utc_min": 60,
+      "offset_a": 0,
+      "offset_b": 0,
+      "start_min": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"meeting_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
