@@ -1,0 +1,581 @@
+[
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 1
+    },
+    "expected": "Line discount differs from floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 2,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 1
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 2,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 2
+    },
+    "expected": "Line discount differs from floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 0,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 3,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 2
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 2,
+      "order_discount": 1,
+      "line_discount": 0
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 2,
+      "order_value": 2,
+      "order_discount": 1,
+      "line_discount": 1
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 4,
+      "order_value": 3,
+      "order_discount": 1,
+      "line_discount": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 1,
+      "order_discount": 1,
+      "line_discount": 1
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1000000000,
+      "order_value": 1000000000,
+      "order_discount": 1000000000,
+      "line_discount": 1000000000
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 1,
+      "order_discount": 2,
+      "line_discount": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "\t\n",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "\u0000junk",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1\u0000junk",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": " ",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": 1,
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": true,
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": null,
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": {
+        "id": "x"
+      },
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": [
+        "x"
+      ],
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "{\"id\":\"x\"}",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Line discount matches floor share"
+  },
+  {
+    "record": {
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": "{\"n\":1}",
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": "1",
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1.0,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": true,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": null,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": -1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1000000001,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": "{\"n\":1}",
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": "1",
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 1.0,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": true,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": null,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 0,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 1000000001,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_discount": 2,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": "{\"n\":1}",
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": "1",
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 1.0,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": true,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": null,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": -1,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 1000000001,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "line_discount": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2,
+      "line_discount": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "line_value": 1,
+      "order_value": 3,
+      "order_discount": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,436 @@
+[
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Refund closes original tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 59
+    },
+    "expected": "Refund leaves remaining balance"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 61
+    },
+    "expected": "Refund exceeds remaining tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 101,
+      "new_refund": 0
+    },
+    "expected": "Prior refunds exceed charge"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 100,
+      "new_refund": 0
+    },
+    "expected": "Refund closes original tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 100,
+      "new_refund": 1
+    },
+    "expected": "Refund exceeds remaining tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 0,
+      "prior_refunds": 0,
+      "new_refund": 0
+    },
+    "expected": "Refund closes original tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 0,
+      "prior_refunds": 0,
+      "new_refund": 1
+    },
+    "expected": "Refund exceeds remaining tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 1000000000,
+      "prior_refunds": 0,
+      "new_refund": 1000000000
+    },
+    "expected": "Refund closes original tender"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 80,
+      "new_refund": 30
+    },
+    "expected": "Refund exceeds remaining tender"
+  },
+  {
+    "record": {
+      "refund_id": "\t\n",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "\u0000junk",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1\u0000junk",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": " ",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": 1,
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": true,
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": null,
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": {
+        "id": "x"
+      },
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": [
+        "x"
+      ],
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "{\"id\":\"x\"}",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Refund closes original tender"
+  },
+  {
+    "record": {
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": "{\"n\":1}",
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": "1",
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 1.0,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": true,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": null,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": -1,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 1000000001,
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "prior_refunds": 40,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": "{\"n\":1}",
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": "1",
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 1.0,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": true,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": null,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": -1,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 1000000001,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "new_refund": 60
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40,
+      "new_refund": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "refund_id": "refund-1",
+      "charged": 100,
+      "prior_refunds": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
