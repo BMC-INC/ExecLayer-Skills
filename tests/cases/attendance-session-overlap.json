@@ -1,0 +1,414 @@
+[
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 99
+    },
+    "expected": "Credited minutes differ from the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 101
+    },
+    "expected": "Credited minutes differ from the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 0,
+      "leave_min": 10,
+      "class_start": 10,
+      "class_end": 20,
+      "credited": 10
+    },
+    "expected": "Credited minutes differ from the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 0,
+      "leave_min": 10,
+      "class_start": 10,
+      "class_end": 20,
+      "credited": 0
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 200,
+      "leave_min": 250,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 0
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 199,
+      "leave_min": 250,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 1
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 199,
+      "leave_min": 250,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 0
+    },
+    "expected": "Credited minutes differ from the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 50,
+      "leave_min": 100,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 0
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 50,
+      "leave_min": 101,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 1
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 50,
+      "leave_min": 250,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 0,
+      "leave_min": 1440,
+      "class_start": 0,
+      "class_end": 1440,
+      "credited": 1440
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 1439,
+      "leave_min": 1440,
+      "class_start": 1439,
+      "class_end": 1440,
+      "credited": 1
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 1438,
+      "leave_min": 1439,
+      "class_start": 1439,
+      "class_end": 1440,
+      "credited": 0
+    },
+    "expected": "Credited minutes match the lesson overlap"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 100,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 150,
+      "leave_min": 140,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 100,
+      "credited": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 1439,
+      "leave_min": 1440,
+      "class_start": 0,
+      "class_end": 1441,
+      "credited": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": -1,
+      "leave_min": 10,
+      "class_start": 0,
+      "class_end": 20,
+      "credited": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "\t\n",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "\u0000junk",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": 7,
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": true,
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "   ",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": [
+        "1"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "join_min": 100,
+      "leave_min": 200,
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "join_min": 100,
+      "leave_min": "{\"n\":200}",
+      "class_start": 100,
+      "class_end": 200,
+      "credited": 100
+    },
+    "expected": "Unverified"
+  }
+]

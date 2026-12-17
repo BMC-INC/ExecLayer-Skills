@@ -1,0 +1,338 @@
+[
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 1,
+      "excused": 8,
+      "minimum_bp": 5000
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 1,
+      "excused": 8,
+      "minimum_bp": 5001
+    },
+    "expected": "Excused-adjusted attendance is below the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 6,
+      "minimum_bp": 7000
+    },
+    "expected": "Excused-adjusted attendance is below the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 0,
+      "excused": 10,
+      "minimum_bp": 8000
+    },
+    "expected": "Schedule is fully excused"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 0,
+      "attended": 0,
+      "excused": 0,
+      "minimum_bp": 0
+    },
+    "expected": "Schedule is fully excused"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 1,
+      "excused": 10,
+      "minimum_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 1,
+      "excused": 9,
+      "minimum_bp": 10000
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 0,
+      "excused": 9,
+      "minimum_bp": 0
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 0,
+      "excused": 9,
+      "minimum_bp": 1
+    },
+    "expected": "Excused-adjusted attendance is below the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 3,
+      "excused": 8,
+      "minimum_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 8,
+      "excused": 2,
+      "minimum_bp": 10000
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 7,
+      "excused": 2,
+      "minimum_bp": 10000
+    },
+    "expected": "Excused-adjusted attendance is below the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 1,
+      "attended": 1,
+      "excused": 0,
+      "minimum_bp": 10000
+    },
+    "expected": "Excused-adjusted attendance meets the minimum"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 1,
+      "attended": 0,
+      "excused": 0,
+      "minimum_bp": 1
+    },
+    "expected": "Excused-adjusted attendance is below the minimum"
+  },
+  {
+    "record": {
+      "class_id": "\t\n",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "\u0000junk",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": 7,
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": true,
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "   ",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": "{\"n\":1}",
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": {
+        "n": 1
+      },
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": [
+        "1"
+      ],
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 1.5,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": true,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": "1",
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": -1,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 1000000001,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 8,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "n": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "class_id": "class-3",
+      "scheduled": 10,
+      "attended": 2,
+      "excused": 11,
+      "minimum_bp": 8000
+    },
+    "expected": "Unverified"
+  }
+]
