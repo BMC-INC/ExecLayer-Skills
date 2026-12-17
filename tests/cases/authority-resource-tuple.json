@@ -1,0 +1,529 @@
+[
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Resource name matches"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "*",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Wildcard covers resource in tenant"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "\t*\n",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Wildcard covers resource in tenant"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "*",
+      "tenant": "tenant-a",
+      "resource": "other"
+    },
+    "expected": "Wildcard covers resource in tenant"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-b",
+      "resource": "ledger"
+    },
+    "expected": "Tenant differs"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "*",
+      "tenant": "tenant-b",
+      "resource": "ledger"
+    },
+    "expected": "Tenant differs"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "other"
+    },
+    "expected": "Resource name differs"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "other",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Resource name differs"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "*"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "**",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "led ger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\t\n",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "\u0000junk",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1\u0000junk",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "\t\n",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "\u0000junk",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a\u0000junk",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "\t\n",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "\u0000junk",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger\u0000junk",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "\t\n",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "\u0000junk",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a\u0000junk",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "has space",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "-bad",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "has space",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "-bad",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "has space",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "-bad",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "has space",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "-bad",
+      "resource": "ledger"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "has space"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "req-1",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "-bad"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "request_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "allowed_tenant": "tenant-a",
+      "allowed_resource": "ledger",
+      "tenant": "tenant-a",
+      "resource": "ledger"
+    },
+    "expected": "Resource name matches"
+  }
+]
