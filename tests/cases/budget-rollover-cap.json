@@ -1,0 +1,727 @@
+[
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 0,
+      "cap": 0,
+      "forfeited": 0,
+      "carried": 0
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 0,
+      "cap": 5,
+      "forfeited": 0,
+      "carried": 0
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 5,
+      "cap": 5,
+      "forfeited": 0,
+      "carried": 5
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 4,
+      "cap": 5,
+      "forfeited": 0,
+      "carried": 4
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 6,
+      "cap": 5,
+      "forfeited": 1,
+      "carried": 5
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 5,
+      "cap": 0,
+      "forfeited": 5,
+      "carried": 0
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 1000000000,
+      "cap": 1000000000,
+      "forfeited": 0,
+      "carried": 1000000000
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 1000000000,
+      "cap": 999999999,
+      "forfeited": 1,
+      "carried": 999999999
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 6,
+      "cap": 5,
+      "forfeited": 0,
+      "carried": 6
+    },
+    "expected": "Rollover does not balance"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 6,
+      "cap": 5,
+      "forfeited": 2,
+      "carried": 4
+    },
+    "expected": "Rollover does not balance"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 6,
+      "cap": 5,
+      "forfeited": 0,
+      "carried": 5
+    },
+    "expected": "Rollover does not balance"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 5,
+      "cap": 0,
+      "forfeited": 4,
+      "carried": 0
+    },
+    "expected": "Rollover does not balance"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 0,
+      "carried": 10
+    },
+    "expected": "Rollover does not balance"
+  },
+  {
+    "record": {
+      "budget_id": "  bgt-2  ",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Rollover matches the cap"
+  },
+  {
+    "record": {
+      "budget_id": "\t\n",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "\u0000junk",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2\u0000junk",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "{\"id\":\"x\"}",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bad id",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": 7,
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": true,
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": null,
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": [
+        "x"
+      ],
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": {
+        "id": "x"
+      },
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": -1,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 1000000001,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": "1",
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": "{\"n\":1}",
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 1.5,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": true,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": null,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": [
+        1
+      ],
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": {
+        "n": 1
+      },
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": -1,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 1000000001,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": "1",
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": "{\"n\":1}",
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 1.5,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": true,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": null,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": [
+        1
+      ],
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": {
+        "n": 1
+      },
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "forfeited": 6,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": -1,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 1000000001,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": "1",
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": "{\"n\":1}",
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 1.5,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": true,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": null,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": [
+        1
+      ],
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": {
+        "n": 1
+      },
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "carried": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6,
+      "carried": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-2",
+      "unused": 10,
+      "cap": 4,
+      "forfeited": 6
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"budget_id\": \"bgt-2\", \"unused\": 10, \"cap\": 4, \"forfeited\": 6, \"carried\": 4}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,757 @@
+[
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 0,
+      "credit": 0,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 1,
+      "credit": 1,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 1000000000,
+      "credit": 1000000000,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 26,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Magnitudes differ"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 24,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Magnitudes differ"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 0,
+      "credit": 1,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Magnitudes differ"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 1000000000,
+      "credit": 999999999,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Magnitudes differ"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-a"
+    },
+    "expected": "Departments are not distinct"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 26,
+      "from_department": "dept-a",
+      "to_department": "dept-a"
+    },
+    "expected": "Departments are not distinct"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": " dept-b ",
+      "to_department": "dept-b"
+    },
+    "expected": "Departments are not distinct"
+  },
+  {
+    "record": {
+      "budget_id": "  bgt-3  ",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Transfer mirrors"
+  },
+  {
+    "record": {
+      "budget_id": "\t\n",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "\u0000junk",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3\u0000junk",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "{\"id\":\"x\"}",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bad id",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": 7,
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": true,
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": null,
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": [
+        "x"
+      ],
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": {
+        "id": "x"
+      },
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "\t\n",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "\u0000junk",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a\u0000junk",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "{\"id\":\"x\"}",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "bad id",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": 7,
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": true,
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": null,
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": [
+        "x"
+      ],
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": {
+        "id": "x"
+      },
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "{\"id\":\"x\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": ""
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "bad id"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": [
+        "x"
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": {
+        "id": "x"
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 25,
+      "from_department": "dept-a"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": -1,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 1000000001,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": "1",
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": "{\"n\":1}",
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 1.5,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": true,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": null,
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": [
+        1
+      ],
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": {
+        "n": 1
+      },
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "credit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": -1,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 1000000001,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": "1",
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": "{\"n\":1}",
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": 1.5,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": true,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": null,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": [
+        1
+      ],
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "credit": {
+        "n": 1
+      },
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "budget_id": "bgt-3",
+      "debit": 25,
+      "from_department": "dept-a",
+      "to_department": "dept-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"budget_id\": \"bgt-3\", \"debit\": 25, \"credit\": 25, \"from_department\": \"dept-a\", \"to_department\": \"dept-b\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
