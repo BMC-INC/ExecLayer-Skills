@@ -1,0 +1,588 @@
+[
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 4
+    },
+    "expected": "Assignment matches the ceiling share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 0
+    },
+    "expected": "Consumer is idle"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 2
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 5
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 8,
+      "consumers": 4,
+      "assigned": 2
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 8,
+      "consumers": 4,
+      "assigned": 0
+    },
+    "expected": "Consumer is idle"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 8,
+      "consumers": 4,
+      "assigned": 1
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 8,
+      "consumers": 4,
+      "assigned": 3
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 0,
+      "consumers": 5,
+      "assigned": 0
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 0,
+      "consumers": 5,
+      "assigned": 1
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 5,
+      "consumers": 8,
+      "assigned": 0
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 5,
+      "consumers": 8,
+      "assigned": 1
+    },
+    "expected": "Assignment matches the ceiling share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 5,
+      "consumers": 8,
+      "assigned": 2
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1,
+      "consumers": 1,
+      "assigned": 1
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1,
+      "assigned": 1000000000
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1,
+      "assigned": 0
+    },
+    "expected": "Consumer is idle"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1,
+      "assigned": 999999999
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1000000000,
+      "assigned": 1
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1000000000,
+      "assigned": 0
+    },
+    "expected": "Consumer is idle"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000000,
+      "consumers": 1000000000,
+      "assigned": 2
+    },
+    "expected": "Assignment is outside the fair share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1,
+      "consumers": 2,
+      "assigned": 0
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1,
+      "consumers": 2,
+      "assigned": 1
+    },
+    "expected": "Assignment matches the ceiling share"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "\tc1\n",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Assignment matches the floor share"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\t\n",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\u0000junk",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1\u0000junk",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "has space",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": 1,
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": true,
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "{\"ok\":1}",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": [
+        "c1"
+      ],
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": -1,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1000000001,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": "1",
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": "{\"ok\":1}",
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": true,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 1.5,
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": [
+        1
+      ],
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": {
+        "n": 1
+      },
+      "consumers": 3,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 0,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 1000000001,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": "1",
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": "{\"ok\":1}",
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": true,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 1.5,
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": [
+        1
+      ],
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": {
+        "n": 1
+      },
+      "assigned": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "partitions": 10,
+      "consumers": 3,
+      "assigned": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

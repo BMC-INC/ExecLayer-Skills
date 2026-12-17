@@ -1,0 +1,337 @@
+[
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": 9
+    },
+    "expected": "Ownership overlaps"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": 11
+    },
+    "expected": "Ownership has a gap"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 0,
+      "new_acquire_ms": 0
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 0,
+      "new_acquire_ms": 1
+    },
+    "expected": "Ownership has a gap"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 1,
+      "new_acquire_ms": 0
+    },
+    "expected": "Ownership overlaps"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 1000000000,
+      "new_acquire_ms": 1000000000
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 1000000000,
+      "new_acquire_ms": 999999999
+    },
+    "expected": "Ownership overlaps"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 999999999,
+      "new_acquire_ms": 1000000000
+    },
+    "expected": "Ownership has a gap"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "\tc1\n",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Simultaneous transfer"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\t\n",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\u0000junk",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1\u0000junk",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "has space",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": 1,
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": true,
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "{\"ok\":1}",
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": [
+        "c1"
+      ],
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "old_release_ms": 10,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": -1,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 1000000001,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": "1",
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": "{\"ok\":1}",
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": true,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 1.5,
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": [
+        1
+      ],
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": {
+        "n": 1
+      },
+      "new_acquire_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "old_release_ms": 10,
+      "new_acquire_ms": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,715 @@
+[
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 4,
+      "consumed": 1,
+      "reported_lag": 13
+    },
+    "expected": "Backlog is growing"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 2,
+      "consumed": 2,
+      "reported_lag": 10
+    },
+    "expected": "Backlog is unchanged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 3,
+      "consumed": 1,
+      "reported_lag": 10
+    },
+    "expected": "Reported lag differs"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 0,
+      "consumed": 1,
+      "reported_lag": 9
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 0,
+      "consumed": 0,
+      "reported_lag": 10
+    },
+    "expected": "Backlog is unchanged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 0,
+      "reported_lag": 11
+    },
+    "expected": "Backlog is growing"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1,
+      "produced": 0,
+      "consumed": 1,
+      "reported_lag": 0
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 0,
+      "produced": 0,
+      "consumed": 0,
+      "reported_lag": 0
+    },
+    "expected": "Backlog is unchanged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 0,
+      "produced": 1,
+      "consumed": 0,
+      "reported_lag": 1
+    },
+    "expected": "Backlog is growing"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 0,
+      "produced": 1,
+      "consumed": 0,
+      "reported_lag": 0
+    },
+    "expected": "Reported lag differs"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 5,
+      "produced": 0,
+      "consumed": 6,
+      "reported_lag": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 0,
+      "produced": 0,
+      "consumed": 1,
+      "reported_lag": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1000000000,
+      "produced": 0,
+      "consumed": 0,
+      "reported_lag": 1000000000
+    },
+    "expected": "Backlog is unchanged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1000000000,
+      "produced": 1,
+      "consumed": 0,
+      "reported_lag": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1000000000,
+      "produced": 0,
+      "consumed": 1,
+      "reported_lag": 999999999
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 0,
+      "produced": 1000000000,
+      "consumed": 1000000000,
+      "reported_lag": 0
+    },
+    "expected": "Backlog is unchanged"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1000000000,
+      "produced": 1000000000,
+      "consumed": 0,
+      "reported_lag": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 8,
+      "produced": 0,
+      "consumed": 0,
+      "reported_lag": 9
+    },
+    "expected": "Reported lag differs"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 8,
+      "produced": 0,
+      "consumed": 0,
+      "reported_lag": 7
+    },
+    "expected": "Reported lag differs"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "\tc1\n",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Backlog is draining"
+  },
+  {
+    "record": {
+      "consumer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\t\n",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "\u0000junk",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1\u0000junk",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "has space",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": 1,
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": true,
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "{\"ok\":1}",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": [
+        "c1"
+      ],
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": -1,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1000000001,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": "1",
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": "{\"ok\":1}",
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": true,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 1.5,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": [
+        1
+      ],
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": {
+        "n": 1
+      },
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": -1,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1000000001,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": "1",
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": "{\"ok\":1}",
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": true,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1.5,
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": [
+        1
+      ],
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": {
+        "n": 1
+      },
+      "consumed": 4,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": -1,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 1000000001,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": "1",
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": "{\"ok\":1}",
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": true,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 1.5,
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": [
+        1
+      ],
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": {
+        "n": 1
+      },
+      "reported_lag": 7
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "consumer_id": "c1",
+      "prior_lag": 10,
+      "produced": 1,
+      "consumed": 4,
+      "reported_lag": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
