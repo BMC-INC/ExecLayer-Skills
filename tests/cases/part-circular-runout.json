@@ -1,0 +1,444 @@
+[
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 9
+    },
+    "expected": "Runout exceeds allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -8,
+      "maximum_um": 1,
+      "allowed_um": 8
+    },
+    "expected": "Runout exceeds allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 0,
+      "maximum_um": 0,
+      "allowed_um": 0
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -3,
+      "maximum_um": 4,
+      "allowed_um": 7
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -3,
+      "maximum_um": 4,
+      "allowed_um": 6
+    },
+    "expected": "Runout exceeds allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 5,
+      "maximum_um": 4,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -1000000001,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -1000000000,
+      "maximum_um": -1000000000,
+      "allowed_um": 0
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -999999999,
+      "maximum_um": -999999999,
+      "allowed_um": 0
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 999999999,
+      "maximum_um": 999999999,
+      "allowed_um": 0
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 1000000000,
+      "maximum_um": 1000000000,
+      "allowed_um": 0
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 1000000001,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": -1000000001,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 1000000001,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 0,
+      "maximum_um": 0,
+      "allowed_um": 1
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 0,
+      "maximum_um": 0,
+      "allowed_um": 1999999999
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 0,
+      "maximum_um": 0,
+      "allowed_um": 2000000000
+    },
+    "expected": "Runout within allowance"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 2000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "\t\n",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "\u0000junk",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "id\u0000junk",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": " ",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": 1,
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": {
+        "k": 1
+      },
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": "1",
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": "{\"k\":1}",
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": 1.5,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": true,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": false,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": null,
+      "maximum_um": 5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": "1",
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": "{\"k\":1}",
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 1.5,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": true,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": false,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": null,
+      "allowed_um": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "part_id": "part-4",
+      "minimum_um": -5,
+      "maximum_um": 5,
+      "allowed_um": null
+    },
+    "expected": "Unverified"
+  }
+]
