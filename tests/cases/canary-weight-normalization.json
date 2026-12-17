@@ -1,0 +1,489 @@
+[
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 1500,
+      "shadow_bp": 500
+    },
+    "expected": "Primary weights differ from 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 10000,
+      "canary_bp": 0,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 0,
+      "canary_bp": 10000,
+      "shadow_bp": 10000
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 0,
+      "canary_bp": 10000,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 0,
+      "canary_bp": 0,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights differ from 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 9999,
+      "canary_bp": 0,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights differ from 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 10000,
+      "canary_bp": 1,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights differ from 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 5000,
+      "canary_bp": 5000,
+      "shadow_bp": 0
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 5000,
+      "canary_bp": 5000,
+      "shadow_bp": 10000
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 10000,
+      "canary_bp": 0,
+      "shadow_bp": 1
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 1,
+      "canary_bp": 9999,
+      "shadow_bp": 1
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "\td1\n",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Primary weights sum to 10000"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\t\n",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\u0000junk",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1\u0000junk",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "has space",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": 1,
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": true,
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "{\"ok\":1}",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": [
+        "c1"
+      ],
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": -1,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 10001,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": "1",
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": "{\"ok\":1}",
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": true,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 1.5,
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": [
+        1
+      ],
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": {
+        "n": 1
+      },
+      "canary_bp": 2000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": -1,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 10001,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": "1",
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": "{\"ok\":1}",
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": true,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 1.5,
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": [
+        1
+      ],
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": {
+        "n": 1
+      },
+      "shadow_bp": 500
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "stable_bp": 8000,
+      "canary_bp": 2000,
+      "shadow_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

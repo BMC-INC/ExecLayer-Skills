@@ -1,0 +1,675 @@
+[
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 3,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 4,
+      "new_ready": 3,
+      "surge_limit": 1
+    },
+    "expected": "Ready count exceeds the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 2,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is below desired"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 2,
+      "new_ready": 2,
+      "surge_limit": 0
+    },
+    "expected": "Ready count is below desired"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 0
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 3,
+      "surge_limit": 0
+    },
+    "expected": "Ready count exceeds the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 0,
+      "old_ready": 0,
+      "new_ready": 0,
+      "surge_limit": 0
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 0,
+      "old_ready": 0,
+      "new_ready": 1,
+      "surge_limit": 0
+    },
+    "expected": "Ready count exceeds the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 0,
+      "old_ready": 0,
+      "new_ready": 1,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1,
+      "old_ready": 0,
+      "new_ready": 0,
+      "surge_limit": 0
+    },
+    "expected": "Ready count is below desired"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1000000000,
+      "old_ready": 1000000000,
+      "new_ready": 0,
+      "surge_limit": 0
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1000000000,
+      "old_ready": 1000000000,
+      "new_ready": 1,
+      "surge_limit": 0
+    },
+    "expected": "Ready count exceeds the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1000000000,
+      "old_ready": 1000000000,
+      "new_ready": 1,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1000000000,
+      "old_ready": 1000000000,
+      "new_ready": 1000000000,
+      "surge_limit": 1000000000
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 4,
+      "new_ready": 0,
+      "surge_limit": 10
+    },
+    "expected": "Ready count is below desired"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "\td1\n",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Ready count is within the surge"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\t\n",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\u0000junk",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1\u0000junk",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "has space",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": 1,
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": true,
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "{\"ok\":1}",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": [
+        "c1"
+      ],
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": -1,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1000000001,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": "1",
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": "{\"ok\":1}",
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": true,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 1.5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": [
+        1
+      ],
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": {
+        "n": 1
+      },
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": -1,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 1000000001,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": "1",
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": "{\"ok\":1}",
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": true,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 1.5,
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": [
+        1
+      ],
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": {
+        "n": 1
+      },
+      "new_ready": 2,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": -1,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 1000000001,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": "1",
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": "{\"ok\":1}",
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": true,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 1.5,
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": [
+        1
+      ],
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": {
+        "n": 1
+      },
+      "surge_limit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "desired": 5,
+      "old_ready": 3,
+      "new_ready": 2,
+      "surge_limit": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,468 @@
+[
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "blue",
+      "verification_pool": "blue"
+    },
+    "expected": "Deployment targets the live pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "blue"
+    },
+    "expected": "Verification targets the wrong pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "red"
+    },
+    "expected": "Verification targets the wrong pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "Blue",
+      "deploy_pool": "blue",
+      "verification_pool": "blue"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "Green",
+      "deploy_pool": "Green",
+      "verification_pool": "blue"
+    },
+    "expected": "Deployment targets the live pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+      "deploy_pool": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "verification_pool": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "deploy_pool": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "verification_pool": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    },
+    "expected": "Deployment targets the live pool"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "\td1\n",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "\tblue\n",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "\tgreen\n",
+      "verification_pool": "green"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "\tgreen\n"
+    },
+    "expected": "Verification targets the deploy pool"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\t\n",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\u0000junk",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1\u0000junk",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "has space",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": 1,
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": true,
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "{\"ok\":1}",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": [
+        "c1"
+      ],
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "\t\n",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "\u0000junk",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "ok\u0000junk",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "{\"ok\":1}",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": 1,
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": true,
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "has space",
+      "deploy_pool": "green",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "\t\n",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "\u0000junk",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "ok\u0000junk",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "{\"ok\":1}",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": 1,
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": true,
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "has space",
+      "verification_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "ok\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "live_pool": "blue",
+      "deploy_pool": "green",
+      "verification_pool": "has space"
+    },
+    "expected": "Unverified"
+  }
+]

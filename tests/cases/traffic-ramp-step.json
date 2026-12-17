@@ -1,0 +1,516 @@
+[
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 5000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Traffic is unchanged"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 4000,
+      "max_increase_bp": 2000
+    },
+    "expected": "Traffic rolled back"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6001,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step exceeds the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 5999,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 5001,
+      "max_increase_bp": 1
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 5001,
+      "max_increase_bp": 0
+    },
+    "expected": "Ramp step exceeds the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 0,
+      "current_bp": 0,
+      "max_increase_bp": 0
+    },
+    "expected": "Traffic is unchanged"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 10000,
+      "current_bp": 10000,
+      "max_increase_bp": 0
+    },
+    "expected": "Traffic is unchanged"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 10000,
+      "current_bp": 9999,
+      "max_increase_bp": 0
+    },
+    "expected": "Traffic rolled back"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 0,
+      "current_bp": 10000,
+      "max_increase_bp": 10000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 0,
+      "current_bp": 10000,
+      "max_increase_bp": 9999
+    },
+    "expected": "Ramp step exceeds the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 9000,
+      "current_bp": 10000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 9000,
+      "current_bp": 10000,
+      "max_increase_bp": 999
+    },
+    "expected": "Ramp step exceeds the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 1,
+      "current_bp": 0,
+      "max_increase_bp": 10000
+    },
+    "expected": "Traffic rolled back"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "\td1\n",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Ramp step is within the limit"
+  },
+  {
+    "record": {
+      "deploy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\t\n",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "\u0000junk",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1\u0000junk",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "has space",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": 1,
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": true,
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "{\"ok\":1}",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": [
+        "c1"
+      ],
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": -1,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 10001,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": "1",
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": "{\"ok\":1}",
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": true,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 1.5,
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": [
+        1
+      ],
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": {
+        "n": 1
+      },
+      "current_bp": 6000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": -1,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 10001,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": "1",
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": "{\"ok\":1}",
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": true,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 1.5,
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": [
+        1
+      ],
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": {
+        "n": 1
+      },
+      "max_increase_bp": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": "{\"ok\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "deploy_id": "d1",
+      "previous_bp": 5000,
+      "current_bp": 6000,
+      "max_increase_bp": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  }
+]
