@@ -1,0 +1,439 @@
+[
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Ambiguous unquoted numeric"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": true
+    },
+    "expected": "Quoted field keeps the mark"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ";",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Separators differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ".",
+      "decimal_mark": ".",
+      "quoted": false
+    },
+    "expected": "Ambiguous unquoted numeric"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ".",
+      "decimal_mark": ".",
+      "quoted": true
+    },
+    "expected": "Quoted field keeps the mark"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "\t",
+      "decimal_mark": ".",
+      "quoted": false
+    },
+    "expected": "Separators differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ".",
+      "quoted": false
+    },
+    "expected": "Separators differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "|",
+      "decimal_mark": ".",
+      "quoted": true
+    },
+    "expected": "Separators differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "\t\n",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ";",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "..",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1\u0000junk",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "{\"id\":\"x\"}",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": "true\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ",",
+      "quoted": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": ","
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "\u0000junk",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "x\u0000junk",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "{\"v\":\"x\"}",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": "",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": " ",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": 1,
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": true,
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": null,
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "decimal_mark": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": "\t\n",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": "\u0000junk",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": "x\u0000junk",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": "{\"v\":\"x\"}",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": "",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": " ",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": 1,
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": true,
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "decimal_mark": null,
+      "quoted": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "delimiter": ",",
+      "quoted": false
+    },
+    "expected": "Unverified"
+  }
+]

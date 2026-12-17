@@ -1,0 +1,425 @@
+[
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Quote delimiters balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 0,
+      "escaped_pairs": 0,
+      "quoted_fields": 0
+    },
+    "expected": "No quoted fields"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 0,
+      "quoted_fields": 2
+    },
+    "expected": "Quote delimiters balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 2,
+      "escaped_pairs": 0,
+      "quoted_fields": 1
+    },
+    "expected": "Quote delimiters balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 0,
+      "quoted_fields": 1
+    },
+    "expected": "Quote delimiters do not balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 6,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Quote delimiters do not balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 2,
+      "escaped_pairs": 1,
+      "quoted_fields": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 2,
+      "escaped_pairs": 2,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4000000000,
+      "escaped_pairs": 1000000000,
+      "quoted_fields": 1000000000
+    },
+    "expected": "Quote delimiters balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 2000000000,
+      "escaped_pairs": 0,
+      "quoted_fields": 1000000000
+    },
+    "expected": "Quote delimiters balance"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 1999999999,
+      "escaped_pairs": 0,
+      "quoted_fields": 1000000000
+    },
+    "expected": "Quote delimiters do not balance"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1\u0000junk",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "{\"id\":\"x\"}",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": -1,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4000000001,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": "4",
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": "{\"v\":1}",
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": true,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 1.5,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": null,
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": {
+        "n": 1
+      },
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": [
+        1
+      ],
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "escaped_pairs": 1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": -1,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1000000001,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": "1",
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": "{\"v\":1}",
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": true,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1.5,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": null,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "quoted_fields": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1,
+      "quoted_fields": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "quotes": 4,
+      "escaped_pairs": 1
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Logical records reconcile"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 3,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Logical records differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 0,
+      "embedded_breaks": 0,
+      "header_rows": 0,
+      "data_records": 0
+    },
+    "expected": "Empty file"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 3,
+      "embedded_breaks": 0,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Logical records reconcile"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 1,
+      "embedded_breaks": 0,
+      "header_rows": 1,
+      "data_records": 0
+    },
+    "expected": "Logical records reconcile"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 2,
+      "embedded_breaks": 2,
+      "header_rows": 0,
+      "data_records": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 3000000000,
+      "embedded_breaks": 1000000000,
+      "header_rows": 1000000000,
+      "data_records": 1000000000
+    },
+    "expected": "Logical records reconcile"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 2999999999,
+      "embedded_breaks": 1000000000,
+      "header_rows": 1000000000,
+      "data_records": 1000000000
+    },
+    "expected": "Logical records differ"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 1,
+      "embedded_breaks": 0,
+      "header_rows": 0,
+      "data_records": 1
+    },
+    "expected": "Logical records reconcile"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 2,
+      "embedded_breaks": 0,
+      "header_rows": 0,
+      "data_records": 1
+    },
+    "expected": "Logical records differ"
+  },
+  {
+    "record": {
+      "file_id": "\t\n",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "\u0000junk",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1\u0000junk",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "{\"id\":\"x\"}",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": " ",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": 1,
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": true,
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": null,
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": -1,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 3000000001,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": "5",
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": "{\"v\":1}",
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": true,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 1.5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": null,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": {
+        "n": 1
+      },
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": [
+        1
+      ],
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": -1,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 1000000001,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": "2",
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": "{\"v\":1}",
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": true,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 1.5,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": null,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "header_rows": 1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": -1,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1000000001,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": "1",
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": "{\"v\":1}",
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": true,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1.5,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": null,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "data_records": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": "2"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": "{\"v\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1,
+      "data_records": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "file_id": "file-1",
+      "physical_lines": 5,
+      "embedded_breaks": 2,
+      "header_rows": 1
+    },
+    "expected": "Unverified"
+  }
+]
