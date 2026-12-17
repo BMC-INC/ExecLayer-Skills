@@ -1,0 +1,462 @@
+[
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 9,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 11,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Lock hold exceeds allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 9
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 11
+    },
+    "expected": "Lock wait exceeds allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 11,
+      "max_block_ms": 10,
+      "wait_ms": 11
+    },
+    "expected": "Lock hold and wait exceed allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 0,
+      "max_block_ms": 0,
+      "wait_ms": 0
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1,
+      "max_block_ms": 0,
+      "wait_ms": 0
+    },
+    "expected": "Lock hold exceeds allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 0,
+      "max_block_ms": 0,
+      "wait_ms": 1
+    },
+    "expected": "Lock wait exceeds allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1,
+      "max_block_ms": 0,
+      "wait_ms": 1
+    },
+    "expected": "Lock hold and wait exceed allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 8,
+      "lock_end": 8,
+      "max_block_ms": 0,
+      "wait_ms": 0
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 8,
+      "lock_end": 3,
+      "max_block_ms": 10,
+      "wait_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 1000000000,
+      "lock_end": 1000000000,
+      "max_block_ms": 0,
+      "wait_ms": 0
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1000000000,
+      "max_block_ms": 1000000000,
+      "wait_ms": 1000000000
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1000000000,
+      "max_block_ms": 999999999,
+      "wait_ms": 0
+    },
+    "expected": "Lock hold exceeds allowance"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 5,
+      "max_block_ms": 9,
+      "wait_ms": 5
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "\t\n",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\u0000junk",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name\u0000junk",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "/name",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name/extra",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/bad name",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Lock hold and wait within allowance"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": 12,
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": true,
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "{\"id\":\"ab/name\"}",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": "8",
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": "{\"n\":8}",
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": true,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1.5,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": null,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": [
+        8
+      ],
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": -1,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 1000000001,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": "{\"begin\":0}",
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": 10,
+      "wait_ms": "11"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/hold",
+      "lock_begin": 0,
+      "lock_end": 10,
+      "max_block_ms": false,
+      "wait_ms": 10
+    },
+    "expected": "Unverified"
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Index visible"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": false,
+      "built": false,
+      "validated": false,
+      "visible": false
+    },
+    "expected": "Index not started"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": false,
+      "validated": false,
+      "visible": false
+    },
+    "expected": "Index started"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": false,
+      "visible": false
+    },
+    "expected": "Index built"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": false
+    },
+    "expected": "Index validated"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": false,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Index prerequisite skipped"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": false,
+      "validated": true,
+      "visible": false
+    },
+    "expected": "Index prerequisite skipped"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": false,
+      "visible": true
+    },
+    "expected": "Index prerequisite skipped"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": false,
+      "built": false,
+      "validated": false,
+      "visible": true
+    },
+    "expected": "Index prerequisite skipped"
+  },
+  {
+    "record": {
+      "change_id": "\t\n",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\u0000junk",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name\u0000junk",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "/name",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name/extra",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/bad name",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Index visible"
+  },
+  {
+    "record": {
+      "change_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Index visible"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": 12,
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": true,
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "{\"id\":\"ab/name\"}",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": "true",
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": "false",
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": "{\"on\":true}",
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": 1,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": 0,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": null,
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": [
+        true
+      ],
+      "built": true,
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": "{\"built\":true}",
+      "validated": true,
+      "visible": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/index",
+      "started": true,
+      "built": true,
+      "validated": true,
+      "visible": "false"
+    },
+    "expected": "Unverified"
+  }
+]

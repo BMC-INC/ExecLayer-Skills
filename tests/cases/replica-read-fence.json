@@ -1,0 +1,392 @@
+[
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 6,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 4,
+      "read_from_replica": true
+    },
+    "expected": "Replica read before commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 0,
+      "replay_position": 0,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": false
+    },
+    "expected": "Primary read bypasses replica fence"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 4,
+      "read_from_replica": false
+    },
+    "expected": "Primary read bypasses replica fence"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 1000000000,
+      "replay_position": 1000000000,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 1000000000,
+      "replay_position": 999999999,
+      "read_from_replica": true
+    },
+    "expected": "Replica read before commit"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 999999999,
+      "replay_position": 1000000000,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "\t\n",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\u0000junk",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name\u0000junk",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "/name",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name/extra",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/bad name",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Replica read at or after commit"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": 12,
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": true,
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "{\"id\":\"ab/name\"}",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": "8",
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": "{\"n\":8}",
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": true,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 1.5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": null,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": [
+        8
+      ],
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": -1,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 1000000001,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": "{\"on\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": 5,
+      "replay_position": 5,
+      "read_from_replica": [
+        true
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/read",
+      "commit_position": "{\"pos\":5}",
+      "replay_position": 5,
+      "read_from_replica": true
+    },
+    "expected": "Unverified"
+  }
+]

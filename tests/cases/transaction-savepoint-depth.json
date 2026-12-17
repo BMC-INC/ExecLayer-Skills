@@ -1,0 +1,444 @@
+[
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 0,
+      "operation": "push",
+      "after_depth": 1
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 999999999,
+      "operation": "push",
+      "after_depth": 1000000000
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1000000000,
+      "operation": "push",
+      "after_depth": 1000000000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 2,
+      "operation": "release",
+      "after_depth": 1
+    },
+    "expected": "Savepoint release matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "release",
+      "after_depth": 0
+    },
+    "expected": "Savepoint release matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 0,
+      "operation": "release",
+      "after_depth": 0
+    },
+    "expected": "Savepoint underflow"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 0,
+      "operation": "release",
+      "after_depth": 1
+    },
+    "expected": "Savepoint underflow"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 3,
+      "operation": "rollback-to",
+      "after_depth": 3
+    },
+    "expected": "Savepoint rollback matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "rollback-to",
+      "after_depth": 1
+    },
+    "expected": "Savepoint rollback matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 0,
+      "operation": "rollback-to",
+      "after_depth": 0
+    },
+    "expected": "Savepoint underflow"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 2,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 2,
+      "operation": "release",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 2,
+      "operation": "rollback-to",
+      "after_depth": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": " push ",
+      "after_depth": 2
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "save",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\t\n",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\u0000junk",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name\u0000junk",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "/name",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name/extra",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/bad name",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Savepoint push matches depth"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": 12,
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": true,
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "{\"id\":\"ab/name\"}",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "operation": "push",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": "8"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": "{\"n\":8}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": [
+        8
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push",
+      "after_depth": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "\t\n",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "\u0000junk",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "push\u0000junk",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": 1,
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": true,
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": null,
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "operation": "{\"v\":\"push\"}",
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/save",
+      "before_depth": 1,
+      "after_depth": 2
+    },
+    "expected": "Unverified"
+  }
+]

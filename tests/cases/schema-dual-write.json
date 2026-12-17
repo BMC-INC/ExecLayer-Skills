@@ -1,0 +1,426 @@
+[
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Legacy write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": true,
+      "phase": "dual"
+    },
+    "expected": "Dual write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": true,
+      "phase": "new"
+    },
+    "expected": "New write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": true,
+      "phase": "legacy"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": true,
+      "phase": "legacy"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "dual"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": true,
+      "phase": "dual"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": false,
+      "phase": "dual"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "new"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": true,
+      "phase": "new"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": false,
+      "new_written": false,
+      "phase": "new"
+    },
+    "expected": "Write targets disagree with phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": " legacy "
+    },
+    "expected": "Legacy write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "expand"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\t\n",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "\u0000junk",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name\u0000junk",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "/name",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/name/extra",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/bad name",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Legacy write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "ab/ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Legacy write matches phase"
+  },
+  {
+    "record": {
+      "change_id": "ab/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": 12,
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": true,
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": {
+        "scope": "ab",
+        "name": "name"
+      },
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "{\"id\":\"ab/name\"}",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": "true",
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": "false",
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": "{\"on\":true}",
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": 1,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": 0,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": null,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": [
+        true
+      ],
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "legacy\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false,
+      "phase": "{\"v\":\"legacy\"}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": true,
+      "new_written": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "change_id": "change/dual",
+      "old_written": "{\"old\":true}",
+      "new_written": false,
+      "phase": "legacy"
+    },
+    "expected": "Unverified"
+  }
+]
