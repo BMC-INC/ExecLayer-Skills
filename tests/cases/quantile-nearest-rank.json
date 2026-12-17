@@ -1,0 +1,442 @@
+[
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 1
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 3
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 2,
+      "percentile_bp": 5000,
+      "rank": 1
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 2,
+      "percentile_bp": 5001,
+      "rank": 2
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 2,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10000,
+      "percentile_bp": 1,
+      "rank": 1
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10000,
+      "percentile_bp": 1,
+      "rank": 2
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 9999,
+      "percentile_bp": 1,
+      "rank": 1
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10001,
+      "percentile_bp": 1,
+      "rank": 2
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10001,
+      "percentile_bp": 1,
+      "rank": 1
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10,
+      "percentile_bp": 10000,
+      "rank": 10
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10,
+      "percentile_bp": 10000,
+      "rank": 9
+    },
+    "expected": "Nearest rank differs"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 10,
+      "percentile_bp": 10000,
+      "rank": 11
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 1,
+      "percentile_bp": 1,
+      "rank": 1
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 1,
+      "percentile_bp": 10000,
+      "rank": 1
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 1000000000,
+      "percentile_bp": 10000,
+      "rank": 1000000000
+    },
+    "expected": "Nearest rank matches"
+  },
+  {
+    "record": {
+      "metric_id": "\t\n",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane\u0000junk",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "\u0000junk",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "/lane",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/lane/extra",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": 12,
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "{\"scope\":\"ops\"}",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": "12",
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": "{\"n\":1}",
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 1.5,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": true,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 0,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 1000000001,
+      "percentile_bp": 5000,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": "12",
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": "{\"n\":1}",
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 1.5,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": true,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 0,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 10001,
+      "rank": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": "12"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "metric_id": "ops/metric",
+      "sample_size": 3,
+      "percentile_bp": 5000,
+      "rank": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  }
+]
