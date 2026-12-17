@@ -1,0 +1,499 @@
+[
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Required segments were kept"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": true
+    },
+    "expected": "Required segments were kept"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": false,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Lower-priority segment kept after the system segment was dropped"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": false,
+      "user_kept": false,
+      "optional_kept": true
+    },
+    "expected": "Lower-priority segment kept after the system segment was dropped"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": false,
+      "optional_kept": true
+    },
+    "expected": "Optional segment kept after the user segment was dropped"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": false,
+      "optional_kept": false
+    },
+    "expected": "User segment was dropped"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": false,
+      "user_kept": false,
+      "optional_kept": false
+    },
+    "expected": "Required segments were dropped and nothing lower was kept"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/\u0000r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1/extra",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "noslash",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "ex",
+        "r1"
+      ],
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Required segments were kept"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Required segments were kept"
+  },
+  {
+    "record": {
+      "session_id": "\tex/r1\n",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Required segments were kept"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "{\"a\":1}",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "true",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "false",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": 1,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": 0,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": null,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "\t\n",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "\u0000junk",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": "{\"ok\":true}",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "{\"a\":1}",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "true",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "false",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": 1,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": 0,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": null,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "\t\n",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "\u0000junk",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": "{\"ok\":true}",
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "system_kept": true,
+      "user_kept": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "system_kept": true,
+      "user_kept": true,
+      "optional_kept": false
+    },
+    "expected": "Unverified"
+  }
+]

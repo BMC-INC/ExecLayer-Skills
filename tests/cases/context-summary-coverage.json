@@ -1,0 +1,693 @@
+[
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 3,
+      "omitted_turns": 1
+    },
+    "expected": "Summary omits turns inside the range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 5,
+      "last_turn": 5,
+      "covered_turns": 1,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 5,
+      "last_turn": 4,
+      "covered_turns": 1,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 5,
+      "last_turn": 6,
+      "covered_turns": 2,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 1,
+      "last_turn": 3,
+      "covered_turns": 2,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 0,
+      "omitted_turns": 4
+    },
+    "expected": "Summary omits turns inside the range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 5,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 0,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 1,
+      "last_turn": 1000000000,
+      "covered_turns": 1000000000,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 1,
+      "last_turn": 1000000000,
+      "covered_turns": 999999999,
+      "omitted_turns": 1
+    },
+    "expected": "Summary omits turns inside the range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 1000000001,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\t\n",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "\u0000junk",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/\u0000r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1/extra",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "noslash",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "{\"scope\":\"ex\",\"name\":\"r1\"}",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": {
+        "scope": "ex",
+        "name": "r1"
+      },
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": [
+        "ex",
+        "r1"
+      ],
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": 1,
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": true,
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": null,
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "\tex/r1\n",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Summary covers the turn range"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": "{\"a\":1}",
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": -1,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 1000000001,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": "1",
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 1.5,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": true,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": null,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": "\t\n",
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": "\u0000junk",
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": "{\"a\":1}",
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": -1,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": "1",
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 1.5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": true,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": null,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": "\t\n",
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": "\u0000junk",
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": "{\"a\":1}",
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": -1,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 1000000001,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": "1",
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 1.5,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": true,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": null,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": "\t\n",
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": "\u0000junk",
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "session_id": "ex/r1",
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_turn": 2,
+      "last_turn": 5,
+      "covered_turns": 4,
+      "omitted_turns": 0
+    },
+    "expected": "Unverified"
+  }
+]
