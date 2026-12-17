@@ -1,0 +1,517 @@
+[
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Duplicate receipt"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 41
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "south",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Distinct expenses"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-2",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Distinct expenses"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 0,
+      "amount_b": 0
+    },
+    "expected": "Duplicate receipt"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": " north ",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Duplicate receipt"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "North",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Distinct expenses"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 0,
+      "amount_b": 1
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": -1,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 0,
+      "amount_b": 40
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 1000000000,
+      "amount_b": 40
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 1000000001,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 0
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 1000000000
+    },
+    "expected": "Duplicate receipt with changed amount"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\t\n",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\u0000junk",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "\t\n",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "\u0000junk",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "\t\n",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "\u0000junk",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "\t\n",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "\u0000junk",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "\t\n",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "\u0000junk",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": "{\"amount_a\":1}",
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": true,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": {
+        "part": 1
+      },
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": 1,
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_b": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "amount_a": 40,
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_b": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "vendor_a": "north",
+      "vendor_b": "north",
+      "receipt_a": "r-1",
+      "receipt_b": "r-1",
+      "amount_a": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"expense_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

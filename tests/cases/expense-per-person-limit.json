@@ -1,0 +1,356 @@
+[
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 101,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 99,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 30,
+      "attendees": 3,
+      "limit_each": 10
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 31,
+      "attendees": 3,
+      "limit_each": 10
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 29,
+      "attendees": 3,
+      "limit_each": 10
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 0,
+      "attendees": 1,
+      "limit_each": 0
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1,
+      "attendees": 1,
+      "limit_each": 0
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1000000000,
+      "attendees": 1000000000,
+      "limit_each": 1000000000
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1000000000,
+      "attendees": 1,
+      "limit_each": 1000000000
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1000000000,
+      "attendees": 1,
+      "limit_each": 999999999
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 999999999,
+      "attendees": 1,
+      "limit_each": 999999999
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": -1,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 0,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1000000000,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 1000000001,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 0,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 1,
+      "limit_each": 50
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 1000000000,
+      "limit_each": 50
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 1000000001,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 0
+    },
+    "expected": "Exceeds per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 1000000000
+    },
+    "expected": "Within per-person limit"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\t\n",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\u0000junk",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": "{\"total\":1}",
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": true,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2,
+      "limit_each": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": "{\"attendees\":1}",
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "total": 100,
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "attendees": 2,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "limit_each": 50
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "total": 100,
+      "attendees": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"expense_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]

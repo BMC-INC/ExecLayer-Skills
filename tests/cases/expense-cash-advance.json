@@ -1,0 +1,413 @@
+[
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance matches"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 29,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 31,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 130,
+      "returned": 0,
+      "additional_paid": 30
+    },
+    "expected": "Advance balance matches"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 130,
+      "returned": 0,
+      "additional_paid": 29
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 130,
+      "returned": 0,
+      "additional_paid": 31
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 50,
+      "approved": 40,
+      "returned": 15,
+      "additional_paid": 5
+    },
+    "expected": "Return and payout conflict"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 50,
+      "approved": 40,
+      "returned": 1,
+      "additional_paid": 1
+    },
+    "expected": "Return and payout conflict"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 0,
+      "approved": 0,
+      "returned": 0,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance matches"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 1,
+      "approved": 0,
+      "returned": 0,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": -1,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 0,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 1000000000,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 1000000001,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": -1,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 0,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 1000000000,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 1000000001,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": -1,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 0,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 1000000000,
+      "additional_paid": 0
+    },
+    "expected": "Advance balance does not match"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 1000000001,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 1000000000
+    },
+    "expected": "Return and payout conflict"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\t\n",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "\u0000junk",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": "{\"advance\":1}",
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": true,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": {
+        "a": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": "{\"returned\":1}",
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "advance": 100,
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "approved": 70,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "returned": 30,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "additional_paid": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "expense_id": "e-1",
+      "advance": 100,
+      "approved": 70,
+      "returned": 30
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"expense_id\":\"sample\"}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  }
+]
