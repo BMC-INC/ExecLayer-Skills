@@ -1,0 +1,432 @@
+[
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Edit stays in approved section"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "close",
+      "global_edit": false
+    },
+    "expected": "Edit is outside approved section"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": true
+    },
+    "expected": "Global edit needs broader review"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "close",
+      "global_edit": true
+    },
+    "expected": "Global edit needs broader review"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "Intro",
+      "global_edit": false
+    },
+    "expected": "Edit is outside approved section"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": " intro\n",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Edit stays in approved section"
+  },
+  {
+    "record": {
+      "review_id": " \treview-6\n",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Edit stays in approved section"
+  },
+  {
+    "record": {
+      "review_id": "\t\n",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u0000junk",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "\u00a0",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6\u0000junk",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": 7,
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": true,
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": null,
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": {
+        "k": 1
+      },
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": [
+        "a"
+      ],
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "\t\n",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "\u0000junk",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "\u00a0",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro\u0000junk",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": 7,
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": true,
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": null,
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": {
+        "k": 1
+      },
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": [
+        "a"
+      ],
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "edited_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "\t\n",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "\u0000junk",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "\u00a0",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro\u0000junk",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": 7,
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": true,
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": null,
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": {
+        "k": 1
+      },
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": [
+        "a"
+      ],
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "global_edit": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro",
+      "global_edit": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "review_id": "review-6",
+      "approved_section": "intro",
+      "edited_section": "intro"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"review_id\": \"review-6\", \"approved_section\": \"intro\", \"edited_section\": \"intro\", \"global_edit\": false}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
