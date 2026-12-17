@@ -1,0 +1,720 @@
+[
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Bid A selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 9,
+      "quality_b": 10,
+      "quality_floor": 10
+    },
+    "expected": "Bid B selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 50,
+      "price_b": 40,
+      "quality_a": 9,
+      "quality_b": 8,
+      "quality_floor": 10
+    },
+    "expected": "Both bids disqualified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 50,
+      "price_b": 40,
+      "quality_a": 10,
+      "quality_b": 9,
+      "quality_floor": 10
+    },
+    "expected": "Bid A selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 40,
+      "quality_a": 12,
+      "quality_b": 11,
+      "quality_floor": 10
+    },
+    "expected": "Bid A selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 40,
+      "quality_a": 11,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Bid B selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 40,
+      "quality_a": 11,
+      "quality_b": 11,
+      "quality_floor": 10
+    },
+    "expected": "Eligible bids tie"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 11,
+      "quality_b": 10,
+      "quality_floor": 10
+    },
+    "expected": "Bid A selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 51,
+      "price_b": 50,
+      "quality_a": 20,
+      "quality_b": 10,
+      "quality_floor": 10
+    },
+    "expected": "Bid B selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 0,
+      "price_b": 0,
+      "quality_a": 0,
+      "quality_b": 0,
+      "quality_floor": 0
+    },
+    "expected": "Eligible bids tie"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 1,
+      "price_b": 1,
+      "quality_a": 0,
+      "quality_b": 1,
+      "quality_floor": 0
+    },
+    "expected": "Bid B selected"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 1000000000,
+      "price_b": 999999999,
+      "quality_a": 1000000000,
+      "quality_b": 1000000000,
+      "quality_floor": 0
+    },
+    "expected": "Bid B selected"
+  },
+  {
+    "record": {
+      "bid_id": "\t\n",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "\u0000junk",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "{\"id\":1}",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": 1,
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": true,
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": "1",
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": "{\"n\":1}",
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": true,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 1.5,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": [
+        1
+      ],
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": {
+        "n": 1
+      },
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": -1,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 1000000001,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": "1",
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": "{\"n\":1}",
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": true,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 1.5,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": [
+        1
+      ],
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": {
+        "n": 1
+      },
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": -1,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 1000000001,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": "1",
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": "{\"n\":1}",
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": true,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 1.5,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": [
+        1
+      ],
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": {
+        "n": 1
+      },
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": -1,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 1000000001,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_b": 12,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": "1",
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": "{\"n\":1}",
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": true,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 1.5,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": [
+        1
+      ],
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": {
+        "n": 1
+      },
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": -1,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 1000000001,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_floor": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12,
+      "quality_floor": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "price_a": 40,
+      "price_b": 50,
+      "quality_a": 10,
+      "quality_b": 12
+    },
+    "expected": "Unverified"
+  }
+]

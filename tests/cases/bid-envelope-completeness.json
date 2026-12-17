@@ -1,0 +1,497 @@
+[
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Separate envelopes complete"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": false,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Submission incomplete"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": false,
+      "separate_required": false,
+      "combined": false
+    },
+    "expected": "Submission incomplete"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": true
+    },
+    "expected": "Combined package violates separation"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": false,
+      "combined": true
+    },
+    "expected": "Envelopes complete"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": false,
+      "combined": false
+    },
+    "expected": "Envelopes complete"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": false,
+      "commercial_present": false,
+      "separate_required": false,
+      "combined": false
+    },
+    "expected": "Submission incomplete"
+  },
+  {
+    "record": {
+      "bid_id": "\t\n",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "\u0000junk",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "{\"id\":1}",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": 1,
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": true,
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": "true",
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": "{\"ok\":true}",
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": "\t\n",
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": "\u0000junk",
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": 1,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": 0,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": null,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": 1.0,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": "true",
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": "{\"ok\":true}",
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": "\t\n",
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": "\u0000junk",
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": 1,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": 0,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": null,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": 1.0,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "separate_required": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": "true",
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": "{\"ok\":true}",
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": "\t\n",
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": "\u0000junk",
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": 1,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": 0,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": null,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": 1.0,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "combined": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": "{\"ok\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true,
+      "combined": 1.0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "bid_id": "bid-1",
+      "technical_present": true,
+      "commercial_present": true,
+      "separate_required": true
+    },
+    "expected": "Unverified"
+  }
+]
