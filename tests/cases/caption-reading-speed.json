@@ -1,0 +1,383 @@
+[
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 14,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 16,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Reading speed over cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 500,
+      "max_cps": 1
+    },
+    "expected": "Reading speed over cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 0,
+      "duration_ms": 1,
+      "max_cps": 0
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 1,
+      "max_cps": 1000
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 1,
+      "max_cps": 999
+    },
+    "expected": "Reading speed over cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 1000,
+      "max_cps": 1
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 0,
+      "max_cps": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": -1,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 1000,
+      "max_cps": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1000000000,
+      "duration_ms": 1000000000,
+      "max_cps": 1000
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1000000000,
+      "duration_ms": 1000000000,
+      "max_cps": 999
+    },
+    "expected": "Reading speed over cap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1,
+      "duration_ms": 1000000001,
+      "max_cps": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": " \tcue-3\n",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Reading speed within cap"
+  },
+  {
+    "record": {
+      "cue_id": "\t\n",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u0000junk",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u00a0",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3\u0000junk",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": 7,
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": true,
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": null,
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": {
+        "k": 1
+      },
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": [
+        "a"
+      ],
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": "15",
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": "{\"k\":1}",
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 1.5,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": true,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": null,
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": {
+        "k": 1
+      },
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": [
+        15
+      ],
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": "\t\n",
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": "\u0000junk",
+      "duration_ms": 1000,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": "1000",
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": "{\"k\":1}",
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "max_cps": 15
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": "15"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": 1000,
+      "max_cps": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "characters": 15,
+      "duration_ms": 1000
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"cue_id\": \"cue-3\", \"characters\": 15, \"duration_ms\": 1000, \"max_cps\": 15}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]

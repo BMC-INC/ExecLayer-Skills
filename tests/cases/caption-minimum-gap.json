@@ -1,0 +1,383 @@
+[
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1041,
+      "min_gap_ms": 40
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1039,
+      "min_gap_ms": 40
+    },
+    "expected": "Gap below minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1000,
+      "min_gap_ms": 40
+    },
+    "expected": "Gap below minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 999,
+      "min_gap_ms": 40
+    },
+    "expected": "Cues overlap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1000,
+      "min_gap_ms": 0
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 999,
+      "min_gap_ms": 0
+    },
+    "expected": "Cues overlap"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 0,
+      "next_in": 0,
+      "min_gap_ms": 1
+    },
+    "expected": "Gap below minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 0,
+      "next_in": 0,
+      "min_gap_ms": 0
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 0,
+      "next_in": 1000000000,
+      "min_gap_ms": 1000000000
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 0,
+      "next_in": 999999999,
+      "min_gap_ms": 1000000000
+    },
+    "expected": "Gap below minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000000000,
+      "next_in": 1000000000,
+      "min_gap_ms": 1
+    },
+    "expected": "Gap below minimum"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": -1,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": " \tcue-3\n",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Gap meets minimum"
+  },
+  {
+    "record": {
+      "cue_id": "\t\n",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u0000junk",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u00a0",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3\u0000junk",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": 7,
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": true,
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": null,
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": {
+        "k": 1
+      },
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": [
+        "a"
+      ],
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": "1000",
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": "{\"k\":1}",
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1.5,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": true,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": null,
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": {
+        "k": 1
+      },
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": [
+        1000
+      ],
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": "\t\n",
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": "\u0000junk",
+      "next_in": 1040,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": "1040",
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": "{\"k\":1}",
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "min_gap_ms": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": "40"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1040,
+      "min_gap_ms": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "previous_out": 1000,
+      "next_in": 1040
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"cue_id\": \"cue-3\", \"previous_out\": 1000, \"next_in\": 1040, \"min_gap_ms\": 40}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]

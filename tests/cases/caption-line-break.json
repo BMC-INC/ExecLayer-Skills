@@ -1,0 +1,428 @@
+[
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 14
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 11
+    },
+    "expected": "Break inside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 13
+    },
+    "expected": "Break inside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 9
+    },
+    "expected": "Break outside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 15
+    },
+    "expected": "Break outside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 5,
+      "word_end": 6,
+      "break_at": 5
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 5,
+      "word_end": 6,
+      "break_at": 6
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 5,
+      "word_end": 6,
+      "break_at": 4
+    },
+    "expected": "Break outside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 5,
+      "word_end": 6,
+      "break_at": 7
+    },
+    "expected": "Break outside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 0,
+      "word_end": 2,
+      "break_at": 0
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 0,
+      "word_end": 2,
+      "break_at": 1
+    },
+    "expected": "Break inside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 0,
+      "word_end": 2,
+      "break_at": 2
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 14,
+      "word_end": 10,
+      "break_at": 12
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 10,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 999999998,
+      "word_end": 1000000000,
+      "break_at": 999999999
+    },
+    "expected": "Break inside word"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 999999998,
+      "word_end": 1000000000,
+      "break_at": 1000000000
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 999999998,
+      "word_end": 1000000000,
+      "break_at": 999999998
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": " \tcue-3\n",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Break at word edge"
+  },
+  {
+    "record": {
+      "cue_id": "\t\n",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u0000junk",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u00a0",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3\u0000junk",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": 7,
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": true,
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": null,
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": {
+        "k": 1
+      },
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": [
+        "a"
+      ],
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": "10",
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": "{\"k\":1}",
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 1.5,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": true,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": null,
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": {
+        "k": 1
+      },
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": [
+        10
+      ],
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": "\t\n",
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": "\u0000junk",
+      "word_end": 14,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": "14",
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": "{\"k\":1}",
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "break_at": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": "10"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14,
+      "break_at": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "word_start": 10,
+      "word_end": 14
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"cue_id\": \"cue-3\", \"word_start\": 10, \"word_end\": 14, \"break_at\": 10}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]

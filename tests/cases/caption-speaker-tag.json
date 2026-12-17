@@ -1,0 +1,424 @@
+[
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Label required and present"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": false,
+      "first_cue": true
+    },
+    "expected": "Label missing"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": true,
+      "label_present": true,
+      "first_cue": false
+    },
+    "expected": "Label required and present"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": true,
+      "label_present": false,
+      "first_cue": false
+    },
+    "expected": "Label missing"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": true,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Label required and present"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": true,
+      "label_present": false,
+      "first_cue": true
+    },
+    "expected": "Label missing"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": false
+    },
+    "expected": "Redundant label"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": false,
+      "first_cue": false
+    },
+    "expected": "Label correctly omitted"
+  },
+  {
+    "record": {
+      "cue_id": " \tcue-3\n",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Label required and present"
+  },
+  {
+    "record": {
+      "cue_id": "\t\n",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u0000junk",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "\u00a0",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3\u0000junk",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": 7,
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": true,
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": null,
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": {
+        "k": 1
+      },
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": [
+        "a"
+      ],
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": 1,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": 0,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": "true",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": "false",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": null,
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": "{\"k\":1}",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": "\t\n",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": "\u0000junk",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "label_present": true,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": 1,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": 0,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": "true",
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": "false",
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": null,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": "{\"k\":1}",
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": "\t\n",
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": "\u0000junk",
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "first_cue": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": "{\"k\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true,
+      "first_cue": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "cue_id": "cue-3",
+      "speaker_changed": false,
+      "label_present": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"cue_id\": \"cue-3\", \"speaker_changed\": false, \"label_present\": true, \"first_cue\": true}",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  }
+]
