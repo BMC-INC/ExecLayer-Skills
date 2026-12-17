@@ -1,0 +1,415 @@
+[
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10,
+      "discount_bp": 1,
+      "batch_cost": 10
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10,
+      "discount_bp": 1,
+      "batch_cost": 9
+    },
+    "expected": "Batch discount differs"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 0,
+      "batch_cost": 10000
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 0,
+      "batch_cost": 9999
+    },
+    "expected": "Batch discount differs"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 10000,
+      "batch_cost": 0
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 10000,
+      "batch_cost": 1
+    },
+    "expected": "Batch discount differs"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 0,
+      "discount_bp": 5000,
+      "batch_cost": 0
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 9999,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Batch discount matches"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 9999,
+      "discount_bp": 1,
+      "batch_cost": 9998
+    },
+    "expected": "Batch discount differs"
+  },
+  {
+    "record": {
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\t\n",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\u0000junk",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "{\"a\":1}",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "bad id",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "a/b",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": "1",
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": "{\"a\":1}",
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": true,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 1.5,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": "\t\n",
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": "\u0000junk",
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": -1,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 1000000001,
+      "discount_bp": 1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": "1",
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": "{\"a\":1}",
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": true,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1.5,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": "\t\n",
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": "\u0000junk",
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": -1,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 10001,
+      "batch_cost": 9999
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-673",
+      "normal_cost": 10000,
+      "discount_bp": 1,
+      "batch_cost": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]

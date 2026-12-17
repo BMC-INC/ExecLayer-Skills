@@ -1,0 +1,549 @@
+[
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Wait within limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9998,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Wait exceeds limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 0,
+      "compute_ms": 1,
+      "other_ms": 0,
+      "limit_bp": 0
+    },
+    "expected": "Wait within limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 0,
+      "other_ms": 0,
+      "limit_bp": 0
+    },
+    "expected": "Wait exceeds limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 0,
+      "other_ms": 0,
+      "limit_bp": 10000
+    },
+    "expected": "Wait within limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 0,
+      "compute_ms": 0,
+      "other_ms": 0,
+      "limit_bp": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 50,
+      "compute_ms": 50,
+      "other_ms": 0,
+      "limit_bp": 5000
+    },
+    "expected": "Wait within limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 51,
+      "compute_ms": 49,
+      "other_ms": 0,
+      "limit_bp": 5000
+    },
+    "expected": "Wait exceeds limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 50,
+      "compute_ms": 49,
+      "other_ms": 0,
+      "limit_bp": 5000
+    },
+    "expected": "Wait exceeds limit"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 0,
+      "compute_ms": 1,
+      "other_ms": 1,
+      "limit_bp": 0
+    },
+    "expected": "Wait within limit"
+  },
+  {
+    "record": {
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\t\n",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "\u0000junk",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "{\"a\":1}",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "bad id",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "a/b",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": "1",
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": "{\"a\":1}",
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": true,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1.5,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": "\t\n",
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": "\u0000junk",
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": -1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1000000001,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": "1",
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": "{\"a\":1}",
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": true,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 1.5,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": "\t\n",
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": "\u0000junk",
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": -1,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 1000000001,
+      "other_ms": 0,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": "1",
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": "{\"a\":1}",
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": true,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 1.5,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": "\t\n",
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": "\u0000junk",
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": -1,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 1000000001,
+      "limit_bp": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": "{\"a\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "usage_id": "use-675",
+      "queued_ms": 1,
+      "compute_ms": 9999,
+      "other_ms": 0,
+      "limit_bp": 10001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"a\":1}",
+    "expected": "Unverified"
+  }
+]
