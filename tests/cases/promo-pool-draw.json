@@ -1,0 +1,559 @@
+[
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Full grant"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 5,
+      "partial_allowed": true
+    },
+    "expected": "Full grant"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 7,
+      "partial_allowed": true
+    },
+    "expected": "Partial grant"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 7,
+      "partial_allowed": false
+    },
+    "expected": "Grant denied"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 10,
+      "requested": 1,
+      "partial_allowed": true
+    },
+    "expected": "Grant denied"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 10,
+      "requested": 1,
+      "partial_allowed": false
+    },
+    "expected": "Grant denied"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 3,
+      "requested": 7,
+      "partial_allowed": false
+    },
+    "expected": "Full grant"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 11,
+      "requested": 1,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 0,
+      "used": 0,
+      "requested": 1,
+      "partial_allowed": true
+    },
+    "expected": "Grant denied"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 1,
+      "used": 0,
+      "requested": 1,
+      "partial_allowed": false
+    },
+    "expected": "Full grant"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 1,
+      "used": 0,
+      "requested": 2,
+      "partial_allowed": true
+    },
+    "expected": "Partial grant"
+  },
+  {
+    "record": {
+      "offer_id": "\t\n",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "id\u0000junk",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "{\"id\":\"a\"}",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "9bad",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": null,
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": -1,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 1000000001,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": "1",
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": "{\"n\":1}",
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": {
+        "n": 1
+      },
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": [
+        1
+      ],
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 1.5,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": true,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": null,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": -1,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 1000000001,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": "1",
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": "{\"n\":1}",
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": {
+        "n": 1
+      },
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": [
+        1
+      ],
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 1.5,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": true,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": null,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "requested": 6,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 0,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 1000000001,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": "1",
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": "{\"n\":1}",
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": {
+        "n": 1
+      },
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": [
+        1
+      ],
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 1.5,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": true,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": null,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "partial_allowed": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6,
+      "partial_allowed": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "pool": 10,
+      "used": 4,
+      "requested": 6
+    },
+    "expected": "Unverified"
+  }
+]

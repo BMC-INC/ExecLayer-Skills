@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Exclusive groups conflict"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "loyalty",
+      "exclusive": true
+    },
+    "expected": "No exclusive conflict"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": false
+    },
+    "expected": "Unrestricted stacking"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "loyalty",
+      "exclusive": false
+    },
+    "expected": "Unrestricted stacking"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "Seasonal",
+      "exclusive": true
+    },
+    "expected": "No exclusive conflict"
+  },
+  {
+    "record": {
+      "offer_id": "\t\n",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "id\u0000junk",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "{\"id\":\"a\"}",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "9bad",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": null,
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "\t\n",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "id\u0000junk",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "{\"id\":\"a\"}",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "9bad",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": null,
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "second_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "\t\n",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "id\u0000junk",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "{\"id\":\"a\"}",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "9bad",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": null,
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal",
+      "exclusive": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "seasonal",
+      "second_group": "seasonal"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "first_group": "sale\u0000junk",
+      "second_group": "sale\u0000junk",
+      "exclusive": true
+    },
+    "expected": "Unverified"
+  }
+]

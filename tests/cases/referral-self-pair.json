@@ -1,0 +1,304 @@
+[
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Distinct pair"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": true
+    },
+    "expected": "Shared household"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-a",
+      "household_match": false
+    },
+    "expected": "Identical account"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-a",
+      "household_match": true
+    },
+    "expected": "Identical account"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "Acct-a",
+      "household_match": false
+    },
+    "expected": "Distinct pair"
+  },
+  {
+    "record": {
+      "offer_id": "\t\n",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "id\u0000junk",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "{\"id\":\"a\"}",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "9bad",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": null,
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "\t\n",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "id\u0000junk",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "{\"id\":\"a\"}",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "9bad",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": null,
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "invitee": "acct-b",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "\t\n",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "id\u0000junk",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "{\"id\":\"a\"}",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "9bad",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": null,
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b",
+      "household_match": "{\"ok\":false}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct-a",
+      "invitee": "acct-b"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "inviter": "acct\u0000junk",
+      "invitee": "acct\u0000junk",
+      "household_match": false
+    },
+    "expected": "Unverified"
+  }
+]

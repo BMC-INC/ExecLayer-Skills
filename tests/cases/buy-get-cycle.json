@@ -1,0 +1,603 @@
+[
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 2,
+      "free_units": 1
+    },
+    "expected": "Free units differ"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 2,
+      "free_units": 0
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 3,
+      "free_units": 1
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 4,
+      "free_units": 1
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 5,
+      "free_units": 1
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 5,
+      "free_units": 2
+    },
+    "expected": "Free units differ"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 6,
+      "free_units": 2
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 0,
+      "free_units": 0
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 3,
+      "free_units": 0
+    },
+    "expected": "Free units differ"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 1,
+      "get": 1,
+      "basket_units": 1,
+      "free_units": 0
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 1,
+      "get": 1,
+      "basket_units": 2,
+      "free_units": 1
+    },
+    "expected": "Free units match"
+  },
+  {
+    "record": {
+      "offer_id": "\t\n",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "id\u0000junk",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "{\"id\":\"a\"}",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "9bad",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": null,
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 0,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 1000000001,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": "1",
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": "{\"n\":1}",
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": {
+        "n": 1
+      },
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": [
+        1
+      ],
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 1.5,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": true,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": null,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 0,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1000000001,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": "1",
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": "{\"n\":1}",
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": {
+        "n": 1
+      },
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": [
+        1
+      ],
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1.5,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": true,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": null,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "basket_units": 7,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": -1,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 1000000001,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": "1",
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": "{\"n\":1}",
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": {
+        "n": 1
+      },
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": [
+        1
+      ],
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 1.5,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": true,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": null,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "free_units": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7,
+      "free_units": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "offer_id": "offer-1",
+      "buy": 2,
+      "get": 1,
+      "basket_units": 7
+    },
+    "expected": "Unverified"
+  }
+]
