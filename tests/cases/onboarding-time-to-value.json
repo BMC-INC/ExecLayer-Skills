@@ -1,0 +1,205 @@
+[
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 12,
+      "target_days": 5
+    },
+    "expected": "Pending within plan"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 15,
+      "target_days": 5
+    },
+    "expected": "Pending within plan"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 16,
+      "target_days": 5
+    },
+    "expected": "Overdue pending"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 14,
+      "as_of": 20,
+      "target_days": 5
+    },
+    "expected": "Time to value within target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 15,
+      "as_of": 20,
+      "target_days": 5
+    },
+    "expected": "Time to value within target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 16,
+      "as_of": 20,
+      "target_days": 5
+    },
+    "expected": "Time to value after target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 10,
+      "target_days": 0
+    },
+    "expected": "Pending within plan"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 11,
+      "target_days": 0
+    },
+    "expected": "Overdue pending"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 10,
+      "as_of": 10,
+      "target_days": 0
+    },
+    "expected": "Time to value within target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 11,
+      "as_of": 11,
+      "target_days": 0
+    },
+    "expected": "Time to value after target"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 9,
+      "as_of": 12,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 9,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": 12,
+      "as_of": 11,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "as_of": 12,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": "14",
+      "as_of": 20,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 12,
+      "target_days": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 1000000,
+      "value_day": null,
+      "as_of": 1000000,
+      "target_days": 0
+    },
+    "expected": "Pending within plan"
+  },
+  {
+    "record": {
+      "account_id": "sample-1",
+      "signup_day": 1000001,
+      "value_day": null,
+      "as_of": 1000001,
+      "target_days": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\t\n",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 12,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "account_id": "\u0000junk",
+      "signup_day": 10,
+      "value_day": null,
+      "as_of": 12,
+      "target_days": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"account_id\":\"sample-1\",\"signup_day\":10}",
+    "expected": "Unverified"
+  }
+]
