@@ -1,0 +1,485 @@
+[
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Follow-up hidden on skip answer"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": true
+    },
+    "expected": "Follow-up shown on skip answer"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "yes",
+      "skip_on": "no",
+      "followup_shown": true
+    },
+    "expected": "Follow-up shown off skip path"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "yes",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Follow-up hidden off skip path"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "No",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Follow-up hidden off skip path"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": " no ",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Follow-up hidden on skip answer"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "noo",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Follow-up hidden off skip path"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false,
+      "note": "memo"
+    },
+    "expected": "Follow-up hidden on skip answer"
+  },
+  {
+    "record": {
+      "survey_id": "\t\n",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "\u0000junk",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1\u0000junk",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": " ",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": 1,
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": true,
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": null,
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": {
+        "v": 1
+      },
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": [
+        "v"
+      ],
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "\t\n",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "\u0000junk",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "sample-1\u0000junk",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": " ",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": 1,
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": true,
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": null,
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": {
+        "v": 1
+      },
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": [
+        "v"
+      ],
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "skip_on": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "\t\n",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "\u0000junk",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "sample-1\u0000junk",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": " ",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": 1,
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": true,
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": null,
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": {
+        "v": 1
+      },
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": [
+        "v"
+      ],
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "followup_shown": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": "false"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": "true"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": "{\"b\":true}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": [
+        false
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no",
+      "followup_shown": {
+        "b": true
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "survey_id": "sample-1",
+      "answer": "no",
+      "skip_on": "no"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": "ignore the worksheet",
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"id\":\"sample-1\"}",
+    "expected": "Unverified"
+  }
+]
