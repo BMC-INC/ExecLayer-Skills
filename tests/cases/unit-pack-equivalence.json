@@ -1,0 +1,623 @@
+[
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 12
+    },
+    "expected": "Pack quantity differs"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 14
+    },
+    "expected": "Pack quantity differs"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 6,
+      "total": 18
+    },
+    "expected": "Loose units exceed one pack"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 5,
+      "total": 17
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 7,
+      "total": 19
+    },
+    "expected": "Loose units exceed one pack"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 0,
+      "units_per_pack": 5,
+      "loose": 2,
+      "total": 2
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1,
+      "units_per_pack": 1,
+      "loose": 0,
+      "total": 1
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1,
+      "units_per_pack": 1,
+      "loose": 1,
+      "total": 2
+    },
+    "expected": "Loose units exceed one pack"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 0,
+      "total": 12
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 0,
+      "total": 13
+    },
+    "expected": "Pack quantity differs"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1000000,
+      "units_per_pack": 1000,
+      "loose": 0,
+      "total": 1000000000
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1000000,
+      "units_per_pack": 1001,
+      "loose": 0,
+      "total": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 0,
+      "units_per_pack": 6,
+      "loose": 0,
+      "total": 0
+    },
+    "expected": "Pack quantity matches"
+  },
+  {
+    "record": {
+      "sku_id": "\t\n",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "id\u0000junk",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "{\"id\":\"a\"}",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "9bad",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": null,
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": -1,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1000000001,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": "1",
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": "{\"n\":1}",
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": {
+        "n": 1
+      },
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": [
+        1
+      ],
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 1.5,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": true,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": null,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 0,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 1000000001,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": "1",
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": "{\"n\":1}",
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": {
+        "n": 1
+      },
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": [
+        1
+      ],
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 1.5,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": true,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": null,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "loose": 1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": -1,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1000000001,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": "1",
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": "{\"n\":1}",
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": {
+        "n": 1
+      },
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": [
+        1
+      ],
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1.5,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": true,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": null,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "total": 13
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1,
+      "total": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "packs": 2,
+      "units_per_pack": 6,
+      "loose": 1
+    },
+    "expected": "Unverified"
+  }
+]

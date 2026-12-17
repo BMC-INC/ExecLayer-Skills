@@ -1,0 +1,311 @@
+[
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "One active default"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 0
+    },
+    "expected": "Missing active default"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 2
+    },
+    "expected": "Competing active defaults"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 0,
+      "defaults": 0
+    },
+    "expected": "Inactive family"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 0,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 2,
+      "defaults": 2
+    },
+    "expected": "Competing active defaults"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1,
+      "defaults": 1
+    },
+    "expected": "One active default"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1,
+      "defaults": 0
+    },
+    "expected": "Missing active default"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1,
+      "defaults": 2
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1000000000,
+      "defaults": 1
+    },
+    "expected": "One active default"
+  },
+  {
+    "record": {
+      "sku_id": "\t\n",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "id\u0000junk",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "{\"id\":\"a\"}",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "9bad",
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": null,
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "active_variants": 4,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": -1,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1000000001,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": "1",
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": "{\"n\":1}",
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": {
+        "n": 1
+      },
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": [
+        1
+      ],
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 1.5,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": true,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": null,
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "defaults": 1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": -1
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": "1"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4,
+      "defaults": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "sku_id": "sku-1",
+      "active_variants": 4
+    },
+    "expected": "Unverified"
+  }
+]
