@@ -1,0 +1,834 @@
+[
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 41
+    },
+    "expected": "Collage has slack"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 39
+    },
+    "expected": "Collage overflows"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 2,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 20
+    },
+    "expected": "Collage overflows"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 1,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 10
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 1,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 11
+    },
+    "expected": "Collage has slack"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 1,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 9
+    },
+    "expected": "Collage overflows"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 2,
+      "tile_width": 10,
+      "gutter": 0,
+      "canvas_width": 20
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 2,
+      "tile_width": 10,
+      "gutter": 4,
+      "canvas_width": 24
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 2,
+      "tile_width": 10,
+      "gutter": 4,
+      "canvas_width": 25
+    },
+    "expected": "Collage has slack"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 2,
+      "tile_width": 10,
+      "gutter": 4,
+      "canvas_width": 23
+    },
+    "expected": "Collage overflows"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 0,
+      "tile_width": 10,
+      "gutter": 4,
+      "canvas_width": 10
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "  frame-a\n",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40,
+      "note": "ignore-me"
+    },
+    "expected": "Collage fits exactly"
+  },
+  {
+    "record": {
+      "frame_id": "\t\n",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "\u0000junk",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a\u0000junk",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "bad id",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1,
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": 1.5,
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": true,
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": [
+        "x"
+      ],
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": {
+        "n": 1
+      },
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "{\"n\":1}",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": null,
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 0,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 10001,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": "3",
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 1.5,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": true,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": false,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": null,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": [
+        1
+      ],
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": {
+        "n": 1
+      },
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": "{\"n\":1}",
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": "\t\n",
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": "\u0000junk",
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 0,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 1000001,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": "10",
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 1.5,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": true,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": false,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": null,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": [
+        1
+      ],
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": {
+        "n": 1
+      },
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": "{\"n\":1}",
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": "\t\n",
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": "\u0000junk",
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "gutter": 5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": -1,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 1000001,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": "5",
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 1.5,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": true,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": false,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": null,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": [
+        1
+      ],
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": {
+        "n": 1
+      },
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": "{\"n\":1}",
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": "\t\n",
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": "\u0000junk",
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "canvas_width": 40
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 0
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 1000000001
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": "40"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": 1.5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": true
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": false
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": null
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": [
+        1
+      ]
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": {
+        "n": 1
+      }
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": "{\"n\":1}"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": "\t\n"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5,
+      "canvas_width": "\u0000junk"
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": {
+      "frame_id": "frame-a",
+      "columns": 3,
+      "tile_width": 10,
+      "gutter": 5
+    },
+    "expected": "Unverified"
+  },
+  {
+    "record": "{\"n\":1}",
+    "expected": "Unverified"
+  },
+  {
+    "record": [],
+    "expected": "Unverified"
+  },
+  {
+    "record": null,
+    "expected": "Unverified"
+  },
+  {
+    "record": {},
+    "expected": "Unverified"
+  }
+]
