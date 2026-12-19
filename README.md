@@ -2,6 +2,16 @@
 
 First-party skills authored by ExecLayer Inc. Each skill lives in its own directory under `skills/`. Clawbrary evaluates a pinned commit before Atestiv publishes a signed export. The source repository itself does not grant release approval.
 
+## Tools and locations
+
+Use a [Wave 8 worksheet](docs/skill-queue/wave-8.md) to interpret a saved robot observation. For example, a worksheet can check whether a supplied temperature record includes the joint ID and units. The robot app collects its input from an authorized adapter. The worksheet reads only the supplied record.
+
+| Task | Tool and location | Verify or run |
+| --- | --- | --- |
+| Author a worksheet | [Package contract](#add-a-skill-from-your-agent), `skills/<slug>/SKILL.md` and `tests/cases/<slug>.json` | Compare the JSON example and SQL with the expected fixture outcomes. A compiler draft needs the same checks as a handwritten skill. |
+| Test offline | Python 3 on PATH with SQLite JSON functions, [test suite](tests) and [CI](.github/workflows/skills.yml) | `python3 -B -m unittest discover -s tests -v`. No model, weights or robot runtime required. |
+| Identify a release candidate | Git on PATH, merged source revision | `git rev-parse HEAD`. Clawbrary evaluates the pinned source independently. Check the signed export against the [Atestiv catalog](https://atestiv.com/skills) and publication receipt. |
+
 ## Numbered skill queue
 
 Start Grokbot with [Wave 3, items 201–300](docs/skill-queue/wave-3.md). Each wave uses four lanes of 25 assignments. Within a lane, submit five related skills per PR. Each work order lists the input fields, decision and edge cases for every assignment.
