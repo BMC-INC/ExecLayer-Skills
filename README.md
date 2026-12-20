@@ -204,3 +204,9 @@ Run the offline checks with `python3 -m unittest discover -s tests -v`. Each rec
 Only original ExecLayer skills belong in this repository. Submit third-party work for evaluation at its own source under its original license. Include upstream notices when redistributing it.
 
 Before merging a skill, review its provenance, requested permissions and any overlap with proprietary or patent-sensitive methods. Keep those implementations in a separately licensed repository. The MIT license and trademark notice are in [LICENSE](LICENSE) and [TRADEMARKS](TRADEMARKS).
+
+### Encoder Reversal Budget
+
+Pass a saved [Encoder Reversal Watch](https://github.com/BMC-INC/robot-apps/tree/main/apps/encoder-reversal-watch) report to [the worksheet](skills/encoder-reversal-budget/SKILL.md). It checks the count against the limit in that report. An incomplete window gives Unverified. See the [regression records](tests/cases/encoder-reversal-budget.json) for examples.
+
+The initial SQL decision came from local Ollama with `phi3:mini` (4f2222927938). Run `ollama list` to check the cached model in OLLAMA_MODELS or the default ~/.ollama/models. The offline tests need only the Python and SQLite tools listed above.
